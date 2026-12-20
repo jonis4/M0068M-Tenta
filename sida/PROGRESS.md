@@ -299,3 +299,12 @@ Jonatan: listan med alla dagar var inte alls vad han ville ha; schemat ska funge
 - Innehåll: 2 pass à 2 uppgifter, samma ämnesordning; tenta 1 = Thomas 27 aug 2026 (6 jan), tenta 2 = Thomas 20 okt 2026 (9 jan), dagen efter räknas tentans uppgifter om. 27 aug-uppgifterna togs bort ur tidigare dagar.
 - Status.tid/markerade (för Repetera), router #/schema/<dag|hela>, menyn markerar Schema för uppgifter öppnade från schemat, Delar.kontextFor schema:<dag>.<pass> och schema:repetera. CSS kopierad från gamla appen. ?v=20261221d.
 - Test: test_bank OK, s72/s73/uppgift 0 fel; egen körning 20 dec (visar 21 dec), 21 dec (Nu · Pass 1, Starta, Nästa inom passet), 6 jan (tentapass), hela, 390 ljust/mörkt.
+
+## Städning och GitHub Pages (2026-12-20)
+
+Jonatan: städa upp koden och förbered för GitHub Pages. Hans val: allt publikt även PDF:erna, ett skript som bygger docs/, förbered git men han pushar själv.
+
+- Städning: 8 oanvända CSS-regler borttagna (textknapp, tertiar, platshallare, statusvalen, uv-verktyg-knapp, tid-etikett.rad0/rad1, tid-datum), inaktuella kommentarer rättade, tom favicon (data:) i index.html och geogebra.html så att ingen favicon.ico efterfrågas.
+- bygg_webb.py (roten): bygger docs/ med sidan, dist-filerna i docs/data/ och de 43 originalfiler banken länkar till i docs/kallmaterial/ (46 MB); skriver om ../dist/ och ../kallmaterial/; .nojekyll; kontrollerar att inget pekar ut ur docs/ och att alla lokala filer finns. Inget i sida/, dist/, kallmaterial/ ändras.
+- test/klick.js: KLICK_URL för att testa en annan adress. docs/ testad via http (py -m http.server): data, KaTeX, PDF (200 application/pdf), Schema och GeoGebra laddar, 0 konsolfel.
+- git: repo i projektroten (main), .gitignore utan rotens kallmaterial/ (dubblett av docs/kallmaterial), README-avsnitt Webbversion. Första commit 49de744, 36,5 MB. Inget pushat.
