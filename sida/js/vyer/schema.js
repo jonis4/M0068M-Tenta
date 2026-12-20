@@ -214,7 +214,7 @@
   function rita(el, adr) {
     const dag = adr && adr.dag;
     document.title = (dag === "hela" ? "Hela schemat" : dag ? datumText(dag) : "Schema") + " · M0068M";
-    el.innerHTML = dag === "hela" ? vyHela() : vyDag(dag && /^\d{4}-\d\d-\d\d$/.test(dag) ? dag : null);
+    el.innerHTML = dag === "hela" ? vyHela() : vyDag(dag && /^\d{4}-\d\d-\d\d$/.test(dag) && dag >= forstaDag && dag <= SCHEMA.tentadatum ? dag : null);
   }
   window.Schema = { SCHEMA, kontext };
   window.Vyer = window.Vyer || {};

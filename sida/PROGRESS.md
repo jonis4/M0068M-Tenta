@@ -313,3 +313,8 @@ Jonatan: städa upp koden och förbered för GitHub Pages. Hans val: allt publik
 
 - bygg_webb.py: GOATCOUNTER_KOD = "jonis4"; taggen läggs bara i docs/index.html och docs/geogebra.html. index.html räknar varje #-vy (no_onload + load/hashchange, utan ?fran=). Byggkontrollen hoppar nu över externa adresser.
 - Test via http: count anropas vid start och vybyte (lokalt hoppas räkningen över: localhost), sidan laddar som förut.
+
+## Buggsvep (2026-12-20)
+
+- Alla 16 klicktester + test_bank: 0 undantag, 0 konsolfel. Nytt svep över 458 adresser (alla vyer, kapitel, tillfällen, schemadagar, varje uppgift med och utan fran): inga katex-fel, ingen undefined/NaN-text, inga trasiga bilder, inga råa $; enda fynden var tentaläge för seminarier, som ingen länk leder till (kanSkrivas). Mobil 390: ingen sidledes scroll.
+- Fix: #/schema/<datum utanför schemat> visade dagen utan år och tomt innehåll; visar nu dagens schemadag.
