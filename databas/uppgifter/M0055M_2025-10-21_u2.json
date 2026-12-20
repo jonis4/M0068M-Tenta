@@ -1,0 +1,187 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-10-21_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-10-21",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 4,
+  "titel": "Kritisk punkt för en funktion med logaritm",
+  "kort": "Kritisk punkt + klassificering",
+  "uppgift": {
+    "text_md": "Bestäm och klassificera de kritiska punkterna till\n\n$$\nf(x, y) = xy + 2x - \\ln(x^2 y).\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**2.** Funktionen har en kritisk punkt $(1/2, 2)$ som är ett lokalt minimum.",
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Funktionen har en kritisk punkt $(1/2, 2)$ som är ett lokalt minimum.",
+      "korrekt_md": "Den enda kritiska punkten är $\\left(\\tfrac12, 2\\right)$, och den är en lokal minimipunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 5, svar 2"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-10-21_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-10-21_u2.py`.\n\nBåda egenvärdena är positiva.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kritiska-punkter-klassificering"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter och klassificering med andraderivatorna."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "14.1: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kritiska punkter till $xy + 2x - \\ln(x^2y)$.\n- **Konstruktion:** en punkt $(1/2, 2)$, ett lokalt min.\n\n- **Adams:** 14.1: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-05-28_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-01-14_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-01-13_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. En kritisk punkt till $xy + 2x - \\ln(x^2y)$: systemet ger $(\\tfrac12, 2)$, och hessianen visar att det är ett minimum. Fällan är definitionsmängden ($y > 0$). Ungefär som (b) i maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "En k.p. $(1/2, 2)$, lokalt minimum",
+    "svar_omraknat": "(1/2, 2) lokalt min",
+    "svarsform": "punkt med typ",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2",
+        "svar_md": "En k.p. $(1/2, 2)$, lokalt minimum",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-10-21_u2.md",
+        "sha256": "ed69ea85210057338e891ecb5969ae5989265008b503715bd8430e2c64dafcbc"
+      },
+      {
+        "fil": "tentor optimerade/tenta251021_svar.md",
+        "sha256": "5c4db9be44276b9dbdfbcf6ebf70b0aa37f0f6f2affac87b507d0ccab7bed0eb"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

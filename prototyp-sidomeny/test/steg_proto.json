@@ -1,0 +1,20 @@
+[
+ {"bredd":1280,"hojd":900,"hash":"#/","vanta":700,"js":"[location.hash, document.querySelector('[aria-current=page]').dataset.meny, document.querySelectorAll('.hem-tm .tm-ruta').length, document.querySelector('.hem-tid .tyst').textContent, [...document.querySelectorAll('.hem-pass')].map(e=>e.textContent).join(' | ')]","bild":"hem-1280","helsida":true},
+ {"js":"[...document.querySelectorAll('.tid-etikett')].map(e=>e.textContent+' '+(e.scrollWidth>e.clientWidth?'AVKORTAD':'ok')).join(' | ')"},
+ {"js":"document.querySelector('.hem-kort[href=\"#/uppgifter/kapitel\"]').click(); 1","vanta":800},
+ {"js":"[location.hash, document.querySelector('[aria-current=page]').dataset.meny, document.querySelector('h1').textContent, !!document.querySelector('.uppgifter-topp .val'), document.querySelectorAll('.treemap .tm-ruta').length]","bild":"kapitel-1280"},
+ {"js":"document.querySelector('.tm-ruta').click(); 1","vanta":800},
+ {"js":"const a=document.querySelector('.kapitel-utfallt .ulista a, .kapitel-utfallt a[href^=\"#/uppgift/\"]'); a.click(); 1","vanta":900},
+ {"js":"[location.hash, document.querySelector('[aria-current=page]').dataset.meny]"},
+ {"hash":"#/uppgifter/tentan","vanta":700,"js":"[document.querySelector('[aria-current=page]').dataset.meny, document.querySelector('h1').textContent]"},
+ {"hash":"#/uppgifter/kalla","vanta":700,"js":"[document.querySelector('[aria-current=page]').dataset.meny, document.querySelector('h1').textContent]","bild":"alla-1280"},
+ {"hash":"#/uppgifter","vanta":700,"js":"location.hash"},
+ {"hash":"#/schema","vanta":700,"js":"[document.querySelector('[aria-current=page]').dataset.meny, document.querySelectorAll('.sch-rad').length, document.querySelector('.sch-rad.nasta').textContent, document.querySelector('.uppgifter-topp p').textContent]","bild":"schema-1280","helsida":true},
+ {"hash":"#/installningar","vanta":700,"js":"[document.querySelector('[aria-current=page]').dataset.meny, document.querySelector('h1').textContent]"},
+ {"hash":"#/hem","vanta":500,"js":"window.PROTO_IDAG='2026-11-20'; Router.rendera(false); [document.querySelector('.hem-tid .tyst').textContent, document.querySelector('.tid-etikett.nu').textContent, [...document.querySelectorAll('.hem-pass')].map(e=>e.textContent).join(' | ')]","bild":"hem-20nov"},
+ {"js":"window.PROTO_IDAG=null; Router.rendera(false); 1"},
+ {"bredd":390,"hojd":844,"hash":"#/schema","vanta":300},
+ {"hash":"#/hem","vanta":800,"js":"[document.documentElement.scrollWidth, innerWidth]","bild":"hem-390","helsida":true},
+ {"hash":"#/schema","vanta":700,"js":"document.documentElement.scrollWidth","bild":"schema-390","helsida":true},
+ {"hash":"#/tentalage/ny/slump","vanta":700,"js":"getComputedStyle(document.querySelector('.sidomeny')).display"}
+]

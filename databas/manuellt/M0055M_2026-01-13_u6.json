@@ -1,0 +1,177 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2026-01-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegral längs en sträcka och runt en romb",
+  "kort": "Kurvintegral: sträcka + sluten romb (Green)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": null,
+      "korrekt_md": "$1$",
+      "maskinlasbart": "1",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": null
+    },
+    {
+      "del": "b",
+      "officiellt_md": null,
+      "korrekt_md": "$4$ (enligt Greens sats $2 \\cdot$ rombens area $= 2 \\cdot 2$)",
+      "maskinlasbart": "4",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegral av ett vektorfält längs räta sträckor."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen markerade med prickar och bokstäver."
+        },
+        "objekt": [
+          {
+            "slag": "stracka",
+            "beskrivning": "Rombens fyra sidor AB, BD, DE och EA.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta, ingen fyllning",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                -1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen A, B, D och E på axlarna.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                -1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "A",
+            "placering": "under högra hörnet"
+          },
+          {
+            "text": "B",
+            "placering": "till höger om översta hörnet"
+          },
+          {
+            "text": "D",
+            "placering": "under vänstra hörnet"
+          },
+          {
+            "text": "E",
+            "placering": "till höger om nedersta hörnet"
+          },
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "ofylld romb (kvadrat vriden 45°) med hörnen på axlarna",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0055M_260113 s. 4, övre delen av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med en ofylld kvadrat vriden $45^\\circ$ (romb) vars hörn ligger på axlarna: $A = (1, 0)$, $B = (0, 1)$, $D = (-1, 0)$ och $E = (0, -1)$, förbundna med räta linjer. Genomloppsriktningen är inte utritad."
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. $\\int -y\\,dx + x\\,dy$: (a) längs en sträcka med enkel parametrisering ger 1. (b) runt romben går snabbast med Green, som ger två gånger arean, alltså 4 (eller fyra likadana sträckor). Lättare än maj u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  }
+}

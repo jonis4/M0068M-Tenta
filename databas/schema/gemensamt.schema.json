@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "gemensamt.schema.json",
+  "title": "Gemensamma definitioner",
+  "description": "Delas av alla scheman. 'x-ursprung' på ett fält anger om innehållet står i originalet (kalla), är utbrutet eller räknat ur källan (harledd) eller är en egen slutsats (bedomning). Se README.md.",
+  "$defs": {
+    "md": {
+      "type": "string",
+      "description": "Text i markdown-light + LaTeX: **fet**, *kursiv*, '- '-listor, $...$, $$...$$, rader som börjar med '> '. Inga styrtecken (tab, form feed, bell)."
+    },
+    "md_eller_null": { "anyOf": [{ "$ref": "#/$defs/md" }, { "type": "null" }] },
+    "id": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+$" },
+    "uppgifts_id": {
+      "type": "string",
+      "pattern": "^(M0068M_\\d{4}-\\d{2}-\\d{2}_u\\d+|M0055M_\\d{4}-\\d{2}-\\d{2}_u\\d+|M0072M_\\d{4}-\\d{2}-\\d{2}_u\\d+|M0068M_seminarie_PS[0-9][ab]?_u\\d+|AI_[A-Z]_u\\d+)$"
+    },
+    "tillfalle_id": {
+      "type": "string",
+      "pattern": "^(M0068M_\\d{4}-\\d{2}-\\d{2}|M0055M_\\d{4}-\\d{2}-\\d{2}|M0068M_seminarie_PS[0-9][ab]?|AI_[A-Z])$"
+    },
+    "datum": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "sakerhet": { "enum": ["hog", "medel", "lag"] },
+    "kategori": { "enum": ["stromberg", "m0055m", "problemseminarium", "ai-genererad"] },
+    "del": {
+      "description": "Deluppgiftens bokstav, eller null när svaret gäller hela uppgiften.",
+      "anyOf": [{ "type": "string", "pattern": "^[a-h]$" }, { "type": "null" }]
+    },
+    "kallhanvisning": {
+      "type": "object",
+      "description": "Var i en källfil något står. 'dokument' är ett id i dokument.json. 'sidor' skrivs som i originalet: '2', '9–11', 'ark 6–7'.",
+      "required": ["dokument", "sidor"],
+      "additionalProperties": false,
+      "properties": {
+        "dokument": { "$ref": "#/$defs/id" },
+        "sidor": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+        "not": { "type": "string" }
+      }
+    },
+    "osakert": {
+      "type": "array",
+      "description": "OSÄKER-anteckningar: vad som är osäkert och varför. Varje post ska också finnas under Öppna frågor i PROGRESS.md tills den är löst.",
+      "items": {
+        "type": "object",
+        "required": ["falt", "text"],
+        "additionalProperties": false,
+        "properties": {
+          "falt": { "type": "string", "description": "JSON-sökväg till fältet, t.ex. 'poang' eller 'svar[1].korrekt_md'." },
+          "text": { "type": "string" }
+        }
+      }
+    },
+    "anmarkning": {
+      "type": "object",
+      "required": ["typ", "text_md"],
+      "additionalProperties": false,
+      "properties": {
+        "typ": {
+          "enum": ["fel-i-originalet", "numreringsfel", "stavfel", "datum", "kopia", "alternativ-uppgift", "import", "ovrigt"]
+        },
+        "text_md": { "$ref": "#/$defs/md" },
+        "avvikelse": { "anyOf": [{ "type": "string", "pattern": "^AV-\\d+$" }, { "type": "null" }] },
+        "synlig": { "type": "boolean", "description": "true = ska visas för användaren på sidan." }
+      }
+    }
+  }
+}

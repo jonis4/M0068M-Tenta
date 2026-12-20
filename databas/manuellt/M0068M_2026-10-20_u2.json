@@ -1,0 +1,85 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M 2026-10-20, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största riktningsderivata och kritiska punkter",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{u} = \\dfrac{1}{\\sqrt{10}}\\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}$, $\\quad \\displaystyle\\max_{\\lVert \\mathbf{u} \\rVert = 1} D_{\\mathbf{u}} f(0, 1) = e\\sqrt{10}$.",
+      "korrekt_md": "$\\mathbf{u} = \\tfrac{1}{\\sqrt{10}}(3, 1)$; det största värdet är $e\\sqrt{10}$.",
+      "maskinlasbart": "[[3/sqrt(10), 1/sqrt(10)], E*sqrt(10)]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "enhetsvektor",
+        "uttryck-e",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 3, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$(1, 1)$ är en lokal maxpunkt, $(-2, -2)$ är en sadelpunkt. Inga andra kritiska punkter finns.",
+      "korrekt_md": "$(1, 1)$ är en lokal maximipunkt (med $f(1, 1) = 2e^2$) och $(-2, -2)$ är en sadelpunkt. Andra kritiska punkter finns inte.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 4, sista raden (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kritiska punkter klassificeras med andraderivatornas kvadratiska form."
+      },
+      {
+        "id": "13.7",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Största riktningsderivata i gradientens riktning, lika med gradientens längd."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 55.6,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 11 av 18 (lättast = 1), kriteriesumma 5/10. (a) är rutin (största riktningsderivatan i gradientens riktning). (b) kräver produktregeln med $e^{x+y}$ i alla andraderivator och att systemet löses genom subtraktion ($y = x$). Klassificeringen av två punkter med exponentialfaktorer är räknetung.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 4
+    }
+  }
+}

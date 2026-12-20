@@ -1,0 +1,2 @@
+Q_x - P_y = -x**2 - y**2 + 4
+I(a) för cirkel med radie a = pi*a**2*(8 - a**2)/2   max vid a = [2]  I(2) = 8*pi

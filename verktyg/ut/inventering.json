@@ -1,0 +1,8438 @@
+{
+ "A": {
+  "M0055M_2024-01-09_u1": {
+   "id": "M0055M_2024-01-09_u1",
+   "tillfalle": "M0055M_2024-01-09",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "3 (1, 1, 1)",
+   "poang": 3,
+   "poang_delar_fm": [
+    1,
+    1,
+    1
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Bestäm gradienten till $f$ i punkten $P$. (1 p)"
+    },
+    {
+     "del": "b",
+     "poang": 1,
+     "rad": "- (b) Bestäm riktningsderivatan till $f$ i punkten $P$ i riktningen $\\"
+    },
+    {
+     "del": "c",
+     "poang": 1,
+     "rad": "- (c) Bestäm en riktning $\\mathbf{v} \\ne \\mathbf{0}$ sådan att riktnin"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240109_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta240109_losn.pdf s. 7 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla f(P) = 3\\,\\mathbf{i} + 0\\,\\mathbf{j} + 12\\,\\mathbf{k}$; (b) $\\frac{42}{\\sqrt{14}}$; (c) $\\mathbf{v} = t(4, 5, -1)$, $t \\ne 0$",
+   "svar_omraknat": "(a) (3, 0, 12); (b) 42/√14 = 3√14; (c) v = t(4, 5, -1)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-01-09_u2": {
+   "id": "M0055M_2024-01-09_u2",
+   "tillfalle": "M0055M_2024-01-09",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (2, 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Bestäm en ekvation för tangentlinjen till $E$ i punkten $(3, 1)$"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) Bestäm det största och minsta värde som funktionen $f(x, y) = 2x"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta240109_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta240109_losn.pdf s. 8–9 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $2x - y = 5$; (b) $f_{\\max} = f(3,1) = 5$, $f_{\\min} = f(-3,-1) = -5$",
+   "svar_omraknat": "(a) 2x - y = 5; (b) max 5 i (3, 1), min -5 i (-3, -1)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-01-09_u3": {
+   "id": "M0055M_2024-01-09_u3",
+   "tillfalle": "M0055M_2024-01-09",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240109_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta240109_losn.pdf s. 9–10 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$(0,0)$ sadelpunkt, $(1,1)$ lokalt max",
+   "svar_omraknat": "(0, 0) sadel, (1, 1) lokalt max",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-01-09_u4": {
+   "id": "M0055M_2024-01-09_u4",
+   "tillfalle": "M0055M_2024-01-09",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/tenta240109_losn.pdf s. 3",
+   "losningskalla": "tentor/tenta240109_losn.pdf s. 10–11 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$\\iint_T x\\, dA = \\frac{3}{2}$",
+   "svar_omraknat": "3/2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-01-09_u5": {
+   "id": "M0055M_2024-01-09_u5",
+   "tillfalle": "M0055M_2024-01-09",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "3 (1, 2)",
+   "poang": 3,
+   "poang_delar_fm": [
+    1,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Antag att $x$, $y$ och $z$ har enheten meter [m] och att den kon"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) Skriv integralen $M$ ovan som en itererad integral, d v s med in"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 3,
+   "fragekalla": "tentor/tenta240109_losn.pdf s. 4",
+   "losningskalla": "tentor/tenta240109_losn.pdf s. 11–12 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $M$ = kroppens totala massa (densitet $f$); (b) $M = \\int_0^1\\int_0^{1-x}\\int_{x+y}^1 f\\, dz\\, dy\\, dx$ (en av 6 ordningar)",
+   "svar_omraknat": "(a) total massa (ord); (b) itererad integral, volymkontroll 1/6",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-01-09_u6": {
+   "id": "M0055M_2024-01-09_u6",
+   "tillfalle": "M0055M_2024-01-09",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Är $\\mathbf{F}$ konservativt eller inte? Om svaret är \"Ja\", best"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna kurvintegralen"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta240109_losn.pdf s. 5",
+   "losningskalla": "tentor/tenta240109_losn.pdf s. 12–13 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) Konservativt, $\\phi = xy^2 + x^3 + D$; (b) $25$",
+   "svar_omraknat": "(a) konservativt, φ = xy² + x³; (b) 25",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-01-09_u7": {
+   "id": "M0055M_2024-01-09_u7",
+   "tillfalle": "M0055M_2024-01-09",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (1, 4)",
+   "poang": 5,
+   "poang_delar_fm": [
+    1,
+    4
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Beräkna divergensen av $\\mathbf{F}$. (1 p)"
+    },
+    {
+     "del": "b",
+     "poang": 4,
+     "rad": "- (b) Bestäm flödet av $\\mathbf{F}$ genom ytan"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/tenta240109_losn.pdf s. 6",
+   "losningskalla": "tentor/tenta240109_losn.pdf s. 13–14 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla \\cdot \\mathbf{F} = x + 2$; (b) Flöde $= \\frac{405\\pi}{4}$",
+   "svar_omraknat": "(a) x + 2; (b) 405π/4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-03-14_u1": {
+   "id": "M0055M_2024-03-14_u1",
+   "tillfalle": "M0055M_2024-03-14",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240314_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta240314_svar.pdf s. 6 (endast svar, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$(1, 0, -2)$ och $(-1, 0, 2)$",
+   "svar_omraknat": "(1, 0, -2) och (-1, 0, 2)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-03-14_u2": {
+   "id": "M0055M_2024-03-14_u2",
+   "tillfalle": "M0055M_2024-03-14",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240314_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta240314_svar.pdf s. 6 (endast svar, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$(1, 2)$ lok. min., $(-1, -2)$ lok. max.",
+   "svar_omraknat": "(1, 2) lokalt min, (-1, -2) lokalt max",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-03-14_u3": {
+   "id": "M0055M_2024-03-14_u3",
+   "tillfalle": "M0055M_2024-03-14",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240314_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta240314_svar.pdf s. 6 (endast svar, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$f_{\\max} = f(0,0) = 0$, $f_{\\min} = f(0,5) = -15$",
+   "svar_omraknat": "max 0 i (0, 0), min -15 i (0, 5)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-03-14_u4": {
+   "id": "M0055M_2024-03-14_u4",
+   "tillfalle": "M0055M_2024-03-14",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (1, 1, 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    1,
+    1,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Rita en skiss i $xy$-planet av integrationsområdet som definiera"
+    },
+    {
+     "del": "b",
+     "poang": 1,
+     "rad": "- (b) Ändra integrationsordningen så att $I$ beräknas enligt"
+    },
+    {
+     "del": "c",
+     "poang": 3,
+     "rad": "- (c) Beräkna integralen $I$. (3 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240314_svar.pdf s. 2",
+   "losningskalla": "tentor/tenta240314_svar.pdf s. 6 (endast svar, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$I = \\int_1^2\\int_{1/2}^{1/y} ye^{xy}\\, dx\\, dy = 2e^{1/2} - e$",
+   "svar_omraknat": "2e^{1/2} - e",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-03-14_u5": {
+   "id": "M0055M_2024-03-14_u5",
+   "tillfalle": "M0055M_2024-03-14",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240314_svar.pdf s. 3",
+   "losningskalla": "tentor/tenta240314_svar.pdf s. 6 (endast svar, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$I_1 = I_2 = I_3 = \\frac{2\\pi a^5}{15}$",
+   "svar_omraknat": "I₁ = I₂ = I₃ = 2πa⁵/15",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-03-14_u6": {
+   "id": "M0055M_2024-03-14_u6",
+   "tillfalle": "M0055M_2024-03-14",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240314_svar.pdf s. 4",
+   "losningskalla": "tentor/tenta240314_svar.pdf s. 6 (endast svar, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$2\\pi$",
+   "svar_omraknat": "2π",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-03-14_u7": {
+   "id": "M0055M_2024-03-14_u7",
+   "tillfalle": "M0055M_2024-03-14",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (2, 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ för y"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) Bestäm flödet av vektorfältet"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240314_svar.pdf s. 5",
+   "losningskalla": "tentor/tenta240314_svar.pdf s. 6 (endast svar, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\hat{\\mathbf{N}}\\, dS = (-(s+t),\\ 2,\\ s-t)\\, ds\\, dt$; (b) Flöde $= \\frac{8}{3}$",
+   "svar_omraknat": "(a) (-(s+t), 2, s-t) ds dt; (b) 8/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-05-28_u1": {
+   "id": "M0055M_2024-05-28_u1",
+   "tillfalle": "M0055M_2024-05-28",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm gradienten till $f$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) I vilken riktning från punkten $P$ avtar $f$ snabbast?"
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "- (c) Bestäm taylorpolynomet av ordning ett till $f$ kring punkten $P$"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240528_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta240528_losn.pdf s. 6 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla f = \\frac{1}{(xy+2)^2}(2 + y^2,\\ -2 - x^2)$; (b) Riktningen $-\\nabla f(P) \\parallel (-1, 1)$; (c) $p(x,y) = -4 + 3x - 3y$",
+   "svar_omraknat": "(a) (2+y², -2-x²)/(xy+2)²; (b) (-1, 1); (c) -4 + 3x - 3y",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-05-28_u2": {
+   "id": "M0055M_2024-05-28_u2",
+   "tillfalle": "M0055M_2024-05-28",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Uttryck $g'(x)$ i partiella derivator av $f$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Uttryck $g''(x)$ i partiella derivator av $f$."
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta240528_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta240528_losn.pdf s. 7 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $g' = f_1 + 2xf_2 + 3x^2 f_3$; (b) $g'' = 2f_2 + 6xf_3 + f_{11} + 4xf_{12} + 6x^2f_{13} + 4x^2f_{22} + 12x^3f_{23} + 9x^4f_{33}$",
+   "svar_omraknat": "g' = f₁ + 2x f₂ + 3x² f₃; g'' enligt lösningen",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-05-28_u3": {
+   "id": "M0055M_2024-05-28_u3",
+   "tillfalle": "M0055M_2024-05-28",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240528_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta240528_losn.pdf s. 8 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$(1/2, 1)$ lokalt max",
+   "svar_omraknat": "(1/2, 1) lokalt max",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-05-28_u4": {
+   "id": "M0055M_2024-05-28_u4",
+   "tillfalle": "M0055M_2024-05-28",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "6 (4, 2)",
+   "poang": 6,
+   "poang_delar_fm": [
+    4,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 4,
+     "rad": "- (a) $A = (1, 0)$ och $B = (0, 1)$. (4 p)"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) $A = (4, 1)$ och $B = (2, 3)$. (2 p)"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/tenta240528_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta240528_losn.pdf s. 8–9 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\frac{1}{6}$; (b) $\\frac{50}{3}$",
+   "svar_omraknat": "(a) 1/6; (b) 50/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-05-28_u5": {
+   "id": "M0055M_2024-05-28_u5",
+   "tillfalle": "M0055M_2024-05-28",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (2, 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Visa att skärningskurvan"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) Beräkna volymen av området $U$ i $\\mathbb{R}^3$ som definieras a"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240528_losn.pdf s. 3",
+   "losningskalla": "tentor/tenta240528_losn.pdf s. 10 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) Cirkel i planet $z = 1/2$, radie $\\sqrt3/2$, centrum $(0,0,1/2)$; (b) Volym $= \\frac{5\\pi}{12}$",
+   "svar_omraknat": "(a) cirkel z = 1/2, radie √3/2; (b) 5π/12",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-05-28_u6": {
+   "id": "M0055M_2024-05-28_u6",
+   "tillfalle": "M0055M_2024-05-28",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Beräkna rotationen $\\nabla \\times \\mathbf{F}$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna kurvintegralen"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240528_losn.pdf s. 4",
+   "losningskalla": "tentor/tenta240528_losn.pdf s. 11–12 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla \\times \\mathbf{F} = \\mathbf{0}$; (b) $e^3 - 1$ (potential $\\phi = xe^{y+2z}$)",
+   "svar_omraknat": "(a) 0; (b) e³ - 1",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-05-28_u7": {
+   "id": "M0055M_2024-05-28_u7",
+   "tillfalle": "M0055M_2024-05-28",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm en parametrisering av ytan $Y$ och beräkna det orienterad"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna flödet av vektorfältet $\\mathbf{F}(x, y, z) = x\\,\\mathbf"
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "- (c) Ställ upp en integral som ger arean av ytan $Y$. *Obs! Integrale"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta240528_losn.pdf s. 5",
+   "losningskalla": "tentor/tenta240528_losn.pdf s. 12–13 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\hat{\\mathbf{N}}\\, dS = (2x, 4y, 1)\\, dx\\, dy$; (b) Flöde $= 4\\pi$; (c) $\\iint_{x^2+y^2\\le1}\\sqrt{4x^2 + 16y^2 + 1}\\, dx\\, dy$",
+   "svar_omraknat": "(a) (2x, 4y, 1) dx dy; (b) 4π; (c) ∬_{x²+y²≤1} √(4x² + 16y² + 1) dx dy",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-08-29_u1": {
+   "id": "M0055M_2024-08-29_u1",
+   "tillfalle": "M0055M_2024-08-29",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm en ekvation för tangentplanet till $Y_1$ i punkten $P$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Låt $C$ beteckna skärningskurvan mellan ytorna $Y_1$ och $Y_2$. "
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240829_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta240829_losn.pdf s. 5 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $3x - 2y + 2z = 1$; (b) $\\mathbf{v} = (2, 6, 3)$",
+   "svar_omraknat": "(a) 3x - 2y + 2z = 1; (b) v ∥ (2, 6, 3)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-08-29_u2": {
+   "id": "M0055M_2024-08-29_u2",
+   "tillfalle": "M0055M_2024-08-29",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240829_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta240829_losn.pdf s. 5–6 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$(0,0)$ sadelpunkt, $(3,9)$ lokalt min",
+   "svar_omraknat": "(0, 0) sadel, (3, 9) lokalt min",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-08-29_u3": {
+   "id": "M0055M_2024-08-29_u3",
+   "tillfalle": "M0055M_2024-08-29",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240829_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta240829_losn.pdf s. 6–7 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$f_{\\max} = f(2,5) = 22$, $f_{\\min} = f(-2,-5) = -22$",
+   "svar_omraknat": "max 22 i (2, 5), min -22 i (-2, -5)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-08-29_u4": {
+   "id": "M0055M_2024-08-29_u4",
+   "tillfalle": "M0055M_2024-08-29",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta240829_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta240829_losn.pdf s. 7 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$\\frac{1}{3}$",
+   "svar_omraknat": "1/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-08-29_u5": {
+   "id": "M0055M_2024-08-29_u5",
+   "tillfalle": "M0055M_2024-08-29",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta240829_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta240829_losn.pdf s. 8 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "Volym $= \\frac{8}{15}$",
+   "svar_omraknat": "8/15",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-08-29_u6": {
+   "id": "M0055M_2024-08-29_u6",
+   "tillfalle": "M0055M_2024-08-29",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta240829_losn.pdf s. 3",
+   "losningskalla": "tentor/tenta240829_losn.pdf s. 8–9 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$e^{-4} - \\frac{7}{3}$",
+   "svar_omraknat": "e⁻⁴ - 7/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-08-29_u7": {
+   "id": "M0055M_2024-08-29_u7",
+   "tillfalle": "M0055M_2024-08-29",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (1, 2, 2)",
+   "poang": 5,
+   "poang_delar_fm": [
+    1,
+    2,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Beräkna divergensen av $\\mathbf{F}$. (1 p)"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) Beräkna flödet av $\\mathbf{F}$ ut ur tetraedern"
+    },
+    {
+     "del": "c",
+     "poang": 2,
+     "rad": "- (c) Beräkna flödet av $\\mathbf{F}$ genom ytan"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta240829_losn.pdf s. 4",
+   "losningskalla": "tentor/tenta240829_losn.pdf s. 9–10 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla \\cdot \\mathbf{F} = 1$; (b) Flöde ut ur $T$ $= \\frac{2}{3}$; (c) Flöde genom $Y$ $= \\frac{5}{3}$",
+   "svar_omraknat": "(a) 1; (b) 2/3; (c) 5/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-10-23_u1": {
+   "id": "M0055M_2024-10-23_u1",
+   "tillfalle": "M0055M_2024-10-23",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "3 (2, 1)",
+   "poang": 3,
+   "poang_delar_fm": [
+    2,
+    1
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Bestäm en ekvation för tangentplanet till ytan"
+    },
+    {
+     "del": "b",
+     "poang": 1,
+     "rad": "- (b) Bestäm en tangentvektor till ytan i punkten $P$. (1 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta241023_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta241023_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $-x + 4y + z/e = 3$; (b) t ex $\\mathbf{v} = \\mathbf{i} + e\\,\\mathbf{k}$ eller $4\\mathbf{i} + \\mathbf{j}$",
+   "svar_omraknat": "(a) -x + 4y + z/e = 3; (b) t.ex. (1, 0, e) eller (4, 1, 0)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-10-23_u2": {
+   "id": "M0055M_2024-10-23_u2",
+   "tillfalle": "M0055M_2024-10-23",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "3 (1, 1, 1)",
+   "poang": 3,
+   "poang_delar_fm": [
+    1,
+    1,
+    1
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Bestäm gradienten till $f$. (1 p)"
+    },
+    {
+     "del": "b",
+     "poang": 1,
+     "rad": "- (b) I vilken riktning från punkten $P$ växer $f$ snabbast? (1 p)"
+    },
+    {
+     "del": "c",
+     "poang": 1,
+     "rad": "- (c) Bestäm taylorpolynomet av ordning ett till $f$ kring punkten $P$"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta241023_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta241023_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla f = \\frac{1}{2\\sqrt{2x+3y}}(2, 3)$, $\\nabla f(-1,2) = \\frac14(2,3)$; (b) Riktningen $\\mathbf{v} = 2\\mathbf{i} + 3\\mathbf{j}$; (c) $p(x,y) = 1 + \\frac{1}{2}x + \\frac{3}{4}y$",
+   "svar_omraknat": "(a) (1/2, 3/4) i P; (b) (2, 3); (c) 1 + x/2 + 3y/4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-10-23_u3": {
+   "id": "M0055M_2024-10-23_u3",
+   "tillfalle": "M0055M_2024-10-23",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (2, 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Visa att $(3, 4)$ och $(-3, -4)$ är kritiska punkter till $f$. ("
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) Bestäm det största och minsta värde som $f$ antar på området $D:"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta241023_svar.pdf s. 2",
+   "losningskalla": "tentor/tenta241023_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(b) $f_{\\max} = \\frac12$ (i $(3,4)$), $f_{\\min} = -\\frac12$ (i $(-3,-4)$)",
+   "svar_omraknat": "(a) grad = 0 i båda punkterna; (b) max 1/2, min -1/2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-10-23_u4": {
+   "id": "M0055M_2024-10-23_u4",
+   "tillfalle": "M0055M_2024-10-23",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (2, 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) $\\displaystyle\\iint_D (x - y)\\, dA$ (2 p)"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) $\\displaystyle\\iint_D |x - y|\\, dA$ (3 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta241023_svar.pdf s. 3",
+   "losningskalla": "tentor/tenta241023_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $0$; (b) $\\frac{4\\sqrt{2}}{3}$",
+   "svar_omraknat": "(a) 0; (b) 4√2/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-10-23_u5": {
+   "id": "M0055M_2024-10-23_u5",
+   "tillfalle": "M0055M_2024-10-23",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "4 (1, 1, 2)",
+   "poang": 4,
+   "poang_delar_fm": [
+    1,
+    1,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Ange gränserna för $x$ så att (1 p)"
+    },
+    {
+     "del": "b",
+     "poang": 1,
+     "rad": "- (b) Ange gränserna för $x$ så att (1 p)"
+    },
+    {
+     "del": "c",
+     "poang": 2,
+     "rad": "- (c) Ange gränserna för $x$ och $y$ så att (2 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta241023_svar.pdf s. 3",
+   "losningskalla": "tentor/tenta241023_svar.pdf s. 7 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\int_{-1}^{1}\\int_{x^2}^{1}\\int_0^{1-y}$; (b) $\\int_0^1\\int_{-\\sqrt y}^{\\sqrt y}\\int_0^{1-y}$; (c) $\\int_0^1\\int_{-\\sqrt{1-z}}^{\\sqrt{1-z}}\\int_{x^2}^{1-z}$",
+   "svar_omraknat": "gränser enligt svaret",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-10-23_u6": {
+   "id": "M0055M_2024-10-23_u6",
+   "tillfalle": "M0055M_2024-10-23",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta241023_svar.pdf s. 4",
+   "losningskalla": "tentor/tenta241023_svar.pdf s. 7 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$24\\ln 2 - 9$",
+   "svar_omraknat": "24 ln 2 - 9",
+   "AV": [
+    7
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2024-10-23_u7": {
+   "id": "M0055M_2024-10-23_u7",
+   "tillfalle": "M0055M_2024-10-23",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Formulera Gauss sats (divergenssatsen). Kan man använda Gauss sa"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna flödesintegralen"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta241023_svar.pdf s. 5",
+   "losningskalla": "tentor/tenta241023_svar.pdf s. 7–8 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(b) Flöde $= \\frac{5\\pi}{24}$",
+   "svar_omraknat": "(a) Gauss sats (formulering); (b) 5π/24",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-01-14_u1": {
+   "id": "M0055M_2025-01-14_u1",
+   "tillfalle": "M0055M_2025-01-14",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm en normalvektor $\\mathbf{n}$ till $C$ i punkten $P$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Bestäm en tangentvektor $\\mathbf{v}$ till $C$ i punkten $P$."
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "- (c) Bestäm en ekvation för tangentlinjen till $C$ som går genom punk"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta250114_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta250114_losn.pdf s. 6 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\mathbf{n} = (1, 4)$; (b) $\\mathbf{v} = (-4, 1)$; (c) $x + 4y = 22$",
+   "svar_omraknat": "(a) (1, 4); (b) (-4, 1); (c) x + 4y = 22",
+   "AV": [],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-01-14_u2": {
+   "id": "M0055M_2025-01-14_u2",
+   "tillfalle": "M0055M_2025-01-14",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "3 (1, 2)",
+   "poang": 3,
+   "poang_delar_fm": [
+    1,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Uttryck $g_x$ i partiella derivator av $f$. (1 p)"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) Uttryck $g_{xy}$ i partiella derivator av $f$. (2 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250114_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta250114_losn.pdf s. 7 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $g_x = f_1 + 2xy\\, f_2$; (b) $g_{xy} = x^2 f_{12} + 2x f_2 + 2x^3y\\, f_{22}$",
+   "svar_omraknat": "g_x = f₁ + 2xy f₂; g_xy = x² f₁₂ + 2x f₂ + 2x³y f₂₂",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-01-14_u3": {
+   "id": "M0055M_2025-01-14_u3",
+   "tillfalle": "M0055M_2025-01-14",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250114_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta250114_losn.pdf s. 8 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$(-1/2, 3/2)$ sadelpunkt",
+   "svar_omraknat": "(-1/2, 3/2) sadelpunkt",
+   "AV": [
+    8
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-01-14_u4": {
+   "id": "M0055M_2025-01-14_u4",
+   "tillfalle": "M0055M_2025-01-14",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta250114_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta250114_losn.pdf s. 8–9 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$4$",
+   "svar_omraknat": "4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-01-14_u5": {
+   "id": "M0055M_2025-01-14_u5",
+   "tillfalle": "M0055M_2025-01-14",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Visa att projektionen av $C$ i $xy$-planet är en ellips."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna volymen av det område som omsluts av ytorna."
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta250114_losn.pdf s. 3",
+   "losningskalla": "tentor/tenta250114_losn.pdf s. 9–10 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\frac{x^2}{4} + \\frac{y^2}{2} = 1$ (halvaxlar $2$ och $\\sqrt2$); (b) Volym $= 8\\sqrt{2}\\pi$",
+   "svar_omraknat": "(a) x²/4 + y²/2 = 1; (b) 8√2 π",
+   "AV": [
+    9
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-01-14_u6": {
+   "id": "M0055M_2025-01-14_u6",
+   "tillfalle": "M0055M_2025-01-14",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Beräkna rotationen $\\nabla \\times \\mathbf{F}$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Visa att fältet är konservativt genom att bestämma en potential "
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "- (c) Beräkna kurvintegralen"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250114_losn.pdf s. 4",
+   "losningskalla": "tentor/tenta250114_losn.pdf s. 11–12 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla \\times \\mathbf{F} = \\mathbf{0}$; (b) $\\phi = x^2\\ln y - xyz + C$; (c) $25\\ln 2 - 29$",
+   "svar_omraknat": "(a) 0; (b) φ = x² ln y - xyz + C; (c) 25 ln 2 - 29",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-01-14_u7": {
+   "id": "M0055M_2025-01-14_u7",
+   "tillfalle": "M0055M_2025-01-14",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ till "
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Bestäm flödet av det konstanta vektorfältet"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/tenta250114_losn.pdf s. 5",
+   "losningskalla": "tentor/tenta250114_losn.pdf s. 12–13 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\hat{\\mathbf{N}}\\, dS = (x, y, z)\\sin s\\, ds\\, dt$; (b) Flöde $= \\frac{3\\pi c}{4}$",
+   "svar_omraknat": "(a) sin s (x, y, z) ds dt; (b) 3πc/4",
+   "AV": [
+    10
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-03-13_u1": {
+   "id": "M0055M_2025-03-13_u1",
+   "tillfalle": "M0055M_2025-03-13",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm gradienten till $f$ i punkten $P$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Bestäm riktningsderivatan av $f$ i punkten $P$ om riktningen är "
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250313_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta250313_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla f(1,1,1) = (7, -6, 4)$; (b) $10$",
+   "svar_omraknat": "(a) (7, -6, 4); (b) 10",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-03-13_u2": {
+   "id": "M0055M_2025-03-13_u2",
+   "tillfalle": "M0055M_2025-03-13",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250313_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta250313_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$p = -\\frac54 + \\frac12(h^2 - 2hk - k^2)$, $h = x + \\frac12$, $k = y - \\frac32$",
+   "svar_omraknat": "-5/4 + (h² - 2hk - k²)/2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-03-13_u3": {
+   "id": "M0055M_2025-03-13_u3",
+   "tillfalle": "M0055M_2025-03-13",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250313_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta250313_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$f_{\\max} = 8$ i $(\\pm 2\\sqrt2, \\mp 3/\\sqrt2)$; $f_{\\min} = 0$ i $(0, \\pm 5/\\sqrt2)$",
+   "svar_omraknat": "max 8 i ±(2√2, -3/√2); min 0 i (0, ±5/√2)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-03-13_u4": {
+   "id": "M0055M_2025-03-13_u4",
+   "tillfalle": "M0055M_2025-03-13",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Ange integrationsgränser för området $U$ om integrationsordninge"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Ange integrationsgränser för området $U$ om integrationsordninge"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250313_svar.pdf s. 2",
+   "losningskalla": "tentor/tenta250313_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\int_{-1/2}^{3}\\int_{4/(x+1)}^{7-2x} f\\, dy\\, dx$; (b) $\\int_1^8\\int_{4/y - 1}^{(7-y)/2} f\\, dx\\, dy$",
+   "svar_omraknat": "gränser enligt svaret",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-03-13_u5": {
+   "id": "M0055M_2025-03-13_u5",
+   "tillfalle": "M0055M_2025-03-13",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Beräkna arean av $D(z)$ för $1 \\le z \\le 3$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna volymen av området $U$."
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250313_svar.pdf s. 3",
+   "losningskalla": "tentor/tenta250313_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\lvert D(z) \\rvert = (z-1)^2$ för $1 \\le z < 2$; $(z-1)^2 - \\frac{(z-2)^2}{2}$ för $2 \\le z \\le 3$; (b) Volym $= \\frac{15}{6}$",
+   "svar_omraknat": "(a) (z-1)² resp. (z-1)² - (z-2)²/2; (b) 15/6",
+   "AV": [
+    11
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-03-13_u6": {
+   "id": "M0055M_2025-03-13_u6",
+   "tillfalle": "M0055M_2025-03-13",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250313_svar.pdf s. 4",
+   "losningskalla": "tentor/tenta250313_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$\\frac{9}{2}$",
+   "svar_omraknat": "9/2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-03-13_u7": {
+   "id": "M0055M_2025-03-13_u7",
+   "tillfalle": "M0055M_2025-03-13",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Beräkna divergensen av $\\mathbf{F}$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ för y"
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "- (c) Beräkna flödet av $\\mathbf{F}$ genom $Y$."
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250313_svar.pdf s. 5",
+   "losningskalla": "tentor/tenta250313_svar.pdf s. 7 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla \\cdot \\mathbf{F} = 2$; (b) $\\hat{\\mathbf{N}}\\, dS = (x, y, 1)\\, dx\\, dy$; (c) Flöde $= \\frac{3\\pi}{4}$",
+   "svar_omraknat": "(a) 2; (b) (x, y, 1) dx dy; (c) 3π/4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-05-28_u1": {
+   "id": "M0055M_2025-05-28_u1",
+   "tillfalle": "M0055M_2025-05-28",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm en ekvation för tangentplanet till ellipsoiden $x^2 + 3y^"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Låt $C$ beteckna skärningskurvan mellan ellipsoiden i (a) och pl"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250528_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta250528_losn.pdf s. 6 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $2x + 3y - 3z = 10$; (b) $\\mathbf{v} = (18, -11, 1)$",
+   "svar_omraknat": "(a) 2x + 3y - 3z = 10; (b) (18, -11, 1)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-05-28_u2": {
+   "id": "M0055M_2025-05-28_u2",
+   "tillfalle": "M0055M_2025-05-28",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250528_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta250528_losn.pdf s. 7 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$(0,0)$ sadelpunkt, $(-2,-2)$ lokalt max",
+   "svar_omraknat": "(0, 0) sadel, (-2, -2) lokalt max",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-05-28_u3": {
+   "id": "M0055M_2025-05-28_u3",
+   "tillfalle": "M0055M_2025-05-28",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250528_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta250528_losn.pdf s. 7–8 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$f_{\\max} = \\sqrt5$ i $(4/\\sqrt5, 1/\\sqrt5)$, $f_{\\min} = -\\sqrt5$ i $(-4/\\sqrt5, -1/\\sqrt5)$",
+   "svar_omraknat": "max √5, min -√5",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-05-28_u4": {
+   "id": "M0055M_2025-05-28_u4",
+   "tillfalle": "M0055M_2025-05-28",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (4, 1)",
+   "poang": 5,
+   "poang_delar_fm": [
+    4,
+    1
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 4,
+     "rad": "- (a) Beräkna integralen $\\displaystyle\\iint_T x^2\\, dA$. (4 p)"
+    },
+    {
+     "del": "b",
+     "poang": 1,
+     "rad": "- (b) Beräkna integralen $\\displaystyle\\iint_T y^2\\, dA$. (1 p)"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta250528_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta250528_losn.pdf s. 8–9 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\iint_T x^2\\, dA = \\frac14$; (b) $\\iint_T y^2\\, dA = \\frac14$",
+   "svar_omraknat": "(a) 1/4; (b) 1/4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-05-28_u5": {
+   "id": "M0055M_2025-05-28_u5",
+   "tillfalle": "M0055M_2025-05-28",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Vad är arean av en liksidig triangel? Antag att sidlängden är $L"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Av figuren framgår att tvärsnittens storlek beror av $x$. Uttryc"
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "- (c) Beräkna tältets volym."
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/tenta250528_losn.pdf s. 3",
+   "losningskalla": "tentor/tenta250528_losn.pdf s. 9–10 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $A = \\frac{\\sqrt3 L^2}{4}$; (b) $L(x) = 2\\sqrt{a^2 - x^2}$; (c) $V = \\frac{4\\sqrt3 a^3}{3}$",
+   "svar_omraknat": "(a) √3 L²/4; (b) L = 2√(a² - x²); (c) 4√3 a³/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-05-28_u6": {
+   "id": "M0055M_2025-05-28_u6",
+   "tillfalle": "M0055M_2025-05-28",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Beräkna kurvintegralen $\\displaystyle\\int_C x\\, dy$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna kurvintegralen $\\displaystyle\\int_C \\frac{2x}{x^2 + y^2}"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250528_losn.pdf s. 4",
+   "losningskalla": "tentor/tenta250528_losn.pdf s. 10 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\frac{7}{6}$; (b) $-\\ln 2$",
+   "svar_omraknat": "(a) 7/6; (b) -ln 2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-05-28_u7": {
+   "id": "M0055M_2025-05-28_u7",
+   "tillfalle": "M0055M_2025-05-28",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (1, 4)",
+   "poang": 5,
+   "poang_delar_fm": [
+    1,
+    4
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Beräkna divergensen av $\\mathbf{F}$. (1 p)"
+    },
+    {
+     "del": "b",
+     "poang": 4,
+     "rad": "- (b) Bestäm flödet av $\\mathbf{F}$ genom halvsfären"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta250528_losn.pdf s. 5",
+   "losningskalla": "tentor/tenta250528_losn.pdf s. 11 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla \\cdot \\mathbf{F} = 3x^2$; (b) Flöde $= \\frac{23\\pi}{20}$",
+   "svar_omraknat": "(a) 3x²; (b) 23π/20",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-08-28_u1": {
+   "id": "M0055M_2025-08-28_u1",
+   "tillfalle": "M0055M_2025-08-28",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "3 (1, 2)",
+   "poang": 3,
+   "poang_delar_fm": [
+    1,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Bestäm tangentplanet till hyperboloiden $x^2 + 4y^2 - z^2 = 4$ i"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) Bestäm de två punkter på hyperboloiden $x^2 + 4y^2 - z^2 = 4$ i "
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250828_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta250828_losn.pdf s. 4–5 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $x + 4y - z = 4$; (b) $(2, \\frac12, -1)$ och $(-2, -\\frac12, 1)$",
+   "svar_omraknat": "(a) x + 4y - z = 4; (b) (2, 1/2, -1), (-2, -1/2, 1)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-08-28_u2": {
+   "id": "M0055M_2025-08-28_u2",
+   "tillfalle": "M0055M_2025-08-28",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/tenta250828_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta250828_losn.pdf s. 5–6 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$f_{\\max} = f(0,2) = 4$, $f_{\\min} = f(0,0) = 0$",
+   "svar_omraknat": "max f(0, 2) = 4, min f(0, 0) = 0",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-08-28_u3": {
+   "id": "M0055M_2025-08-28_u3",
+   "tillfalle": "M0055M_2025-08-28",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "3 (1, 2)",
+   "poang": 3,
+   "poang_delar_fm": [
+    1,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) $g_x$ (1 p)"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) $g_{xx}$ (2 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250828_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta250828_losn.pdf s. 7 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $g_x = u f_u + v f_v$; (b) $g_{xx} = u f_u + v f_v + u^2 f_{uu} + 2uv f_{uv} + v^2 f_{vv}$",
+   "svar_omraknat": "g_x = u f_u + v f_v; g_xx = u f_u + v f_v + u² f_uu + 2uv f_uv + v² f_vv",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-08-28_u4": {
+   "id": "M0055M_2025-08-28_u4",
+   "tillfalle": "M0055M_2025-08-28",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (2, 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Beräkna integralen (2 p)"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) Beräkna integralen (3 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta250828_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta250828_losn.pdf s. 8 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\frac14$; (b) $\\frac{5}{27}$",
+   "svar_omraknat": "(a) 1/4; (b) 5/27",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-08-28_u5": {
+   "id": "M0055M_2025-08-28_u5",
+   "tillfalle": "M0055M_2025-08-28",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (3, 2)",
+   "poang": 5,
+   "poang_delar_fm": [
+    3,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 3,
+     "rad": "- (a) Beräkna integralen (3 p)"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) Beräkna integralen (2 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta250828_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta250828_losn.pdf s. 9 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\frac14$; (b) $\\frac34$",
+   "svar_omraknat": "(a) 1/4; (b) 3/4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-08-28_u6": {
+   "id": "M0055M_2025-08-28_u6",
+   "tillfalle": "M0055M_2025-08-28",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta250828_losn.pdf s. 3",
+   "losningskalla": "tentor/tenta250828_losn.pdf s. 10 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$\\pi$",
+   "svar_omraknat": "π",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-08-28_u7": {
+   "id": "M0055M_2025-08-28_u7",
+   "tillfalle": "M0055M_2025-08-28",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (1, 4)",
+   "poang": 5,
+   "poang_delar_fm": [
+    1,
+    4
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Beräkna divergensen av $\\mathbf{F}$. (1 p)"
+    },
+    {
+     "del": "b",
+     "poang": 4,
+     "rad": "- (b) Bestäm flödet av $\\mathbf{F}$ ut ur området (se figur) (4 p)"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta250828_losn.pdf s. 3",
+   "losningskalla": "tentor/tenta250828_losn.pdf s. 11 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla \\cdot \\mathbf{F} = 5e^z$; (b) Flöde $= \\frac{5(e-2)}{2}$",
+   "svar_omraknat": "(a) 5eᶻ; (b) 5(e - 2)/2",
+   "AV": [
+    12
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-10-21_u1": {
+   "id": "M0055M_2025-10-21_u1",
+   "tillfalle": "M0055M_2025-10-21",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm gradienten till $f$ i $P$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Bestäm två linjärt oberoende riktningar $\\mathbf{v}_1$ och $\\mat"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta251021_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta251021_svar.pdf s. 5 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\nabla f(P) = (0, 1, -\\frac12)$; (b) $\\mathbf{v}_1 = (1, 0, 0)$, $\\mathbf{v}_2 = (0, 1, 2)$",
+   "svar_omraknat": "(a) (0, 1, -1/2); (b) (1, 0, 0), (0, 1, 2)",
+   "AV": [],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-10-21_u2": {
+   "id": "M0055M_2025-10-21_u2",
+   "tillfalle": "M0055M_2025-10-21",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta251021_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta251021_svar.pdf s. 5 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "En k.p. $(1/2, 2)$, lokalt minimum",
+   "svar_omraknat": "(1/2, 2) lokalt min",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-10-21_u3": {
+   "id": "M0055M_2025-10-21_u3",
+   "tillfalle": "M0055M_2025-10-21",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta251021_svar.pdf s. 1",
+   "losningskalla": "tentor/tenta251021_svar.pdf s. 5 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$p(x,y) = 1 - 2x^2 - xy - \\frac{y^2}{2}$",
+   "svar_omraknat": "1 - 2x² - xy - y²/2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-10-21_u4": {
+   "id": "M0055M_2025-10-21_u4",
+   "tillfalle": "M0055M_2025-10-21",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) om $f(x, y) = \\dfrac{e^x}{\\sqrt{y}}$,"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) om $f(x, y) = xe^{y^2}$."
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta251021_svar.pdf s. 2",
+   "losningskalla": "tentor/tenta251021_svar.pdf s. 5 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $2(e^2 - 3)$; (b) $\\frac{e^{16} - 1}{4}$",
+   "svar_omraknat": "(a) 2(e² - 3); (b) (e¹⁶ - 1)/4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-10-21_u5": {
+   "id": "M0055M_2025-10-21_u5",
+   "tillfalle": "M0055M_2025-10-21",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (2, 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Beräkna volymen av området $U$. (2 p)"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) Beräkna integralen (3 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta251021_svar.pdf s. 2",
+   "losningskalla": "tentor/tenta251021_svar.pdf s. 5–6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) Volym $= 8\\pi$; (b) $\\frac{32\\pi}{3}$",
+   "svar_omraknat": "(a) 8π; (b) 32π/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-10-21_u6": {
+   "id": "M0055M_2025-10-21_u6",
+   "tillfalle": "M0055M_2025-10-21",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm en tangentvektor $\\mathbf{v}$ till $C$ i den punkt på kur"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna kurvintegralen"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta251021_svar.pdf s. 3",
+   "losningskalla": "tentor/tenta251021_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\mathbf{v} = \\mathbf{i} + \\mathbf{j}$ (i punkten $(-2, 3)$, $t = 1$); (b) $e^{-6} - e^4$",
+   "svar_omraknat": "(a) v ∥ (1, 1); (b) e⁻⁶ - e⁴",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2025-10-21_u7": {
+   "id": "M0055M_2025-10-21_u7",
+   "tillfalle": "M0055M_2025-10-21",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ för y"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) För att undersöka skifferskivans kapacitans appliceras ett elekt"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta251021_svar.pdf s. 4",
+   "losningskalla": "tentor/tenta251021_svar.pdf s. 6 (svar och lösningsskisser, maskinskrivet)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\hat{\\mathbf{N}}\\, dS = (u^2 - v,\\ -u - v^2,\\ 1 + uv)\\, du\\, dv$; (b) Flöde $= \\frac{\\pi}{24}$",
+   "svar_omraknat": "(a) (u² - v, -u - v², 1 + uv) du dv; (b) π/24",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-01-13_u1": {
+   "id": "M0055M_2026-01-13_u1",
+   "tillfalle": "M0055M_2026-01-13",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) vattendjupet ska öka så mycket som möjligt?"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) vattendjupet ska vara konstant?"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0055M 260113.pdf s. 1",
+   "losningskalla": "saknas",
+   "losning_saknas": true,
+   "verifiering": "stammer",
+   "svar_officiellt": "saknas",
+   "svar_omraknat": "(a) v ∥ (-2, 1); (b) v ∥ (1, 2) (eller -(1, 2))",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-01-13_u2": {
+   "id": "M0055M_2026-01-13_u2",
+   "tillfalle": "M0055M_2026-01-13",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0055M 260113.pdf s. 1",
+   "losningskalla": "saknas",
+   "losning_saknas": true,
+   "verifiering": "stammer",
+   "svar_officiellt": "saknas",
+   "svar_omraknat": "(0, 0) sadel; (±1, ±1) lokala max",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-01-13_u3": {
+   "id": "M0055M_2026-01-13_u3",
+   "tillfalle": "M0055M_2026-01-13",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0055M 260113.pdf s. 1",
+   "losningskalla": "saknas",
+   "losning_saknas": true,
+   "verifiering": "stammer",
+   "svar_officiellt": "saknas",
+   "svar_omraknat": "max 9 i (2, 1, -2), min -9 i (-2, -1, 2)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-01-13_u4": {
+   "id": "M0055M_2026-01-13_u4",
+   "tillfalle": "M0055M_2026-01-13",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (2, 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Beräkna arean av området $T$. (2 p)"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) Beräkna integralen (3 p)"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0055M 260113.pdf s. 2",
+   "losningskalla": "saknas",
+   "losning_saknas": true,
+   "verifiering": "stammer",
+   "svar_officiellt": "saknas",
+   "svar_omraknat": "(a) 2; (b) 2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-01-13_u5": {
+   "id": "M0055M_2026-01-13_u5",
+   "tillfalle": "M0055M_2026-01-13",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (3, 2)",
+   "poang": 5,
+   "poang_delar_fm": [
+    3,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 3,
+     "rad": "- (a) Beräkna volymen av området $U$ genom att beräkna integralen (3 p"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) Bestäm gränserna för variabeln $x$ så att följande olikheter ger"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0055M 260113.pdf s. 3",
+   "losningskalla": "saknas",
+   "losning_saknas": true,
+   "verifiering": "stammer",
+   "svar_officiellt": "saknas",
+   "svar_omraknat": "(a) 4/15; (b) y² ≤ x ≤ z, volym 4/15",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-01-13_u6": {
+   "id": "M0055M_2026-01-13_u6",
+   "tillfalle": "M0055M_2026-01-13",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Om $C$ betecknar den orienterade kurva som går i en rät linje fr"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Om $C$ är den slutna kurva som genomlöper punkterna längs räta l"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0055M 260113.pdf s. 4",
+   "losningskalla": "saknas",
+   "losning_saknas": true,
+   "verifiering": "stammer",
+   "svar_officiellt": "saknas",
+   "svar_omraknat": "(a) 1; (b) 4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-01-13_u7": {
+   "id": "M0055M_2026-01-13_u7",
+   "tillfalle": "M0055M_2026-01-13",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (1, 4)",
+   "poang": 5,
+   "poang_delar_fm": [
+    1,
+    4
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Bestäm divergensen av $\\mathbf{F}$. (1 p)"
+    },
+    {
+     "del": "b",
+     "poang": 4,
+     "rad": "- (b) Bestäm flödet av $\\mathbf{F}$ genom den koniska ytan $Y$ (se fig"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0055M 260113.pdf s. 5",
+   "losningskalla": "saknas",
+   "losning_saknas": true,
+   "verifiering": "stammer",
+   "svar_officiellt": "saknas",
+   "svar_omraknat": "(a) div F = z; (b) 4π(1 - e⁻²)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-03-12_u1": {
+   "id": "M0055M_2026-03-12_u1",
+   "tillfalle": "M0055M_2026-03-12",
+   "nr": 1,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm en ekvation för nätets tangentplan i punkten $P$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) En fisk simmar i vattnet längs linjen"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta260312_losn.pdf s. 1",
+   "losningskalla": "tentor/tenta260312_losn.pdf s. 6 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) 3x + 7y - 3z = 2; (b) v = i - 2j, ja, fisken fastnar (N · v = -11 ≠ 0)",
+   "svar_omraknat": "(a) 3x + 7y - 3z = 2; (b) v = (1, -2, 0) = i - 2j, N·v = ±11 ≠ 0: fisken fastnar",
+   "AV": [
+    5
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-03-12_u2": {
+   "id": "M0055M_2026-03-12_u2",
+   "tillfalle": "M0055M_2026-03-12",
+   "nr": 2,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 3,
+   "poang": 3,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Uttryck"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Visa att"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta260312_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta260312_losn.pdf s. 7 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) w_x = z f_1, w_y = z f_2, w_z = x f_1 + y f_2; (b) visat",
+   "svar_omraknat": "w_x = z f_1, w_y = z f_2, w_z = x f_1 + y f_2; identiteten visad",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-03-12_u3": {
+   "id": "M0055M_2026-03-12_u3",
+   "tillfalle": "M0055M_2026-03-12",
+   "nr": 3,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 4,
+   "poang": 4,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/tenta260312_losn.pdf s. 2",
+   "losningskalla": "tentor/tenta260312_losn.pdf s. 7 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "f_max = 4 i (-2, 1) och (0, 3); f_min = 0 i (2, 1) och (-2, 5)",
+   "svar_omraknat": "f_max = 4 i (-2, 1) och (0, 3); f_min = 0 i (2, 1) och (-2, 5)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-03-12_u4": {
+   "id": "M0055M_2026-03-12_u4",
+   "tillfalle": "M0055M_2026-03-12",
+   "nr": 4,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (a: 2, b: 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Skissa området $D$ i $xy$-planet och beräkna arean av $D$. (2 p)"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) Beräkna integralen"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta260312_losn.pdf s. 3",
+   "losningskalla": "tentor/tenta260312_losn.pdf s. 8 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) Area = 4/3; (b) 4(e - 1)/3",
+   "svar_omraknat": "(a) 4/3; (b) 4(e - 1)/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-03-12_u5": {
+   "id": "M0055M_2026-03-12_u5",
+   "tillfalle": "M0055M_2026-03-12",
+   "nr": 5,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Låt $P = (x, y, z)$ vara en godtycklig punkt i området $U$. Best"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna volymen av området $U$."
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/tenta260312_losn.pdf s. 3",
+   "losningskalla": "tentor/tenta260312_losn.pdf s. 8–9 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) -1 ≤ y ≤ 1; (b) Volym = 32/15",
+   "svar_omraknat": "(a) -1 ≤ y ≤ 1; (b) 32/15",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-03-12_u6": {
+   "id": "M0055M_2026-03-12_u6",
+   "tillfalle": "M0055M_2026-03-12",
+   "nr": 6,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (a: 1, b: 2, c: 2)",
+   "poang": 5,
+   "poang_delar_fm": [
+    1,
+    2,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Ange kurvans startpunkt och slutpunkt. Skissa kurvans orienterin"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) Beräkna kurvintegralen (2 p)"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) Beräkna kurvintegralen (2 p)"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta260312_losn.pdf s. 4",
+   "losningskalla": "tentor/tenta260312_losn.pdf s. 9–10 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) start (2, 2), slut (4, 0); (b) -56/5; (c) 4 ln 2 - 2 ln(1 + e²)",
+   "svar_omraknat": "(a) start (2, 2), slut (4, 0); (b) -56/5; (c) 4 ln 2 - 2 ln(1 + e²)",
+   "AV": [
+    4
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0055M_2026-03-12_u7": {
+   "id": "M0055M_2026-03-12_u7",
+   "tillfalle": "M0055M_2026-03-12",
+   "nr": 7,
+   "kalltyp": "annan-kurs-tenta",
+   "poang_raw": "5 (a: 2, b: 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ om tä"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) En vind blåser med hastigheten"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/tenta260312_losn.pdf s. 5",
+   "losningskalla": "tentor/tenta260312_losn.pdf s. 10 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) N dS = (3s e^{-s} cos t, 3s e^{-s} sin t, s) ds dt; (b) Flöde = 6π(1 - 2/e)",
+   "svar_omraknat": "(a) N dS = (3s e^{-s} cos t, 3s e^{-s} sin t, s) ds dt; (b) 6π(1 - 2/e)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-05-29_u1": {
+   "id": "M0068M_2026-05-29_u1",
+   "tillfalle": "M0068M_2026-05-29",
+   "nr": 1,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 3,
+   "fragekalla": "tentor/M0068M_maj_26.pdf s. 1 (även tentor/2026-05-29 M0055M.pdf s. 4)",
+   "losningskalla": "tentor/M0068M_maj_26.pdf s. 3–4 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "f_max = f(0, ±1) = 8, f_min = f(1/4, 0) = -1/8",
+   "svar_omraknat": "f_max = f(0, ±1) = 8, f_min = f(1/4, 0) = -1/8",
+   "AV": [
+    2
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-05-29_u2": {
+   "id": "M0068M_2026-05-29_u2",
+   "tillfalle": "M0068M_2026-05-29",
+   "nr": 2,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": "5 (a: 2, b: 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "- (a) Vilken enhetsvektor $\\mathbf{u}$ ger det *minsta* värdet hos rik"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) Bestäm och klassificera samtliga kritiska punkter till $f$. (3 p"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0068M_maj_26.pdf s. 1 (även tentor/2026-05-29 M0055M.pdf s. 4)",
+   "losningskalla": "tentor/M0068M_maj_26.pdf s. 5–6 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) u = -(3, 4)/5, minsta värde -5; (b) (0, 0) lokalt minimum, (1/12, -1/6) sadelpunkt",
+   "svar_omraknat": "(a) u = (-3/5, -4/5), minsta värde -5; (b) (0, 0) lokalt minimum, (1/12, -1/6) sadelpunkt",
+   "AV": [
+    3
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-05-29_u3": {
+   "id": "M0068M_2026-05-29_u3",
+   "tillfalle": "M0068M_2026-05-29",
+   "nr": 3,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": "5 (a: 1, b: 3, c: 1)",
+   "poang": 5,
+   "poang_delar_fm": [
+    1,
+    3,
+    1
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "- (a) Visa att kurvan $\\gamma$ ligger på ytan $Y$ (dvs att varje punkt"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "- (b) Bestäm i punkten $(2, 0, 4)$ på $\\gamma$ en normalvektor $\\mathb"
+    },
+    {
+     "del": "c",
+     "poang": 1,
+     "rad": "- (c) Bestäm i punkten $(2, 0, 4)$ en tangentvektor $\\mathbf{w}$ till "
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/M0068M_maj_26.pdf s. 1 (även tentor/2026-05-29 M0055M.pdf s. 4)",
+   "losningskalla": "tentor/M0068M_maj_26.pdf s. 7–9 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) x² + 4y² = 4t² = z; (b) P motsvarar t = -1, n = (-4, 0, 1), v = (-2, π, -8); (c) w = n × v = (-π, -34, -4π)",
+   "svar_omraknat": "(a) z - (x²+4y²) = 0; (b) t = -1, n = (-4, 0, 1), v = (-2, π, -8); (c) w = (-π, -34, -4π)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-05-29_u4": {
+   "id": "M0068M_2026-05-29_u4",
+   "tillfalle": "M0068M_2026-05-29",
+   "nr": 4,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": "5 (a: 3, b: 2)",
+   "poang": 5,
+   "poang_delar_fm": [
+    3,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 3,
+     "rad": "- (a) Beräkna volymen av $D$. (3 p)"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "- (b) Detta område är fyllt av ett material som har massdensiteten $\\v"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/M0068M_maj_26.pdf s. 2 (även tentor/2026-05-29 M0055M.pdf s. 5)",
+   "losningskalla": "tentor/M0068M_maj_26.pdf s. 9–11 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "avviker",
+   "svar_officiellt": "(a) vol(D) = 2π(13√13 - 35)/3 v.e.; (b) handskrivet 262π/5 m.e., räknefel, rätt aritmetik ger 162π/5 (AV-1)",
+   "svar_omraknat": "(a) 2π(13√13 - 35)/3 v.e.; (b) 162π/5 m.e.",
+   "AV": [
+    1
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-05-29_u5": {
+   "id": "M0068M_2026-05-29_u5",
+   "tillfalle": "M0068M_2026-05-29",
+   "nr": 5,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/M0068M_maj_26.pdf s. 2 (även tentor/2026-05-29 M0055M.pdf s. 5)",
+   "losningskalla": "tentor/M0068M_maj_26.pdf s. 11–12 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(17π + 6)/32",
+   "svar_omraknat": "(17π + 6)/32",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-05-29_u6": {
+   "id": "M0068M_2026-05-29_u6",
+   "tillfalle": "M0068M_2026-05-29",
+   "nr": 6,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/M0068M_maj_26.pdf s. 2 (även tentor/2026-05-29 M0055M.pdf s. 5)",
+   "losningskalla": "tentor/M0068M_maj_26.pdf s. 13–15 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "Flöde genom Y = -5π/2",
+   "svar_omraknat": "-5π/2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-08-27_u1": {
+   "id": "M0068M_2026-08-27_u1",
+   "tillfalle": "M0068M_2026-08-27",
+   "nr": 1,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0068M_tenta.pdf s. 1 (även tentor/M0055M.pdf, uppgiftssidorna s. 3–5)",
+   "losningskalla": "tentor/scan_strom_2026-09-16-10-53-54.pdf s. 1 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "Volym $= 32\\pi$ v.e.",
+   "svar_omraknat": "32π v.e.",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-08-27_u2": {
+   "id": "M0068M_2026-08-27_u2",
+   "tillfalle": "M0068M_2026-08-27",
+   "nr": 2,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/M0068M_tenta.pdf s. 1 (även tentor/M0055M.pdf, uppgiftssidorna s. 3–5)",
+   "losningskalla": "tentor/scan_strom_2026-09-16-10-53-54.pdf s. 2–3 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$f_{\\max} = f(\\pm 3, 0) = 81$, $f_{\\min} = f(0, -2) = -48$",
+   "svar_omraknat": "max f(±3, 0) = 81, min f(0, -2) = -48",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-08-27_u3": {
+   "id": "M0068M_2026-08-27_u3",
+   "tillfalle": "M0068M_2026-08-27",
+   "nr": 3,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": "5 (3, 2)",
+   "poang": 5,
+   "poang_delar_fm": [
+    3,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 3,
+     "rad": "**a) dubbelintegralen** (3 p)"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "**b) trippelintegralen** (2 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/M0068M_tenta.pdf s. 1 (även tentor/M0055M.pdf, uppgiftssidorna s. 3–5)",
+   "losningskalla": "tentor/scan_strom_2026-09-16-10-53-54.pdf s. 4–5 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\iint_\\Omega 4y\\sin(2xy)\\, dA = -6\\cos 8 + \\sin 8 - \\sin 2$; (b) $\\iiint_D (6z + z^2\\sin(2xy))\\, dV = 96\\pi$",
+   "svar_omraknat": "(a) -6cos 8 + sin 8 - sin 2; (b) 96π",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-08-27_u4": {
+   "id": "M0068M_2026-08-27_u4",
+   "tillfalle": "M0068M_2026-08-27",
+   "nr": 4,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": "5 (2, 2, 1)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    2,
+    1
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "**a)** Uttryck de partiella derivatorna $\\partial T/\\partial r$ och $\\"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "**b)** Räkna ut värdena också på $\\partial T/\\partial x$ och $\\partial"
+    },
+    {
+     "del": "c",
+     "poang": 1,
+     "rad": "**c)** Beräkna riktningsderivatan av $T$ i punkten $P$ och i riktninge"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/M0068M_tenta.pdf s. 2 (även tentor/M0055M.pdf, uppgiftssidorna s. 3–5)",
+   "losningskalla": "tentor/scan_strom_2026-09-16-10-53-54.pdf s. 6–7 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $T_r = T_x\\frac{x}{\\sqrt{x^2+y^2}} + T_y\\frac{y}{\\sqrt{x^2+y^2}}$, $\\; T_\\theta = -yT_x + xT_y$; (b) $\\partial T/\\partial x = -\\frac{5}{4}$ °C/m, $\\; \\partial T/\\partial\\theta = \\frac{95}{4}$ °C (per radian); (c) $D_{\\hat{v}}T(P) = \\frac{7\\sqrt{5}}{4}$ °C/m",
+   "svar_omraknat": "T_x = -5/4 °C/m, T_θ = 95/4 °C, D_v T = 7√5/4 °C/m",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-08-27_u5": {
+   "id": "M0068M_2026-08-27_u5",
+   "tillfalle": "M0068M_2026-08-27",
+   "nr": 5,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": "5 (1, 4)",
+   "poang": 5,
+   "poang_delar_fm": [
+    1,
+    4
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "**a)** Är $\\mathbf{F}$ ett konservativt vektorfält? Ange i så fall en "
+    },
+    {
+     "del": "b",
+     "poang": 4,
+     "rad": "**b)** Beräkna kurvintegralen (4 p)"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "tentor/M0068M_tenta.pdf s. 2 (även tentor/M0055M.pdf, uppgiftssidorna s. 3–5)",
+   "losningskalla": "tentor/scan_strom_2026-09-16-10-53-54.pdf s. 8–9 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\mathbf{F}$ är inte konservativt ($Q_x - P_y = -2y$); (b) $\\int_\\gamma \\mathbf{F} \\cdot d\\mathbf{r} = \\frac{32}{3}$",
+   "svar_omraknat": "(a) ej konservativt (Q_x - P_y = -2y); (b) 32/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-08-27_u6": {
+   "id": "M0068M_2026-08-27_u6",
+   "tillfalle": "M0068M_2026-08-27",
+   "nr": 6,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": "5 (1, 2, 2)",
+   "poang": 5,
+   "poang_delar_fm": [
+    1,
+    2,
+    2
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 1,
+     "rad": "**a)** Är $Y$ en halvsfär, en cirkulär cylinder, en rotationsparaboloi"
+    },
+    {
+     "del": "b",
+     "poang": 2,
+     "rad": "**b)** Uttryck det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ i p"
+    },
+    {
+     "del": "c",
+     "poang": 2,
+     "rad": "**c)** Beräkna flödet av vektorfältet"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 2,
+   "fragekalla": "tentor/M0068M_tenta.pdf s. 3 (även tentor/M0055M.pdf, uppgiftssidorna s. 3–5)",
+   "losningskalla": "tentor/scan_strom_2026-09-16-10-53-54.pdf s. 10–11 (handskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $Y$ är en helikoid; (b) $\\hat{\\mathbf{N}}\\, dS = (\\sin\\theta, -\\cos\\theta, r)\\, dr\\, d\\theta$; (c) Flöde $= \\pi$",
+   "svar_omraknat": "(a) helikoid; (b) (sin θ, -cos θ, r) dr dθ; (c) π",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-10-20_u1": {
+   "id": "M0068M_2026-10-20_u1",
+   "tillfalle": "M0068M_2026-10-20",
+   "nr": 1,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0068M_tenta-1.pdf s. 1 (även tentor/M0055M_okt_26.pdf, uppgiftssidorna s. 3–4)",
+   "losningskalla": "tentor/M0068M_tentamen_2026-10-20_losningsforslag.pdf s. 1–2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$f_{\\min} = f(0,0) = f(2,2) = 0$, $f_{\\max} = f(2,0) = 4$",
+   "svar_omraknat": "min 0 i (0, 0) och (2, 2), max 4 i (2, 0)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-10-20_u2": {
+   "id": "M0068M_2026-10-20_u2",
+   "tillfalle": "M0068M_2026-10-20",
+   "nr": 2,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": "5 (2, 3)",
+   "poang": 5,
+   "poang_delar_fm": [
+    2,
+    3
+   ],
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": 2,
+     "rad": "**a)** Vilken enhetsvektor $\\mathbf{u}$ ger det största värdet hos rik"
+    },
+    {
+     "del": "b",
+     "poang": 3,
+     "rad": "**b)** Bestäm och klassificera samtliga kritiska punkter till $f$. (3 "
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0068M_tenta-1.pdf s. 1 (även tentor/M0055M_okt_26.pdf, uppgiftssidorna s. 3–4)",
+   "losningskalla": "tentor/M0068M_tentamen_2026-10-20_losningsforslag.pdf s. 3–4 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\mathbf{u} = \\frac{1}{\\sqrt{10}}(3, 1)$, $\\max D_{\\mathbf{u}} f(0,1) = e\\sqrt{10}$; (b) $(1,1)$ lokal max ($f = 2e^2$), $(-2,-2)$ sadelpunkt",
+   "svar_omraknat": "(a) u = (3, 1)/√10, max e√10; (b) (1, 1) lokalt max (f = 2e²), (-2, -2) sadel",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-10-20_u3": {
+   "id": "M0068M_2026-10-20_u3",
+   "tillfalle": "M0068M_2026-10-20",
+   "nr": 3,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "**a) dubbelintegralen**"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "**b) trippelintegralen**"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0068M_tenta-1.pdf s. 1 (även tentor/M0055M_okt_26.pdf, uppgiftssidorna s. 3–4)",
+   "losningskalla": "tentor/M0068M_tentamen_2026-10-20_losningsforslag.pdf s. 5–6 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\iint_\\Omega (3 + xy^2)\\, dA = \\frac{52}{5}$; (b) $\\iiint_D (4z + \\sin(xy^2))\\, dV = \\frac{4\\pi}{3}$",
+   "svar_omraknat": "(a) 52/5; (b) 4π/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-10-20_u4": {
+   "id": "M0068M_2026-10-20_u4",
+   "tillfalle": "M0068M_2026-10-20",
+   "nr": 4,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0068M_tenta-1.pdf s. 1 (även tentor/M0055M_okt_26.pdf, uppgiftssidorna s. 3–4)",
+   "losningskalla": "tentor/M0068M_tentamen_2026-10-20_losningsforslag.pdf s. 7–8 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "Flöde $= 12\\pi$",
+   "svar_omraknat": "12π",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-10-20_u5": {
+   "id": "M0068M_2026-10-20_u5",
+   "tillfalle": "M0068M_2026-10-20",
+   "nr": 5,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "**a)** Är $\\mathbf{F}: \\mathbb{R}^2 \\to \\mathbb{R}^2$ ett konservativt"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "**b)** Är $\\mathbf{G}: \\mathbb{R}^3 \\to \\mathbb{R}^3$ ett konservativt"
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "**c)** Beräkna kurvintegralen"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0068M_tenta-1.pdf s. 2 (även tentor/M0055M_okt_26.pdf, uppgiftssidorna s. 3–4)",
+   "losningskalla": "tentor/M0068M_tentamen_2026-10-20_losningsforslag.pdf s. 9–10 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "(a) $\\mathbf{F}$ är inte konservativt; (b) $\\mathbf{G}$ konservativt, $\\varphi = y^2 + \\sin(xz) + C_0$; (c) $\\int_\\gamma \\mathbf{G} \\cdot d\\mathbf{r} = 3 - \\sin(3)$",
+   "svar_omraknat": "(a) ej konservativt; (b) φ = y² + sin(xz); (c) 3 - sin 3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_2026-10-20_u6": {
+   "id": "M0068M_2026-10-20_u6",
+   "tillfalle": "M0068M_2026-10-20",
+   "nr": 6,
+   "kalltyp": "M0068M-tenta",
+   "poang_raw": 5,
+   "poang": 5,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "tentor/M0068M_tenta-1.pdf s. 2 (även tentor/M0055M_okt_26.pdf, uppgiftssidorna s. 3–4)",
+   "losningskalla": "tentor/M0068M_tentamen_2026-10-20_losningsforslag.pdf s. 11–12 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "$\\gamma_0: x^2 + y^2 = 4$ moturs, $I_{\\max} = 8\\pi$",
+   "svar_omraknat": "γ₀: x² + y² = 4 moturs, I_max = 8π",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u1": {
+   "id": "M0068M_seminarie_PS1_u1",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 1,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 1",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 1 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "v = (-1, -2)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u10": {
+   "id": "M0068M_seminarie_PS1_u10",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 10,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 3",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "z_θ = -r sin θ f₁ + r cos θ f₂; z_r = cos θ f₁ + sin θ f₂",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u11": {
+   "id": "M0068M_seminarie_PS1_u11",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 11,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 3",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 3 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "g' = f₁ + y' f₂ + (u₁ + y' u₂) f₃",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u12": {
+   "id": "M0068M_seminarie_PS1_u12",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 12,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 4",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 3 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "avviker",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "g_xy = f₂ + 6f₁₁ + (2x + 3y) f₁₂ + xy f₂₂",
+   "AV": [
+    15
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u2": {
+   "id": "M0068M_seminarie_PS1_u2",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 2,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 1",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 1 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "x = (1 + √3 cos t)/2, y = sin t/√2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u3": {
+   "id": "M0068M_seminarie_PS1_u3",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 3,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 2",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 1 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "n = (-5, 1), v = (1, 5)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u4": {
+   "id": "M0068M_seminarie_PS1_u4",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 4,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 2",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 1 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "-4x + 3y + 6z = 5",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u5": {
+   "id": "M0068M_seminarie_PS1_u5",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 5,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 2",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 1 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "v ∥ (1, 1, 4)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u6": {
+   "id": "M0068M_seminarie_PS1_u6",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 6,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 2",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "C = 5",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u7": {
+   "id": "M0068M_seminarie_PS1_u7",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 7,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) I vilken riktning från punkten $P$ ökar temperaturen snabbast?"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) I vilken riktning från punkten $P$ minskar temperaturen snabbast"
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "- (c) I vilken riktning från punkten $P$ är temperaturen konstant?"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 3",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "(a) (4, -1); (b) (-4, 1); (c) ±(1, 4)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u8": {
+   "id": "M0068M_seminarie_PS1_u8",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 8,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 3",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "1/√2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS1_u9": {
+   "id": "M0068M_seminarie_PS1_u9",
+   "tillfalle": "M0068M_seminarie_PS1",
+   "nr": 9,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS1.pdf s. 3",
+   "losningskalla": "Övningar/PS1_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "∇f(a, b) = (7, -1)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u1": {
+   "id": "M0068M_seminarie_PS2_u1",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 1,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 1",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 1 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "π/3 + (y - √3 x)/4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u10": {
+   "id": "M0068M_seminarie_PS2_u10",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 10,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 3",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 4–5 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "avviker",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "max 8/√7 i (-1/√7, 3/√7), min -8/√7 i (1/√7, -3/√7)",
+   "AV": [
+    17
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u11": {
+   "id": "M0068M_seminarie_PS2_u11",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 11,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 3",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 5 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "max x = 2^{2/3}",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u12": {
+   "id": "M0068M_seminarie_PS2_u12",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 12,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 3",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 5–6 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "max 27 i (0, 0, -2), min 5/2 i (0, ±√7/2, 3/2)",
+   "AV": [
+    18
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u2": {
+   "id": "M0068M_seminarie_PS2_u2",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 2,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 1",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 1 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "-5/4 + (h² - 2hk - k²)/2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u3": {
+   "id": "M0068M_seminarie_PS2_u3",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 3,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 1",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "(0, 0) sadel, (±1, ±1) lokala max",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u4": {
+   "id": "M0068M_seminarie_PS2_u4",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 4,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 1",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "(-1/2, 3/2) sadel",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u5": {
+   "id": "M0068M_seminarie_PS2_u5",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 5,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 1–2",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "(0, -1/(2√2)) lokalt min, (±√7/(2√2), 1/8) lokala max, (0, 1/(2√2)) sadel",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u6": {
+   "id": "M0068M_seminarie_PS2_u6",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 6,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 2",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "T_max = 30, T_min = 10 °C",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u7": {
+   "id": "M0068M_seminarie_PS2_u7",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 7,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 2",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 3 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "max 7 i (±1, 3/2), min -4√3 i (0, -√3)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u8": {
+   "id": "M0068M_seminarie_PS2_u8",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 8,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 2",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 3 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "max 2/9 i (1/3, 1/3), min -2 i (1, 1)",
+   "AV": [
+    16
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS2_u9": {
+   "id": "M0068M_seminarie_PS2_u9",
+   "tillfalle": "M0068M_seminarie_PS2",
+   "nr": 9,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS2.pdf s. 2–3",
+   "losningskalla": "Övningar/PS2_svar.pdf s. 3–4 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "max (9 + 4√3)/18, min -1/54",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3a_u1": {
+   "id": "M0068M_seminarie_PS3a_u1",
+   "tillfalle": "M0068M_seminarie_PS3a",
+   "nr": 1,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3a.pdf s. 1",
+   "losningskalla": "Övningar/PS3a_svar.pdf s. 1 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "9/4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3a_u2": {
+   "id": "M0068M_seminarie_PS3a_u2",
+   "tillfalle": "M0068M_seminarie_PS3a",
+   "nr": 2,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3a.pdf s. 1–2",
+   "losningskalla": "Övningar/PS3a_svar.pdf s. 1 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "gränser enligt svaret",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3a_u3": {
+   "id": "M0068M_seminarie_PS3a_u3",
+   "tillfalle": "M0068M_seminarie_PS3a",
+   "nr": 3,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3a.pdf s. 2",
+   "losningskalla": "Övningar/PS3a_svar.pdf s. 1–2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "7",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3a_u4": {
+   "id": "M0068M_seminarie_PS3a_u4",
+   "tillfalle": "M0068M_seminarie_PS3a",
+   "nr": 4,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3a.pdf s. 2",
+   "losningskalla": "Övningar/PS3a_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "sin(81)/4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3a_u5": {
+   "id": "M0068M_seminarie_PS3a_u5",
+   "tillfalle": "M0068M_seminarie_PS3a",
+   "nr": 5,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3a.pdf s. 3",
+   "losningskalla": "Övningar/PS3a_svar.pdf s. 2–3 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "81/4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3a_u6": {
+   "id": "M0068M_seminarie_PS3a_u6",
+   "tillfalle": "M0068M_seminarie_PS3a",
+   "nr": 6,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3a.pdf s. 3",
+   "losningskalla": "Övningar/PS3a_svar.pdf s. 3 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "ln 4 = 2 ln 2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3a_u7": {
+   "id": "M0068M_seminarie_PS3a_u7",
+   "tillfalle": "M0068M_seminarie_PS3a",
+   "nr": 7,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3a.pdf s. 3",
+   "losningskalla": "Övningar/PS3a_svar.pdf s. 3–4 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "4",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3a_u8": {
+   "id": "M0068M_seminarie_PS3a_u8",
+   "tillfalle": "M0068M_seminarie_PS3a",
+   "nr": 8,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3a.pdf s. 3–4",
+   "losningskalla": "Övningar/PS3a_svar.pdf s. 4 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "avviker",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "49/6",
+   "AV": [
+    19
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3b_u1": {
+   "id": "M0068M_seminarie_PS3b_u1",
+   "tillfalle": "M0068M_seminarie_PS3b",
+   "nr": 1,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 1,
+   "fragekalla": "Övningar/PS3b.pdf s. 1",
+   "losningskalla": "Övningar/PS3b_svar.pdf s. 1 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "1/6",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3b_u2": {
+   "id": "M0068M_seminarie_PS3b_u2",
+   "tillfalle": "M0068M_seminarie_PS3b",
+   "nr": 2,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3b.pdf s. 1–2",
+   "losningskalla": "Övningar/PS3b_svar.pdf s. 2 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "1/6",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3b_u3": {
+   "id": "M0068M_seminarie_PS3b_u3",
+   "tillfalle": "M0068M_seminarie_PS3b",
+   "nr": 3,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 1,
+   "fragekalla": "Övningar/PS3b.pdf s. 2",
+   "losningskalla": "Övningar/PS3b_svar.pdf s. 2–3 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "π/12",
+   "AV": [
+    20
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3b_u4": {
+   "id": "M0068M_seminarie_PS3b_u4",
+   "tillfalle": "M0068M_seminarie_PS3b",
+   "nr": 4,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3b.pdf s. 3",
+   "losningskalla": "Övningar/PS3b_svar.pdf s. 4–5 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "2π/15",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3b_u5": {
+   "id": "M0068M_seminarie_PS3b_u5",
+   "tillfalle": "M0068M_seminarie_PS3b",
+   "nr": 5,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Visa att projektionen av $C$ i $xy$-planet är en ellips."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna volymen av det område som omsluts av ytorna. *Tips:* Skä"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3b.pdf s. 3",
+   "losningskalla": "Övningar/PS3b_svar.pdf s. 5–6 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "8√2 π",
+   "AV": [
+    21
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS3b_u6": {
+   "id": "M0068M_seminarie_PS3b_u6",
+   "tillfalle": "M0068M_seminarie_PS3b",
+   "nr": 6,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS3b.pdf s. 4",
+   "losningskalla": "Övningar/PS3b_svar.pdf s. 6–7 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "z* = 27/52 (|S| = 13π)",
+   "AV": [
+    22
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS4_u1": {
+   "id": "M0068M_seminarie_PS4_u1",
+   "tillfalle": "M0068M_seminarie_PS4",
+   "nr": 1,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) $\\mathbf{F}(x, y) = 2xy\\,\\mathbf{i} + (x^2 - y^2)\\,\\mathbf{j}$"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) $\\mathbf{F}(x, y) = (1 + xy)\\,\\mathbf{i} + x^2\\,\\mathbf{j}$"
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "- (c) $\\mathbf{F}(x, y) = (1 + xy)e^{xy}\\,\\mathbf{i} + x^2 e^{xy}\\,\\ma"
+    },
+    {
+     "del": "d",
+     "poang": null,
+     "rad": "- (d) $\\mathbf{F}(x, y, z) = \\dfrac{2xy}{x^2 + e^z}\\,\\mathbf{i} + \\ln("
+    },
+    {
+     "del": "e",
+     "poang": null,
+     "rad": "- (e) $\\mathbf{F}(x, y, z) = 2xz\\,\\mathbf{i} - 3yx\\,\\mathbf{j} + zy\\,\\"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS4.pdf s. 1",
+   "losningskalla": "Övningar/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].pdf ark 3–4 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "(a), (c), (d) konservativa; (b), (e) inte",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS4_u2": {
+   "id": "M0068M_seminarie_PS4_u2",
+   "tillfalle": "M0068M_seminarie_PS4",
+   "nr": 2,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS4.pdf s. 1",
+   "losningskalla": "Övningar/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].pdf ark 4–5 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "A = 2, B = -3, φ = x²y - xz³",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS4_u3": {
+   "id": "M0068M_seminarie_PS4_u3",
+   "tillfalle": "M0068M_seminarie_PS4",
+   "nr": 3,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS4.pdf s. 1",
+   "losningskalla": "Övningar/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].pdf ark 5–6 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "12",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS4_u4": {
+   "id": "M0068M_seminarie_PS4_u4",
+   "tillfalle": "M0068M_seminarie_PS4",
+   "nr": 4,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS4.pdf s. 1–2",
+   "losningskalla": "Övningar/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].pdf ark 6 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "e² + 1",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS4_u5": {
+   "id": "M0068M_seminarie_PS4_u5",
+   "tillfalle": "M0068M_seminarie_PS4",
+   "nr": 5,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Beräkna kurvintegralen"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Beräkna kurvintegralen"
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS4.pdf s. 2",
+   "losningskalla": "Övningar/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].pdf ark 6–7 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "(a) 7/6; (b) -ln 2",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS4_u6": {
+   "id": "M0068M_seminarie_PS4_u6",
+   "tillfalle": "M0068M_seminarie_PS4",
+   "nr": 6,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS4.pdf s. 2–3",
+   "losningskalla": "Övningar/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].pdf ark 7 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "7",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS5_u1": {
+   "id": "M0068M_seminarie_PS5_u1",
+   "tillfalle": "M0068M_seminarie_PS5",
+   "nr": 1,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) $\\mathbf{F}(x, y, z) = 2xz\\,\\mathbf{i} - 3yx\\,\\mathbf{j} + zy\\,\\"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) $\\mathbf{F}(x, y, z) = e^x\\cos y\\,\\mathbf{i} - e^x\\sin y\\,\\mathb"
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "- (c) $\\mathbf{F}(x, y, z) = ye^z\\,\\mathbf{i} + \\dfrac{ye^z}{x^2 + e^z"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS5.pdf s. 1",
+   "losningskalla": "Övningar/PS5; sammanfattning, uppgifter och svar [2-on-1].pdf ark 3 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "(a) 2z - 3x + y; (b) eˣ; (c) 0",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS5_u2": {
+   "id": "M0068M_seminarie_PS5_u2",
+   "tillfalle": "M0068M_seminarie_PS5",
+   "nr": 2,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) $\\mathbf{F}(x, y, z) = (y - 2z)\\,\\mathbf{i} + (2x - 3z)\\,\\mathbf"
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) $\\mathbf{F}(x, y, z) = e^{y + 2z}\\,(\\mathbf{i} + x\\,\\mathbf{j} +"
+    }
+   ],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS5.pdf s. 1",
+   "losningskalla": "Övningar/PS5; sammanfattning, uppgifter och svar [2-on-1].pdf ark 3–4 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "(a) (7, -5, 1), ej konservativt; (b) 0, konservativt, φ = x e^{y+2z}",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS5_u3": {
+   "id": "M0068M_seminarie_PS5_u3",
+   "tillfalle": "M0068M_seminarie_PS5",
+   "nr": 3,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS5.pdf s. 1",
+   "losningskalla": "Övningar/PS5; sammanfattning, uppgifter och svar [2-on-1].pdf ark 4–5 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "div F = 0; G = (xz, xy, 3xz)",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS5_u4": {
+   "id": "M0068M_seminarie_PS5_u4",
+   "tillfalle": "M0068M_seminarie_PS5",
+   "nr": 4,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [
+    {
+     "del": "a",
+     "poang": null,
+     "rad": "- (a) Bestäm en normalvektor $\\mathbf{N}(s, t)$ till $Y$."
+    },
+    {
+     "del": "b",
+     "poang": null,
+     "rad": "- (b) Bestäm ytelementet $dS$ till $Y$."
+    },
+    {
+     "del": "c",
+     "poang": null,
+     "rad": "- (c) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ till "
+    }
+   ],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS5.pdf s. 1–2",
+   "losningskalla": "Övningar/PS5; sammanfattning, uppgifter och svar [2-on-1].pdf ark 5–6 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "N = (-2s² cos t, -2s² sin t, s); dS = s√(4s²+1) ds dt; N̂ dS = (2s² cos t, 2s² sin t, -s) ds dt",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS5_u5": {
+   "id": "M0068M_seminarie_PS5_u5",
+   "tillfalle": "M0068M_seminarie_PS5",
+   "nr": 5,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS5.pdf s. 2",
+   "losningskalla": "Övningar/PS5; sammanfattning, uppgifter och svar [2-on-1].pdf ark 6 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "2π(2√2 - 1)/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS5_u6": {
+   "id": "M0068M_seminarie_PS5_u6",
+   "tillfalle": "M0068M_seminarie_PS5",
+   "nr": 6,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS5.pdf s. 2",
+   "losningskalla": "Övningar/PS5; sammanfattning, uppgifter och svar [2-on-1].pdf ark 6–7 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "2π/3",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS5_u7": {
+   "id": "M0068M_seminarie_PS5_u7",
+   "tillfalle": "M0068M_seminarie_PS5",
+   "nr": 7,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 1,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS5.pdf s. 3",
+   "losningskalla": "Övningar/PS5; sammanfattning, uppgifter och svar [2-on-1].pdf ark 7 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "128π/15",
+   "AV": [],
+   "anm_vid_konvertering": 0,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  },
+  "M0068M_seminarie_PS5_u8": {
+   "id": "M0068M_seminarie_PS5_u8",
+   "tillfalle": "M0068M_seminarie_PS5",
+   "nr": 8,
+   "kalltyp": "seminarie",
+   "poang_raw": "– (seminarieuppgift)",
+   "poang": null,
+   "poang_delar_fm": null,
+   "deluppgifter": [],
+   "figurer_uppgift": 0,
+   "figurer_losning": 0,
+   "fragekalla": "Övningar/PS5.pdf s. 3",
+   "losningskalla": "Övningar/PS5; sammanfattning, uppgifter och svar [2-on-1].pdf ark 7–8 (maskinskriven)",
+   "losning_saknas": false,
+   "verifiering": "stammer",
+   "svar_officiellt": "se Officiell lösning",
+   "svar_omraknat": "-7π/2",
+   "AV": [
+    23
+   ],
+   "anm_vid_konvertering": 1,
+   "osaker": 0,
+   "avsnitt": [
+    "Analys",
+    "Officiell lösning",
+    "Uppgift",
+    "Verifiering"
+   ]
+  }
+ },
+ "B": {
+  "M0068M_2026-05-29": [
+   {
+    "fil": "tentor optimerade/M0068M_maj_26.md",
+    "rubriker": [
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ]
+    ]
+   },
+   {
+    "fil": "tentor optimerade/2026-05-29 M0055M.md",
+    "rubriker": [
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0068M_2026-08-27": [
+   {
+    "fil": "tentor optimerade/M0068M_tenta.md",
+    "rubriker": [
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      6,
+      null
+     ]
+    ]
+   },
+   {
+    "fil": "tentor optimerade/M0055M.md",
+    "rubriker": [
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      6,
+      null
+     ]
+    ]
+   }
+  ],
+  "M0068M_2026-10-20": [
+   {
+    "fil": "tentor optimerade/M0068M_tenta-1.md",
+    "rubriker": [
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ]
+    ]
+   },
+   {
+    "fil": "tentor optimerade/M0055M_okt_26.md",
+    "rubriker": [
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2024-01-09": [
+   {
+    "fil": "tentor optimerade/tenta240109_losn.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2024-03-14": [
+   {
+    "fil": "tentor optimerade/tenta240314_svar.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2024-05-28": [
+   {
+    "fil": "tentor optimerade/tenta240528_losn.md",
+    "rubriker": [
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2024-08-29": [
+   {
+    "fil": "tentor optimerade/tenta240829_losn.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2024-10-23": [
+   {
+    "fil": "tentor optimerade/tenta241023_svar.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2025-01-14": [
+   {
+    "fil": "tentor optimerade/tenta250114_losn.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2025-03-13": [
+   {
+    "fil": "tentor optimerade/tenta250313_svar.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2025-05-28": [
+   {
+    "fil": "tentor optimerade/tenta250528_losn.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2025-08-28": [
+   {
+    "fil": "tentor optimerade/tenta250828_losn.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2025-10-21": [
+   {
+    "fil": "tentor optimerade/tenta251021_svar.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2026-01-13": [
+   {
+    "fil": "tentor optimerade/M0055M 260113.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0055M_2026-03-12": [
+   {
+    "fil": "tentor optimerade/tenta260312_losn.md",
+    "rubriker": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  ],
+  "M0068M_seminarie_PS1": [
+   {
+    "fil": "Övningar optimerade/PS1.md",
+    "rubriker": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      6,
+      null
+     ],
+     [
+      7,
+      null
+     ],
+     [
+      8,
+      null
+     ],
+     [
+      9,
+      null
+     ],
+     [
+      10,
+      null
+     ],
+     [
+      11,
+      null
+     ],
+     [
+      12,
+      null
+     ]
+    ]
+   }
+  ],
+  "M0068M_seminarie_PS2": [
+   {
+    "fil": "Övningar optimerade/PS2.md",
+    "rubriker": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      6,
+      null
+     ],
+     [
+      7,
+      null
+     ],
+     [
+      8,
+      null
+     ],
+     [
+      9,
+      null
+     ],
+     [
+      10,
+      null
+     ],
+     [
+      11,
+      null
+     ],
+     [
+      12,
+      null
+     ]
+    ]
+   }
+  ],
+  "M0068M_seminarie_PS3a": [
+   {
+    "fil": "Övningar optimerade/PS3a.md",
+    "rubriker": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      6,
+      null
+     ],
+     [
+      7,
+      null
+     ],
+     [
+      8,
+      null
+     ]
+    ]
+   }
+  ],
+  "M0068M_seminarie_PS3b": [
+   {
+    "fil": "Övningar optimerade/PS3b.md",
+    "rubriker": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      6,
+      null
+     ]
+    ]
+   }
+  ],
+  "M0068M_seminarie_PS4": [
+   {
+    "fil": "Övningar optimerade/PS4.md",
+    "rubriker": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      null
+     ]
+    ]
+   }
+  ],
+  "M0068M_seminarie_PS5": [
+   {
+    "fil": "Övningar optimerade/PS5.md",
+    "rubriker": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      6,
+      null
+     ],
+     [
+      7,
+      null
+     ],
+     [
+      8,
+      null
+     ]
+    ]
+   }
+  ]
+ },
+ "C": {
+  "M0055M_2024-01-09": [
+   3,
+   5,
+   4,
+   5,
+   3,
+   5,
+   5
+  ],
+  "M0055M_2024-03-14": [
+   3,
+   4,
+   5,
+   5,
+   3,
+   5,
+   5
+  ],
+  "M0055M_2024-05-28": [
+   4,
+   3,
+   3,
+   6,
+   5,
+   4,
+   5
+  ],
+  "M0055M_2024-08-29": [
+   3,
+   4,
+   4,
+   4,
+   5,
+   5,
+   5
+  ],
+  "M0055M_2024-10-23": [
+   3,
+   3,
+   5,
+   5,
+   4,
+   5,
+   5
+  ],
+  "M0055M_2025-01-14": [
+   3,
+   3,
+   4,
+   5,
+   5,
+   5,
+   5
+  ],
+  "M0055M_2025-03-13": [
+   3,
+   3,
+   5,
+   4,
+   5,
+   5,
+   5
+  ],
+  "M0055M_2025-05-28": [
+   3,
+   4,
+   3,
+   5,
+   5,
+   5,
+   5
+  ],
+  "M0055M_2025-08-28": [
+   3,
+   4,
+   3,
+   5,
+   5,
+   5,
+   5
+  ],
+  "M0055M_2025-10-21": [
+   3,
+   4,
+   3,
+   5,
+   5,
+   5,
+   5
+  ],
+  "M0055M_2026-03-12": [
+   3,
+   3,
+   4,
+   5,
+   5,
+   5,
+   5
+  ]
+ },
+ "D": {
+  "A": {
+   "uppgifter": {
+    "1": {
+     "rubrikpoang": 5,
+     "deluppgifter": [],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 145
+    },
+    "2": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 2,
+       "rad": "**a)** Vilken enhetsvektor $\\mathbf{u}$ ger det största värdet hos rik"
+      },
+      {
+       "del": "b",
+       "poang": 3,
+       "rad": "**b)** Bestäm och klassificera samtliga kritiska punkter till $f$. (3p"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 267
+    },
+    "3": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 3,
+       "rad": "**a) dubbelintegralen** (3p)"
+      },
+      {
+       "del": "b",
+       "poang": 2,
+       "rad": "**b) trippelintegralen** (2p)"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 401
+    },
+    "4": {
+     "rubrikpoang": 5,
+     "deluppgifter": [],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 370
+    },
+    "5": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 1,
+       "rad": "**a)** För vilket värde på $a$ är $\\mathbf{F}: \\mathbb{R}^3 \\to \\mathb"
+      },
+      {
+       "del": "b",
+       "poang": 2,
+       "rad": "**b)** Ange en potential till $\\mathbf{F}$ för detta värde på $a$. (2p"
+      },
+      {
+       "del": "c",
+       "poang": 2,
+       "rad": "**c)** Beräkna, för samma värde på $a$, kurvintegralen $\\int_\\gamma \\m"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 612
+    },
+    "6": {
+     "rubrikpoang": 5,
+     "deluppgifter": [],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 561
+    }
+   },
+   "losrubriker": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "snabbsvar": [
+    "1",
+    "2a",
+    "2b",
+    "3a",
+    "3b",
+    "4",
+    "5a",
+    "5b",
+    "5c",
+    "6"
+   ],
+   "motivering_rader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "B": {
+   "uppgifter": {
+    "1": {
+     "rubrikpoang": 5,
+     "deluppgifter": [],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 168
+    },
+    "2": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 2,
+       "rad": "**a)** Vilken enhetsvektor $\\mathbf{u}$ ger det *minsta* värdet hos ri"
+      },
+      {
+       "del": "b",
+       "poang": 2,
+       "rad": "**b)** Bestäm en ekvation för tangentplanet till ytan $z = f(x, y)$ i "
+      },
+      {
+       "del": "c",
+       "poang": 1,
+       "rad": "**c)** Använd linjär approximation för att uppskatta $f(0{,}9;\\ 2{,}1)"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 385
+    },
+    "3": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 1,
+       "rad": "**a)** Förklara varför $f$ antar ett största och ett minsta värde på $"
+      },
+      {
+       "del": "b",
+       "poang": 4,
+       "rad": "**b)** Bestäm det största och det minsta värde som funktionen $f$ anta"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 357
+    },
+    "4": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 3,
+       "rad": "**a)** Beräkna volymen av $K$. (3p)"
+      },
+      {
+       "del": "b",
+       "poang": 2,
+       "rad": "**b)** Kroppen är fylld av ett material som har massdensiteten $\\varrh"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 405
+    },
+    "5": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 1,
+       "rad": "**a)** Är $\\mathbf{F}$ ett konservativt vektorfält? Ange i så fall en "
+      },
+      {
+       "del": "b",
+       "poang": 4,
+       "rad": "**b)** Beräkna kurvintegralen (4p)"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 436
+    },
+    "6": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 1,
+       "rad": "**a)** Är $Y$ en halvsfär, en cirkulär kon, en cirkulär cylinder eller"
+      },
+      {
+       "del": "b",
+       "poang": 2,
+       "rad": "**b)** Uttryck det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ i p"
+      },
+      {
+       "del": "c",
+       "poang": 2,
+       "rad": "**c)** Beräkna flödet av vektorfältet"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 717
+    }
+   },
+   "losrubriker": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "snabbsvar": [
+    "1",
+    "2a",
+    "2b",
+    "2c",
+    "3a",
+    "3b",
+    "4a",
+    "4b",
+    "5a",
+    "5b",
+    "6a",
+    "6b",
+    "6c"
+   ],
+   "motivering_rader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "C": {
+   "uppgifter": {
+    "1": {
+     "rubrikpoang": 5,
+     "deluppgifter": [],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 143
+    },
+    "2": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 2,
+       "rad": "**a)** Uttryck de partiella derivatorna $\\partial h/\\partial r$ och $\\"
+      },
+      {
+       "del": "b",
+       "poang": 2,
+       "rad": "**b)** Räkna ut värdena på $\\partial h/\\partial x$ och $\\partial h/\\pa"
+      },
+      {
+       "del": "c",
+       "poang": 1,
+       "rad": "**c)** I vilken riktning (ange en enhetsvektor) ska Hypatia gå från $P"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 1109
+    },
+    "3": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 3,
+       "rad": "**a) dubbelintegralen** (3p)"
+      },
+      {
+       "del": "b",
+       "poang": 2,
+       "rad": "**b) trippelintegralen** (2p)"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 327
+    },
+    "4": {
+     "rubrikpoang": 5,
+     "deluppgifter": [],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 413
+    },
+    "5": {
+     "rubrikpoang": 5,
+     "deluppgifter": [],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 348
+    },
+    "6": {
+     "rubrikpoang": null,
+     "deluppgifter": [
+      {
+       "del": "a",
+       "poang": 1,
+       "rad": "**a)** Beräkna rotationen $\\operatorname{rot}\\mathbf{F} = \\nabla \\time"
+      },
+      {
+       "del": "b",
+       "poang": 4,
+       "rad": "**b)** Beräkna kurvintegralen $\\oint_\\gamma \\mathbf{F} \\cdot d\\mathbf{"
+      }
+     ],
+     "poang": 5,
+     "figurer": 0,
+     "textlangd": 477
+    }
+   },
+   "losrubriker": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "snabbsvar": [
+    "1",
+    "2a",
+    "2b",
+    "2c",
+    "3a",
+    "3b",
+    "4",
+    "5",
+    "6a",
+    "6b"
+   ],
+   "motivering_rader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "ordagrant": {
+  "M0055M_2024-01-09_u1": [
+   true
+  ],
+  "M0055M_2024-01-09_u2": [
+   true
+  ],
+  "M0055M_2024-01-09_u3": [
+   true
+  ],
+  "M0055M_2024-01-09_u4": [
+   true
+  ],
+  "M0055M_2024-01-09_u5": [
+   true
+  ],
+  "M0055M_2024-01-09_u6": [
+   true
+  ],
+  "M0055M_2024-01-09_u7": [
+   true
+  ],
+  "M0055M_2024-03-14_u1": [
+   true
+  ],
+  "M0055M_2024-03-14_u2": [
+   true
+  ],
+  "M0055M_2024-03-14_u3": [
+   true
+  ],
+  "M0055M_2024-03-14_u4": [
+   true
+  ],
+  "M0055M_2024-03-14_u5": [
+   true
+  ],
+  "M0055M_2024-03-14_u6": [
+   true
+  ],
+  "M0055M_2024-03-14_u7": [
+   true
+  ],
+  "M0055M_2024-05-28_u1": [
+   true
+  ],
+  "M0055M_2024-05-28_u2": [
+   true
+  ],
+  "M0055M_2024-05-28_u3": [
+   true
+  ],
+  "M0055M_2024-05-28_u4": [
+   true
+  ],
+  "M0055M_2024-05-28_u5": [
+   true
+  ],
+  "M0055M_2024-05-28_u6": [
+   true
+  ],
+  "M0055M_2024-05-28_u7": [
+   true
+  ],
+  "M0055M_2024-08-29_u1": [
+   true
+  ],
+  "M0055M_2024-08-29_u2": [
+   true
+  ],
+  "M0055M_2024-08-29_u3": [
+   true
+  ],
+  "M0055M_2024-08-29_u4": [
+   true
+  ],
+  "M0055M_2024-08-29_u5": [
+   true
+  ],
+  "M0055M_2024-08-29_u6": [
+   true
+  ],
+  "M0055M_2024-08-29_u7": [
+   true
+  ],
+  "M0055M_2024-10-23_u1": [
+   true
+  ],
+  "M0055M_2024-10-23_u2": [
+   true
+  ],
+  "M0055M_2024-10-23_u3": [
+   true
+  ],
+  "M0055M_2024-10-23_u4": [
+   true
+  ],
+  "M0055M_2024-10-23_u5": [
+   true
+  ],
+  "M0055M_2024-10-23_u6": [
+   true
+  ],
+  "M0055M_2024-10-23_u7": [
+   true
+  ],
+  "M0055M_2025-01-14_u1": [
+   true
+  ],
+  "M0055M_2025-01-14_u2": [
+   true
+  ],
+  "M0055M_2025-01-14_u3": [
+   true
+  ],
+  "M0055M_2025-01-14_u4": [
+   true
+  ],
+  "M0055M_2025-01-14_u5": [
+   true
+  ],
+  "M0055M_2025-01-14_u6": [
+   true
+  ],
+  "M0055M_2025-01-14_u7": [
+   true
+  ],
+  "M0055M_2025-03-13_u1": [
+   true
+  ],
+  "M0055M_2025-03-13_u2": [
+   true
+  ],
+  "M0055M_2025-03-13_u3": [
+   true
+  ],
+  "M0055M_2025-03-13_u4": [
+   true
+  ],
+  "M0055M_2025-03-13_u5": [
+   true
+  ],
+  "M0055M_2025-03-13_u6": [
+   true
+  ],
+  "M0055M_2025-03-13_u7": [
+   true
+  ],
+  "M0055M_2025-05-28_u1": [
+   true
+  ],
+  "M0055M_2025-05-28_u2": [
+   true
+  ],
+  "M0055M_2025-05-28_u3": [
+   true
+  ],
+  "M0055M_2025-05-28_u4": [
+   true
+  ],
+  "M0055M_2025-05-28_u5": [
+   true
+  ],
+  "M0055M_2025-05-28_u6": [
+   true
+  ],
+  "M0055M_2025-05-28_u7": [
+   true
+  ],
+  "M0055M_2025-08-28_u1": [
+   true
+  ],
+  "M0055M_2025-08-28_u2": [
+   true
+  ],
+  "M0055M_2025-08-28_u3": [
+   true
+  ],
+  "M0055M_2025-08-28_u4": [
+   true
+  ],
+  "M0055M_2025-08-28_u5": [
+   true
+  ],
+  "M0055M_2025-08-28_u6": [
+   true
+  ],
+  "M0055M_2025-08-28_u7": [
+   true
+  ],
+  "M0055M_2025-10-21_u1": [
+   true
+  ],
+  "M0055M_2025-10-21_u2": [
+   true
+  ],
+  "M0055M_2025-10-21_u3": [
+   true
+  ],
+  "M0055M_2025-10-21_u4": [
+   true
+  ],
+  "M0055M_2025-10-21_u5": [
+   true
+  ],
+  "M0055M_2025-10-21_u6": [
+   true
+  ],
+  "M0055M_2025-10-21_u7": [
+   true
+  ],
+  "M0055M_2026-01-13_u1": [
+   true
+  ],
+  "M0055M_2026-01-13_u2": [
+   true
+  ],
+  "M0055M_2026-01-13_u3": [
+   true
+  ],
+  "M0055M_2026-01-13_u4": [
+   true
+  ],
+  "M0055M_2026-01-13_u5": [
+   true
+  ],
+  "M0055M_2026-01-13_u6": [
+   true
+  ],
+  "M0055M_2026-01-13_u7": [
+   true
+  ],
+  "M0055M_2026-03-12_u1": [
+   true
+  ],
+  "M0055M_2026-03-12_u2": [
+   true
+  ],
+  "M0055M_2026-03-12_u3": [
+   true
+  ],
+  "M0055M_2026-03-12_u4": [
+   true
+  ],
+  "M0055M_2026-03-12_u5": [
+   true
+  ],
+  "M0055M_2026-03-12_u6": [
+   true
+  ],
+  "M0055M_2026-03-12_u7": [
+   true
+  ],
+  "M0068M_2026-05-29_u1": [
+   true,
+   true
+  ],
+  "M0068M_2026-05-29_u2": [
+   true,
+   true
+  ],
+  "M0068M_2026-05-29_u3": [
+   true,
+   true
+  ],
+  "M0068M_2026-05-29_u4": [
+   true,
+   true
+  ],
+  "M0068M_2026-05-29_u5": [
+   true,
+   true
+  ],
+  "M0068M_2026-05-29_u6": [
+   true,
+   true
+  ],
+  "M0068M_2026-08-27_u1": [
+   true,
+   true
+  ],
+  "M0068M_2026-08-27_u2": [
+   true,
+   true
+  ],
+  "M0068M_2026-08-27_u3": [
+   true,
+   true
+  ],
+  "M0068M_2026-08-27_u4": [
+   true,
+   true
+  ],
+  "M0068M_2026-08-27_u5": [
+   true,
+   true
+  ],
+  "M0068M_2026-08-27_u6": [
+   true,
+   false
+  ],
+  "M0068M_2026-10-20_u1": [
+   true,
+   true
+  ],
+  "M0068M_2026-10-20_u2": [
+   true,
+   true
+  ],
+  "M0068M_2026-10-20_u3": [
+   true,
+   true
+  ],
+  "M0068M_2026-10-20_u4": [
+   true,
+   true
+  ],
+  "M0068M_2026-10-20_u5": [
+   true,
+   true
+  ],
+  "M0068M_2026-10-20_u6": [
+   true,
+   true
+  ],
+  "M0068M_seminarie_PS1_u1": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u10": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u11": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u12": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u2": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u3": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u4": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u5": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u6": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u7": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u8": [
+   true
+  ],
+  "M0068M_seminarie_PS1_u9": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u1": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u10": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u11": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u12": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u2": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u3": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u4": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u5": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u6": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u7": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u8": [
+   true
+  ],
+  "M0068M_seminarie_PS2_u9": [
+   true
+  ],
+  "M0068M_seminarie_PS3a_u1": [
+   true
+  ],
+  "M0068M_seminarie_PS3a_u2": [
+   true
+  ],
+  "M0068M_seminarie_PS3a_u3": [
+   true
+  ],
+  "M0068M_seminarie_PS3a_u4": [
+   true
+  ],
+  "M0068M_seminarie_PS3a_u5": [
+   true
+  ],
+  "M0068M_seminarie_PS3a_u6": [
+   true
+  ],
+  "M0068M_seminarie_PS3a_u7": [
+   true
+  ],
+  "M0068M_seminarie_PS3a_u8": [
+   true
+  ],
+  "M0068M_seminarie_PS3b_u1": [
+   true
+  ],
+  "M0068M_seminarie_PS3b_u2": [
+   true
+  ],
+  "M0068M_seminarie_PS3b_u3": [
+   true
+  ],
+  "M0068M_seminarie_PS3b_u4": [
+   true
+  ],
+  "M0068M_seminarie_PS3b_u5": [
+   true
+  ],
+  "M0068M_seminarie_PS3b_u6": [
+   true
+  ],
+  "M0068M_seminarie_PS4_u1": [
+   true
+  ],
+  "M0068M_seminarie_PS4_u2": [
+   true
+  ],
+  "M0068M_seminarie_PS4_u3": [
+   true
+  ],
+  "M0068M_seminarie_PS4_u4": [
+   true
+  ],
+  "M0068M_seminarie_PS4_u5": [
+   true
+  ],
+  "M0068M_seminarie_PS4_u6": [
+   true
+  ],
+  "M0068M_seminarie_PS5_u1": [
+   true
+  ],
+  "M0068M_seminarie_PS5_u2": [
+   true
+  ],
+  "M0068M_seminarie_PS5_u3": [
+   true
+  ],
+  "M0068M_seminarie_PS5_u4": [
+   true
+  ],
+  "M0068M_seminarie_PS5_u5": [
+   true
+  ],
+  "M0068M_seminarie_PS5_u6": [
+   true
+  ],
+  "M0068M_seminarie_PS5_u7": [
+   true
+  ],
+  "M0068M_seminarie_PS5_u8": [
+   true
+  ]
+ },
+ "likhet": [
+  [
+   1.0,
+   "M0055M_2025-03-13_u2",
+   "M0068M_seminarie_PS2_u2"
+  ],
+  [
+   1.0,
+   "M0055M_2025-01-14_u3",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.952,
+   "AI_B_u6",
+   "M0068M_2026-08-27_u6"
+  ],
+  [
+   0.951,
+   "AI_A_u2",
+   "M0068M_2026-10-20_u2"
+  ],
+  [
+   0.948,
+   "AI_C_u1",
+   "M0068M_2026-05-29_u1"
+  ],
+  [
+   0.93,
+   "AI_A_u1",
+   "M0068M_2026-05-29_u1"
+  ],
+  [
+   0.928,
+   "AI_A_u2",
+   "M0068M_2026-05-29_u2"
+  ],
+  [
+   0.927,
+   "AI_A_u1",
+   "M0068M_2026-08-27_u2"
+  ],
+  [
+   0.919,
+   "AI_C_u5",
+   "M0068M_2026-10-20_u4"
+  ],
+  [
+   0.918,
+   "M0055M_2024-08-29_u2",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.918,
+   "M0055M_2024-08-29_u2",
+   "M0055M_2025-01-14_u3"
+  ],
+  [
+   0.917,
+   "M0055M_2024-08-29_u2",
+   "M0055M_2026-01-13_u2"
+  ],
+  [
+   0.917,
+   "AI_C_u1",
+   "M0068M_2026-08-27_u2"
+  ],
+  [
+   0.916,
+   "M0055M_2025-05-28_u6",
+   "M0068M_seminarie_PS4_u5"
+  ],
+  [
+   0.916,
+   "AI_B_u1",
+   "M0068M_2026-10-20_u1"
+  ],
+  [
+   0.915,
+   "M0055M_2024-01-09_u3",
+   "M0055M_2026-01-13_u2"
+  ],
+  [
+   0.912,
+   "M0068M_2026-05-29_u1",
+   "M0068M_2026-08-27_u2"
+  ],
+  [
+   0.911,
+   "AI_B_u5",
+   "M0068M_2026-08-27_u5"
+  ],
+  [
+   0.908,
+   "M0068M_2026-05-29_u2",
+   "M0068M_2026-10-20_u2"
+  ],
+  [
+   0.907,
+   "AI_A_u1",
+   "AI_C_u1"
+  ],
+  [
+   0.905,
+   "AI_C_u4",
+   "M0068M_2026-05-29_u5"
+  ],
+  [
+   0.903,
+   "M0055M_2024-01-09_u3",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.903,
+   "M0055M_2024-01-09_u3",
+   "M0055M_2025-01-14_u3"
+  ],
+  [
+   0.896,
+   "M0055M_2024-05-28_u1",
+   "M0055M_2024-10-23_u2"
+  ],
+  [
+   0.89,
+   "M0055M_2026-01-13_u2",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.89,
+   "M0055M_2025-01-14_u3",
+   "M0055M_2026-01-13_u2"
+  ],
+  [
+   0.889,
+   "AI_A_u4",
+   "M0068M_2026-10-20_u4"
+  ],
+  [
+   0.889,
+   "AI_A_u4",
+   "AI_C_u5"
+  ],
+  [
+   0.873,
+   "M0055M_2024-05-28_u3",
+   "M0055M_2025-10-21_u2"
+  ],
+  [
+   0.873,
+   "M0055M_2024-01-09_u3",
+   "M0055M_2024-08-29_u2"
+  ],
+  [
+   0.869,
+   "M0055M_2024-03-14_u2",
+   "M0055M_2025-10-21_u2"
+  ],
+  [
+   0.867,
+   "M0055M_2025-05-28_u2",
+   "M0055M_2025-10-21_u2"
+  ],
+  [
+   0.863,
+   "AI_C_u3",
+   "M0068M_2026-08-27_u3"
+  ],
+  [
+   0.855,
+   "M0055M_2024-03-14_u2",
+   "M0055M_2024-05-28_u3"
+  ],
+  [
+   0.853,
+   "M0055M_2024-05-28_u3",
+   "M0055M_2025-05-28_u2"
+  ],
+  [
+   0.852,
+   "M0055M_2025-10-21_u3",
+   "M0068M_seminarie_PS2_u2"
+  ],
+  [
+   0.852,
+   "M0055M_2025-03-13_u2",
+   "M0055M_2025-10-21_u3"
+  ],
+  [
+   0.849,
+   "M0055M_2024-03-14_u2",
+   "M0055M_2025-05-28_u2"
+  ],
+  [
+   0.841,
+   "M0055M_2024-05-28_u3",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.841,
+   "M0055M_2024-05-28_u3",
+   "M0055M_2025-01-14_u3"
+  ],
+  [
+   0.84,
+   "M0055M_2025-01-14_u5",
+   "M0068M_seminarie_PS3b_u5"
+  ],
+  [
+   0.833,
+   "M0055M_2025-05-28_u2",
+   "M0055M_2026-01-13_u2"
+  ],
+  [
+   0.828,
+   "M0055M_2025-10-21_u2",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.826,
+   "M0055M_2024-01-09_u7",
+   "M0055M_2025-05-28_u7"
+  ],
+  [
+   0.825,
+   "M0055M_2024-05-28_u3",
+   "M0055M_2024-08-29_u2"
+  ],
+  [
+   0.823,
+   "M0055M_2024-01-09_u3",
+   "M0055M_2024-05-28_u3"
+  ],
+  [
+   0.819,
+   "M0055M_2024-08-29_u2",
+   "M0055M_2025-05-28_u2"
+  ],
+  [
+   0.814,
+   "M0055M_2025-01-14_u3",
+   "M0055M_2025-10-21_u2"
+  ],
+  [
+   0.811,
+   "M0055M_2025-10-21_u2",
+   "M0055M_2026-01-13_u2"
+  ],
+  [
+   0.809,
+   "M0055M_2024-01-09_u3",
+   "M0055M_2025-10-21_u2"
+  ],
+  [
+   0.808,
+   "M0055M_2025-01-14_u3",
+   "M0055M_2025-05-28_u2"
+  ],
+  [
+   0.808,
+   "AI_C_u5",
+   "M0068M_2026-05-29_u6"
+  ],
+  [
+   0.804,
+   "M0055M_2024-01-09_u7",
+   "M0055M_2026-01-13_u7"
+  ],
+  [
+   0.797,
+   "M0055M_2024-08-29_u2",
+   "M0055M_2025-10-21_u2"
+  ],
+  [
+   0.797,
+   "M0055M_2024-03-14_u2",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.797,
+   "M0055M_2024-03-14_u2",
+   "M0055M_2025-01-14_u3"
+  ],
+  [
+   0.795,
+   "M0055M_2025-05-28_u2",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.789,
+   "M0068M_2026-08-27_u3",
+   "M0068M_2026-10-20_u3"
+  ],
+  [
+   0.783,
+   "M0055M_2026-01-13_u2",
+   "M0068M_seminarie_PS2_u3"
+  ],
+  [
+   0.783,
+   "M0055M_2024-05-28_u3",
+   "M0055M_2026-01-13_u2"
+  ],
+  [
+   0.781,
+   "M0055M_2024-03-14_u2",
+   "M0055M_2026-01-13_u2"
+  ],
+  [
+   0.781,
+   "M0055M_2024-03-14_u2",
+   "M0055M_2024-08-29_u2"
+  ],
+  [
+   0.781,
+   "M0055M_2024-01-09_u4",
+   "M0055M_2025-01-14_u4"
+  ],
+  [
+   0.778,
+   "M0055M_2024-01-09_u3",
+   "M0055M_2024-03-14_u2"
+  ],
+  [
+   0.775,
+   "M0055M_2024-01-09_u3",
+   "M0055M_2025-05-28_u2"
+  ],
+  [
+   0.773,
+   "AI_A_u3",
+   "AI_C_u3"
+  ],
+  [
+   0.756,
+   "M0068M_2026-05-29_u1",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.755,
+   "M0068M_2026-08-27_u2",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.752,
+   "AI_C_u1",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.75,
+   "M0068M_2026-05-29_u6",
+   "M0068M_2026-10-20_u4"
+  ],
+  [
+   0.748,
+   "M0068M_2026-08-27_u2",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.747,
+   "M0055M_2024-05-28_u6",
+   "M0055M_2025-01-14_u6"
+  ],
+  [
+   0.746,
+   "AI_A_u1",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.745,
+   "AI_A_u1",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.744,
+   "M0055M_2025-05-28_u7",
+   "M0055M_2026-01-13_u7"
+  ],
+  [
+   0.743,
+   "AI_C_u3",
+   "M0068M_2026-10-20_u3"
+  ],
+  [
+   0.743,
+   "AI_A_u4",
+   "M0068M_2026-05-29_u6"
+  ],
+  [
+   0.741,
+   "M0068M_seminarie_PS2_u1",
+   "M0068M_seminarie_PS2_u2"
+  ],
+  [
+   0.741,
+   "M0055M_2025-03-13_u2",
+   "M0068M_seminarie_PS2_u1"
+  ],
+  [
+   0.738,
+   "M0055M_2024-01-09_u4",
+   "M0055M_2025-05-28_u4"
+  ],
+  [
+   0.735,
+   "M0068M_2026-05-29_u1",
+   "M0068M_2026-10-20_u1"
+  ],
+  [
+   0.734,
+   "AI_C_u1",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.731,
+   "M0068M_2026-05-29_u1",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.728,
+   "M0055M_2025-10-21_u3",
+   "M0068M_seminarie_PS2_u1"
+  ],
+  [
+   0.727,
+   "M0068M_2026-05-29_u1",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.725,
+   "AI_B_u1",
+   "M0068M_2026-05-29_u1"
+  ],
+  [
+   0.724,
+   "AI_B_u1",
+   "M0068M_2026-08-27_u2"
+  ],
+  [
+   0.724,
+   "AI_A_u1",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.723,
+   "AI_A_u3",
+   "M0068M_2026-08-27_u3"
+  ],
+  [
+   0.723,
+   "AI_A_u1",
+   "M0068M_2026-10-20_u1"
+  ],
+  [
+   0.722,
+   "AI_A_u1",
+   "AI_B_u1"
+  ],
+  [
+   0.72,
+   "M0055M_2025-05-28_u7",
+   "M0055M_2025-08-28_u7"
+  ],
+  [
+   0.718,
+   "M0055M_2024-08-29_u3",
+   "M0055M_2026-01-13_u3"
+  ],
+  [
+   0.717,
+   "M0068M_seminarie_PS2_u8",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.717,
+   "M0068M_2026-08-27_u2",
+   "M0068M_2026-10-20_u1"
+  ],
+  [
+   0.717,
+   "M0055M_2024-08-29_u2",
+   "M0068M_seminarie_PS2_u3"
+  ],
+  [
+   0.714,
+   "M0055M_2024-01-09_u3",
+   "M0068M_seminarie_PS2_u3"
+  ],
+  [
+   0.711,
+   "AI_C_u1",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.706,
+   "M0068M_2026-08-27_u2",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.703,
+   "AI_C_u1",
+   "M0068M_2026-10-20_u1"
+  ],
+  [
+   0.7,
+   "M0055M_2025-08-28_u2",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.699,
+   "M0068M_seminarie_PS2_u3",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.699,
+   "M0055M_2025-01-14_u3",
+   "M0068M_seminarie_PS2_u3"
+  ],
+  [
+   0.693,
+   "AI_B_u1",
+   "AI_C_u1"
+  ],
+  [
+   0.689,
+   "AI_A_u6",
+   "AI_C_u4"
+  ],
+  [
+   0.688,
+   "M0055M_2024-08-29_u3",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.685,
+   "M0055M_2024-05-28_u2",
+   "M0055M_2025-01-14_u2"
+  ],
+  [
+   0.683,
+   "M0055M_2024-01-09_u7",
+   "M0055M_2025-08-28_u7"
+  ],
+  [
+   0.682,
+   "M0055M_2025-03-13_u1",
+   "M0068M_seminarie_PS1_u8"
+  ],
+  [
+   0.67,
+   "M0055M_2025-01-14_u4",
+   "M0055M_2025-05-28_u4"
+  ],
+  [
+   0.669,
+   "AI_A_u3",
+   "M0068M_2026-10-20_u3"
+  ],
+  [
+   0.667,
+   "M0055M_2025-05-28_u3",
+   "M0055M_2026-01-13_u3"
+  ],
+  [
+   0.664,
+   "AI_B_u4",
+   "M0068M_2026-05-29_u4"
+  ],
+  [
+   0.663,
+   "M0055M_2026-01-13_u4",
+   "M0055M_2026-03-12_u4"
+  ],
+  [
+   0.663,
+   "AI_C_u1",
+   "M0055M_2026-01-13_u3"
+  ],
+  [
+   0.662,
+   "M0055M_2024-08-29_u3",
+   "M0068M_seminarie_PS2_u10"
+  ],
+  [
+   0.662,
+   "M0055M_2024-08-29_u3",
+   "M0055M_2025-03-13_u3"
+  ],
+  [
+   0.66,
+   "M0055M_2026-01-13_u3",
+   "M0068M_2026-05-29_u1"
+  ],
+  [
+   0.659,
+   "M0068M_seminarie_PS3a_u5",
+   "M0068M_seminarie_PS3a_u6"
+  ],
+  [
+   0.658,
+   "M0055M_2024-08-29_u3",
+   "M0068M_2026-05-29_u1"
+  ],
+  [
+   0.657,
+   "M0055M_2024-01-09_u6",
+   "M0055M_2025-01-14_u6"
+  ],
+  [
+   0.655,
+   "M0068M_seminarie_PS5_u6",
+   "M0068M_seminarie_PS5_u7"
+  ],
+  [
+   0.653,
+   "M0055M_2024-01-09_u4",
+   "M0055M_2024-03-14_u3"
+  ],
+  [
+   0.652,
+   "M0055M_2025-05-28_u2",
+   "M0068M_seminarie_PS2_u3"
+  ],
+  [
+   0.651,
+   "M0055M_2025-08-28_u7",
+   "M0055M_2026-01-13_u7"
+  ],
+  [
+   0.65,
+   "M0055M_2024-08-29_u3",
+   "M0068M_2026-08-27_u2"
+  ],
+  [
+   0.648,
+   "M0055M_2026-01-13_u3",
+   "M0068M_seminarie_PS2_u10"
+  ],
+  [
+   0.647,
+   "M0068M_seminarie_PS2_u10",
+   "M0068M_seminarie_PS2_u11"
+  ],
+  [
+   0.647,
+   "AI_A_u1",
+   "M0055M_2024-08-29_u3"
+  ],
+  [
+   0.646,
+   "AI_B_u2",
+   "M0068M_2026-05-29_u2"
+  ],
+  [
+   0.645,
+   "M0068M_seminarie_PS5_u1",
+   "M0068M_seminarie_PS5_u2"
+  ],
+  [
+   0.645,
+   "AI_B_u2",
+   "M0068M_2026-10-20_u2"
+  ],
+  [
+   0.645,
+   "AI_A_u6",
+   "M0068M_2026-05-29_u5"
+  ],
+  [
+   0.644,
+   "M0068M_2026-10-20_u1",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.64,
+   "M0068M_seminarie_PS2_u7",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.64,
+   "M0068M_2026-10-20_u1",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.64,
+   "AI_B_u1",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.638,
+   "AI_A_u2",
+   "AI_B_u2"
+  ],
+  [
+   0.635,
+   "AI_C_u1",
+   "M0055M_2024-08-29_u3"
+  ],
+  [
+   0.634,
+   "M0068M_seminarie_PS1_u3",
+   "M0068M_seminarie_PS1_u4"
+  ],
+  [
+   0.634,
+   "M0055M_2025-10-21_u2",
+   "M0068M_seminarie_PS2_u3"
+  ],
+  [
+   0.634,
+   "AI_C_u2",
+   "M0068M_2026-08-27_u4"
+  ],
+  [
+   0.633,
+   "M0055M_2026-03-12_u6",
+   "M0068M_seminarie_PS4_u5"
+  ],
+  [
+   0.628,
+   "M0068M_2026-10-20_u1",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.627,
+   "M0068M_2026-05-29_u1",
+   "M0068M_seminarie_PS2_u10"
+  ],
+  [
+   0.627,
+   "M0055M_2024-08-29_u1",
+   "M0055M_2025-05-28_u1"
+  ],
+  [
+   0.621,
+   "M0055M_2026-01-13_u4",
+   "M0068M_seminarie_PS3a_u5"
+  ],
+  [
+   0.62,
+   "M0055M_2025-05-28_u7",
+   "M0068M_seminarie_PS5_u7"
+  ],
+  [
+   0.62,
+   "M0055M_2024-08-29_u3",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.62,
+   "M0055M_2024-08-29_u3",
+   "M0068M_seminarie_PS2_u11"
+  ],
+  [
+   0.616,
+   "M0055M_2024-01-09_u7",
+   "M0055M_2025-03-13_u7"
+  ],
+  [
+   0.614,
+   "AI_C_u1",
+   "M0068M_seminarie_PS2_u10"
+  ],
+  [
+   0.613,
+   "M0055M_2024-03-14_u2",
+   "M0068M_seminarie_PS2_u3"
+  ],
+  [
+   0.612,
+   "M0055M_2024-05-28_u3",
+   "M0068M_seminarie_PS2_u3"
+  ],
+  [
+   0.612,
+   "AI_B_u1",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.61,
+   "AI_B_u1",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.608,
+   "M0055M_2024-03-14_u5",
+   "M0068M_seminarie_PS3b_u4"
+  ],
+  [
+   0.608,
+   "M0055M_2024-01-09_u6",
+   "M0055M_2024-05-28_u6"
+  ],
+  [
+   0.608,
+   "M0055M_2024-01-09_u1",
+   "M0055M_2025-03-13_u1"
+  ],
+  [
+   0.607,
+   "M0068M_seminarie_PS2_u7",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.604,
+   "M0055M_2025-10-21_u5",
+   "M0055M_2026-01-13_u4"
+  ],
+  [
+   0.602,
+   "M0055M_2026-01-13_u3",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.6,
+   "M0068M_seminarie_PS3a_u6",
+   "M0068M_seminarie_PS3b_u4"
+  ],
+  [
+   0.598,
+   "M0055M_2024-08-29_u3",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.597,
+   "M0068M_seminarie_PS2_u10",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.596,
+   "M0055M_2024-03-14_u7",
+   "M0055M_2024-05-28_u7"
+  ],
+  [
+   0.595,
+   "M0055M_2024-05-28_u6",
+   "M0055M_2025-08-28_u7"
+  ],
+  [
+   0.594,
+   "M0068M_seminarie_PS2_u10",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.594,
+   "M0055M_2024-03-14_u7",
+   "M0055M_2025-01-14_u7"
+  ],
+  [
+   0.594,
+   "M0055M_2024-01-09_u4",
+   "M0055M_2025-03-13_u6"
+  ],
+  [
+   0.593,
+   "M0055M_2025-10-21_u6",
+   "M0068M_seminarie_PS4_u5"
+  ],
+  [
+   0.593,
+   "M0055M_2024-03-14_u7",
+   "M0055M_2026-03-12_u7"
+  ],
+  [
+   0.591,
+   "M0055M_2025-01-14_u4",
+   "M0055M_2025-03-13_u6"
+  ],
+  [
+   0.59,
+   "M0055M_2024-01-09_u7",
+   "M0068M_seminarie_PS5_u7"
+  ],
+  [
+   0.589,
+   "M0055M_2026-03-12_u4",
+   "M0068M_seminarie_PS3a_u5"
+  ],
+  [
+   0.584,
+   "M0055M_2025-01-14_u2",
+   "M0055M_2025-08-28_u3"
+  ],
+  [
+   0.584,
+   "AI_A_u5",
+   "M0055M_2024-01-09_u6"
+  ],
+  [
+   0.584,
+   "AI_A_u1",
+   "M0068M_seminarie_PS2_u11"
+  ],
+  [
+   0.581,
+   "M0055M_2026-01-13_u3",
+   "M0068M_seminarie_PS2_u12"
+  ],
+  [
+   0.581,
+   "M0055M_2025-10-21_u6",
+   "M0068M_seminarie_PS1_u1"
+  ],
+  [
+   0.58,
+   "M0055M_2024-03-14_u6",
+   "M0068M_seminarie_PS3a_u5"
+  ],
+  [
+   0.58,
+   "M0055M_2024-01-09_u7",
+   "M0055M_2024-05-28_u6"
+  ],
+  [
+   0.58,
+   "AI_C_u1",
+   "M0068M_seminarie_PS2_u11"
+  ],
+  [
+   0.579,
+   "M0055M_2026-01-13_u3",
+   "M0068M_seminarie_PS2_u11"
+  ],
+  [
+   0.579,
+   "M0055M_2024-08-29_u7",
+   "M0055M_2025-05-28_u7"
+  ],
+  [
+   0.578,
+   "M0068M_2026-05-29_u1",
+   "M0068M_seminarie_PS2_u11"
+  ],
+  [
+   0.576,
+   "M0055M_2025-08-28_u2",
+   "M0055M_2026-03-12_u3"
+  ],
+  [
+   0.575,
+   "M0055M_2024-08-29_u3",
+   "M0068M_2026-10-20_u1"
+  ],
+  [
+   0.574,
+   "M0055M_2024-08-29_u6",
+   "M0055M_2025-03-13_u6"
+  ],
+  [
+   0.574,
+   "M0055M_2024-05-28_u6",
+   "M0055M_2025-05-28_u7"
+  ],
+  [
+   0.573,
+   "M0055M_2025-08-28_u2",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.571,
+   "M0055M_2024-10-23_u4",
+   "M0055M_2025-05-28_u4"
+  ],
+  [
+   0.571,
+   "M0055M_2024-01-09_u4",
+   "M0055M_2026-01-13_u4"
+  ],
+  [
+   0.57,
+   "M0068M_2026-08-27_u2",
+   "M0068M_seminarie_PS2_u11"
+  ],
+  [
+   0.568,
+   "M0068M_2026-08-27_u5",
+   "M0068M_2026-10-20_u5"
+  ],
+  [
+   0.568,
+   "M0055M_2024-08-29_u3",
+   "M0055M_2025-05-28_u3"
+  ],
+  [
+   0.567,
+   "M0055M_2026-01-13_u3",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.566,
+   "M0068M_seminarie_PS3a_u5",
+   "M0068M_seminarie_PS3b_u4"
+  ],
+  [
+   0.566,
+   "M0055M_2025-10-21_u7",
+   "M0055M_2026-03-12_u7"
+  ],
+  [
+   0.565,
+   "M0055M_2025-10-21_u6",
+   "M0055M_2026-03-12_u6"
+  ],
+  [
+   0.564,
+   "M0055M_2024-05-28_u1",
+   "M0055M_2025-10-21_u1"
+  ],
+  [
+   0.563,
+   "M0068M_seminarie_PS2_u11",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.563,
+   "M0055M_2026-01-13_u3",
+   "M0068M_2026-08-27_u2"
+  ],
+  [
+   0.563,
+   "M0055M_2025-08-28_u2",
+   "M0055M_2026-01-13_u3"
+  ],
+  [
+   0.563,
+   "M0055M_2024-05-28_u6",
+   "M0068M_seminarie_PS5_u8"
+  ],
+  [
+   0.561,
+   "M0068M_seminarie_PS3a_u1",
+   "M0068M_seminarie_PS3a_u5"
+  ],
+  [
+   0.56,
+   "M0055M_2024-01-09_u7",
+   "M0055M_2024-08-29_u7"
+  ],
+  [
+   0.56,
+   "AI_A_u5",
+   "AI_B_u5"
+  ],
+  [
+   0.559,
+   "AI_B_u5",
+   "M0068M_2026-10-20_u5"
+  ],
+  [
+   0.559,
+   "AI_A_u1",
+   "M0055M_2026-01-13_u3"
+  ],
+  [
+   0.559,
+   "AI_A_u1",
+   "M0055M_2025-08-28_u2"
+  ],
+  [
+   0.558,
+   "M0055M_2025-03-13_u3",
+   "M0068M_seminarie_PS2_u10"
+  ],
+  [
+   0.558,
+   "AI_A_u5",
+   "M0068M_2026-10-20_u5"
+  ],
+  [
+   0.556,
+   "M0055M_2025-05-28_u6",
+   "M0055M_2026-03-12_u6"
+  ],
+  [
+   0.556,
+   "AI_A_u5",
+   "M0068M_2026-08-27_u5"
+  ],
+  [
+   0.555,
+   "M0068M_seminarie_PS2_u11",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.555,
+   "M0055M_2025-01-14_u7",
+   "M0055M_2026-03-12_u7"
+  ],
+  [
+   0.554,
+   "M0055M_2025-08-28_u2",
+   "M0068M_2026-08-27_u2"
+  ],
+  [
+   0.554,
+   "M0055M_2024-10-23_u1",
+   "M0055M_2025-08-28_u1"
+  ],
+  [
+   0.553,
+   "M0055M_2025-05-28_u4",
+   "M0055M_2026-01-13_u4"
+  ],
+  [
+   0.553,
+   "AI_B_u1",
+   "M0055M_2024-08-29_u3"
+  ],
+  [
+   0.552,
+   "M0068M_seminarie_PS2_u10",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.552,
+   "M0055M_2025-05-28_u6",
+   "M0055M_2025-10-21_u6"
+  ],
+  [
+   0.552,
+   "M0055M_2024-03-14_u1",
+   "M0055M_2025-08-28_u1"
+  ],
+  [
+   0.551,
+   "M0055M_2024-10-23_u1",
+   "M0068M_seminarie_PS1_u4"
+  ],
+  [
+   0.55,
+   "M0055M_2025-10-21_u4",
+   "M0068M_seminarie_PS3a_u4"
+  ],
+  [
+   0.546,
+   "M0055M_2026-01-13_u7",
+   "M0068M_seminarie_PS5_u7"
+  ],
+  [
+   0.545,
+   "AI_C_u1",
+   "M0055M_2025-08-28_u2"
+  ],
+  [
+   0.543,
+   "M0055M_2025-08-28_u2",
+   "M0068M_2026-05-29_u1"
+  ],
+  [
+   0.537,
+   "M0055M_2024-03-14_u3",
+   "M0055M_2026-03-12_u3"
+  ],
+  [
+   0.534,
+   "M0055M_2024-01-09_u2",
+   "M0055M_2024-08-29_u3"
+  ],
+  [
+   0.533,
+   "M0055M_2025-03-13_u1",
+   "M0055M_2025-10-21_u1"
+  ],
+  [
+   0.532,
+   "M0055M_2024-10-23_u5",
+   "M0055M_2025-03-13_u4"
+  ],
+  [
+   0.532,
+   "M0055M_2024-03-14_u7",
+   "M0068M_seminarie_PS5_u4"
+  ],
+  [
+   0.53,
+   "M0068M_seminarie_PS2_u11",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.53,
+   "M0055M_2024-03-14_u6",
+   "M0055M_2025-03-13_u6"
+  ],
+  [
+   0.529,
+   "M0055M_2025-03-13_u7",
+   "M0055M_2025-08-28_u7"
+  ],
+  [
+   0.528,
+   "M0055M_2026-01-13_u3",
+   "M0068M_2026-10-20_u1"
+  ],
+  [
+   0.528,
+   "M0055M_2025-03-13_u7",
+   "M0055M_2026-01-13_u7"
+  ],
+  [
+   0.527,
+   "M0068M_2026-08-27_u2",
+   "M0068M_seminarie_PS2_u10"
+  ],
+  [
+   0.527,
+   "M0055M_2024-01-09_u4",
+   "M0068M_seminarie_PS3a_u5"
+  ],
+  [
+   0.526,
+   "M0055M_2025-05-28_u7",
+   "M0068M_seminarie_PS5_u6"
+  ],
+  [
+   0.526,
+   "M0055M_2025-05-28_u3",
+   "M0068M_seminarie_PS2_u12"
+  ],
+  [
+   0.526,
+   "M0055M_2025-01-14_u1",
+   "M0068M_seminarie_PS1_u3"
+  ],
+  [
+   0.526,
+   "M0055M_2024-03-14_u3",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.525,
+   "M0055M_2024-03-14_u3",
+   "M0055M_2025-01-14_u4"
+  ],
+  [
+   0.523,
+   "M0055M_2026-01-13_u4",
+   "M0068M_seminarie_PS3a_u1"
+  ],
+  [
+   0.523,
+   "M0055M_2025-05-28_u3",
+   "M0068M_seminarie_PS2_u10"
+  ],
+  [
+   0.523,
+   "M0055M_2024-08-29_u7",
+   "M0055M_2026-01-13_u7"
+  ],
+  [
+   0.523,
+   "AI_B_u1",
+   "M0055M_2026-01-13_u3"
+  ],
+  [
+   0.523,
+   "AI_A_u1",
+   "M0068M_seminarie_PS2_u10"
+  ],
+  [
+   0.522,
+   "M0055M_2024-05-28_u6",
+   "M0055M_2026-01-13_u7"
+  ],
+  [
+   0.519,
+   "M0055M_2025-01-14_u4",
+   "M0068M_seminarie_PS3a_u1"
+  ],
+  [
+   0.518,
+   "M0068M_seminarie_PS1_u3",
+   "M0068M_seminarie_PS1_u5"
+  ],
+  [
+   0.517,
+   "M0055M_2026-01-13_u3",
+   "M0055M_2026-03-12_u3"
+  ],
+  [
+   0.515,
+   "M0068M_seminarie_PS2_u2",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.515,
+   "M0055M_2026-03-12_u3",
+   "M0068M_seminarie_PS2_u8"
+  ],
+  [
+   0.515,
+   "M0055M_2025-03-13_u2",
+   "M0068M_seminarie_PS2_u4"
+  ],
+  [
+   0.514,
+   "M0055M_2024-01-09_u4",
+   "M0068M_seminarie_PS3a_u1"
+  ],
+  [
+   0.514,
+   "M0055M_2024-01-09_u2",
+   "M0055M_2024-08-29_u1"
+  ],
+  [
+   0.513,
+   "M0055M_2025-08-28_u6",
+   "M0068M_seminarie_PS4_u6"
+  ],
+  [
+   0.513,
+   "M0055M_2025-03-13_u7",
+   "M0068M_seminarie_PS5_u6"
+  ],
+  [
+   0.512,
+   "M0055M_2025-03-13_u7",
+   "M0055M_2025-05-28_u7"
+  ],
+  [
+   0.51,
+   "M0055M_2025-05-28_u3",
+   "M0068M_seminarie_PS2_u7"
+  ],
+  [
+   0.51,
+   "AI_A_u5",
+   "M0055M_2024-05-28_u6"
+  ],
+  [
+   0.506,
+   "M0068M_seminarie_PS3a_u3",
+   "M0068M_seminarie_PS3a_u7"
+  ],
+  [
+   0.506,
+   "M0068M_seminarie_PS1_u1",
+   "M0068M_seminarie_PS3a_u5"
+  ],
+  [
+   0.506,
+   "M0055M_2024-10-23_u1",
+   "M0055M_2025-05-28_u1"
+  ],
+  [
+   0.506,
+   "M0055M_2024-08-29_u5",
+   "M0068M_seminarie_PS1_u5"
+  ],
+  [
+   0.505,
+   "M0055M_2025-05-28_u4",
+   "M0055M_2025-05-28_u6"
+  ],
+  [
+   0.505,
+   "M0055M_2024-05-28_u4",
+   "M0055M_2026-03-12_u3"
+  ],
+  [
+   0.505,
+   "M0055M_2024-03-14_u5",
+   "M0068M_seminarie_PS3a_u5"
+  ],
+  [
+   0.502,
+   "M0055M_2026-01-13_u3",
+   "M0068M_seminarie_PS2_u9"
+  ],
+  [
+   0.502,
+   "M0055M_2024-01-09_u4",
+   "M0055M_2024-08-29_u6"
+  ],
+  [
+   0.502,
+   "AI_A_u4",
+   "AI_B_u6"
+  ],
+  [
+   0.501,
+   "M0055M_2026-03-12_u4",
+   "M0068M_seminarie_PS3a_u1"
+  ],
+  [
+   0.5,
+   "M0055M_2025-03-13_u3",
+   "M0055M_2026-01-13_u3"
+  ],
+  [
+   0.5,
+   "M0055M_2025-01-14_u6",
+   "M0068M_2026-10-20_u5"
+  ],
+  [
+   0.5,
+   "M0055M_2024-05-28_u7",
+   "M0055M_2025-01-14_u7"
+  ]
+ ],
+ "fel": [
+  "delbokstäver M0055M_2026-03-12_u6: ['a', 'b', 'b']"
+ ]
+}

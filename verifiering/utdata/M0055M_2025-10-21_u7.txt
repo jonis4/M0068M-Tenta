@@ -1,0 +1,2 @@
+(a) r_u x r_v = [u**2 - v, -u - v**2, u*v + 1]
+(b) flöde = pi/24

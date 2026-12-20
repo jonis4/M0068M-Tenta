@@ -1,0 +1,262 @@
+{
+  "schemaversion": 1,
+  "id": "AI_A_u5",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_A",
+  "kurs": "M0068M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Konservativt fält med konstant $a$: potential och kurvintegral",
+  "kort": "Konservativt fält: bestäm konstanten, potential, kurvintegral",
+  "uppgift": {
+    "text_md": "Betrakta vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{bmatrix} 2xy + z^3 \\\\ x^2 + az \\\\ 3xz^2 + 2y \\end{bmatrix}\n$$\n\ndär $a$ är en reell konstant.\n\n**a)** För vilket värde på $a$ är $\\mathbf{F}: \\mathbb{R}^3 \\to \\mathbb{R}^3$ ett konservativt vektorfält? (1p)\n\n**b)** Ange en potential till $\\mathbf{F}$ för detta värde på $a$. (2p)\n\n**c)** Beräkna, för samma värde på $a$, kurvintegralen $\\int_\\gamma \\mathbf{F} \\cdot d\\mathbf{r}$ där $\\gamma$ är kurvan (2p)\n\n$$\n\\gamma:\\ \\begin{cases} x = 1 + t \\\\ y = t^2 \\\\ z = \\sin(\\pi t/2) \\end{cases} \\qquad 0 \\le t \\le 1,\n$$\n\ngenomlöpt från $(1, 0, 0)$ till $(2, 1, 1)$.",
+    "ingress_md": "Betrakta vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{bmatrix} 2xy + z^3 \\\\ x^2 + az \\\\ 3xz^2 + 2y \\end{bmatrix}\n$$\n\ndär $a$ är en reell konstant.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "För vilket värde på $a$ är $\\mathbf{F}: \\mathbb{R}^3 \\to \\mathbb{R}^3$ ett konservativt vektorfält? (1p)\n",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Ange en potential till $\\mathbf{F}$ för detta värde på $a$. (2p)\n",
+        "poang": 2
+      },
+      {
+        "del": "c",
+        "markor": "**c)** ",
+        "text_md": "Beräkna, för samma värde på $a$, kurvintegralen $\\int_\\gamma \\mathbf{F} \\cdot d\\mathbf{r}$ där $\\gamma$ är kurvan (2p)\n\n$$\n\\gamma:\\ \\begin{cases} x = 1 + t \\\\ y = t^2 \\\\ z = \\sin(\\pi t/2) \\end{cases} \\qquad 0 \\le t \\le 1,\n$$\n\ngenomlöpt från $(1, 0, 0)$ till $(2, 1, 1)$.",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_A",
+        "sidor": null,
+        "not": "### Uppgift 5"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "**a)** $\\mathbf{F}$ har kontinuerliga partiella derivator på hela $\\mathbb{R}^3$, som är enkelt sammanhängande. $\\mathbf{F}$ är därför konservativt om och endast om $\\operatorname{rot}\\mathbf{F} = \\mathbf{0}$:\n\n$$\n\\operatorname{rot}\\mathbf{F} = \\begin{bmatrix} \\partial F_3/\\partial y - \\partial F_2/\\partial z \\\\ \\partial F_1/\\partial z - \\partial F_3/\\partial x \\\\ \\partial F_2/\\partial x - \\partial F_1/\\partial y \\end{bmatrix}\n= \\begin{bmatrix} 2 - a \\\\ 3z^2 - 3z^2 \\\\ 2x - 2x \\end{bmatrix} = \\begin{bmatrix} 2 - a \\\\ 0 \\\\ 0 \\end{bmatrix}\n$$\n\nAlltså är $\\mathbf{F}$ konservativt precis när $a = 2$.\n\n**b)** Vi söker $\\varphi$ med $\\nabla\\varphi = \\mathbf{F}$ (och $a = 2$):\n\n- $\\varphi_x = 2xy + z^3$ ger $\\varphi = x^2 y + xz^3 + C(y, z)$.\n- $\\varphi_y = x^2 + C_y = x^2 + 2z$ ger $C = 2yz + D(z)$.\n- $\\varphi_z = 3xz^2 + 2y + D'(z) = 3xz^2 + 2y$ ger $D'(z) = 0$.\n\nEn potential är alltså $\\varphi(x, y, z) = x^2 y + xz^3 + 2yz$.\n\n**c)** $\\gamma$ börjar i $(1, 0, 0)$ ($t = 0$) och slutar i $(2, 1, 1)$ ($t = 1$). Eftersom $\\mathbf{F} = \\nabla\\varphi$ behöver kurvan inte parametriseras:\n\n$$\n\\int_\\gamma \\mathbf{F} \\cdot d\\mathbf{r} = \\varphi(2, 1, 1) - \\varphi(1, 0, 0) = (4 + 2 + 2) - 0 = 8.\n$$",
+    "kallor": [
+      {
+        "dokument": "losning_A",
+        "sidor": null,
+        "not": "## Uppgift 5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$a = 2$",
+      "korrekt_md": "$a = 2$",
+      "maskinlasbart": "2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "a), sista meningen; även Snabbsvar 5a"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\varphi(x, y, z) = x^2 y + xz^3 + 2yz$",
+      "korrekt_md": "$\\varphi(x, y, z) = x^2 y + xz^3 + 2yz$ (plus en godtycklig konstant)",
+      "maskinlasbart": "x**2*y + x*z**3 + 2*y*z",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "b), sista meningen; även Snabbsvar 5b"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$(4 + 2 + 2) - 0 = 8$",
+      "korrekt_md": "$8$",
+      "maskinlasbart": "8",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "c), sista formeln; även Snabbsvar 5c"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_A.py",
+    "metod_md": "Kontrollskriptet för tenta A räknar (a) med rotationen, (b) genom att derivera potentialen och (c) direkt längs kurvan, numeriskt. Alla tre stämmer (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "konservativt-falt-potential",
+      "kurvintegral"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "potential-ger-slutpunkt-minus-startpunkt"
+    ],
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Villkor för konservativt fält och bestämning av potential."
+      },
+      {
+        "id": "16.4",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Kurvintegral av ett vektorfält, beräknad med potentialen (slutpunkt minus startpunkt)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.4 övn. 10 (enligt motivering.md: \"A5a liknar 16.4 övn. 10\")",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': okt u5. Varianten \"bestäm $a$\" finns i Adams 16.4 övn. 10. Krånglig kurva, så potentialen behövs, och alla tre termerna i $\\varphi$ bidrar"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. (a) $a = 2$ ur villkoren på blandade derivator. (b) potentialen $x^2y + xz^3 + 2yz$ fås genom integration. (c) ändpunkterna insatta. Kurvan är medvetet krånglig, så insikten är att använda potentialen. Samma idé som okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 2
+    }
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-10-20_u5"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "okt u5. Varianten \"bestäm $a$\" finns i Adams 16.4 övn. 10. Krånglig kurva, så potentialen behövs, och alla tre termerna i $\\varphi$ bidrar",
+    "knep_md": "`potential-ger-slutpunkt-minus-startpunkt`",
+    "motivering_md": "8. **Inga kopior.** Ingen uppgift är en kopia av en befintlig uppgift i databasen. Mot Adams är bara stickprov gjorda: grep på uppgifternas funktioner, områden och bivillkor. Två uppgifter liknar Adams i idé, ungefär som maj u5 modifierade Adams 17.3 Ex. 3: C6 liknar 17.5 Example 1 (cylinder skuren med ett plan), och A5a liknar 16.4 övn. 10 (bestäm konstanter så att fältet blir konservativt).",
+    "andringar": [
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "**2026-12-18, granskning 1:** A3a, A5, B3 och B5 ändrade, B6a fick ett annat svarsalternativ och Adams-hänvisningarna är rättade."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- A5: ny kurva i (c), så att alla termer i potentialen bidrar. Poängen ändrade till 1 + 2 + 2."
+      }
+    ],
+    "kontrollskript": "verifiering/ai/kontroll_A.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "5a",
+        "svar_md": "$a = 2$",
+        "kalla": "genererade-tentor/losning_A.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "5b",
+        "svar_md": "$\\varphi = x^2 y + xz^3 + 2yz$",
+        "kalla": "genererade-tentor/losning_A.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "5c",
+        "svar_md": "$8$",
+        "kalla": "genererade-tentor/losning_A.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "$a = 2$; $8$"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_A.md",
+        "sha256": "7191a883fd5805bc5720a5223579bdf0389a7764b94d1d2dddd2462a6192cfdd"
+      },
+      {
+        "fil": "genererade-tentor/losning_A.md",
+        "sha256": "506aa2c35dfec5a337a1b53a0641077095ce1fda9749ad1e4600df63072c6909"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      },
+      {
+        "fil": "PROGRESS.md",
+        "sha256": "d8715bf53fcc9affac2e259ac9d5f0010293b82e2423290d3914e43a416c20a7"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

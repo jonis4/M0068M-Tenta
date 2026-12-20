@@ -1,0 +1,80 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta B, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde av $xy$ på en sned ellips (Lagrange)",
+  "kort": "Varför antas extremvärden + Lagrange på ellips",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\gamma$ är alltså begränsad. Den är också sluten (en nivåkurva till en kontinuerlig funktion). $f$ är kontinuerlig, så enligt extremvärdessatsen antar $f$ både ett största och ett minsta värde på $\\gamma$.",
+      "korrekt_md": "På $\\gamma$ gäller $x^2 + y^2 \\le 6$, så $\\gamma$ är begränsad; den är sluten som nivåkurva till en kontinuerlig funktion. En kontinuerlig funktion på en sluten och begränsad mängd antar ett största och ett minsta värde (extremvärdessatsen).",
+      "maskinlasbart": null,
+      "status": "ej-verifierbar",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "Uppgift 3 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "Det största värdet är $f(1, 1) = f(-1, -1) = 1$, det minsta är $f(\\sqrt3, -\\sqrt3) = f(-\\sqrt3, \\sqrt3) = -3$.",
+      "korrekt_md": "Största värdet $1$ antas i $(1, 1)$ och $(-1, -1)$; minsta värdet $-3$ antas i $(\\sqrt3, -\\sqrt3)$ och $(-\\sqrt3, \\sqrt3)$.",
+      "maskinlasbart": "[1, -3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "Uppgift 3, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor: existens (a) och Lagranges metod (b)."
+      }
+    ],
+    "uppgiftstyper": [
+      "lagrange-bivillkor"
+    ],
+    "kursplanmoment": [
+      5
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta B skriver ellipsen i polär form, r(θ)² = 3/(1 + cos θ sin θ), i stället för att använda Lagrange, och söker max och min av xy numeriskt: 1 och −3. Det kontrollerar också att x² + y² ≤ 6 på ellipsen (största värdet är 6). Motiveringen i (a) är ett resonemang och kontrolleras inte av skriptet (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. Lagrange för $xy$ på den sneda ellipsen $x^2 + xy + y^2 = 3$. (a) kräver ett argument för att $\\gamma$ är begränsad och sluten (extremvärdessatsen), vilket är ovanligt. (b) Lagrangesystemet ger $x = \\pm y$ och fyra punkter. Lika omfattande som max/min på område (maj u1, okt u1), men med en teoridel.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

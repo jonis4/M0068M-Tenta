@@ -1,0 +1,61 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS2",
+  "kategori": "problemseminarium",
+  "typ": "seminarium",
+  "namn": "Problemseminarium 2",
+  "kurs": "M0068M",
+  "datum": null,
+  "datum_not": "V26 (John Fabricius)",
+  "kurskoder_forsattsblad": [],
+  "jourhavande_ordagrant": null,
+  "antal_uppgifter": 12,
+  "totalpoang": null,
+  "betygsgranser": null,
+  "skrivtid_h": null,
+  "hjalpmedel": null,
+  "uppgifter": [
+    "M0068M_seminarie_PS2_u1",
+    "M0068M_seminarie_PS2_u2",
+    "M0068M_seminarie_PS2_u3",
+    "M0068M_seminarie_PS2_u4",
+    "M0068M_seminarie_PS2_u5",
+    "M0068M_seminarie_PS2_u6",
+    "M0068M_seminarie_PS2_u7",
+    "M0068M_seminarie_PS2_u8",
+    "M0068M_seminarie_PS2_u9",
+    "M0068M_seminarie_PS2_u10",
+    "M0068M_seminarie_PS2_u11",
+    "M0068M_seminarie_PS2_u12"
+  ],
+  "alternativa_uppgifter": [],
+  "fragedokument": [
+    {
+      "dokument": "PS2",
+      "sidor": "1–3"
+    }
+  ],
+  "losningsdokument": [
+    {
+      "dokument": "PS2_svar",
+      "sidor": "1–6"
+    }
+  ],
+  "losning_typ": "officiell",
+  "forfattare": {
+    "uppgifter": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losningar": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "ai": null,
+  "beskrivning_md": "Taylor, kritiska punkter, extremvärden, Lagrange. Uppgifter av tentamenskaraktär med lösningsförslag av John Fabricius. Ingen poäng.",
+  "anmarkningar": [],
+  "osakert": []
+}

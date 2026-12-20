@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-05-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritisk punkt till $2\\ln x + \\ln y - 4x - y$",
+  "kort": "Bestäm och klassificera kritiska punkter",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\left( \\frac{1}{2}, 1 \\right)$ är ett lokalt maximum.",
+      "korrekt_md": "$\\left(\\tfrac12, 1\\right)$ är den enda kritiska punkten och en lokal maximipunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 8, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritisk punkt klassificeras med Hessianens kvadratiska form."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. En kritisk punkt till $2\\ln x + \\ln y - 4x - y$ fås direkt ur två separata ekvationer, och hessianen är diagonal och negativt definit. Inga fällor; klart lättare än alla ankaruppgifter med kritiska punkter.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

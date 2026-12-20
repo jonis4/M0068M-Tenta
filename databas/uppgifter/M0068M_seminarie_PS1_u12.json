@@ -1,0 +1,164 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS1_u12",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS1",
+  "kurs": "M0068M",
+  "nummer": 12,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Blandad andraderivata av $g(x, y) = f(2x + 3y, xy)$",
+  "kort": "Kedjeregeln: blandad andraderivata g_xy",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\nLåt\n\n$$\ng(x, y) = f(2x + 3y,\\, xy).\n$$\n\nVad blir $g_{xy} = \\dfrac{\\partial^2 g}{\\partial y\\, \\partial x}$ uttryckt i partiella derivator av $f$?\n\n*Tips:* Börja med att beräkna $g_x$ och $g_y$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS1",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Kedjeregeln ger\n\n$$\n\\begin{aligned}\ng_x &= 2f_1 + y f_2 = (2D_1 + yD_2)f \\\\\ng_y &= 3f_1 + x f_2 = (3D_1 + xD_2)f \\\\\ng_{xy} &= \\frac{\\partial}{\\partial y}(g_x) = \\frac{\\partial}{\\partial y}(2f_1 + y f_2) \\\\\n&= 2\\frac{\\partial}{\\partial y}(f_1) + 1 \\cdot f_2 + y\\frac{\\partial}{\\partial y}(f_2) \\\\\n&= f_2 + 2(3D_1 + xD_2)f_1 + y(3D_1 + xD_2)f_2 \\\\\n&= f_2 + 6f_{11} + 2x f_{12} + 3y f_{21} + xy f_{22} \\\\\n&= f_1 + 6f_{11} + (2x + 3y)f_{12} + xy f_{22}.\n\\end{aligned}\n$$\n\n> **[Anm. vid konvertering]** Sista raden står som $f_1$ i originalet, men raden ovanför ger $f_2$. Rätt slutsvar: $g_{xy} = f_2 + 6f_{11} + (2x + 3y)f_{12} + xy f_{22}$.",
+    "kallor": [
+      {
+        "dokument": "PS1_svar",
+        "sidor": "3"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_1 + 6f_{11} + (2x + 3y)f_{12} + xy f_{22}$",
+      "korrekt_md": "$g_{xy} = f_2 + 6f_{11} + (2x + 3y)f_{12} + xy f_{22}$",
+      "maskinlasbart": null,
+      "status": "avviker",
+      "avvikelser": [
+        "AV-15"
+      ],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 3, uppgift 12, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS1_u12.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS1_u12.py`.\n\nTestfunktioner visar att $g_{xy} = f_2 + 6f_{11} + (2x + 3y)f_{12} + xyf_{22}$ stämmer. Den officiella sista raden har $f_1$ i stället för $f_2$, och den formeln stämmer **inte** för testfunktionerna. Felet uppstår i sista raden. Raden ovanför ger $f_2$. Bedömning: omräkningen är rätt, med hög säkerhet. Se AV-15.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kedjeregeln"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln för en sammansatt funktion av två variabler."
+      },
+      {
+        "id": "13.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Blandad andraderivata; de blandade derivatorna f₁₂ och f₂₁ slås ihop."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "13.5: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Blandad andraderivata $g_{xy}$ för $g = f(2x + 3y, xy)$.\n- **Konstruktion:** operatornotation och produktregel. Det officiella svaret har ett skrivfel (AV-15).\n\n- **Adams:** 13.5: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. $g_{xy}$ för $g = f(2x + 3y, xy)$: först $g_x = 2f_1 + yf_2$ och sedan derivering med avseende på $y$, där $f_1$ och $f_2$ själva är sammansatta och produktregeln ger termen $f_2$. Fällorna är just produktregeln och de blandade derivatorna $f_{12} = f_{21}$. Svårare än maj u2, lättare än aug u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "fel-i-originalet",
+      "avvikelse": "AV-15",
+      "synlig": true,
+      "text_md": "Fel i originalet (AV-15): där står sista raden: $f_1 + 6f_{11} + \\ldots$; bör vara $f_2 + \\ldots$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "g_xy = f₂ + 6f₁₁ + (2x + 3y) f₁₂ + xy f₂₂",
+    "svarsform": "uttryck i partiella derivator",
+    "verifiering": "avviker",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS1_u12.md",
+        "sha256": "30fec2b07caa75fbd9b25d3f2c2bf445a31c244178105349d5741c6281246836"
+      },
+      {
+        "fil": "Övningar optimerade/PS1.md",
+        "sha256": "e61197a2a87aa3d44496692acbcf962603017d1304a01b3c15a4744b537eb4b5"
+      },
+      {
+        "fil": "Övningar optimerade/PS1_svar.md",
+        "sha256": "a00847a707275bc9f00757c7f65aa1c47fd83fdd2f14a6d8956a0b6122454b2c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

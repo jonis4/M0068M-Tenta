@@ -1,0 +1,74 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-08-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kedjeregeln för $g(x, y) = f(e^x\\cos y, e^x\\sin y)$",
+  "kort": "Kedjeregeln: g_x och g_xx uttryckta i f:s derivator",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\underline{u f_u + v f_v}$",
+      "korrekt_md": "$g_x = u f_u + v f_v$ med $u = e^x\\cos y$, $v = e^x\\sin y$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, (a), understruket"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{u f_u + v f_v + u^2 f_{uu} + 2uv f_{uv} + v^2 f_{vv}}$",
+      "korrekt_md": "$g_{xx} = u f_u + v f_v + u^2 f_{uu} + 2uv\\, f_{uv} + v^2 f_{vv}$ med $u = e^x\\cos y$, $v = e^x\\sin y$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, (b), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln för en sammansatt funktion av två variabler."
+      },
+      {
+        "id": "13.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Andraderivata; de blandade derivatorna är lika."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Kedjeregeln för $g = f(e^x\\cos y, e^x\\sin y)$: (a) ger $g_x = uf_u + vf_v$, och (b) kräver att operatorn tillämpas igen med produktregeln, så att termerna $uf_u$ och $vf_v$ inte glöms bort. Andraderivatan är den klassiska svårigheten; lättare än aug u4, som har fler steg.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 3
+    }
+  }
+}

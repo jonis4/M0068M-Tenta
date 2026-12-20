@@ -1,0 +1,159 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3b, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Trippelintegral över en kon (symmetri + skivning)",
+  "kort": "Trippelintegral över kon: symmetri + skivning i z-led",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\pi\\left[ \\frac{z^2}{2} - \\frac{2z^3}{3} + \\frac{z^4}{4} \\right]_{z=0}^{1} = \\frac{\\pi}{12}$",
+      "korrekt_md": "$\\dfrac{\\pi}{12}$",
+      "maskinlasbart": "pi/12",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 3, uppgift 3, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Trippelintegral: xy-termen ger noll av symmetri, z-termen räknas med skivor i z-led (cirkelskivor med radie 1 − z)."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan, något ovanifrån; z uppåt."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Rak cirkulär kon med basen i xy-planet och spetsen på z-axeln.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$0 \\le z \\le 1 - \\sqrt{x^2 + y^2}$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå kon på xy-planet",
+          "axlarna syns genom basen"
+        ],
+        "harlett": [
+          "att basen har radie 1 och spetsen är (0, 0, 1) (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS3b.pdf s. 2, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "3D-figur med axlarna $x$, $y$ och $z$ och den blå raka cirkulära konen $K$: basen är enhetscirkelskivan i $xy$-planet, centrerad i origo, och spetsen ligger i $(0, 0, 1)$ på $z$-axeln."
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan, något ovanifrån; z uppåt."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Samma kon som i uppgiftens figur.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$0 \\le z \\le 1 - \\sqrt{x^2 + y^2}$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå kon på xy-planet"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Figuren ser ut att vara samma som i uppgiften (PS3b.pdf s. 2)."
+        ],
+        "kontrollerad_mot": "PS3b_svar.pdf s. 3, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Samma figur som i uppgiften: den blå konen med basen (enhetscirkelskivan) i $xy$-planet och spetsen i $(0, 0, 1)$, med axlarna $x$, $y$ och $z$."
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. $\\iiint_K (xy + z)\\, dV$ över konen $0 \\le z \\le 1 - \\sqrt{x^2 + y^2}$. Tipset pekar ut båda idéerna: $xy$ är udda och ger $0$, och skivning i $z$-led ger $\\int_0^1 z\\,\\pi(1 - z)^2\\, dz = \\tfrac{\\pi}{12}$. Kort räkning när idéerna är givna; lättare än okt u3 (b) och okt u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

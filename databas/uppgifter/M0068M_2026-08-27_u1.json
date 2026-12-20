@@ -1,0 +1,191 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-08-27_u1",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-08-27",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Volym mellan två paraboloider",
+  "kort": "Volym mellan två ytor",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\nBeräkna volymen av den kropp som begränsas av ytorna\n\n$$\nY_1:\\ z = 18 - 2x^2 - 5y^2 \\qquad \\text{och} \\qquad Y_2:\\ z = 2 + 2x^2 - y^2.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta",
+        "sidor": "1"
+      },
+      {
+        "dokument": "M0055M",
+        "sidor": "3–5"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "Skärningen mellan $Y_1$ och $Y_2$:\n\n$$\n18 - 2x^2 - 5y^2 = 2 + 2x^2 - y^2 \\iff 16 = 4x^2 + 4y^2 \\iff x^2 + y^2 = 2^2\n$$\n\n$Y_1$ ligger ovanför $Y_2$ där $x^2 + y^2 \\le 2^2$, vilket inses genom att betrakta den inre punkten $(x, y) = (0, 0)$.\n\nVolymen\n\n$$\n\\begin{aligned}\nV &= \\iiint_{\\text{kroppen}} dV = \\iint_{x^2 + y^2 \\le 2^2} \\left( 18 - 2x^2 - 5y^2 - (2 + 2x^2 - y^2) \\right) dx\\, dy \\\\\n&= 4\\iint_{x^2 + y^2 \\le 2^2} (4 - x^2 - y^2)\\, dx\\, dy = 4\\iint_{\\substack{0 \\le r \\le 2 \\\\ 0 \\le \\theta \\le 2\\pi}} (4 - r^2)\\, r\\, dr\\, d\\theta \\\\\n&= 4 \\cdot 2\\pi \\cdot \\left[ 2r^2 - \\frac{r^4}{4} \\right]_0^2 = 4 \\cdot 2\\pi \\cdot 4 = 32\\pi \\text{ v.e.}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$4 \\cdot 2\\pi \\cdot 4 = 32\\pi \\text{ v.e.}$",
+      "korrekt_md": "$V = 32\\pi$ v.e.",
+      "maskinlasbart": "32*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 1, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-08-27_u1.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-08-27_u1.py`.\n\nVolymen räknas med en kartesisk dubbelintegral av differensen, som sympy faktoriserar till $-4(x^2 + y^2 - 4)$. Resultatet är $32\\pi$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral",
+      "polara-koordinater",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6,
+      9
+    ],
+    "knep": [
+      "skillnad-blir-rotationssymmetrisk",
+      "pythagoreisk-radie"
+    ],
+    "kapitel": [
+      {
+        "id": "15.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Dubbelintegralen räknas helt i polära koordinater (0 ≤ r ≤ 2, 0 ≤ θ ≤ 2π); beslut F3 2026-12-19: huvudkapitlet är metoden, inte kurs.json."
+      },
+      {
+        "id": "15.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Volymen ställs upp som dubbelintegral av skillnaden mellan ytorna över projektionen x² + y² ≤ 4."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "15.2"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2, 15.4, 15.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Volym mellan två paraboloider via skärningskurva, projektion och polära koordinater.\n- **Knep:** `skillnad-blir-rotationssymmetrisk`: ingen av ytorna är rotationssymmetrisk ($-2x^2 - 5y^2$ respektive $2x^2 - y^2$), men skillnaden $16 - 4x^2 - 4y^2 = 4(4 - x^2 - y^2)$ är det. `pythagoreisk-radie`: skärningen blir $x^2 + y^2 = 2^2$.\n- **Konstruktion:** integralen $\\int_0^2 (4 - r^2)\\,r\\,dr$ (planens typexempel), som ger svaret $32\\pi$. Lösningen motiverar vilken yta som ligger överst med den inre punkten $(0,0)$.\n\n- **Adams:** 15.2, 15.4, 15.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 5.6,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 2 av 18 (lättast = 1), kriteriesumma 3/10. Kort volymuppgift: skärningskurvan blir en cirkel, skillnaden mellan ytorna blir rotationssymmetrisk och den polära integralen är elementär. Insikten är att se att skillnaden är $4(4 - x^2 - y^2)$; fällan är att avgöra vilken yta som ligger överst.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "Volym $= 32\\pi$ v.e.",
+    "svar_omraknat": "32π v.e.",
+    "svarsform": "π-multipel (heltal)",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-08-27_u1.md",
+        "sha256": "5b96ad75b20e08b6fd68c4079b3d74ffdf17b9b58a7e13e74c247f31e674b69a"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta.md",
+        "sha256": "09751c2cb07cab4197c3228a1dad6ccea3233950e1a52e0f5539edcc15edf58a"
+      },
+      {
+        "fil": "tentor optimerade/M0055M.md",
+        "sha256": "06e55c974943e967304eb3838ad32f97c277d0a08641ca9b825eb6110ce4f941"
+      },
+      {
+        "fil": "tentor optimerade/scan_strom_2026-09-16-10-53-54.md",
+        "sha256": "501e2c89c25dc2d7b3c29ac0b03083c808c6ff0eb576a0775a2233e48bd122ac"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,407 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-01-09, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Tolka en trippelintegral som massa och skriv den som itererad integral",
+  "kort": "Trippelintegral: tolkning (massa) + integrationsgränser",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "*den totala massan av kroppen $U$ med densitet $f(x, y, z)$*",
+      "korrekt_md": "$M$ är den totala massan (i kg) av kroppen $U$ om $f$ är dess densitet: $f\\,dV$ är massan av ett litet volymelement, och integralen summerar dem.",
+      "maskinlasbart": null,
+      "status": "ej-verifierbar",
+      "avvikelser": [],
+      "svarsform": [
+        "ord"
+      ],
+      "plats_i_losning": "s. 11, sista meningen under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\int_0^1 \\left( \\int_0^{1-x} \\left( \\int_{x+y}^1 f(x, y, z)\\, dz \\right) dy \\right) dx$",
+      "korrekt_md": "$M = \\displaystyle\\int_0^1 \\int_0^{1-x} \\int_{x+y}^{1} f(x, y, z)\\,dz\\,dy\\,dx$ (en av sex möjliga integrationsordningar).",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "integrationsgranser"
+      ],
+      "plats_i_losning": "s. 11, under b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kroppen beskrivs med olikheter och trippelintegralen skrivs som itererad integral."
+      },
+      {
+        "id": "15.7",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Massa som integralen av en densitet."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Kub sedd snett ovanifrån; det lodräta i bilden är z."
+        },
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Enhetskub ritad som trådmodell med svarta kanter.",
+            "exakthet": "ungefarlig",
+            "stil": "svart, tunn",
+            "orientering": null
+          },
+          {
+            "slag": "kropp",
+            "beskrivning": "Tetraedern U, blåfylld, med ett hörn i kubens nedre främre vänstra hörn och tre hörn i kubens översida.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå fyllning",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "En tunn linje inne i den blå ytan från det nedre hörnet till ett av de övre bakre hörnen.",
+            "exakthet": "ungefarlig",
+            "stil": "mörkare blå, tunn",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Tetraederns hörn markerade med små prickar.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta prickar",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "kub i trådmodell",
+          "blå tetraeder med en lodrät kant längs kubens främre vänstra kant och en triangel i kubens översida"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur olikheterna; inga koordinater eller axlar i figuren)",
+          "vilket hörn som är origo och vilka kanter som är x, y och z"
+        ],
+        "osakert": [
+          "Vilka av kubens bakre kanter som är ritade och vilka som är dolda går inte att avgöra säkert."
+        ],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 4, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "En enhetskub ritad som trådmodell, utan axlar och koordinater, med den blåfyllda kroppen $U$ inritad: en tetraeder med en lodrät kant längs kubens främre vänstra kant och en triangel i kubens översida. Enligt olikheterna är hörnen $(0,0,0)$, $(0,0,1)$, $(1,0,1)$ och $(0,1,1)$."
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Ett litet rätblock med skrafferade sidor.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "dV",
+            "placering": "ovanför till höger"
+          },
+          {
+            "text": "dz",
+            "placering": "vid den lodräta kanten"
+          },
+          {
+            "text": "dx",
+            "placering": "under, vänster"
+          },
+          {
+            "text": "dy",
+            "placering": "under, höger"
+          }
+        ],
+        "syns_i_figuren": [
+          "litet volymelement med kantlängderna dx, dy, dz"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 11, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l2",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "(0,1) och (1,0) utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln i xy-planet, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(0,1)",
+            "placering": "vid övre hörnet"
+          },
+          {
+            "text": "(1,0)",
+            "placering": "vid högra hörnet"
+          },
+          {
+            "text": "x + y = 1",
+            "placering": "vid hypotenusan"
+          },
+          {
+            "text": "x = 0",
+            "placering": "till vänster om y-axeln"
+          },
+          {
+            "text": "y = 0",
+            "placering": "under x-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "rätvinklig triangel i första kvadranten"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 11, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l3",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "y",
+            "z",
+            "x"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Skiss 1: y = 1 − x och y = 1 på y-axeln, z = 1 utskrivet. Skiss 2: (0, z) och (z, 0)."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 1 (yz-planet, x fixt): området mellan linjen z = y + x och z = 1, skrafferat.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 1: linjen z = y + x.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$z = y + x$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 1: linjen z = 1.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$z = 1$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Skiss 1: punkterna (0, x) och (1 − x, 1).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prickar",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 2 (xy-planet, z fixt): triangeln under linjen x + y = z, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 2: linjerna x + y = z och x + y = 1.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå, den ena streckad",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z = y + x",
+            "placering": "skiss 1, uppe till höger"
+          },
+          {
+            "text": "z = 1",
+            "placering": "skiss 1, till höger"
+          },
+          {
+            "text": "(1−x,1)",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "(0,x)",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "y = 1−x",
+            "placering": "skiss 1, under y-axeln"
+          },
+          {
+            "text": "y = 1",
+            "placering": "skiss 1, under y-axeln"
+          },
+          {
+            "text": "(0,z)",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "(z,0)",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "x + y = 1",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "x + y = z",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "z",
+            "placering": "skiss 1, axel"
+          },
+          {
+            "text": "y",
+            "placering": "skiss 1, axel och skiss 2, axel"
+          },
+          {
+            "text": "x",
+            "placering": "skiss 2, axel"
+          }
+        ],
+        "syns_i_figuren": [
+          "två snitt av kroppen: ett för fixt x och ett för fixt z"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Vilken av linjerna i skiss 2 som är streckad går inte att avgöra säkert i 75 dpi."
+        ],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 12, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. (a) Förklara med ord att integralen är massan (ovanligt för Thomas tentor, men lätt). (b) Skriv integralen som itererad integral över tetraedern; projektionen är triangeln $x + y \\le 1$. Ingen integral ska räknas ut.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  }
+}

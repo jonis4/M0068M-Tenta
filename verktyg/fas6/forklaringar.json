@@ -1,0 +1,167 @@
+{
+ "beskrivning": "Fas 6, steg 3: förklaring för varje löv i svar[].maskinlasbart som inte finns i verifieringsskriptets sparade utdata (verktyg/fas6/jamfor6.py). Skriven för hand efter kontroll av utdatan och uppgiftstexten.",
+ "poster": [
+  {
+   "id": "AI_A_u2",
+   "del": "a",
+   "lov": "3/5",
+   "forklaring": "Kontrollskriptet kontrollerar bara största värdet 5. Enhetsvektorn (3, 4)/5 är räknad exakt i verktyg/fas6/egna_kontroller.py: stämmer."
+  },
+  {
+   "id": "AI_A_u2",
+   "del": "a",
+   "lov": "4/5",
+   "forklaring": "Kontrollskriptet kontrollerar bara största värdet 5. Enhetsvektorn (3, 4)/5 är räknad exakt i verktyg/fas6/egna_kontroller.py: stämmer."
+  },
+  {
+   "id": "AI_B_u2",
+   "del": "a",
+   "lov": "3/5",
+   "forklaring": "Kontrollskriptet kontrollerar bara minsta värdet −5/e. Enhetsvektorn (3, −4)/5 är räknad exakt i verktyg/fas6/egna_kontroller.py: stämmer."
+  },
+  {
+   "id": "AI_B_u2",
+   "del": "a",
+   "lov": "-4/5",
+   "forklaring": "Kontrollskriptet kontrollerar bara minsta värdet −5/e. Enhetsvektorn (3, −4)/5 är räknad exakt i verktyg/fas6/egna_kontroller.py: stämmer."
+  },
+  {
+   "id": "AI_C_u2",
+   "del": "b",
+   "lov": "4/25",
+   "forklaring": "Kontrollskriptet har ingen rad för C2b. Ekvationssystemet h_r = 0, h_θ = −1 i (−3, 4) är löst exakt i verktyg/fas6/egna_kontroller.py: (4/25, 3/25), stämmer."
+  },
+  {
+   "id": "AI_C_u2",
+   "del": "b",
+   "lov": "3/25",
+   "forklaring": "Kontrollskriptet har ingen rad för C2b. Ekvationssystemet h_r = 0, h_θ = −1 i (−3, 4) är löst exakt i verktyg/fas6/egna_kontroller.py: (4/25, 3/25), stämmer."
+  },
+  {
+   "id": "AI_C_u2",
+   "del": "c",
+   "lov": "4/5",
+   "forklaring": "Kontrollskriptet kontrollerar inte C2c. Gradientens riktning (4, 3)/5 och beloppet 1/5 är räknade exakt i verktyg/fas6/egna_kontroller.py: stämmer."
+  },
+  {
+   "id": "AI_C_u2",
+   "del": "c",
+   "lov": "3/5",
+   "forklaring": "Kontrollskriptet kontrollerar inte C2c. Gradientens riktning (4, 3)/5 och beloppet 1/5 är räknade exakt i verktyg/fas6/egna_kontroller.py: stämmer."
+  },
+  {
+   "id": "M0055M_2024-01-09_u1",
+   "del": "c",
+   "lov": "4",
+   "forklaring": "Utdatan har v = (12, 15, −3) = 3·(4, 5, −1) och kontrollerar v·∇F = v·∇G = 0. Uppgiften frågar efter en riktning, så varje nollskild multipel är rätt (korrekt_md säger det)."
+  },
+  {
+   "id": "M0055M_2024-01-09_u1",
+   "del": "c",
+   "lov": "5",
+   "forklaring": "Utdatan har v = (12, 15, −3) = 3·(4, 5, −1) och kontrollerar v·∇F = v·∇G = 0. Uppgiften frågar efter en riktning, så varje nollskild multipel är rätt (korrekt_md säger det)."
+  },
+  {
+   "id": "M0055M_2024-01-09_u1",
+   "del": "c",
+   "lov": "-1",
+   "forklaring": "Utdatan har v = (12, 15, −3) = 3·(4, 5, −1) och kontrollerar v·∇F = v·∇G = 0. Uppgiften frågar efter en riktning, så varje nollskild multipel är rätt (korrekt_md säger det)."
+  },
+  {
+   "id": "M0055M_2024-05-28_u1",
+   "del": "b",
+   "lov": "-1",
+   "forklaring": "Utdatan har −∇f(P) = (−3, 3) = 3·(−1, 1). Uppgiften frågar efter riktningen där f avtar snabbast, så en positiv multipel är samma svar (korrekt_md anger båda)."
+  },
+  {
+   "id": "M0055M_2024-05-28_u1",
+   "del": "b",
+   "lov": "1",
+   "forklaring": "Utdatan har −∇f(P) = (−3, 3) = 3·(−1, 1). Uppgiften frågar efter riktningen där f avtar snabbast, så en positiv multipel är samma svar (korrekt_md anger båda)."
+  },
+  {
+   "id": "M0055M_2024-08-29_u1",
+   "del": "b",
+   "lov": "6",
+   "forklaring": "Utdatan har v = (−2, −6, −3) = −(2, 6, 3). Varje nollskild multipel är rätt (korrekt_md säger det)."
+  },
+  {
+   "id": "M0055M_2024-08-29_u1",
+   "del": "b",
+   "lov": "3",
+   "forklaring": "Utdatan har v = (−2, −6, −3) = −(2, 6, 3). Varje nollskild multipel är rätt (korrekt_md säger det)."
+  },
+  {
+   "id": "M0055M_2024-10-23_u1",
+   "del": "b",
+   "lov": "E",
+   "forklaring": "Utdatan skriver kontrollen i klartext: '(1,0,e).n = 0', så e läses inte som ett tal. Det lagrade exemplet (1, 0, e) är alltså kontrollerat av skriptet."
+  },
+  {
+   "id": "M0055M_2026-01-13_u1",
+   "del": "b",
+   "lov": "2",
+   "forklaring": "Utdatan har riktningen (12, 24) = 12·(1, 2) och (−12, −24). Uppgiften frågar efter en riktning, så multipeln är samma svar (korrekt_md anger båda tecknen)."
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u3",
+   "del": "-",
+   "lov": "5",
+   "forklaring": "Utdatan har n = (−5, 1) (hittad) och v = (−1, −5) = −(1, 5). Tangentvektorn är bestämd upp till en nollskild multipel (korrekt_md säger det)."
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u5",
+   "del": "-",
+   "lov": "1",
+   "forklaring": "Utdatan har v = (2, 2, 8) = 2·(1, 1, 4). Varje nollskild multipel är rätt (korrekt_md säger det)."
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u5",
+   "del": "-",
+   "lov": "4",
+   "forklaring": "Utdatan har v = (2, 2, 8) = 2·(1, 1, 4). Varje nollskild multipel är rätt (korrekt_md säger det)."
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u7",
+   "del": "a",
+   "lov": "4",
+   "forklaring": "Utdatan har ∇T(P) = (48, −12) = 12·(4, −1). Uppgiften ber om en riktningsvektor, så den positiva multipeln är samma riktning."
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u7",
+   "del": "a",
+   "lov": "-1",
+   "forklaring": "Utdatan har ∇T(P) = (48, −12) = 12·(4, −1). Uppgiften ber om en riktningsvektor, så den positiva multipeln är samma riktning."
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u7",
+   "del": "b",
+   "lov": "-4",
+   "forklaring": "Utdatan har ∇T(P) = (48, −12); −∇T(P) = (−48, 12) = 12·(−4, 1). Uppgiften ber om en riktningsvektor, så den positiva multipeln är samma riktning."
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u7",
+   "del": "b",
+   "lov": "1",
+   "forklaring": "Utdatan har ∇T(P) = (48, −12); −∇T(P) = (−48, 12) = 12·(−4, 1). Uppgiften ber om en riktningsvektor, så den positiva multipeln är samma riktning."
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u7",
+   "del": "c",
+   "lov": "1",
+   "forklaring": "Utdatan har ±(−12, −48) = ∓12·(1, 4), vinkelrätt mot ∇T(P). korrekt_md anger båda tecknen."
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u7",
+   "del": "c",
+   "lov": "4",
+   "forklaring": "Utdatan har ±(−12, −48) = ∓12·(1, 4), vinkelrätt mot ∇T(P). korrekt_md anger båda tecknen."
+  },
+  {
+   "id": "M0068M_seminarie_PS3a_u6",
+   "del": "-",
+   "lov": "log(4)",
+   "forklaring": "Skriptet räknar bara numeriskt (1,3862355; scipy varnar för för få delintervall, relativt fel 4e−5 mot ln 4 = 1,3862944). Integralen är räknad exakt i polära koordinater i verktyg/fas6/egna_kontroller.py: ln 4, stämmer."
+  }
+ ]
+}

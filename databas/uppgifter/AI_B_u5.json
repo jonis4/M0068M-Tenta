@@ -1,0 +1,249 @@
+{
+  "schemaversion": 1,
+  "id": "AI_B_u5",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_B",
+  "kurs": "M0068M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Inte konservativt fält: kurvintegral längs en halvcirkel (slut kurvan, Green)",
+  "kort": "Konservativt? + kurvintegral via sluten kurva och Green",
+  "uppgift": {
+    "text_md": "Betrakta det plana vektorfältet\n\n$$\n\\mathbf{F}(x, y) = \\begin{bmatrix} y\\cos x - y^3 \\\\ \\sin x + x^3 + 2x \\end{bmatrix}.\n$$\n\n**a)** Är $\\mathbf{F}$ ett konservativt vektorfält? Ange i så fall en potential. (1p)\n\n**b)** Beräkna kurvintegralen (4p)\n\n$$\n\\int_\\gamma \\mathbf{F} \\cdot d\\mathbf{r} = \\int_\\gamma (y\\cos x - y^3)\\, dx + (\\sin x + x^3 + 2x)\\, dy\n$$\n\ndär $\\gamma$ är den moturs orienterade cirkelbågen $x^2 + y^2 = 9$, $y \\ge 0$.",
+    "ingress_md": "Betrakta det plana vektorfältet\n\n$$\n\\mathbf{F}(x, y) = \\begin{bmatrix} y\\cos x - y^3 \\\\ \\sin x + x^3 + 2x \\end{bmatrix}.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Är $\\mathbf{F}$ ett konservativt vektorfält? Ange i så fall en potential. (1p)\n",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Beräkna kurvintegralen (4p)\n\n$$\n\\int_\\gamma \\mathbf{F} \\cdot d\\mathbf{r} = \\int_\\gamma (y\\cos x - y^3)\\, dx + (\\sin x + x^3 + 2x)\\, dy\n$$\n\ndär $\\gamma$ är den moturs orienterade cirkelbågen $x^2 + y^2 = 9$, $y \\ge 0$.",
+        "poang": 4
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_B",
+        "sidor": null,
+        "not": "### Uppgift 5"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "**a)** $\\mathbf{F} = \\begin{bmatrix} P \\\\ Q \\end{bmatrix}$\n\n$$\n\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = (\\cos x + 3x^2 + 2) - (\\cos x - 3y^2) = 3x^2 + 3y^2 + 2,\n$$\n\nvilket *inte* är konstant $= 0$. Därför är $\\mathbf{F}$ *inte* konservativt.\n\n**b)** Vi sluter integrationsvägen med sträckan $\\sigma$ på $x$-axeln från $(-3, 0)$ till $(3, 0)$. Då är $\\partial D = \\gamma + \\sigma$, där $D$ är den övre halvcirkelskivan med radie 3, och enligt Greens sats är\n\n$$\n\\begin{aligned}\n(\\ast) \\qquad \\oint_{\\gamma + \\sigma} P\\, dx + Q\\, dy &= \\iint_D (3x^2 + 3y^2 + 2)\\, dA = \\iint_{\\substack{0 \\le r \\le 3 \\\\ 0 \\le \\theta \\le \\pi}} (3r^2 + 2)\\, r\\, dr\\, d\\theta \\\\\n&= \\pi \\left[ \\frac{3r^4}{4} + r^2 \\right]_0^3 = \\pi\\left( \\frac{243}{4} + 9 \\right) = \\frac{279\\pi}{4}\n\\end{aligned}\n$$\n\n$$\n\\text{VL}(\\ast) = \\underbrace{\\int_\\gamma P\\, dx + Q\\, dy}_{\\text{söks!}} + \\underbrace{\\int_\\sigma P\\, dx + Q\\, dy}_{= 0}\n$$\n\nPå $\\sigma$ är $y = 0$ och $dy = 0$, och $P(x, 0) = 0$, så integralen längs $\\sigma$ är $0$. Alltså är\n\n$$\n\\int_\\gamma P\\, dx + Q\\, dy = \\frac{279\\pi}{4}.\n$$",
+    "kallor": [
+      {
+        "dokument": "losning_B",
+        "sidor": null,
+        "not": "## Uppgift 5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "vilket *inte* är konstant $= 0$. Därför är $\\mathbf{F}$ *inte* konservativt.",
+      "korrekt_md": "Nej: $Q_x - P_y = 3x^2 + 3y^2 + 2 \\ne 0$.",
+      "maskinlasbart": "False",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej"
+      ],
+      "plats_i_losning": "Uppgift 5 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\int_\\gamma P\\, dx + Q\\, dy = \\frac{279\\pi}{4}$",
+      "korrekt_md": "$\\dfrac{279\\pi}{4}$",
+      "maskinlasbart": "279*pi/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 5 b), sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_B.py",
+    "metod_md": "Kontrollskriptet för tenta B räknar Q_x − P_y = 3x² + 3y² + 2 (inte noll, alltså inte konservativt) och kurvintegralen direkt längs halvcirkeln, numeriskt och utan Greens sats. Det ger 279π/4 (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "greens-sats",
+      "kurvintegral",
+      "konservativt-falt-potential"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "sluta-kurvan-green"
+    ],
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kurvan sluts med en sträcka på x-axeln och Greens sats används."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Villkoret för konservativt fält."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Dubbelintegralen över halvskivan räknas i polära koordinater."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': aug u5"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 6/10. Fältet är inte konservativt ($Q_x - P_y = 3x^2 + 3y^2 + 2$). Kurvintegralen längs halvcirkeln kräver att man själv sluter kurvan med diametern, använder Green polärt och drar ifrån sträckans bidrag. Samma mall som aug u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 4
+    }
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-08-27_u5"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "aug u5",
+    "knep_md": "`sluta-kurvan-green`; $\\cos x$-termerna tar ut varandra. Radie 3",
+    "motivering_md": null,
+    "andringar": [
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "**2026-12-18, granskning 1:** A3a, A5, B3 och B5 ändrade, B6a fick ett annat svarsalternativ och Adams-hänvisningarna är rättade."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- B5: radie 3."
+      }
+    ],
+    "kontrollskript": "verifiering/ai/kontroll_B.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "5a",
+        "svar_md": "Inte konservativt ($Q_x - P_y = 3x^2 + 3y^2 + 2$)",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "5b",
+        "svar_md": "$\\frac{279\\pi}{4}$",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "nej; $279\\pi/4$"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_B.md",
+        "sha256": "47cadb8b88593ea20965b8334e2789672a56f9b5bb447a94ca388a0ef1047413"
+      },
+      {
+        "fil": "genererade-tentor/losning_B.md",
+        "sha256": "ee1ccd0cfc9288282328c8d9fdfcf0a6a1a5aa9981f59f52aab5a47d841e0b33"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      },
+      {
+        "fil": "PROGRESS.md",
+        "sha256": "d8715bf53fcc9affac2e259ac9d5f0010293b82e2423290d3914e43a416c20a7"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

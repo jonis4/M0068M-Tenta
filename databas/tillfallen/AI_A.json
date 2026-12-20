@@ -1,0 +1,94 @@
+{
+  "schemaversion": 1,
+  "id": "AI_A",
+  "kategori": "ai-genererad",
+  "typ": "ai-tenta",
+  "namn": "Övningstenta A – Flervariabelanalys (M0068M)",
+  "kurs": "M0068M",
+  "datum": "2026-12-18",
+  "datum_not": "genererad",
+  "kurskoder_forsattsblad": [
+    "M0068M"
+  ],
+  "jourhavande_ordagrant": null,
+  "antal_uppgifter": 6,
+  "totalpoang": 30,
+  "betygsgranser": [
+    {
+      "betyg": "3",
+      "fran": 14,
+      "till": 19
+    },
+    {
+      "betyg": "4",
+      "fran": 20,
+      "till": 24
+    },
+    {
+      "betyg": "5",
+      "fran": 25,
+      "till": 30
+    }
+  ],
+  "skrivtid_h": 5,
+  "hjalpmedel": "Inget annat än penna, sudd, rithjälpmedel",
+  "uppgifter": [
+    "AI_A_u1",
+    "AI_A_u2",
+    "AI_A_u3",
+    "AI_A_u4",
+    "AI_A_u5",
+    "AI_A_u6"
+  ],
+  "alternativa_uppgifter": [],
+  "fragedokument": [
+    {
+      "dokument": "tenta_A",
+      "sidor": null
+    }
+  ],
+  "losningsdokument": [
+    {
+      "dokument": "losning_A",
+      "sidor": null
+    }
+  ],
+  "losning_typ": "ai-genererad",
+  "forfattare": {
+    "uppgifter": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losningar": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "ai": {
+    "foljer_tillfalle": "M0068M_2026-10-20",
+    "roll": "huvudprognos (följer okt plats för plats)",
+    "dokument": [
+      {
+        "dokument": "tenta_A",
+        "sidor": null
+      },
+      {
+        "dokument": "losning_A",
+        "sidor": null
+      },
+      {
+        "dokument": "motivering",
+        "sidor": null
+      },
+      {
+        "dokument": "kontroll_A",
+        "sidor": null
+      }
+    ]
+  },
+  "beskrivning_md": "AI-genererad övningstenta i Thomas Strömbergs stil (huvudprognos (följer okt plats för plats)). **Inte en riktig tenta.**",
+  "anmarkningar": [],
+  "osakert": []
+}

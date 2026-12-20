@@ -1,0 +1,64 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta B, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på en triangel",
+  "kort": "Max/min på triangel (kritisk punkt + tre randsidor)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Det största värdet är $f(3, 3) = 6$, det minsta är $f(1, 2) = -3$.",
+      "korrekt_md": "Största värdet är $f(3, 3) = 6$ och minsta värdet är $f(1, 2) = -3$.",
+      "maskinlasbart": "[6, -3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "Uppgift 1, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i tre delar."
+      }
+    ],
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta B söker max och min med ett numeriskt rutnät över triangeln och räknar f(3, 3) = 6 och f(1, 2) = −3 exakt (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Max och min av ett andragradspolynom på triangeln $0 \\le x \\le y \\le 3$: en inre kritisk punkt $(1, 2)$ och tre randsidor, varav diagonalen $x = y$ ger en egen parabel, plus hörnen. Samma mall och omfång som okt u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

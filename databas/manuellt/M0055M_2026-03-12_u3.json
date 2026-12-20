@@ -1,0 +1,304 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på triangel",
+  "kort": "Största/minsta värde på område (triangel)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_{\\max} = 4$ antas i $(-2, 1)$ och $(0, 3)$. $f_{\\min} = 0$ antas i $(2, 1)$ och $(-2, 5)$.",
+      "korrekt_md": "Största värdet $4$ antas i $(-2, 1)$ och $(0, 3)$; minsta värdet $0$ antas i $(2, 1)$ och $(-2, 5)$.",
+      "maskinlasbart": "[4, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 7, sista raderna (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i tre delar."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -2.5,
+              2.5
+            ],
+            "y": [
+              -0.5,
+              5.5
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, fylld.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå fyllning, svart kontur",
+            "orientering": null,
+            "koordinater": [
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                -2,
+                5
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Triangelns tre hörn markerade med svarta prickar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                -2,
+                5
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "T",
+            "placering": "i triangeln, till vänster om y-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "rätvinklig triangel med lodrät sida till vänster om y-axeln och vågrät sida ovanför x-axeln",
+          "y-axeln går genom triangeln"
+        ],
+        "harlett": [
+          "hörnens koordinater och hypotenusan x + y = 3 (ur uppgiftstexten, står inte i figuren)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf s. 2, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Den skuggade triangeln $T$: en rätvinklig triangel med lodrät sida till vänster om $y$-axeln, vågrät sida ovanför $x$-axeln och hypotenusa som går ned åt höger och korsar $y$-axeln. Figuren har inga koordinater; enligt texten är hörnen $(-2, 1)$, $(2, 1)$ och $(-2, 5)$."
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -2.5,
+              2.5
+            ],
+            "y": [
+              0,
+              5.5
+            ]
+          },
+          "skalstreck": "Skalstreck på x-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                -2,
+                5
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Den kritiska punkten inuti triangeln.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prick",
+            "orientering": null,
+            "koordinater": [
+              -1,
+              2
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(-2,5)",
+            "placering": "övre vänstra hörnet"
+          },
+          {
+            "text": "(-2,1)",
+            "placering": "nedre vänstra hörnet"
+          },
+          {
+            "text": "(2,1)",
+            "placering": "nedre högra hörnet"
+          },
+          {
+            "text": "(-1,2)",
+            "placering": "vid den inre punkten"
+          },
+          {
+            "text": "C₁",
+            "placering": "under nederkanten"
+          },
+          {
+            "text": "C₂: y = 3−x",
+            "placering": "vid hypotenusan"
+          },
+          {
+            "text": "C₃",
+            "placering": "till vänster, med pil mot vänsterkanten"
+          },
+          {
+            "text": "T",
+            "placering": "vid hypotenusan"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "triangel med hörnkoordinater utskrivna",
+          "randen märkt C₁, C₂, C₃"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf, sidan som bild (110 dpi, detaljer 300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l2",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "g₁: fallande sträcka med prickar i ändarna.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "g₂: nedåtvänd båge med prickar i ändarna.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "g₃: fallande sträcka med prickar i ändarna.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "tre små grafskisser i högermarginalen, en vid varje randdel"
+        ],
+        "harlett": [
+          "att skisserna visar g₁, g₂ och g₃ (placeringen bredvid respektive rad)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf, sidan som bild (110 dpi, detaljer 300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Max och min på en triangel: en inre kritisk punkt och tre randsidor, där $f$ blir linjär på två och en nedåtvänd parabel ($4 - x^2$) på hypotenusan. Samma mall som okt u1 men med enklare randfunktioner.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

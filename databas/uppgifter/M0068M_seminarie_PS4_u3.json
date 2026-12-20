@@ -1,0 +1,149 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS4_u3",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS4",
+  "kurs": "M0068M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Kurvintegral längs en sträcka (direkt parametrisering)",
+  "kort": "Kurvintegral längs rät linje, direkt",
+  "uppgift": {
+    "text_md": "Beräkna kurvintegralen\n\n$$\n\\int_C y^2\\, dx + (xy + y)\\, dy,\n$$\n\ndär kurvan $C$ går i en rät linje från punkten $(-1, 0)$ till punkten $(1, 3)$.\n\n*Tips:* Vektorfältet $\\mathbf{F} = y^2\\,\\mathbf{i} + (xy + y)\\,\\mathbf{j}$ är inte konservativt, så gör en direkt beräkning genom att parametrisera $C$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS4",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 3:** Vi ska beräkna kurvintegralen\n\n$$\n\\int_C y^2\\, dx + (xy + y)\\, dy,\n$$\n\ndär kurvan $C$ är den räta linjen från punkten $(-1, 0)$ till punkten $(1, 3)$.\n\nKurvintegralen kan skrivas som en kurvintegral av vektorfältet\n\n$$\n\\mathbf{F}(x, y) = \\begin{pmatrix} y^2 \\\\ xy + y \\end{pmatrix}.\n$$\n\nVektorfältet är inte konservativt, eftersom\n\n$$\n\\frac{\\partial F_1}{\\partial y}(x, y) = 2y, \\qquad \\frac{\\partial F_2}{\\partial x}(x, y) = y,\n$$\n\n<!-- ark 6 V -->\noch dessa är inte lika i allmänhet. Vi gör därför en direkt beräkning genom att parametrisera kurvan.\n\nEftersom $C$ är den räta linjen från $(-1, 0)$ till $(1, 3)$ kan vi parametrisera den som\n\n$$\n\\mathbf{r}(t) = \\begin{pmatrix} -1 \\\\ 0 \\end{pmatrix} + t\\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} 2t - 1 \\\\ 3t \\end{pmatrix}, \\qquad 0 \\le t \\le 1.\n$$\n\nDå är\n\n$$\nx(t) = 2t - 1, \\qquad y(t) = 3t,\n$$\n\noch\n\n$$\n\\mathbf{r}'(t) = \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}.\n$$\n\nAlltså gäller\n\n$$\ndx = 2\\, dt, \\qquad dy = 3\\, dt.\n$$\n\nVi sätter in parametriseringen i kurvintegralen:\n\n$$\n\\begin{aligned}\n\\int_C y^2\\, dx + (xy + y)\\, dy &= \\int_0^1 \\Big( y(t)^2 x'(t) + \\big( x(t)y(t) + y(t) \\big) y'(t) \\Big)\\, dt \\\\\n&= \\int_0^1 \\Big( (3t)^2 \\cdot 2 + \\big( (2t - 1)3t + 3t \\big) \\cdot 3 \\Big)\\, dt \\\\\n&= \\int_0^1 \\left( 18t^2 + 18t^2 \\right) dt = 36\\left[ \\frac{t^3}{3} \\right]_0^1 = 12.\n\\end{aligned}\n$$\n\n> **Svar:** $\\displaystyle\\int_C y^2\\, dx + (xy + y)\\, dy = 12$.",
+    "kallor": [
+      {
+        "dokument": "PS4_sammanfattning",
+        "sidor": "ark 5–6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\int_C y^2\\, dx + (xy + y)\\, dy = 12$",
+      "korrekt_md": "$12$",
+      "maskinlasbart": "12",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "ark 6, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS4_u3.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS4_u3.py`.\n\nDirekt parametrisering av sträckan.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegral av ett icke-konservativt fält, räknad genom att parametrisera sträckan."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Direkt kurvintegral längs en sträcka (fältet är inte konservativt enligt tipset).\n\n- **Adams:** 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. $\\int_C y^2\\, dx + (xy + y)\\, dy$ längs sträckan från $(-1, 0)$ till $(1, 3)$. Tipset säger att fältet inte är konservativt och att $C$ ska parametriseras; $\\mathbf r(t) = (2t - 1, 3t)$ ger integranden $36t^2$ och svaret $12$. Ren rutin; klart lättare än ankarna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "12",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS4_u3.md",
+        "sha256": "f20a9875b466e4b03818c2b992b8435d2590ac5a6a52cc3d168ea4d523f2ec76"
+      },
+      {
+        "fil": "Övningar optimerade/PS4.md",
+        "sha256": "331defd0536c27073b72658ed56e0087c822864f9e1ad591d1f042ae1e162630"
+      },
+      {
+        "fil": "Övningar optimerade/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].md",
+        "sha256": "62d5c81fe25a0ec9265eb7385d2b5bd9c75c08b3919ef562be40b43094ee5b5f"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

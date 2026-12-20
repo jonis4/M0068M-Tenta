@@ -1,0 +1,255 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS5_u4",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS5",
+  "kurs": "M0068M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Normalvektor, ytelement och orienterat ytelement för en paraboloid",
+  "kort": "N, dS och N̂ dS för parametriserad paraboloid",
+  "uppgift": {
+    "text_md": "Paraboloiden $Y:\\ z = x^2 + y^2$ kan parametriseras enligt\n\n$$\nY:\\ \\mathbf{r}(s, t) = s\\cos t\\,\\mathbf{i} + s\\sin t\\,\\mathbf{j} + s^2\\,\\mathbf{k} \\qquad (s \\ge 0,\\ 0 \\le t < 2\\pi).\n$$\n\n- (a) Bestäm en normalvektor $\\mathbf{N}(s, t)$ till $Y$.\n- (b) Bestäm ytelementet $dS$ till $Y$.\n- (c) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ till $Y$, om vi väljer orienteringen så att $\\hat{\\mathbf{N}}$ har negativ $z$-komponent.\n\n<!-- s. 2 -->\n> **[Figur: paraboloiden $Y$]** Trådmodell (rutnät av parameterkurvor $s$ = konst. och $t$ = konst.) av den uppåtöppna paraboloiden $z = x^2 + y^2$. En liten ruta på ytan är skuggad – illustrerar ett ytelement $dS$.",
+    "ingress_md": "Paraboloiden $Y:\\ z = x^2 + y^2$ kan parametriseras enligt\n\n$$\nY:\\ \\mathbf{r}(s, t) = s\\cos t\\,\\mathbf{i} + s\\sin t\\,\\mathbf{j} + s^2\\,\\mathbf{k} \\qquad (s \\ge 0,\\ 0 \\le t < 2\\pi).\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm en normalvektor $\\mathbf{N}(s, t)$ till $Y$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm ytelementet $dS$ till $Y$.",
+        "poang": null
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ till $Y$, om vi väljer orienteringen så att $\\hat{\\mathbf{N}}$ har negativ $z$-komponent.\n\n<!-- s. 2 -->\n> **[Figur: paraboloiden $Y$]** Trådmodell (rutnät av parameterkurvor $s$ = konst. och $t$ = konst.) av den uppåtöppna paraboloiden $z = x^2 + y^2$. En liten ruta på ytan är skuggad – illustrerar ett ytelement $dS$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS5",
+        "sidor": "1–2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: paraboloiden $Y$]** Trådmodell (rutnät av parameterkurvor $s$ = konst. och $t$ = konst.) av den uppåtöppna paraboloiden $z = x^2 + y^2$. En liten ruta på ytan är skuggad – illustrerar ett ytelement $dS$.",
+      "beskrivning_md": "Trådmodell av den uppåtöppna paraboloiden $z = x^2 + y^2$: ett rutnät av parameterkurvor ($s$ = konst. är cirklar, $t$ = konst. är bågar från botten och uppåt). En liten ruta i rutnätet är blå och illustrerar ett ytelement $dS$. Figuren har inga axlar eller etiketter.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett från sidan, något ovanifrån; z uppåt."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Den uppåtöppna paraboloiden som trådmodell: ett rutnät av parameterkurvor (cirklar s = konst. och strålar t = konst.).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta tunna linjer, ingen fyllning",
+            "orientering": null,
+            "ekvation_md": "$z = x^2 + y^2$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "En liten ruta i rutnätet, till höger nära botten, är fylld: ett ytelement dS.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "trådmodell av en paraboloid",
+          "en blå ruta på ytan",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "ytans ekvation (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS5.pdf s. 2, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS5",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 4:** Vi ska för den parametriserade paraboloiden\n\n$$\n\\mathbf{r}(s, t) = \\begin{pmatrix} s\\cos(t) \\\\ s\\sin(t) \\\\ s^2 \\end{pmatrix}, \\qquad s \\ge 0, \\quad 0 \\le t < 2\\pi,\n$$\n\nbestämma en normalvektor, ytelementet $dS$ och det orienterade ytelementet för den orientering där enhetsnormalen har negativ $z$-komponent.\n\n<!-- ark 5 H -->\n**(a)** *Sammanfattning av deluppgift (a):* Vi ska bestämma en normalvektor till ytan.\n\nFör en parametriserad yta fås en normalvektor genom kryssprodukten av tangentvektorerna\n\n$$\n\\mathbf{r}_s(s, t) = \\frac{\\partial\\mathbf{r}}{\\partial s}(s, t), \\qquad \\mathbf{r}_t(s, t) = \\frac{\\partial\\mathbf{r}}{\\partial t}(s, t).\n$$\n\nVi beräknar\n\n$$\n\\mathbf{r}_s(s, t) = \\begin{pmatrix} \\cos(t) \\\\ \\sin(t) \\\\ 2s \\end{pmatrix}, \\qquad \\mathbf{r}_t(s, t) = \\begin{pmatrix} -s\\sin(t) \\\\ s\\cos(t) \\\\ 0 \\end{pmatrix}.\n$$\n\nDärför är\n\n$$\n\\mathbf{r}_s(s, t) \\times \\mathbf{r}_t(s, t) = \\begin{pmatrix} -2s^2\\cos(t) \\\\ -2s^2\\sin(t) \\\\ s \\end{pmatrix}.\n$$\n\nDetta är en normalvektor till ytan, för $s > 0$.\n\n> **Svar:** $\\mathbf{N}(s, t) = \\begin{pmatrix} -2s^2\\cos(t) \\\\ -2s^2\\sin(t) \\\\ s \\end{pmatrix}$ är en normalvektor.\n\n**(b)** *Sammanfattning av deluppgift (b):* Vi ska bestämma ytelementet $dS$.\n\nFör en parametriserad yta gäller\n\n$$\ndS = \\lVert \\mathbf{r}_s(s, t) \\times \\mathbf{r}_t(s, t) \\rVert\\, ds\\, dt.\n$$\n\nMed normalvektorn från deluppgift (a) (och $\\cos^2(t) + \\sin^2(t) = 1$) får vi\n\n$$\n\\lVert \\mathbf{r}_s(s, t) \\times \\mathbf{r}_t(s, t) \\rVert = \\sqrt{4s^4\\cos^2(t) + 4s^4\\sin^2(t) + s^2} = \\sqrt{4s^4 + s^2} = s\\sqrt{1 + 4s^2}.\n$$\n\nAlltså är\n\n$$\ndS = s\\sqrt{1 + 4s^2}\\, ds\\, dt.\n$$\n\n> **Svar:** $dS = s\\sqrt{1 + 4s^2}\\, ds\\, dt$.\n\n**(c)** *Sammanfattning av deluppgift (c):* Vi ska bestämma det orienterade ytelementet då enhetsnormalen ska ha negativ $z$-komponent.\n\nNormalvektorn\n\n$$\n\\mathbf{r}_s(s, t) \\times \\mathbf{r}_t(s, t) = \\begin{pmatrix} -2s^2\\cos(t) \\\\ -2s^2\\sin(t) \\\\ s \\end{pmatrix}\n$$\n\n<!-- ark 6 V -->\nhar positiv $z$-komponent för $s > 0$. För att få negativ $z$-komponent byter vi därför tecken och använder\n\n$$\n\\mathbf{r}_t(s, t) \\times \\mathbf{r}_s(s, t) = \\begin{pmatrix} 2s^2\\cos(t) \\\\ 2s^2\\sin(t) \\\\ -s \\end{pmatrix}.\n$$\n\nDet orienterade ytelementet blir därmed\n\n$$\n\\hat{\\mathbf{N}}\\, dS = \\big( \\mathbf{r}_t(s, t) \\times \\mathbf{r}_s(s, t) \\big)\\, ds\\, dt = \\begin{pmatrix} 2s^2\\cos(t) \\\\ 2s^2\\sin(t) \\\\ -s \\end{pmatrix} ds\\, dt.\n$$\n\n> **Svar:** $\\hat{\\mathbf{N}}\\, dS = \\begin{pmatrix} 2s^2\\cos(t) \\\\ 2s^2\\sin(t) \\\\ -s \\end{pmatrix} ds\\, dt$.",
+    "kallor": [
+      {
+        "dokument": "PS5_sammanfattning",
+        "sidor": "ark 5–6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{N}(s, t) = \\begin{pmatrix} -2s^2\\cos(t) \\\\ -2s^2\\sin(t) \\\\ s \\end{pmatrix}$",
+      "korrekt_md": "$\\mathbf{N}(s, t) = \\mathbf{r}_s \\times \\mathbf{r}_t = (-2s^2\\cos t,\\ -2s^2\\sin t,\\ s)$ (eller en nollskild multipel)",
+      "maskinlasbart": "[-2*s**2*cos(t), -2*s**2*sin(t), s]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "ark 5, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$dS = s\\sqrt{1 + 4s^2}\\, ds\\, dt$",
+      "korrekt_md": "$dS = s\\sqrt{1 + 4s^2}\\, ds\\, dt$",
+      "maskinlasbart": "s*sqrt(1 + 4*s**2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck"
+      ],
+      "plats_i_losning": "ark 5, Svar under (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\hat{\\mathbf{N}}\\, dS = \\begin{pmatrix} 2s^2\\cos(t) \\\\ 2s^2\\sin(t) \\\\ -s \\end{pmatrix} ds\\, dt$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\, dS = (2s^2\\cos t,\\ 2s^2\\sin t,\\ -s)\\, ds\\, dt$",
+      "maskinlasbart": "[2*s**2*cos(t), 2*s**2*sin(t), -s]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "ark 6, Svar under (c)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS5_u4.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS5_u4.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "parametriserad-yta"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "16.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Parametriserad yta: normalvektor och ytelement."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Orienterat ytelement med vald orientering."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.5: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Normal, $dS$ och $\\hat N\\,dS$ med negativ $z$-komponent för en paraboloid.\n\n- **Adams:** 16.5: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Paraboloiden $\\mathbf r(s, t) = (s\\cos t,\\ s\\sin t,\\ s^2)$: (a) $\\mathbf r_s \\times \\mathbf r_t = (-2s^2\\cos t,\\ -2s^2\\sin t,\\ s)$; (b) $dS = s\\sqrt{1 + 4s^2}\\, ds\\, dt$; (c) orienteringen med negativ $z$-komponent kräver teckenbyte. Fällan är tecknet i (c). Ingen integral ska räknas; lättare än kalotten i maj u4 och helikoiden i aug u6.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "N = (-2s² cos t, -2s² sin t, s); dS = s√(4s²+1) ds dt; N̂ dS = (2s² cos t, 2s² sin t, -s) ds dt",
+    "svarsform": "vektoruttryck",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS5_u4.md",
+        "sha256": "c6fd88db07f0af062ecf750b5ceca3a88eedcad3bbabbcfdaac8c6e35be48dd2"
+      },
+      {
+        "fil": "Övningar optimerade/PS5.md",
+        "sha256": "7645d3f42d8d2734ed7ccc7b85716be9970319d7175ee15005210c0bad31aa9b"
+      },
+      {
+        "fil": "Övningar optimerade/PS5; sammanfattning, uppgifter och svar [2-on-1].md",
+        "sha256": "47bb8da71a400ce4d611e17db187b390fc8a79597adfd8733badf45a27bcdc4c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,136 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3b, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Volymen mellan två paraboloider",
+  "kort": "Skärningskurvans projektion (ellips) + volym med variabelbyte",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{x^2}{4} + \\frac{y^2}{2} = 1,$\n\nvilket är en ellips med halvaxlar $2$ och $\\sqrt{2}$.",
+      "korrekt_md": "Projektionen är $\\dfrac{x^2}{4} + \\dfrac{y^2}{2} = 1$, en ellips med halvaxlarna $2$ och $\\sqrt{2}$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 5, (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$V = 8|D| - 2I = 8 \\cdot 2\\pi\\sqrt{2} - 2 \\cdot 4\\pi\\sqrt{2} = 8\\pi\\sqrt{2}$",
+      "korrekt_md": "$V = 8\\sqrt{2}\\,\\pi$",
+      "maskinlasbart": "8*sqrt(2)*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 6, (b), sista formeln"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymen som trippelintegral mellan två ytor över ellipsskivan."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Variabelbyte x = 2u, y = √2 v (jacobian) och sedan polära koordinater."
+      },
+      {
+        "id": "12.3",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Skärningskurvans projektion i xy-planet identifieras som en ellips."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Från sidan, något ovanifrån; z-axeln lodrät."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Kroppen mellan paraboloiderna: avlång, spetsig nedtill och rundad upptill.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, skuggad 3D-rendering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + 3y^2 \\le z \\le 8 - x^2 - y^2$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Skärningskurvan C, en sluten kurva som böljar runt kroppen (lutande, sadelliknande).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd, streckad",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "blå avlång kropp",
+          "röd streckad sluten kurva runt kroppen",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "ytornas ekvationer (ur texten)"
+        ],
+        "osakert": [
+          "Figuren ser ut att vara samma som i M0055M 2025-01-14 u5."
+        ],
+        "kontrollerad_mot": "PS3b.pdf s. 3, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "3D-rendering (blå, utan axlar och etiketter) av kroppen mellan paraboloiderna $z = x^2 + 3y^2$ (nedtill, uppåtöppen) och $z = 8 - x^2 - y^2$ (upptill, nedåtöppen). Kroppen är avlång och lodrät, och skärningskurvan $C$ är ritad som en röd streckad sluten kurva som böljar runt kroppen."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Kopia av M0055M_2025-01-14_u5 med tillägget att (b) har tipset om integrationsgränserna. (a): likställ $x^2 + 3y^2 = 8 - x^2 - y^2$ och få ellipsen $\\frac{x^2}{4} + \\frac{y^2}{2} = 1$. (b): volymen $\\iint_D (8 - 2x^2 - 4y^2)\\, dA$ över ellipsskivan, som kräver det elliptiska bytet $x = 2u$, $y = \\sqrt2\\, v$ (jacobian $2\\sqrt2$), med svaret $8\\sqrt2\\,\\pi$. Tipset ger bara det (a) redan visat och hjälper inte med variabelbytet, så summan blir densamma med och utan tips. Svårare än aug u1, eftersom ellipsen kräver ett eget byte med jacobian före de polära koordinaterna (fällor: jacobianen och integranden $4(u^2 + v^2)$); ungefär som maj u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 3
+    }
+  }
+}

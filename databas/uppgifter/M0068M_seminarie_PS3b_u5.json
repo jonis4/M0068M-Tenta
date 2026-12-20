@@ -1,0 +1,272 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3b_u5",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3b",
+  "kurs": "M0068M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Volymen mellan två paraboloider",
+  "kort": "Skärningskurvans projektion (ellips) + volym med variabelbyte",
+  "uppgift": {
+    "text_md": "Paraboloiderna $z = x^2 + 3y^2$ och $z = 8 - x^2 - y^2$ skär varandra längs kurvan $C$ (se figur).\n\n- (a) Visa att projektionen av $C$ i $xy$-planet är en ellips.\n- (b) Beräkna volymen av det område som omsluts av ytorna. *Tips:* Skärningskurvan ger integrationsgränser för $x$ och $y$.\n\n> **[Figur: kroppen mellan paraboloiderna]** 3D-rendering av en linsformad/spolformad kropp: en uppåtöppen paraboloid underifrån och en nedåtöppen paraboloid ovanifrån som möts längs en sluten, böjd skärningskurva $C$ runt kroppens mitt.",
+    "ingress_md": "Paraboloiderna $z = x^2 + 3y^2$ och $z = 8 - x^2 - y^2$ skär varandra längs kurvan $C$ (se figur).\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Visa att projektionen av $C$ i $xy$-planet är en ellips.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna volymen av det område som omsluts av ytorna. *Tips:* Skärningskurvan ger integrationsgränser för $x$ och $y$.\n\n> **[Figur: kroppen mellan paraboloiderna]** 3D-rendering av en linsformad/spolformad kropp: en uppåtöppen paraboloid underifrån och en nedåtöppen paraboloid ovanifrån som möts längs en sluten, böjd skärningskurva $C$ runt kroppens mitt.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3b",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: kroppen mellan paraboloiderna]** 3D-rendering av en linsformad/spolformad kropp: en uppåtöppen paraboloid underifrån och en nedåtöppen paraboloid ovanifrån som möts längs en sluten, böjd skärningskurva $C$ runt kroppens mitt.",
+      "beskrivning_md": "3D-rendering (blå, utan axlar och etiketter) av kroppen mellan paraboloiderna $z = x^2 + 3y^2$ (nedtill, uppåtöppen) och $z = 8 - x^2 - y^2$ (upptill, nedåtöppen). Kroppen är avlång och lodrät, och skärningskurvan $C$ är ritad som en röd streckad sluten kurva som böljar runt kroppen.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Från sidan, något ovanifrån; z-axeln lodrät."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Kroppen mellan paraboloiderna: avlång, spetsig nedtill och rundad upptill.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, skuggad 3D-rendering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + 3y^2 \\le z \\le 8 - x^2 - y^2$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Skärningskurvan C, en sluten kurva som böljar runt kroppen (lutande, sadelliknande).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd, streckad",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "blå avlång kropp",
+          "röd streckad sluten kurva runt kroppen",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "ytornas ekvationer (ur texten)"
+        ],
+        "osakert": [
+          "Figuren ser ut att vara samma som i M0055M 2025-01-14 u5."
+        ],
+        "kontrollerad_mot": "PS3b.pdf s. 3, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS3b",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**(a)** Skärningskurvans projektion i $xy$-planet fås av\n\n$$\nx^2 + 3y^3 = 8 - x^2 - y^2 \\iff 2x^2 + 4y^2 = 8 \\iff \\frac{x^2}{4} + \\frac{y^2}{2} = 1,\n$$\n\nvilket är en ellips med halvaxlar $2$ och $\\sqrt{2}$.\n\n> **[Anm. vid konvertering]** \"$3y^3$\" ska vara $3y^2$ (tryckfel i originalet).\n\n**(b)** Området ligger under ytan $z = 8 - x^2 - y^2$ och ovanför ytan $z = x^2 + 3y^2$. Enligt (a) medför detta att områdets projektion i $xy$-planet är\n\n$$\nD:\\ \\frac{x^2}{4} + \\frac{y^2}{2} \\le 1.\n$$\n\nVi noterar att arean av $D$ är $|D| = \\pi \\cdot 2 \\cdot \\sqrt{2} = 2\\pi\\sqrt{2}$ a.e. Områdets volym kan därför uttryckas som integralen\n\n$$\n\\begin{aligned}\nV &= \\iint_D \\left( \\int_{x^2 + 3y^2}^{8 - x^2 - y^2} dz \\right) dx\\, dy \\\\\n&= \\iint_D (8 - 2x^2 - 4y^2)\\, dx\\, dy \\\\\n&= 8|D| - 2\\iint_D (x^2 + 2y^2)\\, dx\\, dy.\n\\end{aligned}\n$$\n\nFör att beräkna dubbelintegralen $I$ (nedan) gör vi ett variabelbyte\n\n$$\nI = \\iint_D (x^2 + 2y^2)\\, dx\\, dy, \\qquad \\begin{cases} x = 2u \\\\ y = \\sqrt{2}\\,v \\end{cases}, \\qquad J(u, v) = 2\\sqrt{2}\\, du\\, dv,\n$$\n\n<!-- s. 6 -->\nsom transformerar ellipsskivan $D$ till cirkelskivan $E:\\ u^2 + v^2 \\le 1$. Således\n\n$$\n\\begin{aligned}\nI &= \\iint_E \\big( (2u)^2 + 2(\\sqrt{2}v)^2 \\big) \\cdot 2\\sqrt{2}\\, du\\, dv \\\\\n&= 2\\sqrt{2}\\iint_E (4u^2 + 4v^2)\\, du\\, dv = 8\\sqrt{2}\\iint_E (u^2 + v^2)\\, du\\, dv \\\\\n(\\text{pol. koord.}) \\quad &= 8\\sqrt{2}\\int_0^{2\\pi}\\int_0^1 r^2 \\cdot r\\, dr\\, d\\theta = 8\\sqrt{2} \\cdot 2\\pi \\left[ \\frac{r^4}{4} \\right]_{r=0}^{1} \\\\\n&= 4\\pi\\sqrt{2}.\n\\end{aligned}\n$$\n\nAlltså blir volymen\n\n$$\nV = 8|D| - 2I = 8 \\cdot 2\\pi\\sqrt{2} - 2 \\cdot 4\\pi\\sqrt{2} = 8\\pi\\sqrt{2} \\text{ v.e.}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS3b_svar",
+        "sidor": "5–6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{x^2}{4} + \\frac{y^2}{2} = 1,$\n\nvilket är en ellips med halvaxlar $2$ och $\\sqrt{2}$.",
+      "korrekt_md": "Projektionen är $\\dfrac{x^2}{4} + \\dfrac{y^2}{2} = 1$, en ellips med halvaxlarna $2$ och $\\sqrt{2}$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 5, (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$V = 8|D| - 2I = 8 \\cdot 2\\pi\\sqrt{2} - 2 \\cdot 4\\pi\\sqrt{2} = 8\\pi\\sqrt{2}$",
+      "korrekt_md": "$V = 8\\sqrt{2}\\,\\pi$",
+      "maskinlasbart": "8*sqrt(2)*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 6, (b), sista formeln"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3b_u5.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3b_u5.py`.\n\nKartesiska koordinater.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "variabelbyte-jacobian",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6,
+      1
+    ],
+    "knep": [
+      "ellipsbyte-jacobian"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymen som trippelintegral mellan två ytor över ellipsskivan."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Variabelbyte x = 2u, y = √2 v (jacobian) och sedan polära koordinater."
+      },
+      {
+        "id": "12.3",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Skärningskurvans projektion i xy-planet identifieras som en ellips."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.5, 15.6, 15.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Projektion (en ellips) och volym mellan två paraboloider.\n- **Konstruktion:** **identisk** med M0055M 2025-01-14 u5. Det officiella svaret har tryckfelet $3y^3$ (AV-21).\n\n- **Adams:** 15.5, 15.6, 15.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": {
+    "av": "M0055M_2025-01-14_u5",
+    "kopierad_till": [],
+    "grad": "ordagrann-med-tillagg",
+    "not_md": "Samma uppgift som M0055M-tentan 2025-01-14, uppgift 5, tagen ordagrant, med ett litet tillägg till problemseminarium 3b."
+  },
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Kopia av M0055M_2025-01-14_u5 med tillägget att (b) har tipset om integrationsgränserna. (a): likställ $x^2 + 3y^2 = 8 - x^2 - y^2$ och få ellipsen $\\frac{x^2}{4} + \\frac{y^2}{2} = 1$. (b): volymen $\\iint_D (8 - 2x^2 - 4y^2)\\, dA$ över ellipsskivan, som kräver det elliptiska bytet $x = 2u$, $y = \\sqrt2\\, v$ (jacobian $2\\sqrt2$), med svaret $8\\sqrt2\\,\\pi$. Tipset ger bara det (a) redan visat och hjälper inte med variabelbytet, så summan blir densamma med och utan tips. Svårare än aug u1, eftersom ellipsen kräver ett eget byte med jacobian före de polära koordinaterna (fällor: jacobianen och integranden $4(u^2 + v^2)$); ungefär som maj u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-21",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-21): där står \"$3y^3$\"; bör vara $3y^2$."
+    },
+    {
+      "typ": "kopia",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "Den här uppgiften är en kopia av M0055M-tentan 2025-01-14, uppgift 5 (ordagrant, med ett litet tillägg)."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "8√2 π",
+    "svarsform": "π-multipel med rot",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3b_u5.md",
+        "sha256": "f2c881e1403429cbe22c00f1728ee08929510d43d0d61ad9a4e922672fa3efc8"
+      },
+      {
+        "fil": "Övningar optimerade/PS3b.md",
+        "sha256": "b17f31de308591092df3372d9a0f538ada63a4e1851c8d414371b50c45e2f1be"
+      },
+      {
+        "fil": "Övningar optimerade/PS3b_svar.md",
+        "sha256": "994f646f6390d8a4b1223b92b6877bd5871028727005a6b97c8cf183138c3599"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

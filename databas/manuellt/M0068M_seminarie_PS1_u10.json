@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M problemseminarium 1, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kedjeregeln i polära koordinater",
+  "kort": "Kedjeregeln: z_θ och z_r",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_x(-r\\sin\\theta) + f_y\\, r\\cos\\theta = -y f_x + x f_y$\n\n$f_x\\cos\\theta + f_y\\sin\\theta = \\frac{x f_x + y f_y}{\\sqrt{x^2 + y^2}}$",
+      "korrekt_md": "$\\dfrac{\\partial z}{\\partial \\theta} = -r\\sin\\theta\\, f_x + r\\cos\\theta\\, f_y = -y f_x + x f_y$ och $\\dfrac{\\partial z}{\\partial r} = \\cos\\theta\\, f_x + \\sin\\theta\\, f_y = \\dfrac{x f_x + y f_y}{\\sqrt{x^2 + y^2}}$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 2, uppgift 10"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln vid byte till polära koordinater."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Kedjeregeln för $z = f(r\\cos\\theta, r\\sin\\theta)$: uttryck $z_\\theta$ och $z_r$ i $f_x$ och $f_y$. Två korta tillämpningar utan tal att räkna; lättare än aug u4, som bygger vidare på samma uttryck i flera deluppgifter.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

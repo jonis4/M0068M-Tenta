@@ -1,0 +1,98 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 5, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Arean av sadelytan $z = xy$ över enhetsskivan",
+  "kort": "Area av yta (dS uttryckt i x och y, polära koordinater)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$|Y| = \\dfrac{2\\pi}{3}\\left( 2\\sqrt{2} - 1 \\right)$",
+      "korrekt_md": "$\\dfrac{2\\pi}{3}\\left(2\\sqrt2 - 1\\right)$",
+      "maskinlasbart": "2*pi*(2*sqrt(2) - 1)/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "ark 6, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Ytarea som ytintegral av dS för en graf."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Dubbelintegralen över enhetsskivan räknas i polära koordinater."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett ovanifrån."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Sadelytan över enhetsskivan: två motstående delar av randen böjer uppåt och två nedåt.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, skuggad, ljusare i mitten nere till vänster",
+            "orientering": null,
+            "ekvation_md": "$z = xy,\\ x^2 + y^2 \\le 1$"
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "blå sadelyta med böjd rand",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "ytans ekvation och utsnittet (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS5.pdf s. 2, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "3D-bild av sadelytan $z = xy$ över enhetsskivan $x^2 + y^2 \\le 1$, i blått: två motstående delar av randen böjer uppåt och två nedåt. Figuren har inga axlar eller etiketter."
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Arean av sadelytan $z = xy$ över enhetsskivan. Tipset ger parametrarna $x, y$; sedan $dS = \\sqrt{1 + x^2 + y^2}\\, dA$ och polära koordinater med substitutionen $u = 1 + r^2$, vilket ger $\\tfrac{2\\pi}{3}(2\\sqrt2 - 1)$. Standardkedja; lättare än maj u4 och aug u6.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

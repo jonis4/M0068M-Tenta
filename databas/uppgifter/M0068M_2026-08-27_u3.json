@@ -1,0 +1,483 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-08-27_u3",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-08-27",
+  "kurs": "M0068M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Dubbelintegral under hyperbel och trippelintegral över kon",
+  "kort": "Dubbelintegral + trippelintegral",
+  "uppgift": {
+    "text_md": "Beräkna följande integraler:\n\n**a) dubbelintegralen** (3 p)\n\n$$\n\\iint_\\Omega 4y\\sin(2xy)\\, dA\n$$\n\ndär $\\Omega$ är området\n\n$$\n\\Omega:\\ x \\ge 1,\\ y \\ge 1 \\text{ och } xy \\le 4;\n$$\n\n**b) trippelintegralen** (2 p)\n\n$$\n\\iiint_D \\left( 6z + z^2\\sin(2xy) \\right) dV\n$$\n\ndär\n\n$$\nD:\\ 2\\sqrt{x^2 + y^2} \\le z \\le 4.\n$$",
+    "ingress_md": "Beräkna följande integraler:\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a) ",
+        "text_md": "dubbelintegralen** (3 p)\n\n$$\n\\iint_\\Omega 4y\\sin(2xy)\\, dA\n$$\n\ndär $\\Omega$ är området\n\n$$\n\\Omega:\\ x \\ge 1,\\ y \\ge 1 \\text{ och } xy \\le 4;\n$$\n",
+        "poang": 3
+      },
+      {
+        "del": "b",
+        "markor": "**b) ",
+        "text_md": "trippelintegralen** (2 p)\n\n$$\n\\iiint_D \\left( 6z + z^2\\sin(2xy) \\right) dV\n$$\n\ndär\n\n$$\nD:\\ 2\\sqrt{x^2 + y^2} \\le z \\le 4.\n$$",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta",
+        "sidor": "1"
+      },
+      {
+        "dokument": "M0055M",
+        "sidor": "3–5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Området $\\Omega$ (skrafferat) i första kvadranten: begränsat av $x = 1$ (vänster), $y = 1$ (nederkant) och hyperbeln $xy = 4$ (övre högra kanten), med hörn i $(1, 1)$, $(1, 4)$ och $(4, 1)$.",
+      "beskrivning_md": "Området $\\Omega$ (skrafferat) i första kvadranten: begränsat av $x = 1$ (vänster), $y = 1$ (nederkant) och hyperbeln $xy = 4$ (övre högra kanten), med hörn i $(1, 1)$, $(1, 4)$ och $(4, 1)$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              4.8
+            ],
+            "y": [
+              0,
+              4.5
+            ]
+          },
+          "skalstreck": "Skalstreck på x-axeln, 1 och 4 utskrivna; 1 och 4 på y-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Hyperbelbågen xy = 4 från (1, 4) till (4, 1).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "grön, heldragen",
+            "orientering": null,
+            "ekvation_md": "$xy = 4$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Vänsterkanten x = 1 från (1, 1) till (1, 4).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$x = 1$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Nederkanten y = 1 från (1, 1) till (4, 1).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$y = 1$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Området Ω mellan kanterna och hyperbeln, skrafferat.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart skraffering",
+            "orientering": null,
+            "ekvation_md": "$x \\ge 1,\\ y \\ge 1,\\ xy \\le 4$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen (1, 4) och (4, 1) markerade med prickar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                4
+              ],
+              [
+                4,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "xy = 4",
+            "placering": "uppe till höger om hyperbeln, med pil mot kurvan"
+          },
+          {
+            "text": "Ω",
+            "placering": "till höger, med vågig pil in i området"
+          },
+          {
+            "text": "1",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "4",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "1",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "4",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferat område mellan x = 1, y = 1 och en fallande hyperbelbåge"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur gränserna i texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "4"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Den uppochnedvända konen $z = 2\\sqrt{x^2 + y^2}$ upp till planet $z = 4$ (kroppen $D$), samt cirkelskivan $E$ med radie 2 i $xy$-planet.",
+      "beskrivning_md": "Den uppochnedvända konen $z = 2\\sqrt{x^2 + y^2}$ upp till planet $z = 4$ (kroppen $D$), samt cirkelskivan $E$ med radie 2 i $xy$-planet.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "4 på z-axeln (skiss 1); inga siffror i skiss 2.",
+          "vy": "Skiss 1: snett ovanifrån, z uppåt, y åt höger nedåt, x åt vänster. Skiss 2: xy-planet ovanifrån."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Skiss 1: konen z = 2√(x² + y²) med spetsen i origo och öppningen upptill, med vågräta cirklar och linjer från spetsen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$z = 2\\sqrt{x^2 + y^2}$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 1: locket i planet z = 4, skrafferat.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön kant, svart skraffering",
+            "orientering": null,
+            "ekvation_md": "$z = 4,\\ x^2 + y^2 \\le 4$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 1: streckade lodlinjer från lockets kant ned till xy-planet.",
+            "exakthet": "ungefarlig",
+            "stil": "svart, streckad",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 1: skuggan E i xy-planet, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 4$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 2 (till höger under texten): cirkelskivan E i xy-planet, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 2^2$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z",
+            "placering": "z-axeln"
+          },
+          {
+            "text": "4",
+            "placering": "på z-axeln vid locket"
+          },
+          {
+            "text": "D",
+            "placering": "till höger om konen"
+          },
+          {
+            "text": "E",
+            "placering": "under skuggan, med streck"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln, till vänster"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln, nere till höger"
+          },
+          {
+            "text": "E",
+            "placering": "skiss 2, med vågig pil in i skivan"
+          },
+          {
+            "text": "Radie 2",
+            "placering": "skiss 2, under skivan"
+          },
+          {
+            "text": "x",
+            "placering": "skiss 2, x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "skiss 2, y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "spetsig kon med skrafferat lock vid z = 4",
+          "skuggan E under konen",
+          "en separat liten skiss av skivan E med texten \"Radie 2\""
+        ],
+        "harlett": [
+          "konens ekvation och radien 2 (ur texten)"
+        ],
+        "osakert": [
+          "Den lilla skissen av skivan E (texten \"Radie 2\") har ingen egen figurrad i konverteringen; den räknas här till samma figur."
+        ],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "4"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 4 -->\n**a)**\n\n> **[Handritad figur]** Området $\\Omega$ (skrafferat) i första kvadranten: begränsat av $x = 1$ (vänster), $y = 1$ (nederkant) och hyperbeln $xy = 4$ (övre högra kanten), med hörn i $(1, 1)$, $(1, 4)$ och $(4, 1)$.\n\n$$\n\\begin{aligned}\n\\iint_\\Omega 4y\\sin(2xy)\\, dA &= \\int_{y=1}^{y=4} \\left( \\int_{x=1}^{x=4/y} 4y\\sin(2xy)\\, dx \\right) dy \\\\\n&= \\int_{y=1}^{y=4} \\Big[ -2\\cos(2xy) \\Big]_{x=1}^{x=4/y} dy = \\int_1^4 \\left( -2\\cos 8 + 2\\cos 2y \\right) dy \\\\\n&= \\Big[ -2y\\cos 8 + \\sin 2y \\Big]_1^4 = -8\\cos 8 + \\sin 8 - (-2\\cos 8 + \\sin 2) \\\\\n&= -6\\cos 8 + \\sin 8 - \\sin 2\n\\end{aligned}\n$$\n\n**b)**\n\n> **[Handritad figur]** Den uppochnedvända konen $z = 2\\sqrt{x^2 + y^2}$ upp till planet $z = 4$ (kroppen $D$), samt cirkelskivan $E$ med radie 2 i $xy$-planet.\n\nSkärningen mellan $z = 2\\sqrt{x^2 + y^2}$ och $z = 4$:\n\n$$\n2\\sqrt{x^2 + y^2} = 4 \\iff x^2 + y^2 = 2^2\n$$\n\nSåledes är $E$ cirkelskivan med radie 2.\n\n<!-- s. 5 -->\nVidare är den andra termen, $z^2\\sin(2xy)$, udda i $x$ (samt i $y$), så\n\n$$\n\\iiint_D z^2\\sin(2xy)\\, dV = 0\n$$\n\neftersom $D$ ligger spegelsymmetriskt kring planet $x = 0$ ($yz$-planet). Därför är\n\n$$\n\\begin{aligned}\n\\iiint_D \\left( 6z + z^2\\sin(2xy) \\right) dV &= \\iiint_D 6z\\, dV \\\\\n&= \\iint_E \\left( \\int_{z=2\\sqrt{x^2+y^2}}^{z=4} 6z\\, dz \\right) dx\\, dy = \\iint_E \\Big[ 3z^2 \\Big]_{2\\sqrt{x^2+y^2}}^{4} dx\\, dy \\\\\n&= 3\\iint_E \\left( 16 - 4(x^2 + y^2) \\right) dx\\, dy = 3\\iint_{\\substack{0 \\le r \\le 2 \\\\ 0 \\le \\theta \\le 2\\pi}} (16 - 4r^2)\\, r\\, dr\\, d\\theta \\\\\n&= 3 \\cdot 2\\pi\\int_0^2 (16r - 4r^3)\\, dr = 6\\pi\\Big[ 8r^2 - r^4 \\Big]_0^2 \\\\\n&= 6\\pi \\cdot 16 = 96\\pi\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "4–5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$-6\\cos 8 + \\sin 8 - \\sin 2$",
+      "korrekt_md": "$-6\\cos 8 + \\sin 8 - \\sin 2$",
+      "maskinlasbart": "-6*cos(8) + sin(8) - sin(2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-trig"
+      ],
+      "plats_i_losning": "s. 4, sista raden under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$6\\pi \\cdot 16 = 96\\pi$",
+      "korrekt_md": "$96\\pi$",
+      "maskinlasbart": "96*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 5, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-08-27_u3.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-08-27_u3.py`.\n\n(a) integreras i $y$ först, alltså motsatt ordning mot lösningen, och ger samma uttryck. (b) beräknas numeriskt **med** den udda termen och ger $301.5929 = 96\\pi$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral",
+      "trippelintegral",
+      "cylindriska-koordinater"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "valj-integrationsordning",
+      "udda-term-symmetri"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Itererad dubbelintegral där x integreras först (1 ≤ x ≤ 4/y), så att den inre integralen blir elementär."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Trippelintegral över kroppen mellan konen och planet z = 4; den udda termen försvinner av symmetri."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Efter z-integrationen räknas resten i cylindriska koordinater (0 ≤ r ≤ 2)."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "15.2",
+      "15.5"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2, 15.5, 15.6: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** (a) dubbelintegral över ett område begränsat av hyperbeln $xy = 4$; (b) trippelintegral över en kon.\n- **Knep:**\n  - (a) `valj-integrationsordning`: $\\int 4y\\sin(2xy)\\,dx = -2\\cos(2xy)$ är enkel om $x$ integreras först. Den motsatta ordningen kräver partiell integration.\n  - (b) `udda-term-symmetri`: $z^2\\sin(2xy)$ är udda i $x$ och försvinner. Kvar blir $\\iiint 6z\\,dV$.\n- **Konstruktion:** (b) har samma \"ful term blir 0\"-mall som okt u3b. Konens radie är $2$ ($2\\sqrt{x^2 + y^2} = 4$). (a) ger ett svar med $\\cos 8$, $\\sin 8$ och $\\sin 2$.\n\n- **Adams:** 15.2, 15.5, 15.6: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "typ": "samma-mall",
+        "not_md": "(a) dubbelintegral + (b) trippelintegral \"$cz$ + udda term\": (b) har ett rotationssymmetriskt område och en udda term ($z^2\\sin(2xy)$, $\\sin(xy^2)$) som försvinner. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 83.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Ankare 16 av 18 (lättast = 1), kriteriesumma 7/10. (a) går bara att räkna i en ordning: integrera först i $x$ så att $4y\\sin(2xy)$ får en primitiv, över ett område begränsat av en hyperbel. (b) kräver att man ser att $z^2\\sin(2xy)$ är udda och sedan en integral över en kon i cylindriska koordinater. Två separata, krävande delar.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 4,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\iint_\\Omega 4y\\sin(2xy)\\, dA = -6\\cos 8 + \\sin 8 - \\sin 2$; (b) $\\iiint_D (6z + z^2\\sin(2xy))\\, dV = 96\\pi$",
+    "svar_omraknat": "(a) -6cos 8 + sin 8 - sin 2; (b) 96π",
+    "svarsform": "(a) uttryck med sin/cos; (b) π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-08-27_u3.md",
+        "sha256": "d57dcccfc5612e2a7aaeadf04a128d6315a4e2bacf9839f8ecb7e93dfe601318"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta.md",
+        "sha256": "09751c2cb07cab4197c3228a1dad6ccea3233950e1a52e0f5539edcc15edf58a"
+      },
+      {
+        "fil": "tentor optimerade/M0055M.md",
+        "sha256": "06e55c974943e967304eb3838ad32f97c277d0a08641ca9b825eb6110ce4f941"
+      },
+      {
+        "fil": "tentor optimerade/scan_strom_2026-09-16-10-53-54.md",
+        "sha256": "501e2c89c25dc2d7b3c29ac0b03083c808c6ff0eb576a0775a2233e48bd122ac"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

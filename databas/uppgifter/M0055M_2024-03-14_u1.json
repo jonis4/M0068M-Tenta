@@ -1,0 +1,184 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-03-14_u1",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-03-14",
+  "kurs": "M0055M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Punkter på ellipsoid där tangentplanet är parallellt med ett plan",
+  "kort": "Tangentplan parallellt med givet plan (ellipsoid)",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\nBestäm alla punkter på ellipsoiden $x^2 + 9y^2 + 4z^2 = 17$ i vilka tangentplanet är parallellt med planet $x - 8z = 0$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240314_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "endast-svar",
+    "form": "maskinskriven",
+    "rubrik": "Officiellt svar (endast svar)",
+    "text_md": "1. Planen är parallella i punkterna $(1, 0, -2)$ och $(-1, 0, 2)$.",
+    "kallor": [
+      {
+        "dokument": "tenta240314_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Planen är parallella i punkterna $(1, 0, -2)$ och $(-1, 0, 2)$.",
+      "korrekt_md": "$(1, 0, -2)$ och $(-1, 0, 2)$",
+      "maskinlasbart": "[[1, 0, -2], [-1, 0, 2]]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, svar 1"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-03-14_u1.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-03-14_u1.py`.\n\nVillkoret $\\nabla G = k(1, 0, -8)$ löses tillsammans med ytans ekvation.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "tangentplan-normal-linjar-approximation"
+    ],
+    "kursplanmoment": [
+      4
+    ],
+    "knep": [
+      "gradient-parallell-normal"
+    ],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåytan och ska vara parallell med planets normal (1, 0, −8)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Punkter på en ellipsoid där tangentplanet är parallellt med ett givet plan.\n- **Knep:** `gradient-parallell-normal`: $\\nabla f = t(1, 0, -8)$, och sedan insättning i ytans ekvation.\n- **Konstruktion:** $y = 0$ följer direkt. Svaren är två symmetriska heltalspunkter.\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-08-29_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-10-23_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS1_u6",
+        "typ": "samma-mall",
+        "not_md": "Punkter där tangentplanet är parallellt med ett givet plan (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Punkter på en ellipsoid där tangentplanet är parallellt med ett givet plan: gradienten sätts parallell med $(1, 0, -8)$, och parametern bestäms ur ellipsoidens ekvation. Kort, med en enda idé (normalerna parallella).",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$(1, 0, -2)$ och $(-1, 0, 2)$",
+    "svar_omraknat": "(1, 0, -2) och (-1, 0, 2)",
+    "svarsform": "punkter",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "1",
+        "svar_md": "$(1, 0, -2)$ och $(-1, 0, 2)$",
+        "kalla": "tentor optimerade/tenta240314_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-03-14_u1.md",
+        "sha256": "cd43f6f420dbfa9909bf4e4f05ce7bf2d60104225e9a2faef4ad15df8dcb6c85"
+      },
+      {
+        "fil": "tentor optimerade/tenta240314_svar.md",
+        "sha256": "c26b622a9f23ecc12b95969504719e4c458434abcf0a71c68f11eea98f12e3ed"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

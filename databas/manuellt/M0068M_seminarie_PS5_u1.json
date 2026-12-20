@@ -1,0 +1,83 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 5, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Divergensen av tre vektorfält",
+  "kort": "Beräkna divergens (tre fält)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\nabla \\cdot \\mathbf{F} = 2z - 3x + y$",
+      "korrekt_md": "$2z - 3x + y$",
+      "maskinlasbart": "2*z - 3*x + y",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "ark 3, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\nabla \\cdot \\mathbf{F} = e^x$",
+      "korrekt_md": "$e^x$",
+      "maskinlasbart": "exp(x)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "ark 3, Svar under (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\nabla \\cdot \\mathbf{F} = 0$",
+      "korrekt_md": "$0$",
+      "maskinlasbart": "0",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "ark 3, Svar under (c)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Divergensen räknas uttryckligen."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 0/10. Divergensen av tre fält; bara tre partiella derivator per fält ((c) med en kvot och $\\ln$). Ren definitionsövning; klart lättare än alla ankare.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1,
+      "c": 1
+    }
+  }
+}

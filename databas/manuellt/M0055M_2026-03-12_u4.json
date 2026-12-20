@@ -1,0 +1,171 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Area och dubbelintegral med byte av integrationsordning",
+  "kort": "Area + dubbelintegral av $e^{y^3}$ (integrera x först)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\underline{\\frac{4}{3}} \\text{ a.e.}$",
+      "korrekt_md": "Arean är $\\dfrac{4}{3}$ a.e. Området begränsas av $y = \\sqrt{x}/2$, $y = 1$ och $y$-axeln ($0 \\le x \\le 4$).",
+      "maskinlasbart": "4/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 8, under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{\\underline{\\frac{4(e - 1)}{3}}}$",
+      "korrekt_md": "$\\dfrac{4(e - 1)}{3}$",
+      "maskinlasbart": "4*(E - 1)/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 8, sista raden under (b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererade dubbelintegraler; området beskrivs i båda ordningarna och x integreras först i (b)."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              4.5
+            ],
+            "y": [
+              0,
+              1.3
+            ]
+          },
+          "skalstreck": "Skalstreck på x-axeln; 4 utskrivet. 1 på y-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan y = √x/2 från origo till (4, 1).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = \\frac{\\sqrt{x}}{2}$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjen y = 1.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = 1$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Området D mellan kurvan, linjen och y-axeln.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "skrafferat",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Skärningspunkten (4, 1).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prick",
+            "orientering": null,
+            "koordinater": [
+              4,
+              1
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "D",
+            "placering": "ovanför området"
+          },
+          {
+            "text": "y = √x/2",
+            "placering": "vid kurvan, uppe till höger"
+          },
+          {
+            "text": "y = 1",
+            "placering": "vid linjen"
+          },
+          {
+            "text": "(4,1)",
+            "placering": "vid skärningspunkten"
+          },
+          {
+            "text": "1",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "4",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferat område mellan en växande kurva och en vågrät linje"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf, sidan som bild (110 dpi, detaljer 300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) kräver att området skissas och att arean räknas. (b) $\\iint_D e^{y^3}\\,dA$ går bara med $x$ innerst ($0 \\le x \\le 4y^2$); tipset säger det, men den nya beskrivningen av området måste man ta fram själv. Samma idé som aug u3 (a), men med tips.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

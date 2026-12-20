@@ -1,0 +1,149 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS1_u8",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS1",
+  "kurs": "M0068M",
+  "nummer": 8,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Riktningsderivata för en rationell funktion",
+  "kort": "Riktningsderivata (normera riktningen)",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\nf(x, y) = \\frac{x^2}{1 + xy}.\n$$\n\nBestäm riktningsderivatan av $f$ i punkten $(1, 1)$ i riktningen $\\mathbf{v} = \\mathbf{i} - \\mathbf{j}$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS1",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Gradient\n\n$$\n\\nabla f(x, y) = \\frac{1}{(1 + xy)^2} \\begin{pmatrix} 2x + x^2 y \\\\ -x^3 \\end{pmatrix}, \\qquad\n\\nabla f(1, 1) = \\frac{1}{4} \\begin{pmatrix} 3 \\\\ -1 \\end{pmatrix}.\n$$\n\nRiktningsvektor och riktningsderivata\n\n$$\n\\hat{\\mathbf{v}} = \\frac{1}{\\lVert \\mathbf{v} \\rVert}\\mathbf{v} = \\frac{1}{\\sqrt{2}} \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}\n\\implies D_{\\hat{\\mathbf{v}}} f(1, 1) = \\nabla f(1, 1) \\cdot \\hat{\\mathbf{v}} = \\frac{1}{\\sqrt{2}}.\n$$",
+    "kallor": [
+      {
+        "dokument": "PS1_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$D_{\\hat{\\mathbf{v}}} f(1, 1) = \\nabla f(1, 1) \\cdot \\hat{\\mathbf{v}} = \\frac{1}{\\sqrt{2}}$",
+      "korrekt_md": "$\\dfrac{1}{\\sqrt2} = \\dfrac{\\sqrt2}{2}$",
+      "maskinlasbart": "1/sqrt(2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 2, uppgift 8, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS1_u8.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS1_u8.py`.\n\nsympy ger $\\sqrt2/2$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "riktningsderivata-gradient"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Riktningsderivata som skalärprodukt mellan gradienten och den normerade riktningen."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Riktningsderivata i en icke-normerad riktning.\n- **Konstruktion:** $\\mathbf v = \\mathbf i - \\mathbf j$ måste normeras.\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Riktningsderivatan av $\\frac{x^2}{1 + xy}$ i $(1, 1)$ längs $\\mathbf i - \\mathbf j$. Kvotregeln ger lite räkning och fällan är att normera $\\mathbf v$. Lättare än maj u2, där riktningsderivatan bara är deluppgift (a).",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "1/√2",
+    "svarsform": "rotuttryck",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS1_u8.md",
+        "sha256": "7aa60bced83c07e5ec5e4390d67c48febf987a49365e11fd83342acb3d5f4f4e"
+      },
+      {
+        "fil": "Övningar optimerade/PS1.md",
+        "sha256": "e61197a2a87aa3d44496692acbcf962603017d1304a01b3c15a4744b537eb4b5"
+      },
+      {
+        "fil": "Övningar optimerade/PS1_svar.md",
+        "sha256": "a00847a707275bc9f00757c7f65aa1c47fd83fdd2f14a6d8956a0b6122454b2c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

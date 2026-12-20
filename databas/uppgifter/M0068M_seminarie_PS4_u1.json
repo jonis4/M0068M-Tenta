@@ -1,0 +1,249 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS4_u1",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS4",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Konservativa fält i två och tre variabler: villkor och potential",
+  "kort": "Konservativt eller inte? Bestäm potential (fem fält)",
+  "uppgift": {
+    "text_md": "Är vektorfältet $\\mathbf{F}$ konservativt eller inte? Om svaret är \"Ja\" bestäm en potential till $\\mathbf{F}$.\n\n- (a) $\\mathbf{F}(x, y) = 2xy\\,\\mathbf{i} + (x^2 - y^2)\\,\\mathbf{j}$\n- (b) $\\mathbf{F}(x, y) = (1 + xy)\\,\\mathbf{i} + x^2\\,\\mathbf{j}$\n- (c) $\\mathbf{F}(x, y) = (1 + xy)e^{xy}\\,\\mathbf{i} + x^2 e^{xy}\\,\\mathbf{j}$\n- (d) $\\mathbf{F}(x, y, z) = \\dfrac{2xy}{x^2 + e^z}\\,\\mathbf{i} + \\ln(x^2 + e^z)\\,\\mathbf{j} + \\dfrac{ye^z}{x^2 + e^z}\\,\\mathbf{k}$\n- (e) $\\mathbf{F}(x, y, z) = 2xz\\,\\mathbf{i} - 3yx\\,\\mathbf{j} + zy\\,\\mathbf{k}$",
+    "ingress_md": "Är vektorfältet $\\mathbf{F}$ konservativt eller inte? Om svaret är \"Ja\" bestäm en potential till $\\mathbf{F}$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "$\\mathbf{F}(x, y) = 2xy\\,\\mathbf{i} + (x^2 - y^2)\\,\\mathbf{j}$",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "$\\mathbf{F}(x, y) = (1 + xy)\\,\\mathbf{i} + x^2\\,\\mathbf{j}$",
+        "poang": null
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "$\\mathbf{F}(x, y) = (1 + xy)e^{xy}\\,\\mathbf{i} + x^2 e^{xy}\\,\\mathbf{j}$",
+        "poang": null
+      },
+      {
+        "del": "d",
+        "markor": "- (d) ",
+        "text_md": "$\\mathbf{F}(x, y, z) = \\dfrac{2xy}{x^2 + e^z}\\,\\mathbf{i} + \\ln(x^2 + e^z)\\,\\mathbf{j} + \\dfrac{ye^z}{x^2 + e^z}\\,\\mathbf{k}$",
+        "poang": null
+      },
+      {
+        "del": "e",
+        "markor": "- (e) ",
+        "text_md": "$\\mathbf{F}(x, y, z) = 2xz\\,\\mathbf{i} - 3yx\\,\\mathbf{j} + zy\\,\\mathbf{k}$",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS4",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 1:** Vi ska för vart och ett av de givna vektorfälten avgöra om fältet är konservativt och, när så är fallet, bestämma en potential.\n\n**(a)** Vi börjar med vektorfältet\n\n$$\n\\mathbf{F}(x, y) = \\begin{pmatrix} 2xy \\\\ x^2 - y^2 \\end{pmatrix}.\n$$\n\nFör ett konservativt vektorfält i två variabler är\n\n$$\n\\frac{\\partial F_1}{\\partial y} = \\frac{\\partial F_2}{\\partial x}\n$$\n\nett nödvändigt villkor. Här får vi\n\n$$\n\\frac{\\partial F_1}{\\partial y}(x, y) = 2x, \\qquad \\frac{\\partial F_2}{\\partial x}(x, y) = 2x.\n$$\n\nVillkoret är uppfyllt, så vi försöker bestämma en potential $\\phi(x, y)$ sådan att $\\nabla\\phi = \\mathbf{F}$. Detta ger ekvationssystemet\n\n$$\n\\begin{cases} \\frac{\\partial\\phi}{\\partial x}(x, y) = 2xy, \\\\[1mm] \\frac{\\partial\\phi}{\\partial y}(x, y) = x^2 - y^2. \\end{cases}\n$$\n\nVi integrerar den första ekvationen med avseende på $x$:\n\n$$\n\\phi(x, y) = x^2 y + C(y).\n$$\n\nDerivering med avseende på $y$ ger\n\n$$\n\\frac{\\partial\\phi}{\\partial y}(x, y) = x^2 + C'(y).\n$$\n\nJämförelse med den andra ekvationen ger\n\n$$\nx^2 + C'(y) = x^2 - y^2 \\implies C'(y) = -y^2.\n$$\n\n<!-- ark 3 H -->\nAlltså\n\n$$\nC(y) = -\\frac{y^3}{3} + K.\n$$\n\nEn potential är därför\n\n$$\n\\phi(x, y) = x^2 y - \\frac{y^3}{3} + K.\n$$\n\n> **Svar:** $\\mathbf{F}$ är konservativt och en potential är $\\phi(x, y) = x^2 y - \\dfrac{y^3}{3} + K$.\n\n**(b)** Vi betraktar nu vektorfältet\n\n$$\n\\mathbf{F}(x, y) = \\begin{pmatrix} 1 + xy \\\\ x^2 \\end{pmatrix}.\n$$\n\nEtt nödvändigt villkor för konservativitet i två variabler är att $\\dfrac{\\partial F_1}{\\partial y} = \\dfrac{\\partial F_2}{\\partial x}$. Här får vi\n\n$$\n\\frac{\\partial F_1}{\\partial y}(x, y) = x, \\qquad \\frac{\\partial F_2}{\\partial x}(x, y) = 2x.\n$$\n\nDessa är inte lika i allmänhet. Alltså är det nödvändiga villkoret inte uppfyllt.\n\n> **Svar:** $\\mathbf{F}$ är inte konservativt.\n\n**(c)** Vi betraktar nu vektorfältet\n\n$$\n\\mathbf{F}(x, y) = \\begin{pmatrix} (1 + xy)e^{xy} \\\\ x^2 e^{xy} \\end{pmatrix}.\n$$\n\nFörst kontrollerar vi det nödvändiga villkoret:\n\n$$\n\\begin{aligned}\n\\frac{\\partial F_1}{\\partial y}(x, y) &= xe^{xy} + (1 + xy)xe^{xy} = x(2 + xy)e^{xy}, \\\\\n\\frac{\\partial F_2}{\\partial x}(x, y) &= 2xe^{xy} + x^2 ye^{xy} = x(2 + xy)e^{xy}.\n\\end{aligned}\n$$\n\nVillkoret är alltså uppfyllt, så vi söker en potential $\\phi(x, y)$ sådan att $\\nabla\\phi = \\mathbf{F}$. Vi får då\n\n$$\n\\begin{cases} \\frac{\\partial\\phi}{\\partial x}(x, y) = (1 + xy)e^{xy}, \\\\[1mm] \\frac{\\partial\\phi}{\\partial y}(x, y) = x^2 e^{xy}. \\end{cases}\n$$\n\n<!-- ark 4 V -->\nEftersom $\\dfrac{\\partial}{\\partial x}(xe^{xy}) = (1 + xy)e^{xy}$ så kan vi ta\n\n$$\n\\begin{aligned}\n\\phi(x, y) &= xe^{xy} + C(y), \\\\\n\\frac{\\partial\\phi}{\\partial y}(x, y) &= x^2 e^{xy} + C'(y).\n\\end{aligned}\n$$\n\nJämförelse med den andra ekvationen ger\n\n$$\nC'(y) = 0, \\qquad C(y) = K.\n$$\n\nEn potential är därför $\\phi(x, y) = xe^{xy} + K$.\n\n> **Svar:** $\\mathbf{F}$ är konservativt och en potential är $\\phi(x, y) = xe^{xy} + K$.\n\n**(d)** Vi betraktar nu vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} \\frac{2xy}{x^2 + e^z} \\\\ \\ln(x^2 + e^z) \\\\ \\frac{ye^z}{x^2 + e^z} \\end{pmatrix}.\n$$\n\nFör ett konservativt vektorfält i tre variabler är det nödvändigt att\n\n$$\n\\frac{\\partial F_1}{\\partial y} = \\frac{\\partial F_2}{\\partial x}, \\qquad \\frac{\\partial F_1}{\\partial z} = \\frac{\\partial F_3}{\\partial x}, \\qquad \\frac{\\partial F_2}{\\partial z} = \\frac{\\partial F_3}{\\partial y}.\n$$\n\nVi beräknar:\n\n$$\n\\begin{aligned}\n\\frac{\\partial F_1}{\\partial y}(x, y, z) &= \\frac{2x}{x^2 + e^z}, & \\frac{\\partial F_2}{\\partial x}(x, y, z) &= \\frac{2x}{x^2 + e^z}, \\\\\n\\frac{\\partial F_1}{\\partial z}(x, y, z) &= -\\frac{2xye^z}{(x^2 + e^z)^2}, & \\frac{\\partial F_3}{\\partial x}(x, y, z) &= -\\frac{2xye^z}{(x^2 + e^z)^2}, \\\\\n\\frac{\\partial F_2}{\\partial z}(x, y, z) &= \\frac{e^z}{x^2 + e^z}, & \\frac{\\partial F_3}{\\partial y}(x, y, z) &= \\frac{e^z}{x^2 + e^z}.\n\\end{aligned}\n$$\n\nAlla tre villkor är alltså uppfyllda, så vi söker en potential $\\phi(x, y, z)$ sådan att $\\nabla\\phi = \\mathbf{F}$. Det ger\n\n$$\n\\begin{cases}\n\\frac{\\partial\\phi}{\\partial x}(x, y, z) = \\frac{2xy}{x^2 + e^z}, \\\\[1mm]\n\\frac{\\partial\\phi}{\\partial y}(x, y, z) = \\ln(x^2 + e^z), \\\\[1mm]\n\\frac{\\partial\\phi}{\\partial z}(x, y, z) = \\frac{ye^z}{x^2 + e^z}.\n\\end{cases}\n$$\n\nDen andra ekvationen är enklast att integrera, vilket ger\n\n$$\n\\begin{aligned}\n\\phi(x, y, z) &= y\\ln(x^2 + e^z) + C(x, z), \\\\\n\\frac{\\partial\\phi}{\\partial x}(x, y, z) &= y\\frac{2x}{x^2 + e^z} + \\frac{\\partial C}{\\partial x}(x, z).\n\\end{aligned}\n$$\n\n<!-- ark 4 H -->\nJämförelse med den första ekvationen ger\n\n$$\n\\frac{\\partial C}{\\partial x}(x, z) = 0.\n$$\n\nPå samma sätt ger derivering med avseende på $z$\n\n$$\n\\frac{\\partial\\phi}{\\partial z}(x, y, z) = y\\frac{e^z}{x^2 + e^z} + \\frac{\\partial C}{\\partial z}(x, z),\n$$\n\noch jämförelse med den tredje ekvationen ger\n\n$$\n\\frac{\\partial C}{\\partial z}(x, z) = 0.\n$$\n\nAlltså är $C$ konstant, och en potential är $\\phi(x, y, z) = y\\ln(x^2 + e^z) + K$.\n\n> **Svar:** $\\mathbf{F}$ är konservativt och en potential är $\\phi(x, y, z) = y\\ln(x^2 + e^z) + K$.\n\n**(e)** Vi betraktar nu vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} 2xz \\\\ -3yx \\\\ zy \\end{pmatrix}.\n$$\n\nFör ett konservativt vektorfält i tre variabler måste bland annat följande villkor vara uppfyllt: $\\dfrac{\\partial F_1}{\\partial y} = \\dfrac{\\partial F_2}{\\partial x}$. Här får vi\n\n$$\n\\frac{\\partial F_1}{\\partial y}(x, y, z) = 0, \\qquad \\frac{\\partial F_2}{\\partial x}(x, y, z) = -3y.\n$$\n\nDessa är inte lika i allmänhet. Alltså är det nödvändiga villkoret inte uppfyllt.\n\n> **Svar:** $\\mathbf{F}$ är inte konservativt.\n\nSammanfattningsvis är fälten i deluppgift (a), (c) och (d) konservativa, medan fälten i deluppgift (b) och (e) inte är det.",
+    "kallor": [
+      {
+        "dokument": "PS4_sammanfattning",
+        "sidor": "ark 3–4"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{F}$ är konservativt och en potential är $\\phi(x, y) = x^2 y - \\dfrac{y^3}{3} + K$.",
+      "korrekt_md": "Ja. $\\phi(x, y) = x^2 y - \\tfrac{y^3}{3} + K$",
+      "maskinlasbart": "x**2*y - y**3/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej",
+        "polynom"
+      ],
+      "plats_i_losning": "ark 3, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\mathbf{F}$ är inte konservativt.",
+      "korrekt_md": "Nej ($\\partial F_1/\\partial y = x \\ne 2x = \\partial F_2/\\partial x$).",
+      "maskinlasbart": "False",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej"
+      ],
+      "plats_i_losning": "ark 3, Svar under (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\mathbf{F}$ är konservativt och en potential är $\\phi(x, y) = xe^{xy} + K$.",
+      "korrekt_md": "Ja. $\\phi(x, y) = xe^{xy} + K$",
+      "maskinlasbart": "x*exp(x*y)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej",
+        "uttryck-e"
+      ],
+      "plats_i_losning": "ark 4, Svar under (c)"
+    },
+    {
+      "del": "d",
+      "officiellt_md": "$\\mathbf{F}$ är konservativt och en potential är $\\phi(x, y, z) = y\\ln(x^2 + e^z) + K$.",
+      "korrekt_md": "Ja. $\\phi(x, y, z) = y\\ln(x^2 + e^z) + K$",
+      "maskinlasbart": "y*log(x**2 + exp(z))",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej",
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "ark 4, Svar under (d)"
+    },
+    {
+      "del": "e",
+      "officiellt_md": "$\\mathbf{F}$ är inte konservativt.",
+      "korrekt_md": "Nej ($\\partial F_1/\\partial y = 0 \\ne -3y = \\partial F_2/\\partial x$).",
+      "maskinlasbart": "False",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej"
+      ],
+      "plats_i_losning": "ark 4, Svar under (e)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS4_u1.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS4_u1.py`.\n\nRotationerna räknas ut, och potentialerna för (a), (c) och (d) kontrolleras.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "konservativt-falt-potential"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Nödvändiga villkor för konservativa fält och bestämning av potential genom integration."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Fem fält: är de konservativa, och vilken är i så fall potentialen?\n- **Konstruktion:** (c) är fältet i PS4 u4. (d) och (e) är tredimensionella. (e) återkommer i PS5 u1a.\n\n- **Adams:** 16.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_seminarie_PS4_u4",
+        "typ": "samma-objekt",
+        "not_md": "$\\mathbf F = (1 + xy)e^{xy}\\mathbf i + x^2e^{xy}\\mathbf j$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS5_u1",
+        "typ": "samma-objekt",
+        "not_md": "$\\mathbf F = 2xz\\,\\mathbf i - 3yx\\,\\mathbf j + zy\\,\\mathbf k$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Fem fält: avgör om fältet är konservativt och bestäm i så fall en potential. (a) ger $x^2y - \\tfrac{y^3}{3}$; (b) och (e) faller på villkoret $\\partial F_1/\\partial y \\ne \\partial F_2/\\partial x$ (respektive en rotationskomponent); (c) ger $xe^{xy}$, lättast genom att integrera $F_2$ i $y$; (d) är tredimensionellt och ger $y\\ln(x^2 + e^z)$. Varje del är en kort rutinuppgift; samlat blir det mer räkning, men varje del är lättare än okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1,
+      "c": 2,
+      "d": 2,
+      "e": 1
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "(a), (c), (d) konservativa; (b), (e) inte",
+    "svarsform": "ja/nej med potentialer",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS4_u1.md",
+        "sha256": "96eee2513c48b56f0713228f44ad72cf2c795e3fdb79e8abd235056b93913c92"
+      },
+      {
+        "fil": "Övningar optimerade/PS4.md",
+        "sha256": "331defd0536c27073b72658ed56e0087c822864f9e1ad591d1f042ae1e162630"
+      },
+      {
+        "fil": "Övningar optimerade/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].md",
+        "sha256": "62d5c81fe25a0ec9265eb7385d2b5bd9c75c08b3919ef562be40b43094ee5b5f"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

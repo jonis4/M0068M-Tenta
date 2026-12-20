@@ -1,0 +1,1 @@
+f(P) = 8  grad = [-24, 12]  (a) riktning [-2, 1]  (b) riktning [12, 24] / [-12, -24]

@@ -1,0 +1,152 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-03-13_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-03-13",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största och minsta värde av $x^2$ på en sned ellips",
+  "kort": "Lagrange: extremvärden på en ellips",
+  "uppgift": {
+    "text_md": "Bestäm extremvärden för funktionen\n\n$$\nf(x, y) = x^2\n$$\n\nunder bivillkoret att $(x, y)$ är en punkt på kurvan $17x^2 + 12xy + 8y^2 = 100$. Ange också i vilka punkter som extremvärden till $f$ antas.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250313_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**3.** $f_{\\max} = f(2\\sqrt{2}, -3/\\sqrt{2}) = f(-2\\sqrt{2}, 3/\\sqrt{2}) = 8$,\n$f_{\\min} = f(0, \\pm 5/\\sqrt{2}) = 0$.",
+    "kallor": [
+      {
+        "dokument": "tenta250313_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_{\\max} = f(2\\sqrt{2}, -3/\\sqrt{2}) = f(-2\\sqrt{2}, 3/\\sqrt{2}) = 8$\n\n$f_{\\min} = f(0, \\pm 5/\\sqrt{2}) = 0$",
+      "korrekt_md": "Största värdet $8$ antas i $\\left(2\\sqrt2, -\\tfrac{3}{\\sqrt2}\\right)$ och $\\left(-2\\sqrt2, \\tfrac{3}{\\sqrt2}\\right)$; minsta värdet $0$ antas i $\\left(0, \\pm\\tfrac{5}{\\sqrt2}\\right)$.",
+      "maskinlasbart": "[8, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, svar 3"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-03-13_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-03-13_u3.py`.\n\nLagranges system löses med sympy.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "lagrange-bivillkor"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor med Lagranges metod."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "14.3 Example (s. 786–787): närmaste och avlägsnaste punkt på kurvan 17x² + 12xy + 8y² = 100",
+    "koppling": "modifierad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Extremvärden av $x^2$ på en roterad ellips.\n- **Konstruktion:** max $8$ och min $0$ med irrationella punkter. Fyra punkter. Svar med punkter efterfrågas.\n\n- **Adams:** 14.3 Example (s. 786–787): närmaste och avlägsnaste punkt på kurvan 17x² + 12xy + 8y² = 100, alltså `modifierad`. Samma bivillkorskurva. Adams har målfunktionen $x^2 + y^2$ (avstånd), tentan har $x^2$. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Lagrange med bivillkoret $17x^2 + 12xy + 8y^2 = 100$: systemet kräver att $\\lambda$ elimineras och ger fallet $x = 0$ plus en andragradsekvation, med fyra punkter att jämföra. Mer räkning än randgenomsökningen i maj u1 och okt u1.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$f_{\\max} = 8$ i $(\\pm 2\\sqrt2, \\mp 3/\\sqrt2)$; $f_{\\min} = 0$ i $(0, \\pm 5/\\sqrt2)$",
+    "svar_omraknat": "max 8 i ±(2√2, -3/√2); min 0 i (0, ±5/√2)",
+    "svarsform": "heltal (med punkter)",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3",
+        "svar_md": "$f_{\\max} = 8$ i $(\\pm 2\\sqrt2, \\mp 3/\\sqrt2)$; $f_{\\min} = 0$ i $(0, \\pm 5/\\sqrt2)$",
+        "kalla": "tentor optimerade/tenta250313_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-03-13_u3.md",
+        "sha256": "1ba61b6ef71aed8aca1a3cbb1e8029937612b46983c84ea37a4f4aace5e8668a"
+      },
+      {
+        "fil": "tentor optimerade/tenta250313_svar.md",
+        "sha256": "94749c9fc2fcd721cc5873a50ce512c5f9ab5fd10aa2344bba97f0689138c54a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

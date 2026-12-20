@@ -1,0 +1,327 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-08-27_u4",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-08-27",
+  "kurs": "M0068M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Kedjeregeln i polära koordinater: temperatur på ett golv",
+  "kort": "Kedjeregeln i polära koordinater, partiella derivator, riktningsderivata",
+  "uppgift": {
+    "text_md": "<!-- s. 2 -->\nTeknologen Kleopatra utför temperaturmätning på ytan av ett plant marmorgolv. Golvet upptar rektangeln\n\n$$\n0 \\le x \\le 6,\\ 0 \\le y \\le 5\n$$\n\ndär längdenheten är meter (m). Temperaturen $T$ beror inte på tiden $t$ men är inte konstant utan varierar över golvet. Kleopatra konstaterar att $T$ kan behandlas som en funktion av $x$ och $y$ eller som en funktion av de polära koordinaterna $r$ och $\\theta$.\n\n**a)** Uttryck de partiella derivatorna $\\partial T/\\partial r$ och $\\partial T/\\partial\\theta$ i $\\partial T/\\partial x$, $\\partial T/\\partial y$, $x$ och $y$. (2 p)\n\nGenom mätningar i och kring punkten $P:\\ (x, y) = (4, 3)$ drar Kleopatra slutsatsen att följande gäller i $P$:\n\n$$\nT = 16\\ ^\\circ\\mathrm{C}, \\qquad \\frac{\\partial T}{\\partial r} = 2\\ ^\\circ\\mathrm{C/m}, \\qquad \\frac{\\partial T}{\\partial y} = 5\\ ^\\circ\\mathrm{C/m}.\n$$\n\nLängdenheten är meter (m) och temperaturenheten är grader Celsius ($^\\circ$C).\n\n**b)** Räkna ut värdena också på $\\partial T/\\partial x$ och $\\partial T/\\partial\\theta$ i punkten $P$. Använd korrekta enheter. (2 p)\n\n**c)** Beräkna riktningsderivatan av $T$ i punkten $P$ och i riktningen från $P$ mot (1 p)\n\n$$\nQ:\\ (x, y) = (5, 5).\n$$\n\nLägg märke till att riktningsvektorn $\\overrightarrow{PQ}$ inte är en enhetsvektor.",
+    "ingress_md": "<!-- s. 2 -->\nTeknologen Kleopatra utför temperaturmätning på ytan av ett plant marmorgolv. Golvet upptar rektangeln\n\n$$\n0 \\le x \\le 6,\\ 0 \\le y \\le 5\n$$\n\ndär längdenheten är meter (m). Temperaturen $T$ beror inte på tiden $t$ men är inte konstant utan varierar över golvet. Kleopatra konstaterar att $T$ kan behandlas som en funktion av $x$ och $y$ eller som en funktion av de polära koordinaterna $r$ och $\\theta$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Uttryck de partiella derivatorna $\\partial T/\\partial r$ och $\\partial T/\\partial\\theta$ i $\\partial T/\\partial x$, $\\partial T/\\partial y$, $x$ och $y$. (2 p)\n\nGenom mätningar i och kring punkten $P:\\ (x, y) = (4, 3)$ drar Kleopatra slutsatsen att följande gäller i $P$:\n\n$$\nT = 16\\ ^\\circ\\mathrm{C}, \\qquad \\frac{\\partial T}{\\partial r} = 2\\ ^\\circ\\mathrm{C/m}, \\qquad \\frac{\\partial T}{\\partial y} = 5\\ ^\\circ\\mathrm{C/m}.\n$$\n\nLängdenheten är meter (m) och temperaturenheten är grader Celsius ($^\\circ$C).\n",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Räkna ut värdena också på $\\partial T/\\partial x$ och $\\partial T/\\partial\\theta$ i punkten $P$. Använd korrekta enheter. (2 p)\n",
+        "poang": 2
+      },
+      {
+        "del": "c",
+        "markor": "**c)** ",
+        "text_md": "Beräkna riktningsderivatan av $T$ i punkten $P$ och i riktningen från $P$ mot (1 p)\n\n$$\nQ:\\ (x, y) = (5, 5).\n$$\n\nLägg märke till att riktningsvektorn $\\overrightarrow{PQ}$ inte är en enhetsvektor.",
+        "poang": 1
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta",
+        "sidor": "2"
+      },
+      {
+        "dokument": "M0055M",
+        "sidor": "3–5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Beroendeträd: $T$ beror av $x$ och $y$, som var och en beror av $r$ och $\\theta$. Dessutom en skiss av en punkt i planet med polära koordinater $r$ och $\\theta$.",
+      "beskrivning_md": "Beroendeträd: $T$ beror av $x$ och $y$, som var och en beror av $r$ och $\\theta$. Dessutom en skiss av en punkt i planet med polära koordinater $r$ och $\\theta$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Beroendeträd: T överst, grenar till x och y, och var och en av dem grenar till r och θ.",
+            "exakthet": "ungefarlig",
+            "stil": "grön",
+            "orientering": null
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Liten skiss nere till vänster: xy-axlar och en sträcka från origo till en punkt (prick), märkt r, med vinkeln θ mot x-axeln.",
+            "exakthet": "ungefarlig",
+            "stil": "grön och svart",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "T",
+            "placering": "överst i trädet"
+          },
+          {
+            "text": "x",
+            "placering": "trädet, vänster gren"
+          },
+          {
+            "text": "y",
+            "placering": "trädet, höger gren"
+          },
+          {
+            "text": "r",
+            "placering": "trädets löv (två gånger)"
+          },
+          {
+            "text": "θ",
+            "placering": "trädets löv (två gånger)"
+          },
+          {
+            "text": "r",
+            "placering": "skissen, vid sträckan"
+          },
+          {
+            "text": "θ",
+            "placering": "skissen, vid vinkeln"
+          },
+          {
+            "text": "x",
+            "placering": "skissen, x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "skissen, y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "beroendeträd T → (x, y) → (r, θ)",
+          "skiss av en punkt med polära koordinater"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "6"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 6 -->\n**a)**\n\n> **[Handritad figur]** Beroendeträd: $T$ beror av $x$ och $y$, som var och en beror av $r$ och $\\theta$. Dessutom en skiss av en punkt i planet med polära koordinater $r$ och $\\theta$.\n\n$$\nT = f(x, y) = f(r\\cos\\theta, r\\sin\\theta), \\qquad \\begin{cases} x = r\\cos\\theta \\\\ y = r\\sin\\theta \\end{cases}\n$$\n\n$$\n\\begin{aligned}\n(1) \\quad \\frac{\\partial T}{\\partial r} &= \\frac{\\partial T}{\\partial x}\\frac{\\partial x}{\\partial r} + \\frac{\\partial T}{\\partial y}\\frac{\\partial y}{\\partial r} = \\frac{\\partial T}{\\partial x}\\cos\\theta + \\frac{\\partial T}{\\partial y}\\sin\\theta \\\\\n&= \\frac{\\partial T}{\\partial x} \\cdot \\frac{x}{\\sqrt{x^2 + y^2}} + \\frac{\\partial T}{\\partial y} \\cdot \\frac{y}{\\sqrt{x^2 + y^2}} \\\\[2mm]\n(2) \\quad \\frac{\\partial T}{\\partial \\theta} &= \\frac{\\partial T}{\\partial x}\\frac{\\partial x}{\\partial \\theta} + \\frac{\\partial T}{\\partial y}\\frac{\\partial y}{\\partial \\theta} = \\frac{\\partial T}{\\partial x}(-r\\sin\\theta) + \\frac{\\partial T}{\\partial y}r\\cos\\theta \\\\\n&= -\\frac{\\partial T}{\\partial x} \\cdot y + \\frac{\\partial T}{\\partial y} \\cdot x\n\\end{aligned}\n$$\n\n**b)** I $P:\\ (x, y) = (4, 3)$ är $\\sqrt{x^2 + y^2} = 5$ och enligt (1) och $\\frac{\\partial T}{\\partial r} = 2$ gäller:\n\n$$\n2 = \\frac{\\partial T}{\\partial x} \\cdot \\frac{4}{5} + 5 \\cdot \\frac{3}{5}\n\\iff 4\\frac{\\partial T}{\\partial x} = 10 - 15 = -5\n\\iff \\boxed{\\frac{\\partial T}{\\partial x} = -\\frac{5}{4}\\ ^\\circ\\mathrm{C/m}}\n$$\n\nFör att finna $\\partial T/\\partial\\theta$ använder vi nu (2):\n\n$$\n\\boxed{\\frac{\\partial T}{\\partial \\theta} = -\\left( -\\frac{5}{4} \\right) \\cdot 3 + 5 \\cdot 4 = \\frac{15}{4} + 20 = \\frac{95}{4}\\ ^\\circ\\mathrm{C}}\n$$\n\n<!-- s. 7 -->\n**c)** Riktningsvektorn är\n\n$$\n\\overrightarrow{PQ} = \\begin{bmatrix} 5 - 4 \\\\ 5 - 3 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix},\n$$\n\nsom normeras till\n\n$$\n\\hat{v} = \\frac{1}{\\sqrt{5}}\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}\n$$\n\nVidare är gradienten av $T$ i punkten $P$:\n\n$$\n\\nabla T(P) = \\begin{bmatrix} \\partial T/\\partial x \\\\ \\partial T/\\partial y \\end{bmatrix} = \\begin{bmatrix} -5/4 \\\\ 5 \\end{bmatrix} = \\frac{5}{4}\\begin{bmatrix} -1 \\\\ 4 \\end{bmatrix}\n$$\n\nDen sökta riktningsderivatan ges av\n\n$$\n\\begin{aligned}\nD_{\\hat{v}}T(P) &= \\nabla T(P) \\cdot \\hat{v} = \\frac{5}{4}\\begin{bmatrix} -1 \\\\ 4 \\end{bmatrix} \\cdot \\frac{1}{\\sqrt{5}}\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix} \\\\\n&= \\frac{5}{4\\sqrt{5}}(-1 + 8) = \\frac{7\\sqrt{5}}{4}\\ ^\\circ\\mathrm{C/m}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "6–7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{\\partial T}{\\partial x} \\cdot \\frac{x}{\\sqrt{x^2 + y^2}} + \\frac{\\partial T}{\\partial y} \\cdot \\frac{y}{\\sqrt{x^2 + y^2}}$\n\n$-\\frac{\\partial T}{\\partial x} \\cdot y + \\frac{\\partial T}{\\partial y} \\cdot x$",
+      "korrekt_md": "$\\dfrac{\\partial T}{\\partial r} = \\dfrac{x}{\\sqrt{x^2 + y^2}}\\dfrac{\\partial T}{\\partial x} + \\dfrac{y}{\\sqrt{x^2 + y^2}}\\dfrac{\\partial T}{\\partial y}$ och $\\dfrac{\\partial T}{\\partial \\theta} = -y\\dfrac{\\partial T}{\\partial x} + x\\dfrac{\\partial T}{\\partial y}$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 6, sista raderna i (1) och (2)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{\\partial T}{\\partial x} = -\\frac{5}{4}\\ ^\\circ\\mathrm{C/m}$\n\n$\\frac{\\partial T}{\\partial \\theta} = -\\left( -\\frac{5}{4} \\right) \\cdot 3 + 5 \\cdot 4 = \\frac{15}{4} + 20 = \\frac{95}{4}\\ ^\\circ\\mathrm{C}$",
+      "korrekt_md": "$\\dfrac{\\partial T}{\\partial x} = -\\dfrac{5}{4}$ °C/m och $\\dfrac{\\partial T}{\\partial \\theta} = \\dfrac{95}{4}$ °C (per radian).",
+      "maskinlasbart": "[-5/4, 95/4]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "enhet"
+      ],
+      "plats_i_losning": "s. 6, inramat under b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\frac{5}{4\\sqrt{5}}(-1 + 8) = \\frac{7\\sqrt{5}}{4}\\ ^\\circ\\mathrm{C/m}$",
+      "korrekt_md": "$D_{\\hat{\\mathbf{v}}}T(P) = \\dfrac{7\\sqrt{5}}{4}$ °C/m",
+      "maskinlasbart": "7*sqrt(5)/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rotuttryck",
+        "enhet"
+      ],
+      "plats_i_losning": "s. 7, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-08-27_u4.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-08-27_u4.py`.\n\nDet linjära ekvationssystemet i $P = (4, 3)$ ger samma värden.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kedjeregeln",
+      "riktningsderivata-gradient",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      3,
+      5
+    ],
+    "knep": [
+      "berattelseinramning",
+      "pythagoreisk-punkt"
+    ],
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Kedjeregeln för T(x, y) med x = r cos θ, y = r sin θ ger ∂T/∂r och ∂T/∂θ."
+      },
+      {
+        "id": "13.3",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Värdena på de partiella derivatorna ∂T/∂x och ∂T/∂θ i P, med enheter."
+      },
+      {
+        "id": "13.7",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Riktningsderivata som gradienten gånger den normerade riktningsvektorn."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "13.5",
+      "13.3",
+      "13.7"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "13.5, 13.7, 15.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kedjeregeln i polära koordinater, derivator ur givna värden och riktningsderivata.\n- **Knep:** `berattelseinramning` (\"Teknologen Kleopatra\" och ett marmorgolv). `pythagoreisk-punkt`: $P = (4, 3)$ ger $r = 5$, så $\\cos\\theta$ och $\\sin\\theta$ blir rationella.\n- **Konstruktion:** \"omvänd\" uppgift där $\\partial T/\\partial r$ och $\\partial T/\\partial y$ är givna och $\\partial T/\\partial x$ ska bestämmas. Kräver enheter (°C/m och °C per radian). Riktningen $\\overrightarrow{PQ} = (1, 2)$ är inte en enhetsvektor, och uppgiften påpekar det (\"Lägg märke till …\").\n\n- **Adams:** 13.5, 13.7, 15.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 61.1,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Ankare 12 av 18 (lättast = 1), kriteriesumma 6/10. Kedjeregeln mellan kartesiska och polära koordinater, inbäddad i en berättelse med enheter. (a) är samma moment som PS1 u10 (nivå 2) och har därför nivå 2 som deluppgift (beslut 2026-12-19). (b) kräver att man löser ut $T_x$ ur sambandet för $T_r$ – åt andra hållet än vanligt – och anger enheter; (c) kräver att $\\overrightarrow{PQ}$ normeras. Många steg men lite räkning.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3,
+      "c": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $T_r = T_x\\frac{x}{\\sqrt{x^2+y^2}} + T_y\\frac{y}{\\sqrt{x^2+y^2}}$, $\\; T_\\theta = -yT_x + xT_y$; (b) $\\partial T/\\partial x = -\\frac{5}{4}$ °C/m, $\\; \\partial T/\\partial\\theta = \\frac{95}{4}$ °C (per radian); (c) $D_{\\hat{v}}T(P) = \\frac{7\\sqrt{5}}{4}$ °C/m",
+    "svar_omraknat": "T_x = -5/4 °C/m, T_θ = 95/4 °C, D_v T = 7√5/4 °C/m",
+    "svarsform": "rationella tal med enheter, rotuttryck",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-08-27_u4.md",
+        "sha256": "c076ce17ce8c6984ffe96021adf4894fe1274bf55c988bfcefba886b762b37a2"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta.md",
+        "sha256": "09751c2cb07cab4197c3228a1dad6ccea3233950e1a52e0f5539edcc15edf58a"
+      },
+      {
+        "fil": "tentor optimerade/M0055M.md",
+        "sha256": "06e55c974943e967304eb3838ad32f97c277d0a08641ca9b825eb6110ce4f941"
+      },
+      {
+        "fil": "tentor optimerade/scan_strom_2026-09-16-10-53-54.md",
+        "sha256": "501e2c89c25dc2d7b3c29ac0b03083c808c6ff0eb576a0775a2233e48bd122ac"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

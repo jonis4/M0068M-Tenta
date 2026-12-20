@@ -1,0 +1,64 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta C, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på en halv cirkelskiva",
+  "kort": "Max/min på halv cirkelskiva (kritisk punkt + randen)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Det största värdet är $f(1, \\pm\\sqrt3) = 1$, det minsta är $f\\left( \\frac32, 0 \\right) = -\\frac94$.",
+      "korrekt_md": "Största värdet är $f(1, \\pm\\sqrt3) = 1$ och minsta värdet är $f\\left(\\tfrac32, 0\\right) = -\\tfrac94$.",
+      "maskinlasbart": "[1, -9/4]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "punkter"
+      ],
+      "plats_i_losning": "Uppgift 1, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i två delar."
+      }
+    ],
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta C söker max och min med ett numeriskt rutnät över halvskivan och räknar f(1, √3) = 1 och f(3/2, 0) = −9/4 exakt (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Max och min av $xy^2 + x^2 - 3x$ på den halva cirkelskivan: en inre kritisk punkt, cirkelbågen (där $y^2 = 4 - x^2$ ger en funktion av $x$) och sträckan $x = 0$. Samma mall som aug u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

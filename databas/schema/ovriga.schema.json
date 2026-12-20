@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ovriga.schema.json",
+  "title": "Övriga entiteter",
+  "description": "Scheman för de mindre filerna. Varje fil är ett objekt {\"schemaversion\": 1, \"poster\": [...]}, där posterna följer motsvarande $defs.",
+  "$defs": {
+    "fil": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schemaversion", "beskrivning", "poster"],
+      "properties": {
+        "schemaversion": { "const": 1 },
+        "beskrivning": { "type": "string" },
+        "kalla": { "type": "string" },
+        "poster": { "type": "array" },
+        "fran_fritext": { "type": "object", "description": "Bara i svarsformer.json: förra projektets fritextvärden → grundformer.", "additionalProperties": { "type": "array", "items": { "type": "string" } } }
+      }
+    },
+
+    "kategori": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "namn", "kortnamn", "ordning", "beskrivning_md", "riktig_tenta"],
+      "properties": {
+        "id": { "$ref": "gemensamt.schema.json#/$defs/kategori" },
+        "namn": { "type": "string" },
+        "kortnamn": { "type": "string" },
+        "ordning": { "type": "integer" },
+        "beskrivning_md": { "$ref": "gemensamt.schema.json#/$defs/md" },
+        "riktig_tenta": { "type": "boolean", "description": "false för seminarier och AI-tentor." }
+      }
+    },
+
+    "person": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "namn", "roll_md"],
+      "properties": {
+        "id": { "$ref": "gemensamt.schema.json#/$defs/id" },
+        "namn": { "type": "string" },
+        "roll_md": { "$ref": "gemensamt.schema.json#/$defs/md" }
+      }
+    },
+
+    "dokument": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "fil", "sha256", "typ", "ursprung", "sidor", "konverterad", "konverterad_sha256", "beskrivning", "kopia_av"],
+      "properties": {
+        "id": { "$ref": "gemensamt.schema.json#/$defs/id" },
+        "fil": { "type": "string", "description": "Originalfilen relativt kallmaterial/." },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "typ": { "enum": ["tenta", "losningar", "tenta+losningar", "seminarium", "seminarium-svar", "seminarium-sammanfattning", "ai-tenta", "ai-losning", "ai-motivering", "ai-kontrollskript", "bok"] },
+        "ursprung": { "enum": ["klassrum", "LTU-arkiv", "genererad", "bok"] },
+        "sidor": { "anyOf": [{ "type": "integer" }, { "type": "null" }] },
+        "konverterad": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "Kontrollerad .md-konvertering relativt kallmaterial/." },
+        "konverterad_sha256": { "anyOf": [{ "type": "string", "pattern": "^[0-9a-f]{64}$" }, { "type": "null" }] },
+        "beskrivning": { "type": "string" },
+        "kopia_av": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "Dokument-id om det här är en kopia av samma tenta (t.ex. LTU-arkivets kopia)." }
+      }
+    },
+
+    "uppgiftstyp": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "namn", "kursplanmoment"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "namn": { "type": "string" },
+        "kursplanmoment": { "type": "array", "items": { "type": "integer", "minimum": 1, "maximum": 9 } }
+      }
+    },
+
+    "kursplanmoment": {
+      "type": "object", "additionalProperties": false,
+      "required": ["nr", "text"],
+      "properties": { "nr": { "type": "integer", "minimum": 1, "maximum": 9 }, "text": { "type": "string" } }
+    },
+
+    "knep": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "beskrivning_md", "stilmarkor", "metodval"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-zA-Z0-9-]+$" },
+        "beskrivning_md": { "$ref": "gemensamt.schema.json#/$defs/md" },
+        "stilmarkor": { "type": "boolean", "description": "true = stilmarkör, inte ett matematiskt knep." },
+        "metodval": { "type": "boolean", "description": "true = metodval i lösningen, inte i uppgiften." }
+      }
+    },
+
+    "svarsform": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "namn"],
+      "properties": { "id": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "namn": { "type": "string" } }
+    },
+
+    "kapitel": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "titel", "modul", "i_kursverktyget"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^\\d{1,2}\\.\\d{1,2}$" },
+        "titel": { "type": "string" },
+        "modul": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "Kursverktygets modul-id (m1–m5), null om avsnittet inte finns där." },
+        "i_kursverktyget": { "type": "boolean" }
+      }
+    },
+
+    "avvikelse": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "dokument", "kalla_md", "uppgifter", "uppg_md", "star_i_originalet_md", "bor_vara_md", "paverkar_svaret", "paverkar_md", "upptackt_md", "status_md"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^AV-\\d+$" },
+        "dokument": { "type": "array", "items": { "type": "string" } },
+        "kalla_md": { "type": "string", "description": "Kolumnen 'Källa' ordagrant." },
+        "uppgifter": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" }, "description": "Tom om avvikelsen gäller ett helt dokument." },
+        "uppg_md": { "type": "string" },
+        "star_i_originalet_md": { "type": "string" },
+        "bor_vara_md": { "type": "string" },
+        "paverkar_svaret": { "type": "boolean" },
+        "paverkar_md": { "type": "string" },
+        "upptackt_md": { "type": "string" },
+        "status_md": { "type": "string" }
+      }
+    },
+
+    "konverteringsfel": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "kolumner"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^KF-\\d+$" },
+        "kolumner": { "type": "object", "description": "Tabellraden ur analys/konverteringsfel.md, kolumn för kolumn och ordagrant." },
+        "uppgifter": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" } }
+      }
+    },
+
+    "likhet": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "uppgifter", "typ", "gemensamt_md", "andrat_md", "kalla"],
+      "properties": {
+        "id": { "type": "string" },
+        "uppgifter": { "type": "array", "minItems": 2, "items": { "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" } },
+        "typ": { "enum": ["kopia", "variant", "samma-mall", "samma-objekt", "liknande-ide"] },
+        "gemensamt_md": { "type": "string" },
+        "andrat_md": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+        "kalla": { "type": "string" }
+      }
+    },
+
+    "dokumentation": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "titel", "beskrivning", "fil", "kalla", "kalla_sha256", "galler"],
+      "properties": {
+        "id": { "type": "string" },
+        "titel": { "type": "string" },
+        "beskrivning": { "type": "string" },
+        "fil": { "type": "string", "description": "Kopia av texten under databas/dokumentation/." },
+        "kalla": { "type": "string", "description": "Sökväg i kallmaterial/, eller databas/manuellt/dokumentation/… för texter skrivna i projektet." },
+        "kalla_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "galler": { "type": "array", "items": { "type": "string" }, "description": "Kategorier eller tillfällen som texten gäller." }
+      }
+    }
+  }
+}

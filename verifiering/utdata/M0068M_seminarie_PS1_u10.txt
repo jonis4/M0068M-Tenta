@@ -1,0 +1,2 @@
+z_th - (-r sin f1 + r cos f2) = 0   z_r - (cos f1 + sin f2) = 0
+z_th - (-r sin f1 + r cos f2) = 0   z_r - (cos f1 + sin f2) = 0

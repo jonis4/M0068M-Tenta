@@ -1,0 +1,306 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-08-28_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-08-28",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 4,
+  "titel": "Största och minsta värde på en rektangel",
+  "kort": "Max/min på rektangel (kritisk punkt + randen)",
+  "uppgift": {
+    "text_md": "Bestäm maximivärdet och minimivärdet av funktionen $f(x, y) = x + 2y - xy$ på rektangelområdet $R:\\ 0 \\le x \\le 3,\\ 0 \\le y \\le 2$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250828_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Rektangeln $R$ (skrafferad) med hörn i $(0,0)$, $(3,0)$, $(3,2)$, $(0,2)$; linjerna $x = 3$ och $y = 2$ markerade.",
+      "beskrivning_md": "Rektangeln $R$ (skrafferad) med hörn i $(0,0)$, $(3,0)$, $(3,2)$, $(0,2)$; linjerna $x = 3$ och $y = 2$ markerade.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Linjerna x = 3 och y = 2 utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Rektangeln R, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "skraffering",
+            "orientering": null,
+            "ekvation_md": "$0 \\le x \\le 3,\\ 0 \\le y \\le 2$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Överkanten y = 2 och högerkanten x = 3.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svart",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "y = 2",
+            "placering": "till höger om överkanten"
+          },
+          {
+            "text": "R",
+            "placering": "till höger om rektangeln"
+          },
+          {
+            "text": "x = 3",
+            "placering": "under högerkanten"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad rektangel i första kvadranten"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250828_losn.pdf s. 5, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250828_losn",
+        "sidor": "5"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Rektangelns rand: $C_1:\\ y = 0$ (nederkant), $C_2:\\ x = 3$ (höger), $C_3:\\ y = 2$ (överkant), $C_4:\\ x = 0$ (vänster), genomlöpt moturs.",
+      "beskrivning_md": "Rektangelns rand: $C_1:\\ y = 0$ (nederkant), $C_2:\\ x = 3$ (höger), $C_3:\\ y = 2$ (överkant), $C_4:\\ x = 0$ (vänster), genomlöpt moturs.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "stracka",
+            "beskrivning": "Rektangelns fyra sidor, med en pil på varje sida.",
+            "exakthet": "ungefarlig",
+            "stil": "svart",
+            "orientering": "moturs: nederkanten åt höger, högerkanten uppåt, överkanten åt vänster, vänsterkanten nedåt"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "C₁: y = 0",
+            "placering": "under nederkanten"
+          },
+          {
+            "text": "C₂ = x = 3",
+            "placering": "till höger"
+          },
+          {
+            "text": "C₃: y = 2",
+            "placering": "ovanför överkanten"
+          },
+          {
+            "text": "C₄:",
+            "placering": "till vänster, med pil mot vänsterkanten"
+          },
+          {
+            "text": "x = 0",
+            "placering": "under C₄"
+          }
+        ],
+        "syns_i_figuren": [
+          "rektangelns rand i fyra namngivna delar"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Pilen på vänsterkanten syns inte tydligt i 80 dpi; etiketten C₄ har en pil som pekar mot kanten."
+        ],
+        "kontrollerad_mot": "tenta250828_losn.pdf s. 5, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250828_losn",
+        "sidor": "5"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$f(x, y) = x + 2y - xy$. Området är en rektangel.\n\n> **[Handritad figur]** Rektangeln $R$ (skrafferad) med hörn i $(0,0)$, $(3,0)$, $(3,2)$, $(0,2)$; linjerna $x = 3$ och $y = 2$ markerade.\n\nExtremvärden kan antas i tre slags punkter\n\n**1) Kritiska punkter**\n\n$$\n\\begin{cases} f_x = 1 - y = 0 \\\\ f_y = 2 - x = 0 \\end{cases} \\iff \\begin{cases} y = 1 \\\\ x = 2 \\end{cases} \\implies f \\text{ har en k.p. } (2, 1)\n$$\n\n$$\nf(2, 1) = 2 + 2 \\cdot 1 - 2 \\cdot 1 = \\underline{2}\n$$\n\n**2) Singulära punkter.** Sådana saknas, ty $f_x$ och $f_y$ är def. överallt.\n\n**3) Randpunkter.** Randen till $R$ består av fyra räta linjer\n\n> **[Handritad figur]** Rektangelns rand: $C_1:\\ y = 0$ (nederkant), $C_2:\\ x = 3$ (höger), $C_3:\\ y = 2$ (överkant), $C_4:\\ x = 0$ (vänster), genomlöpt moturs.\n\n<!-- s. 6 -->\n$C_1:\\ y = 0$ $(0 \\le x \\le 3)$\n\n$$\ng_1(x) = f(x, 0) = x + 2 \\cdot 0 - x \\cdot 0 = x \\quad (\\text{växande funktion!}), \\qquad g_1(0) = \\underline{0}\\ (\\text{minsta!}),\\ g_1(3) = \\underline{3}\\ (\\text{största!})\n$$\n\n$C_2:\\ x = 3$ $(0 \\le y \\le 2)$\n\n$$\ng_2(y) = f(3, y) = 3 + 2y - 3y = 3 - y \\quad (\\text{avtagande!}), \\qquad g_2(0) = \\underline{3}\\ (\\text{största!}),\\ g_2(2) = \\underline{1}\\ (\\text{minsta!})\n$$\n\n$C_3:\\ y = 2$ $(0 \\le x \\le 3)$\n\n$$\ng_3(x) = f(x, 2) = x + 2 \\cdot 2 - x \\cdot 2 = 4 - x \\quad (\\text{avtagande!}), \\qquad g_3(0) = \\underline{4}\\ (\\text{största!}),\\ g_3(3) = \\underline{1}\\ (\\text{minsta!})\n$$\n\n$C_4:\\ x = 0$ $(0 \\le y \\le 2)$\n\n$$\ng_4(y) = 0 + 2y - 0 \\cdot y = 2y \\quad (\\text{växande!}), \\qquad g_4(0) = \\underline{0}\\ (\\text{minsta!}),\\ g_4(2) = \\underline{4}\\ (\\text{största!})\n$$\n\nKandidater till största värde: $2$, $3$, $\\boxed{4}$. Kandidater till minsta värde: $2$, $\\boxed{0}$, $1$.\n\n> **Svar:** Största värdet är $f(0, 2) = 4$. Minsta värdet är $f(0, 0) = 0$.",
+    "kallor": [
+      {
+        "dokument": "tenta250828_losn",
+        "sidor": "5–6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Största värdet är $f(0, 2) = 4$. Minsta värdet är $f(0, 0) = 0$.",
+      "korrekt_md": "Största värdet är $f(0, 2) = 4$ och minsta värdet är $f(0, 0) = 0$.",
+      "maskinlasbart": "[4, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-08-28_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-08-28_u2.py`.\n\nKontrollerat med ett numeriskt rutnät.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i fyra delar."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "14.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Max och min av $x + 2y - xy$ på en rektangel.\n- **Knep:** `bivillkor-forenklar-f`: linjär längs varje sida.\n- **Konstruktion:** den inre punkten $(2, 1)$ ger $2$. Svaren är $4$ och $0$ i hörnen.\n\n- **Adams:** 14.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u3",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u3",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Max och min av $x + 2y - xy$ på en rektangel: en inre kritisk punkt och fyra randsidor där $f$ blir linjär. Inga knep; fällan är att glömma hörnen. Lättare än maj u1 och okt u1, eftersom randfunktionerna är linjära.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$f_{\\max} = f(0,2) = 4$, $f_{\\min} = f(0,0) = 0$",
+    "svar_omraknat": "max f(0, 2) = 4, min f(0, 0) = 0",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2",
+        "svar_md": "$f_{\\max} = f(0,2) = 4$, $f_{\\min} = f(0,0) = 0$",
+        "kalla": "tentor optimerade/tenta250828_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-08-28_u2.md",
+        "sha256": "da080240eb92683da9f35e17a74449770012b7bd7804f162e629094a1b9df6f0"
+      },
+      {
+        "fil": "tentor optimerade/tenta250828_losn.md",
+        "sha256": "2e8aee85110aa30faaca8c3d144f7dfd0d9870ac9929fce9038ddb1d63e13844"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

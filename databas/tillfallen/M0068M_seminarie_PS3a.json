@@ -1,0 +1,57 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3a",
+  "kategori": "problemseminarium",
+  "typ": "seminarium",
+  "namn": "Problemseminarium 3a",
+  "kurs": "M0068M",
+  "datum": null,
+  "datum_not": "V26 (John Fabricius)",
+  "kurskoder_forsattsblad": [],
+  "jourhavande_ordagrant": null,
+  "antal_uppgifter": 8,
+  "totalpoang": null,
+  "betygsgranser": null,
+  "skrivtid_h": null,
+  "hjalpmedel": null,
+  "uppgifter": [
+    "M0068M_seminarie_PS3a_u1",
+    "M0068M_seminarie_PS3a_u2",
+    "M0068M_seminarie_PS3a_u3",
+    "M0068M_seminarie_PS3a_u4",
+    "M0068M_seminarie_PS3a_u5",
+    "M0068M_seminarie_PS3a_u6",
+    "M0068M_seminarie_PS3a_u7",
+    "M0068M_seminarie_PS3a_u8"
+  ],
+  "alternativa_uppgifter": [],
+  "fragedokument": [
+    {
+      "dokument": "PS3a",
+      "sidor": "1–4"
+    }
+  ],
+  "losningsdokument": [
+    {
+      "dokument": "PS3a_svar",
+      "sidor": "1–4"
+    }
+  ],
+  "losning_typ": "officiell",
+  "forfattare": {
+    "uppgifter": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losningar": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "ai": null,
+  "beskrivning_md": "Dubbelintegraler. Uppgifter av tentamenskaraktär med lösningsförslag av John Fabricius. Ingen poäng.",
+  "anmarkningar": [],
+  "osakert": []
+}

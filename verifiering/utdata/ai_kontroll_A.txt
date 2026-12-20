@@ -1,0 +1,17 @@
+A1 max: beräknat 16, facit 16 -> stämmer
+A1 min: beräknat -9, facit -9 -> stämmer
+A1 max (rutnät): beräknat 16, facit 16 -> stämmer
+A1 min (rutnät): beräknat -9, facit -9 -> stämmer
+A2a gradient i (2,1): [3, 4]
+A2a största riktningsderivata: beräknat 5, facit 5 -> stämmer
+A2b kritisk punkt {x: 0, y: 0}: egenvärden [-7.60555127546399, -0.3944487245360107] -> lokalt max
+A2b kritisk punkt {x: 1/2, y: 3/4}: egenvärden [-5.54138126514911, 0.5413812651491099] -> sadelpunkt
+A3a (Monte Carlo): beräknat 1.133412443, facit 1.133575554324811 -> stämmer
+A3a (sympy, variabelbyte): beräknat 1.133575554, facit 1.133575554324811 -> stämmer
+A3b: beräknat 50.26548246, facit 50.26548245743669 -> stämmer
+A4: beräknat 100.5309649, facit 100.53096491487338 -> stämmer
+A5a rot F = [2 - a, 0, 0] -> noll endast för a = [2]
+A5c (direkt längs kurvan, numeriskt): beräknat 8, facit 8 -> stämmer
+A6: beräknat 27.09623664, facit 27.096236637211966 -> stämmer
+
+Alla stämmer

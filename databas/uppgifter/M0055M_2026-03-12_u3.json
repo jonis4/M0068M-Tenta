@@ -1,0 +1,448 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-03-12_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-03-12",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 4,
+  "titel": "Största och minsta värde på triangel",
+  "kort": "Största/minsta värde på område (triangel)",
+  "uppgift": {
+    "text_md": "> **[Figur]** Den skuggade triangeln $T$ med hörn i $(-2, 1)$, $(2, 1)$ och $(-2, 5)$: en rätvinklig triangel med vertikal sida längs $x = -2$, horisontell sida längs $y = 1$ och hypotenusan längs $x + y = 3$.\n\nBestäm maximi- och minimivärdet av funktionen\n\n$$\nf(x, y) = 1 + xy - 2x + y\n$$\n\npå det triangulära området $T$ med hörn i punkterna $(-2, 1)$, $(2, 1)$ och $(-2, 5)$ (se figur).",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Den skuggade triangeln $T$ med hörn i $(-2, 1)$, $(2, 1)$ och $(-2, 5)$: en rätvinklig triangel med vertikal sida längs $x = -2$, horisontell sida längs $y = 1$ och hypotenusan längs $x + y = 3$.",
+      "beskrivning_md": "Den skuggade triangeln $T$: en rätvinklig triangel med lodrät sida till vänster om $y$-axeln, vågrät sida ovanför $x$-axeln och hypotenusa som går ned åt höger och korsar $y$-axeln. Figuren har inga koordinater; enligt texten är hörnen $(-2, 1)$, $(2, 1)$ och $(-2, 5)$.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -2.5,
+              2.5
+            ],
+            "y": [
+              -0.5,
+              5.5
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, fylld.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå fyllning, svart kontur",
+            "orientering": null,
+            "koordinater": [
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                -2,
+                5
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Triangelns tre hörn markerade med svarta prickar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                -2,
+                5
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "T",
+            "placering": "i triangeln, till vänster om y-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "rätvinklig triangel med lodrät sida till vänster om y-axeln och vågrät sida ovanför x-axeln",
+          "y-axeln går genom triangeln"
+        ],
+        "harlett": [
+          "hörnens koordinater och hypotenusan x + y = 3 (ur uppgiftstexten, står inte i figuren)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf s. 2, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta260312_losn",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Triangeln $T$ med hörn $(-2,1)$, $(2,1)$, $(-2,5)$ och den kritiska punkten $(-1,2)$ inuti; randen består av $C_1$ (nederkant $y = 1$), $C_2$ (hypotenusan $y = 3 - x$) och $C_3$ (vänsterkant $x = -2$).",
+      "beskrivning_md": "Triangeln $T$ med hörn $(-2,1)$, $(2,1)$, $(-2,5)$ och den kritiska punkten $(-1,2)$ inuti; randen består av $C_1$ (nederkant $y = 1$), $C_2$ (hypotenusan $y = 3 - x$) och $C_3$ (vänsterkant $x = -2$).",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -2.5,
+              2.5
+            ],
+            "y": [
+              0,
+              5.5
+            ]
+          },
+          "skalstreck": "Skalstreck på x-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                -2,
+                5
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Den kritiska punkten inuti triangeln.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prick",
+            "orientering": null,
+            "koordinater": [
+              -1,
+              2
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(-2,5)",
+            "placering": "övre vänstra hörnet"
+          },
+          {
+            "text": "(-2,1)",
+            "placering": "nedre vänstra hörnet"
+          },
+          {
+            "text": "(2,1)",
+            "placering": "nedre högra hörnet"
+          },
+          {
+            "text": "(-1,2)",
+            "placering": "vid den inre punkten"
+          },
+          {
+            "text": "C₁",
+            "placering": "under nederkanten"
+          },
+          {
+            "text": "C₂: y = 3−x",
+            "placering": "vid hypotenusan"
+          },
+          {
+            "text": "C₃",
+            "placering": "till vänster, med pil mot vänsterkanten"
+          },
+          {
+            "text": "T",
+            "placering": "vid hypotenusan"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "triangel med hörnkoordinater utskrivna",
+          "randen märkt C₁, C₂, C₃"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf, sidan som bild (110 dpi, detaljer 300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta260312_losn",
+        "sidor": "7"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritade småskisser]** I högermarginalen vid $C_1$, $C_2$ och $C_3$ finns små skisser av graferna: en fallande sträcka ($g_1$), en nedåtvänd båge ($g_2$) och en fallande sträcka ($g_3$).",
+      "beskrivning_md": "I högermarginalen vid $C_1$, $C_2$ och $C_3$ finns små skisser av graferna: en fallande sträcka ($g_1$), en nedåtvänd båge ($g_2$) och en fallande sträcka ($g_3$).",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "g₁: fallande sträcka med prickar i ändarna.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "g₂: nedåtvänd båge med prickar i ändarna.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "g₃: fallande sträcka med prickar i ändarna.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "tre små grafskisser i högermarginalen, en vid varje randdel"
+        ],
+        "harlett": [
+          "att skisserna visar g₁, g₂ och g₃ (placeringen bredvid respektive rad)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf, sidan som bild (110 dpi, detaljer 300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta260312_losn",
+        "sidor": "7"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "Kritiska punkter fås av\n\n$$\n\\begin{cases} f_x = y - 2 = 0 \\\\ f_y = x + 1 = 0 \\end{cases} \\implies \\begin{cases} x = -1 \\\\ y = 2 \\end{cases}\n\\qquad f(-1, 2) = 1 - 2 + 2 + 2 = \\underline{3} \\quad (\\text{inre punkt})\n$$\n\nSingulärapunkter: saknas\n\n> **[Handritad figur]** Triangeln $T$ med hörn $(-2,1)$, $(2,1)$, $(-2,5)$ och den kritiska punkten $(-1,2)$ inuti; randen består av $C_1$ (nederkant $y = 1$), $C_2$ (hypotenusan $y = 3 - x$) och $C_3$ (vänsterkant $x = -2$).\n\n**Randundersökning:**\n\n> **[Handritade småskisser]** I högermarginalen vid $C_1$, $C_2$ och $C_3$ finns små skisser av graferna: en fallande sträcka ($g_1$), en nedåtvänd båge ($g_2$) och en fallande sträcka ($g_3$).\n\n$C_1:\\ y = 1$, $-2 \\le x \\le 2$\n\n$$\ng_1(x) = f(x, 1) = 1 + x - 2x + 1 = 2 - x \\quad (\\text{avtagande}), \\qquad g_1(-2) = \\underline{4}\\ (\\max),\\ g_1(2) = \\underline{0}\\ (\\min)\n$$\n\n$C_2:\\ y = 3 - x$, $-2 \\le x \\le 2$\n\n$$\ng_2(x) = f(x, 3 - x) = 1 + x(3 - x) - 2x + 3 - x = 4 - x^2, \\qquad g_2'(x) = -2x = 0 \\implies x = 0 \\ (\\text{lok. max.})\n$$\n\n$$\ng_2(-2) = g_2(2) = \\underline{0}\\ (\\min), \\qquad g_2(0) = \\underline{4}\\ (\\max).\n$$\n\n$C_3:\\ x = -2$, $1 \\le y \\le 5$\n\n$$\ng_3(y) = f(-2, y) = 1 - 2y + 4 + y = 5 - y \\quad (\\text{avtagande}), \\qquad g_3(1) = \\underline{4}\\ (\\max),\\ g_3(5) = \\underline{0}\\ (\\min)\n$$\n\n> **Svar:** $f_{\\max} = 4$ antas i $(-2, 1)$ och $(0, 3)$. $f_{\\min} = 0$ antas i $(2, 1)$ och $(-2, 5)$.",
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_{\\max} = 4$ antas i $(-2, 1)$ och $(0, 3)$. $f_{\\min} = 0$ antas i $(2, 1)$ och $(-2, 5)$.",
+      "korrekt_md": "Största värdet $4$ antas i $(-2, 1)$ och $(0, 3)$; minsta värdet $0$ antas i $(2, 1)$ och $(-2, 5)$.",
+      "maskinlasbart": "[4, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 7, sista raderna (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-03-12_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-03-12_u3.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nsympy ger kandidaterna $(-1, 2) \\mapsto 3$, hörnen och $(0, 3)$ på hypotenusan. Kontrollerat numeriskt på ett rutnät: max $4.0$, min $0.0$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i tre delar."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "14.2 övn. 6 (s. 783)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Största och minsta värde på en triangel, alltså `extremvarden-kompakt-omrade`.\n- **Knep:** `bivillkor-forenklar-f`: på varje sida blir $f$ en funktion av en variabel.\n  - $y = 1$ ger $2 - x$, alltså linjär.\n  - $y = 3 - x$ ger $4 - x^2$.\n  - $x = -2$ ger $5 - y$, alltså linjär.\n- **Konstruktion:**\n  - Den inre kritiska punkten $(-1, 2)$ ger $3$, vilket ligger mellan max och min.\n  - Max $4$ och min $0$ antas vardera i två punkter. Det är en symmetri som kommer av $4 - x^2$ på hypotenusan.\n- **Lösningsmetod:** kritiska punkter, singulära punkter och sedan randundersökning sida för sida ($C_1$, $C_2$, $C_3$), med små skisser av graferna i marginalen.\n\n- **Adams:** 14.2 övn. 6 (s. 783), alltså `liknande-ide`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u3",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u2",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Max och min på en triangel: en inre kritisk punkt och tre randsidor, där $f$ blir linjär på två och en nedåtvänd parabel ($4 - x^2$) på hypotenusan. Samma mall som okt u1 men med enklare randfunktioner.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "f_max = 4 i (-2, 1) och (0, 3); f_min = 0 i (2, 1) och (-2, 5)",
+    "svar_omraknat": "f_max = 4 i (-2, 1) och (0, 3); f_min = 0 i (2, 1) och (-2, 5)",
+    "svarsform": "heltal (med punkter)",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3",
+        "svar_md": "$f_{\\max} = 4$ i $(-2,1)$ och $(0,3)$; $f_{\\min} = 0$ i $(2,1)$ och $(-2,5)$",
+        "kalla": "tentor optimerade/tenta260312_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-03-12_u3.md",
+        "sha256": "6fc70128d5beb4455b41e94a99664c1a65810d3ad15b9e246b7ba0fee4bba78d"
+      },
+      {
+        "fil": "tentor optimerade/tenta260312_losn.md",
+        "sha256": "27289b217244ad5dbfe352714cbf47606846b5058cfed87daa2096d88fb71b99"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

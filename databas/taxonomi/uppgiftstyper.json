@@ -1,0 +1,174 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "Kontrollerad lista över uppgiftstyper (samma 24 värden som förra analysen). Kursplanmomenten per typ är en hjälp för översikter.",
+  "poster": [
+    {
+      "id": "extremvarden-kompakt-omrade",
+      "namn": "Största och minsta värde på kompakt område",
+      "kursplanmoment": [
+        5
+      ]
+    },
+    {
+      "id": "lagrange-bivillkor",
+      "namn": "Optimering med bivillkor (Lagrange)",
+      "kursplanmoment": [
+        5
+      ]
+    },
+    {
+      "id": "kritiska-punkter-klassificering",
+      "namn": "Kritiska punkter och klassificering",
+      "kursplanmoment": [
+        5
+      ]
+    },
+    {
+      "id": "riktningsderivata-gradient",
+      "namn": "Gradient och riktningsderivata",
+      "kursplanmoment": [
+        5
+      ]
+    },
+    {
+      "id": "kedjeregeln",
+      "namn": "Kedjeregeln",
+      "kursplanmoment": [
+        3
+      ]
+    },
+    {
+      "id": "tangentplan-normal-linjar-approximation",
+      "namn": "Tangentplan, normal och linjär approximation",
+      "kursplanmoment": [
+        4
+      ]
+    },
+    {
+      "id": "taylorutveckling",
+      "namn": "Taylorutveckling",
+      "kursplanmoment": [
+        3
+      ]
+    },
+    {
+      "id": "grans-kontinuitet-differentierbarhet",
+      "namn": "Gränsvärde, kontinuitet och differentierbarhet",
+      "kursplanmoment": [
+        2
+      ]
+    },
+    {
+      "id": "kurvor-ytor-parametrisering",
+      "namn": "Kurvor, ytor och parametrisering",
+      "kursplanmoment": [
+        1
+      ]
+    },
+    {
+      "id": "dubbelintegral",
+      "namn": "Dubbelintegral",
+      "kursplanmoment": [
+        6
+      ]
+    },
+    {
+      "id": "trippelintegral",
+      "namn": "Trippelintegral",
+      "kursplanmoment": [
+        6
+      ]
+    },
+    {
+      "id": "polara-koordinater",
+      "namn": "Polära koordinater",
+      "kursplanmoment": [
+        6
+      ]
+    },
+    {
+      "id": "cylindriska-koordinater",
+      "namn": "Cylindriska koordinater",
+      "kursplanmoment": [
+        6
+      ]
+    },
+    {
+      "id": "sfariska-koordinater",
+      "namn": "Sfäriska koordinater",
+      "kursplanmoment": [
+        6
+      ]
+    },
+    {
+      "id": "variabelbyte-jacobian",
+      "namn": "Variabelbyte och jacobian",
+      "kursplanmoment": [
+        6
+      ]
+    },
+    {
+      "id": "volym-massa-tillampning",
+      "namn": "Volym, massa och andra tillämpningar",
+      "kursplanmoment": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "kurvintegral",
+      "namn": "Kurvintegral",
+      "kursplanmoment": [
+        7
+      ]
+    },
+    {
+      "id": "konservativt-falt-potential",
+      "namn": "Konservativt fält och potential",
+      "kursplanmoment": [
+        7
+      ]
+    },
+    {
+      "id": "greens-sats",
+      "namn": "Greens sats",
+      "kursplanmoment": [
+        7
+      ]
+    },
+    {
+      "id": "flodesintegral",
+      "namn": "Flödesintegral",
+      "kursplanmoment": [
+        8
+      ]
+    },
+    {
+      "id": "parametriserad-yta",
+      "namn": "Parametriserad yta",
+      "kursplanmoment": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "gauss-sats",
+      "namn": "Gauss sats (divergenssatsen)",
+      "kursplanmoment": [
+        8
+      ]
+    },
+    {
+      "id": "stokes-sats",
+      "namn": "Stokes sats",
+      "kursplanmoment": [
+        8
+      ]
+    },
+    {
+      "id": "annat",
+      "namn": "Annat (beskrivs i analysen)",
+      "kursplanmoment": []
+    }
+  ]
+}

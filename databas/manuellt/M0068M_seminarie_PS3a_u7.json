@@ -1,0 +1,138 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3a, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral över en romb med symmetri",
+  "kort": "Dubbelintegral med symmetrier (udda term, spegling i y = x)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$48\\left[ \\frac{x^3}{3} - \\frac{x^4}{4} \\right]_{x=0}^{1} = 4$",
+      "korrekt_md": "$4$",
+      "maskinlasbart": "4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 4, uppgift 7, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Symmetrier: xy-termen ger noll, x² och y² ger samma integral, och romben delas i fyra trianglar."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Hörnens koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Romben Q (en kvadrat vriden 45°), fylld.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "ljusblå fyllning, svarta kanter",
+            "orientering": null,
+            "ekvation_md": "$|x| + |y| \\le 1$",
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                -1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(0, 1)",
+            "placering": "till höger om övre hörnet"
+          },
+          {
+            "text": "(1, 0)",
+            "placering": "under högra hörnet"
+          },
+          {
+            "text": "(−1, 0)",
+            "placering": "under vänstra hörnet"
+          },
+          {
+            "text": "(0, −1)",
+            "placering": "till höger om nedre hörnet"
+          },
+          {
+            "text": "Q",
+            "placering": "i första kvadranten"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå romb centrerad i origo med hörnen på axlarna"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "PS3a.pdf s. 3, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med den blå romben $Q:\\ |x| + |y| \\le 1$ (en kvadrat vriden $45^\\circ$), centrerad i origo, med hörnen $(1, 0)$, $(0, 1)$, $(-1, 0)$ och $(0, -1)$ utskrivna på axlarna."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 4/10. $\\iint_Q (7x^2 + 3xy + 5y^2)\\, dA$ över romben $|x| + |y| \\le 1$. Tipset räknar upp symmetrilinjerna, men man måste själv använda dem: $3xy$ är udda och försvinner, och speglingen i $y = x$ ger $\\iint y^2 = \\iint x^2$, så integralen blir $12\\iint_Q x^2 = 48\\int_0^1 (x^2 - x^3)\\, dx = 4$. Symmetriargument av samma slag som i aug u3 (b), men utan ordningsbytet; ungefär som okt u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

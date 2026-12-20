@@ -1,0 +1,304 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-03-13_u5",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-03-13",
+  "kurs": "M0055M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Area av tvärsnitt och volym genom skivning",
+  "kort": "Tvärsnittsarea (styckvis) + volym genom skivning",
+  "uppgift": {
+    "text_md": "<!-- s. 3 -->\n> **[Figur: tvärsnittet $D(z)$]** I $xy$-planet: linjerna $x = 1$, $x = 3$, $y = 1$, $y = 3$ (heldragna), samt tre omärkta streckade linjer, en lodrät, en vågrät och en diagonal. Enligt texten är de $x = z$, $y = z$ och $x + y = z$. Det skuggade tvärsnittet $D(z)$ är kvadraten $1 \\le x \\le z$, $1 \\le y \\le z$ där det nedre vänstra hörnet är avskuret av linjen $x + y = z$.\n\nDet tredimensionella området $U$ kan skivas i $z$-led med tvärsnitt $D(z)$ enligt\n\n$$\nU:\\ \\begin{cases} 1 \\le z \\le 3 \\\\ (x, y) \\in D(z), \\end{cases}\n$$\n\ndär tvärsnittet (se figur ovan) beskrivs av\n\n$$\nD(z):\\ 1 \\le x \\le z,\\ 1 \\le y \\le z,\\ z \\le x + y.\n$$\n\n- (a) Beräkna arean av $D(z)$ för $1 \\le z \\le 3$.\n- (b) Beräkna volymen av området $U$.",
+    "ingress_md": "<!-- s. 3 -->\n> **[Figur: tvärsnittet $D(z)$]** I $xy$-planet: linjerna $x = 1$, $x = 3$, $y = 1$, $y = 3$ (heldragna), samt tre omärkta streckade linjer, en lodrät, en vågrät och en diagonal. Enligt texten är de $x = z$, $y = z$ och $x + y = z$. Det skuggade tvärsnittet $D(z)$ är kvadraten $1 \\le x \\le z$, $1 \\le y \\le z$ där det nedre vänstra hörnet är avskuret av linjen $x + y = z$.\n\nDet tredimensionella området $U$ kan skivas i $z$-led med tvärsnitt $D(z)$ enligt\n\n$$\nU:\\ \\begin{cases} 1 \\le z \\le 3 \\\\ (x, y) \\in D(z), \\end{cases}\n$$\n\ndär tvärsnittet (se figur ovan) beskrivs av\n\n$$\nD(z):\\ 1 \\le x \\le z,\\ 1 \\le y \\le z,\\ z \\le x + y.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna arean av $D(z)$ för $1 \\le z \\le 3$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna volymen av området $U$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250313_svar",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: tvärsnittet $D(z)$]** I $xy$-planet: linjerna $x = 1$, $x = 3$, $y = 1$, $y = 3$ (heldragna), samt tre omärkta streckade linjer, en lodrät, en vågrät och en diagonal. Enligt texten är de $x = z$, $y = z$ och $x + y = z$. Det skuggade tvärsnittet $D(z)$ är kvadraten $1 \\le x \\le z$, $1 \\le y \\le z$ där det nedre vänstra hörnet är avskuret av linjen $x + y = z$.",
+      "beskrivning_md": "Tvärsnittet $D(z)$ i $xy$-planet. Heldragna linjer: $x = 1$, $x = 3$, $y = 1$ och $y = 3$. Tre omärkta streckade linjer: en lodrät ($x = z$), en vågrät ($y = z$) och en diagonal ($x + y = z$), som tillsammans bildar en streckad triangel. Det blå tvärsnittet är kvadraten $1 \\le x \\le z$, $1 \\le y \\le z$ där det nedre vänstra hörnet är avskuret av den diagonala linjen; figuren visar alltså ett $z$ mellan $2$ och $3$.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": false,
+          "skalstreck": "Inga axlar; linjerna x = 1, x = 3, y = 1, y = 3 är utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "linje",
+            "beskrivning": "Lodräta linjerna x = 1 och x = 3.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svarta, heldragna",
+            "orientering": null,
+            "ekvation_md": "$x = 1,\\ x = 3$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Vågräta linjerna y = 1 och y = 3.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svarta, heldragna",
+            "orientering": null,
+            "ekvation_md": "$y = 1,\\ y = 3$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Lodrät streckad linje mellan x = 1 och x = 3.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "streckad",
+            "orientering": null,
+            "ekvation_md": "$x = z$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Vågrät streckad linje mellan y = 1 och y = 3.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "streckad",
+            "orientering": null,
+            "ekvation_md": "$y = z$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Diagonal streckad linje som skär av tvärsnittets nedre vänstra hörn; den bildar en streckad triangel med de andra två streckade linjerna.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "streckad",
+            "orientering": null,
+            "ekvation_md": "$x + y = z$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Tvärsnittet D(z): kvadraten 1 ≤ x, y ≤ z utan det avskurna hörnet.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå fyllning, kraftig kant",
+            "orientering": null,
+            "ekvation_md": "$1 \\le x \\le z,\\ 1 \\le y \\le z,\\ x + y \\ge z$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "y = 3",
+            "placering": "till höger om linjen"
+          },
+          {
+            "text": "y = 1",
+            "placering": "till höger om linjen"
+          },
+          {
+            "text": "x = 1",
+            "placering": "under linjen"
+          },
+          {
+            "text": "x = 3",
+            "placering": "under linjen"
+          },
+          {
+            "text": "D(z)",
+            "placering": "mitt i tvärsnittet"
+          }
+        ],
+        "syns_i_figuren": [
+          "fyra heldragna linjer som bildar ett rutnät",
+          "tre omärkta streckade linjer (lodrät, vågrät, diagonal)",
+          "blått tvärsnitt med avskuret nedre vänstra hörn"
+        ],
+        "harlett": [
+          "de streckade linjernas ekvationer (ur texten)"
+        ],
+        "osakert": [
+          "Figuren visar ett z mellan 2 och 3 (hörnet är avskuret)."
+        ],
+        "kontrollerad_mot": "tenta250313_svar.pdf s. 3, övre halvan av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250313_svar",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**5.** (a) Om $1 \\le z \\le 2$ $D(z)$ så är $D(z)$ en kvadrat. Om $2 < z \\le 3$ så är $D(z)$ en kvadrat minus en triangel triangel. Således är arean\n\n$$\n|D(z)| = \\begin{cases} (z - 1)^2 & (1 \\le z < 2) \\\\ (z - 1)^2 - \\frac{(z - 2)^2}{2} & (2 \\le z \\le 3). \\end{cases}\n$$\n\n(b) Volymen av $U$ är\n\n$$\n|U| = \\int_{z=1}^{3}\\iint_{D(z)} dx\\, dy\\, dz = \\int_1^3 |D(z)|\\, dz = \\int_1^3 (z - 1)^2\\, dx - \\frac{1}{2}\\int_2^3 (z - 2)^2\\, dx = \\frac{15}{6} \\text{ v.e.}\n$$\n\n> **[Anm. vid konvertering]** Skrivfel i originalet: i 5(a) står ett överflödigt \"$D(z)$\" efter \"$1 \\le z \\le 2$\", och \"triangel\" är dubblerat. I 5(b) ska \"$dx$\" vara $dz$ i de två sista integralerna. Se `analys/avvikelser.md` AV-11.",
+    "kallor": [
+      {
+        "dokument": "tenta250313_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$|D(z)| = \\begin{cases} (z - 1)^2 & (1 \\le z < 2) \\\\ (z - 1)^2 - \\frac{(z - 2)^2}{2} & (2 \\le z \\le 3). \\end{cases}$",
+      "korrekt_md": "$|D(z)| = (z - 1)^2$ för $1 \\le z \\le 2$ och $|D(z)| = (z - 1)^2 - \\tfrac12 (z - 2)^2$ för $2 \\le z \\le 3$ (en kvadrat, respektive en kvadrat minus en triangel)",
+      "maskinlasbart": "Piecewise(((z - 1)**2, z < 2), ((z - 1)**2 - (z - 2)**2/2, True))",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "styckvis"
+      ],
+      "plats_i_losning": "s. 6, svar 5 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{15}{6}$",
+      "korrekt_md": "$\\dfrac{5}{2}$",
+      "maskinlasbart": "5/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 6, svar 5 (b), sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-03-13_u5.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-03-13_u5.py`.\n\nArean kontrolleras numeriskt vid $z = 1.5$ och $2.5$. Volymen kontrolleras med Monte Carlo ($2.503$).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "skivning-tvarsnitt"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Volymen genom skivning i z-led: integralen av tvärsnittsarean."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "15.5, 15.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Arean av tvärsnittet $D(z)$ och volym via skivning.\n- **Knep:** `skivning-tvarsnitt`: en kvadrat, eller en kvadrat minus en triangel.\n- **Konstruktion:** styckvis area. Svaret är $15/6$ (oförkortat i originalet).\n\n- **Adams:** 15.5, 15.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. Volym genom skivning: tvärsnittet $D(z)$ är en kvadrat för $z \\le 2$ och en kvadrat minus en triangel för $z \\ge 2$, vilket ger en styckvis area. Insikten är fallindelningen (figuren hjälper); integralerna är enkla polynom. Ovanligare upplägg än standardvolymerna, ungefär som maj u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-11",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-11): där står \"Om $1 \\le z \\le 2$ $D(z)$ så är …\", \"triangel triangel\", samt $\\int (z-1)^2\\,dx$ och $\\int (z-2)^2\\,dx$; bör vara utan överflödigt $D(z)$, ett \"triangel\", $dz$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\lvert D(z) \\rvert = (z-1)^2$ för $1 \\le z < 2$; $(z-1)^2 - \\frac{(z-2)^2}{2}$ för $2 \\le z \\le 3$; (b) Volym $= \\frac{15}{6}$",
+    "svar_omraknat": "(a) (z-1)² resp. (z-1)² - (z-2)²/2; (b) 15/6",
+    "svarsform": "styckvis uttryck; rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "5a",
+        "svar_md": "$\\lvert D(z) \\rvert = (z-1)^2$ för $1 \\le z < 2$; $(z-1)^2 - \\frac{(z-2)^2}{2}$ för $2 \\le z \\le 3$",
+        "kalla": "tentor optimerade/tenta250313_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "5b",
+        "svar_md": "Volym $= \\frac{15}{6}$",
+        "kalla": "tentor optimerade/tenta250313_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-03-13_u5.md",
+        "sha256": "dd15cf5856afa0a8a2b3cddcb753998aaf5f091829ecae0650fe55cf8f893575"
+      },
+      {
+        "fil": "tentor optimerade/tenta250313_svar.md",
+        "sha256": "94749c9fc2fcd721cc5873a50ce512c5f9ab5fd10aa2344bba97f0689138c54a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

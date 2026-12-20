@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M problemseminarium 1, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Riktningsderivata för en rationell funktion",
+  "kort": "Riktningsderivata (normera riktningen)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$D_{\\hat{\\mathbf{v}}} f(1, 1) = \\nabla f(1, 1) \\cdot \\hat{\\mathbf{v}} = \\frac{1}{\\sqrt{2}}$",
+      "korrekt_md": "$\\dfrac{1}{\\sqrt2} = \\dfrac{\\sqrt2}{2}$",
+      "maskinlasbart": "1/sqrt(2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 2, uppgift 8, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Riktningsderivata som skalärprodukt mellan gradienten och den normerade riktningen."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Riktningsderivatan av $\\frac{x^2}{1 + xy}$ i $(1, 1)$ längs $\\mathbf i - \\mathbf j$. Kvotregeln ger lite räkning och fällan är att normera $\\mathbf v$. Lättare än maj u2, där riktningsderivatan bara är deluppgift (a).",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

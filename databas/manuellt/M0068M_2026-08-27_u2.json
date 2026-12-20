@@ -1,0 +1,241 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M 2026-08-27, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på halv cirkelskiva",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Det största värdet är $f(\\pm 3, 0) = 81$, det minsta är $f(0, -2) = -48$.",
+      "korrekt_md": "Största värdet är $f(\\pm 3, 0) = 81$ och minsta värdet är $f(0, -2) = -48$.",
+      "maskinlasbart": "[81, -48]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 3, sista raden (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i två delar."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -3.5,
+              3.8
+            ],
+            "y": [
+              -3.4,
+              1.2
+            ]
+          },
+          "skalstreck": "−3 och 3 vid x-axeln (ovanför axeln), −3 på y-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Nedre halvan av cirkelskivan med radie 3, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 9,\\ y \\le 0$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Nedre halvcirkeln från (−3, 0) via (0, −3) till (3, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, heldragen",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 = 9,\\ y \\le 0$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Diametern längs x-axeln från (−3, 0) till (3, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, kraftig",
+            "orientering": null,
+            "ekvation_md": "$y = 0,\\ -3 \\le x \\le 3$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "-3",
+            "placering": "ovanför x-axeln vid vänstra ändpunkten"
+          },
+          {
+            "text": "3",
+            "placering": "ovanför x-axeln vid högra ändpunkten"
+          },
+          {
+            "text": "-3",
+            "placering": "på y-axeln vid halvcirkelns lägsta punkt"
+          },
+          {
+            "text": "Radie 3",
+            "placering": "till höger om bågen"
+          },
+          {
+            "text": "K",
+            "placering": "nere till höger, med pil in i området"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "halv cirkelskiva under x-axeln, skrafferad",
+          "axlarna gröna, kurvorna svarta"
+        ],
+        "harlett": [
+          "att området är x² + y² ≤ 9, y ≤ 0 (ur uppgiftstexten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l2",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -3.5,
+              3.8
+            ],
+            "y": [
+              -3.4,
+              1.2
+            ]
+          },
+          "skalstreck": "−3 och 3 vid x-axeln, −3 på y-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "stracka",
+            "beskrivning": "γ₁: diametern på x-axeln från (−3, 0) till (3, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, kraftig",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$y = 0,\\ -3 \\le x \\le 3$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "γ₂: nedre halvcirkeln med radie 3.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, heldragen",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$x^2 + y^2 = 9,\\ y \\le 0$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Området, svagt skrafferat.",
+            "exakthet": "ungefarlig",
+            "stil": "grön skraffering",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "γ₁",
+            "placering": "ovanför x-axeln, med pil mot diametern"
+          },
+          {
+            "text": "γ₂",
+            "placering": "nedanför, med pil mot bågen"
+          },
+          {
+            "text": "-3",
+            "placering": "vid x-axeln, vänster"
+          },
+          {
+            "text": "3",
+            "placering": "vid x-axeln, höger"
+          },
+          {
+            "text": "-3",
+            "placering": "på y-axeln, nederst"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "randen uppdelad i diametern γ₁ och halvcirkeln γ₂",
+          "inga riktningspilar på randen"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 22.2,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 5 av 18 (lättast = 1), kriteriesumma 4/10. Max/min på en halv cirkelskiva: en inre kritisk punkt ($y^3 = -8$), och randen i två delar där $f = 81 + 32y$ på bågen. Insikten är att bivillkoret förenklar $f$ på bågen; fällan är att glömma diametern eller hörnen.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

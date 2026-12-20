@@ -1,0 +1,31 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "Personer som förekommer som författare av uppgifter eller lösningar.",
+  "poster": [
+    {
+      "id": "stromberg",
+      "namn": "Thomas Strömberg",
+      "roll_md": "Examinator för M0068M. Har skrivit alla tre M0068M-tentorna (besked från Jonatan 2026-11-20, försättsbladen anger \"Jourhavande lärare: Thomas Strömberg\")."
+    },
+    {
+      "id": "fabricius",
+      "namn": "John Fabricius",
+      "roll_md": "Har sammanställt problemseminarierna V26 och skrivit deras lösningsförslag. Troligen också lösningsförslaget till M0068M 2026-10-20 (bedömning, medel)."
+    },
+    {
+      "id": "m0055m-forfattare",
+      "namn": "Okänd (M0055M)",
+      "roll_md": "Den okända författaren till M0055M-tentorna 2024–2026 och deras lösningsförslag. Inte Strömberg (besked från Jonatan 2026-11-20)."
+    },
+    {
+      "id": "okand",
+      "namn": "Okänd",
+      "roll_md": "Författaren är inte känd, t.ex. M0072M-alternativet till 2026-05-29 uppgift 6."
+    },
+    {
+      "id": "ai",
+      "namn": "AI (Claude)",
+      "roll_md": "Har genererat övningstentorna A, B och C 2026-12-18 i Strömbergs stil."
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3b_u3",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3b",
+  "kurs": "M0068M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Trippelintegral över en kon (symmetri + skivning)",
+  "kort": "Trippelintegral över kon: symmetri + skivning i z-led",
+  "uppgift": {
+    "text_md": "Låt $K$ beteckna det konformade området\n\n$$\nK:\\ 0 \\le z \\le 1 - \\sqrt{x^2 + y^2}.\n$$\n\nBeräkna integralen\n\n$$\n\\iiint_K (xy + z)\\, dV.\n$$\n\n*Tips:* Utnyttja gärna symmetri för en snabb integration av $xy$. För integration av $z$ kan det vara lämpligt att skiva konen i $z$-led.\n\n> **[Figur: konen $K$]** Rak cirkulär kon med basen (cirkelskiva med radie 1) i $xy$-planet, centrerad i origo, och spetsen i $(0, 0, 1)$ på $z$-axeln.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3b",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: konen $K$]** Rak cirkulär kon med basen (cirkelskiva med radie 1) i $xy$-planet, centrerad i origo, och spetsen i $(0, 0, 1)$ på $z$-axeln.",
+      "beskrivning_md": "3D-figur med axlarna $x$, $y$ och $z$ och den blå raka cirkulära konen $K$: basen är enhetscirkelskivan i $xy$-planet, centrerad i origo, och spetsen ligger i $(0, 0, 1)$ på $z$-axeln.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan, något ovanifrån; z uppåt."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Rak cirkulär kon med basen i xy-planet och spetsen på z-axeln.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$0 \\le z \\le 1 - \\sqrt{x^2 + y^2}$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå kon på xy-planet",
+          "axlarna syns genom basen"
+        ],
+        "harlett": [
+          "att basen har radie 1 och spetsen är (0, 0, 1) (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS3b.pdf s. 2, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS3b",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Figur]** Samma kon som i uppgiften: bas = enhetscirkelskivan i $xy$-planet, spets i $(0, 0, 1)$.",
+      "beskrivning_md": "Samma figur som i uppgiften: den blå konen med basen (enhetscirkelskivan) i $xy$-planet och spetsen i $(0, 0, 1)$, med axlarna $x$, $y$ och $z$.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan, något ovanifrån; z uppåt."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Samma kon som i uppgiftens figur.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$0 \\le z \\le 1 - \\sqrt{x^2 + y^2}$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå kon på xy-planet"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Figuren ser ut att vara samma som i uppgiften (PS3b.pdf s. 2)."
+        ],
+        "kontrollerad_mot": "PS3b_svar.pdf s. 3, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS3b_svar",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Eftersom konen är symmetrisk m.a.p. spegling i planet $x = 0$ så gäller det att integralen av en udda funktion m.a.p. $x$ blir noll. I synnerhet blir integralen av $xy$\n\n<!-- s. 3 -->\nnoll — samma argument håller även för variabeln $y$. En ekvivalent beskrivning av området ges av\n\n$$\nK:\\ 0 \\le z \\le 1 - \\sqrt{x^2 + y^2} \\iff \\begin{cases} 0 \\le z \\le 1 \\\\ x^2 + y^2 \\le (1 - z)^2. \\end{cases}\n$$\n\nDen senare beskrivningen kan tolkas som att man skivar konen i $z$-led. Varje tvärsnitt blir då en cirkelskiva i $xy$-planet\n\n$$\nD(z):\\ x^2 + y^2 \\le (1 - z)^2\n$$\n\nmed radie $r = \\sqrt{1 - z}$. I synnerhet blir cirkelskivans area\n\n$$\n|D(z)| = \\pi r^2 = \\pi(1 - z)^2.\n$$\n\n> **[Anm. vid konvertering]** Radien ska vara $r = 1 - z$ (inte $\\sqrt{1 - z}$) – arean $\\pi(1 - z)^2$ i nästa rad stämmer med $r = 1 - z$.\n\nSåledes\n\n$$\n\\begin{aligned}\n\\iiint_K (xy + z)\\, dV &= \\iiint_K xy\\, dV + \\iiint_K z\\, dV \\\\\n&= 0 + \\int_0^1 \\left( \\iint_{D(z)} z\\, dx\\, dy \\right) dz = \\int_0^1 z \\left( \\iint_{D(z)} dx\\, dy \\right) dz \\\\\n&= \\int_0^1 z\\, |D(z)|\\, dz = \\int_0^1 z \\cdot \\pi(1 - z)^2\\, dz \\\\\n&= \\pi\\int_0^1 (z - 2z^2 + z^3)\\, dz = \\pi\\left[ \\frac{z^2}{2} - \\frac{2z^3}{3} + \\frac{z^4}{4} \\right]_{z=0}^{1} = \\frac{\\pi}{12}.\n\\end{aligned}\n$$\n\n> **[Figur]** Samma kon som i uppgiften: bas = enhetscirkelskivan i $xy$-planet, spets i $(0, 0, 1)$.",
+    "kallor": [
+      {
+        "dokument": "PS3b_svar",
+        "sidor": "2–3"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\pi\\left[ \\frac{z^2}{2} - \\frac{2z^3}{3} + \\frac{z^4}{4} \\right]_{z=0}^{1} = \\frac{\\pi}{12}$",
+      "korrekt_md": "$\\dfrac{\\pi}{12}$",
+      "maskinlasbart": "pi/12",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 3, uppgift 3, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3b_u3.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3b_u3.py`.\n\nCylindriska koordinater, utan skivning i $z$-led.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "cylindriska-koordinater"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "udda-term-symmetri",
+      "skivning-tvarsnitt"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Trippelintegral: xy-termen ger noll av symmetri, z-termen räknas med skivor i z-led (cirkelskivor med radie 1 − z)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.6 övn. 4 (s. 930): flöde ut ur konen 0 ≤ z ≤ 1 - √(x² + y²)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\iiint_K (xy + z)$ över en kon.\n- **Knep:** `udda-term-symmetri` för $xy$, och `skivning-tvarsnitt` i $z$-led (radie $1 - z$). Det officiella svaret har en felskriven radie (AV-20).\n\n- **Adams:** 16.6 övn. 4 (s. 930): flöde ut ur konen 0 ≤ z ≤ 1 - √(x² + y²), alltså `liknande-ide`. Samma kon. Adams frågar efter flöde, seminariet efter en trippelintegral. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. $\\iiint_K (xy + z)\\, dV$ över konen $0 \\le z \\le 1 - \\sqrt{x^2 + y^2}$. Tipset pekar ut båda idéerna: $xy$ är udda och ger $0$, och skivning i $z$-led ger $\\int_0^1 z\\,\\pi(1 - z)^2\\, dz = \\tfrac{\\pi}{12}$. Kort räkning när idéerna är givna; lättare än okt u3 (b) och okt u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-20",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-20): där står radie $\\sqrt{1-z}$; bör vara $1 - z$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "π/12",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3b_u3.md",
+        "sha256": "5b909f13cf5bdb43b8c75f9080e60ca95c3b65edb7f9856d30efaab6eeb52e31"
+      },
+      {
+        "fil": "Övningar optimerade/PS3b.md",
+        "sha256": "b17f31de308591092df3372d9a0f538ada63a4e1851c8d414371b50c45e2f1be"
+      },
+      {
+        "fil": "Övningar optimerade/PS3b_svar.md",
+        "sha256": "994f646f6390d8a4b1223b92b6877bd5871028727005a6b97c8cf183138c3599"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

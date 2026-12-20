@@ -1,0 +1,167 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3a_u4",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3a",
+  "kurs": "M0068M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Dubbelintegral av $x\\cos(y^2)$ med bytt integrationsordning",
+  "kort": "Dubbelintegral: byt integrationsordning",
+  "uppgift": {
+    "text_md": "Beräkna integralen\n\n$$\nI = \\int_0^3 \\int_{x^2}^9 x\\cos(y^2)\\, dy\\, dx.\n$$\n\n*Tips:* Det underlättar om man ändrar på integrationsgränserna.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3a",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Eftersom en primitiv funktion till $\\cos(y^2)$ inte kan uttryckas i elementära funktioner kan vi testa att beskriva integrationsområdet på ett annat sätt (rita en figur!). Låt\n\n$$\nU:\\ \\begin{cases} 0 \\le x \\le 3 \\\\ x^2 \\le y \\le 9 \\end{cases}\n\\iff\n\\begin{cases} 0 \\le y \\le 9 \\\\ 0 \\le x \\le \\sqrt{y}. \\end{cases}\n$$\n\nMed alternativ beskrivning fås\n\n$$\n\\begin{aligned}\n\\iint_U x\\cos(y^2)\\, dA &= \\int_0^9 \\left( \\int_0^{\\sqrt{y}} x\\cos(y^2)\\, dx \\right) dy \\\\\n&= \\int_0^9 \\cos(y^2) \\left[ \\frac{x^2}{2} \\right]_{x=0}^{\\sqrt{y}} dy \\\\\n&= \\frac{1}{2}\\int_0^9 \\cos(y^2)\\, y\\, dy = \\frac{1}{4}\\Big[ \\sin(y^2) \\Big]_{y=0}^{9} \\\\\n&= \\frac{\\sin 81}{4}.\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS3a_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\frac{\\sin 81}{4}$",
+      "korrekt_md": "$\\dfrac{\\sin 81}{4}$",
+      "maskinlasbart": "sin(81)/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-trig"
+      ],
+      "plats_i_losning": "s. 2, uppgift 4, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3a_u4.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3a_u4.py`.\n\nNumerisk integration i den **givna** ordningen.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "byt-integrationsordning"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Integrationsordningen byts så att den inre integralen går att beräkna."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.2 Example 3 (s. 843)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\int_0^3\\int_{x^2}^9 x\\cos(y^2)$.\n- **Knep:** `byt-integrationsordning`, samma mall som M0055M 2025-10-21 u4b ($xe^{y^2}$) och Adams 15.2 Example 3.\n\n- **Adams:** 15.2 Example 3 (s. 843), alltså `liknande-ide`. Samma idé, med $x\\cos(y^2)$. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-03-14_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-10-21_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. $\\int_0^3\\int_{x^2}^9 x\\cos(y^2)\\, dy\\, dx$: ordningen måste bytas till $0 \\le x \\le \\sqrt y$, vilket ger $\\tfrac12\\int_0^9 y\\cos(y^2)\\, dy = \\tfrac14\\sin 81$. Tipset säger att gränserna ska ändras, så insikten är bara halv. Samma idé som aug u3 (a) men utan symmetridelen, alltså lättare än aug u3.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "sin(81)/4",
+    "svarsform": "uttryck med sin",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3a_u4.md",
+        "sha256": "ea7523b05f4f09f7b71c56bf769a1eb326845fe9d2f7beada3fbd9c30e08f6c3"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a.md",
+        "sha256": "d6a72fcf633a0f86ec0eb7c47940aaca4f9e0ac442032bfc0326a1e304e9c5c2"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a_svar.md",
+        "sha256": "2bed46aa8fcd15f4500272f72ccee972a0ad79903d47ccace5f6cf4220320678"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

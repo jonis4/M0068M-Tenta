@@ -1,0 +1,102 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta C, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Rotation och kurvintegral längs en skärningskurva med Stokes sats",
+  "kort": "Rotation + Stokes sats (cylinder skuren med plan)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\begin{bmatrix} 2 \\\\ 1 \\\\ 3 \\end{bmatrix}$",
+      "korrekt_md": "$\\operatorname{rot}\\mathbf{F} = (2, 1, 3)$",
+      "maskinlasbart": "[2, 1, 3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "Uppgift 6 a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$4 \\cdot \\pi \\cdot 2^2 = 16\\pi$",
+      "korrekt_md": "$16\\pi$",
+      "maskinlasbart": "16*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 6 b), sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.5",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Stokes sats med den plana ytan innanför cylindern."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Rotationen räknas uttryckligen."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Flödet av rot F genom den plana ytan räknas med N̂ dS = (0, 1, 1) dx dy."
+      }
+    ],
+    "uppgiftstyper": [
+      "stokes-sats",
+      "kurvintegral"
+    ],
+    "kursplanmoment": [
+      8
+    ]
+  },
+  "bok": {
+    "adams_md": "17.5 Example 1 (enligt motivering.md: \"C6 liknar 17.5 Example 1 (cylinder skuren med ett plan)\")",
+    "koppling": "liknande-ide"
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta C räknar rotationen (2, 1, 3) och kurvintegralen direkt längs skärningskurvan, numeriskt och utan Stokes sats. Det ger 16π (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 2
+    },
+    "motivering_md": "Kriteriesumma 6/10. (a) rotationen blir konstant, $(2, 1, 3)$. (b) Stokes sats med ledning: välj den plana ellipsskivan i $y + z = 3$ som yta, med $\\hat{\\mathbf N}\\,dS = (0, 1, 1)\\,dx\\,dy$ uppåt. Då blir integralen $4 \\cdot$ projektionens area $4\\pi$, alltså $16\\pi$. Nästan ingen räkning, men Stokes förekommer inte bland ankarna och kräver att man väljer yta och orientering själv.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 4
+    }
+  }
+}

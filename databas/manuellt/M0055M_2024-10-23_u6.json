@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-10-23, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegral längs en rymdkurva med logaritmer",
+  "kort": "Kurvintegral längs parameterkurva (direkt beräkning)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$24\\ln 2 - 9$",
+      "korrekt_md": "$24\\ln 2 - 9$",
+      "maskinlasbart": "24*log(2) - 9",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "s. 7, svar 6, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegral av ett vektorfält längs en parametriserad rymdkurva, räknad direkt."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Direkt kurvintegral längs $\\mathbf r(t) = (t^2, t^3, t^4)$: logaritmerna förenklas till multipler av $\\ln t$, och integranden blir $12t\\ln t$, som kräver partiell integration. Ingen potential att utnyttja, så hela arbetet är räkning.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

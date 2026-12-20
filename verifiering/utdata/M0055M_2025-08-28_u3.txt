@@ -1,0 +1,2 @@
+g_x - formel = 0   g_xx - formel = 0
+g_x - formel = 0   g_xx - formel = 0

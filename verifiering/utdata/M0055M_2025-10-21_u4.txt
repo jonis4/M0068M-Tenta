@@ -1,0 +1,2 @@
+(a) given ordning = -6 + 2*exp(2)
+(b) numeriskt (given ordning) = 2221527.380126968  jfr (e^16 - 1)/4 = 2221527.380126968

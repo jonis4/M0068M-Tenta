@@ -1,0 +1,88 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Minsta riktningsderivata och kritiska punkter",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$-\\frac{1}{5}\\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}$\n\n$-\\lVert \\nabla f(1, -1) \\rVert = -5$",
+      "korrekt_md": "$\\mathbf{u} = -\\tfrac{1}{5}(3, 4)$; det minsta värdet är $-5$.",
+      "maskinlasbart": "[[-3/5, -4/5], -5]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "enhetsvektor",
+        "heltal"
+      ],
+      "plats_i_losning": "s. 5, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "därför är $(0, 0)$ en lokal minimipunkt\n\nvarför $\\left( \\tfrac{1}{12}, -\\tfrac{1}{6} \\right)$ är en sadelpunkt",
+      "korrekt_md": "$(0, 0)$ är en lokal minimipunkt och $\\left(\\tfrac{1}{12}, -\\tfrac{1}{6}\\right)$ är en sadelpunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 6, sista meningen för respektive punkt"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kritiska punkter klassificeras med andraderivatornas kvadratiska form."
+      },
+      {
+        "id": "13.7",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Riktningsderivata via gradienten; minsta värdet i riktningen −∇f."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 11.1,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 3 av 18 (lättast = 1), kriteriesumma 3/10. (a) är rutin: minsta riktningsderivatan är $-\\lVert\\nabla f\\rVert$ i motsatt riktning mot gradienten (teckenfälla). (b) ger ett andragradssystem med två kritiska punkter, som klassificeras med kvadratkomplettering. Räknemängden är måttlig.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

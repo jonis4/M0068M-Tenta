@@ -1,0 +1,424 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-05-28_u4",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-05-28",
+  "kurs": "M0055M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Dubbelintegralerna av $x^2$ och $y^2$ över en triangel",
+  "kort": "Dubbelintegral över triangel (uppdelning + spegelsymmetri)",
+  "uppgift": {
+    "text_md": "<!-- s. 2 -->\n> **[Figur]** Triangeln $T$ med hörn $A = (1, 0)$, $B = (0, 1)$ och $C = (-1, -1)$.\n\nLåt $T$ beteckna det triangulära område i $\\mathbb{R}^2$ vars hörn ligger i punkterna $A = (1, 0)$, $B = (0, 1)$ och $C = (-1, -1)$.\n\n- (a) Beräkna integralen $\\displaystyle\\iint_T x^2\\, dA$. (4 p)\n- (b) Beräkna integralen $\\displaystyle\\iint_T y^2\\, dA$. (1 p)",
+    "ingress_md": "<!-- s. 2 -->\n> **[Figur]** Triangeln $T$ med hörn $A = (1, 0)$, $B = (0, 1)$ och $C = (-1, -1)$.\n\nLåt $T$ beteckna det triangulära område i $\\mathbb{R}^2$ vars hörn ligger i punkterna $A = (1, 0)$, $B = (0, 1)$ och $C = (-1, -1)$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna integralen $\\displaystyle\\iint_T x^2\\, dA$. (4 p)",
+        "poang": 4
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna integralen $\\displaystyle\\iint_T y^2\\, dA$. (1 p)",
+        "poang": 1
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Triangeln $T$ med hörn $A = (1, 0)$, $B = (0, 1)$ och $C = (-1, -1)$.",
+      "beskrivning_md": "Ett koordinatsystem med den blå triangeln $T$: hörnet $A = (1, 0)$ ligger på positiva $x$-axeln, $B = (0, 1)$ på positiva $y$-axeln och $C = (-1, -1)$ i tredje kvadranten. Axlarna går genom triangeln.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen markerade med prickar och bokstäver."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, fylld.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå fyllning, svarta kanter",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen A, B och C.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "A",
+            "placering": "ovanför högra hörnet, på x-axeln"
+          },
+          {
+            "text": "B",
+            "placering": "till höger om översta hörnet, på y-axeln"
+          },
+          {
+            "text": "C",
+            "placering": "nedanför hörnet nere till vänster"
+          },
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå triangel med A på positiva x-axeln, B på positiva y-axeln och C i tredje kvadranten"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250528_losn.pdf s. 2, sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250528_losn",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Triangeln med hörn $C = (-1,-1)$, $A = (1,0)$, $B = (0,1)$, delad av linjen $x = 0$ i $T_1$ (vänster) och $T_2$ (höger). Sidorna: $y = 2x + 1$ (från $C$ till $B$), $x + y = 1$ (från $A$ till $B$), $y = \\frac{x - 1}{2}$ (från $C$ till $A$).",
+      "beskrivning_md": "Triangeln med hörn $C = (-1,-1)$, $A = (1,0)$, $B = (0,1)$, delad av linjen $x = 0$ i $T_1$ (vänster) och $T_2$ (höger). Sidorna: $y = 2x + 1$ (från $C$ till $B$), $x + y = 1$ (från $A$ till $B$), $y = \\frac{x - 1}{2}$ (från $C$ till $A$).",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "skalstreck": "Inga axlar; bara linjen x = 0 är utritad."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Den lodräta linjen x = 0 genom B, som delar triangeln i T₁ (vänster) och T₂ (höger).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå, streckad",
+            "orientering": null,
+            "ekvation_md": "$x = 0$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Sidan CB.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = 2x + 1$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Sidan AB.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$x + y = 1$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Sidan CA.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = \\frac{x - 1}{2}$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "B",
+            "placering": "ovanför översta hörnet"
+          },
+          {
+            "text": "A",
+            "placering": "under högra hörnet"
+          },
+          {
+            "text": "C",
+            "placering": "nere till vänster"
+          },
+          {
+            "text": "T₁",
+            "placering": "till vänster, pil in i vänstra delen"
+          },
+          {
+            "text": "T₂",
+            "placering": "uppe till höger, pil in i högra delen"
+          },
+          {
+            "text": "y = 2x + 1",
+            "placering": "uppe till vänster, pil mot CB"
+          },
+          {
+            "text": "x + y = 1",
+            "placering": "till höger, pil mot AB"
+          },
+          {
+            "text": "y = (x − 1)/2",
+            "placering": "under triangeln, pil mot CA"
+          },
+          {
+            "text": "x = 0",
+            "placering": "under triangeln, vid den streckade linjen"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad triangel delad av den streckade linjen x = 0",
+          "sidornas ekvationer utskrivna"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250528_losn.pdf s. 8, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250528_losn",
+        "sidor": "8"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "**(a)** Vi delar integrationsområdet $T$ i två delar motsvarande $x < 0$ och $x > 0$.\n\n> **[Handritad figur]** Triangeln med hörn $C = (-1,-1)$, $A = (1,0)$, $B = (0,1)$, delad av linjen $x = 0$ i $T_1$ (vänster) och $T_2$ (höger). Sidorna: $y = 2x + 1$ (från $C$ till $B$), $x + y = 1$ (från $A$ till $B$), $y = \\frac{x - 1}{2}$ (från $C$ till $A$).\n\n$$\n\\begin{aligned}\n\\iint_T x^2\\, dA &= \\iint_{T_1} x^2\\, dA + \\iint_{T_2} x^2\\, dA \\\\\n&= \\int_{-1}^{0}\\int_{\\frac{x-1}{2}}^{2x+1} x^2\\, dy\\, dx + \\int_0^1\\int_{\\frac{x-1}{2}}^{1-x} x^2\\, dy\\, dx \\\\\n&= \\int_{-1}^{0} x^2\\underbrace{\\left( 2x + 1 - \\frac{x - 1}{2} \\right)}_{= \\frac{3x}{2} + \\frac{3}{2}} dx + \\int_0^1 x^2\\underbrace{\\left( 1 - x - \\frac{x - 1}{2} \\right)}_{= \\frac{3}{2} - \\frac{3x}{2}} dx \\\\\n&= \\frac{3}{2}\\int_{-1}^{0} (x^3 + x^2)\\, dx + \\frac{3}{2}\\int_0^1 (x^2 - x^3)\\, dx \\\\\n&= \\frac{3}{2}\\left( \\left[ \\frac{x^4}{4} + \\frac{x^3}{3} \\right]_{x=-1}^{0} + \\left[ \\frac{x^3}{3} - \\frac{x^4}{4} \\right]_{x=0}^{1} \\right) = \\frac{3}{2}\\left( -\\left( \\frac{1}{4} - \\frac{1}{3} \\right) + \\frac{1}{3} - \\frac{1}{4} \\right) \\\\\n&= \\underline{\\frac{1}{4}}\n\\end{aligned}\n$$\n\n<!-- s. 9 -->\n**(b)** Området $T$ är symmetriskt m.a.p. spegling i linjen $y = x$. Således\n\n$$\n\\iint_T f(x, y)\\, dA = \\iint_T f(y, x)\\, dA\n$$\n\nOm vi väljer $f(x, y) = y^2$ får vi\n\n$$\n\\iint_T y^2\\, dA = \\iint_T x^2\\, dA = \\underline{\\frac{1}{4}}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "8–9"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\underline{\\frac{1}{4}}$",
+      "korrekt_md": "$\\dfrac14$",
+      "maskinlasbart": "1/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 8, (a), sista raden"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\iint_T y^2\\, dA = \\iint_T x^2\\, dA = \\underline{\\frac{1}{4}}$",
+      "korrekt_md": "$\\dfrac14$ (triangeln är symmetrisk kring linjen $y = x$)",
+      "maskinlasbart": "1/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 9, (b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-05-28_u4.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-05-28_u4.py`.\n\nIntegralerna räknas via affin parametrisering, utan uppdelning eller symmetri.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "dela-upp-omrade",
+      "symmetri-spegling-y-lika-x"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad dubbelintegral med området delat i två; (b) med spegelsymmetri i y = x."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\iint x^2$ och $\\iint y^2$ över en triangel.\n- **Knep:** (a) `dela-upp-omrade` vid $x = 0$. (b) `symmetri-spegling-y-lika-x` ger samma värde ($1$ p).\n- **Konstruktion:** svaren är $1/4$ och $1/4$.\n\n- **Adams:** 15.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u4",
+        "typ": "samma-mall",
+        "not_md": "Integral över en triangel \"vars hörn ligger i punkterna …\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-05-28_u4",
+        "typ": "samma-mall",
+        "not_md": "Integral över en triangel \"vars hörn ligger i punkterna …\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-01-14_u4",
+        "typ": "samma-mall",
+        "not_md": "Integral över en triangel \"vars hörn ligger i punkterna …\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) kräver att triangeln delas vid $x = 0$, med sidornas ekvationer $y = 2x + 1$, $x + y = 1$ och $y = \\frac{x - 1}{2}$, och två polynomintegraler. (b) följer direkt av symmetrin kring $y = x$, om man ser den. Ungefär som okt u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\iint_T x^2\\, dA = \\frac14$; (b) $\\iint_T y^2\\, dA = \\frac14$",
+    "svar_omraknat": "(a) 1/4; (b) 1/4",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "4a",
+        "svar_md": "$\\iint_T x^2\\, dA = \\frac14$",
+        "kalla": "tentor optimerade/tenta250528_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "4b",
+        "svar_md": "$\\iint_T y^2\\, dA = \\frac14$",
+        "kalla": "tentor optimerade/tenta250528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-05-28_u4.md",
+        "sha256": "bfbfe468aa43add64f342b712053fb968322c49c2ce512f16b1c1c30ade35121"
+      },
+      {
+        "fil": "tentor optimerade/tenta250528_losn.md",
+        "sha256": "37787102482f8fe36b86b4780b0f78af2f8ca491b9ae4a91b9fd3d4a4d59580d"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

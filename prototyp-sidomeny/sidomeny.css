@@ -1,0 +1,115 @@
+/* Prototyp: sidomeny och Hem. Bygger på ../sida/style.css och använder dess variabler. */
+
+/* ---------- Skalet: sidomeny + innehåll ---------- */
+.skal { display: flex; min-height: 100vh; }
+.innehall { flex: 1 1 auto; min-width: 0; }
+
+.sidomeny {
+  flex: 0 0 15rem;
+  position: sticky; top: 0; height: 100vh;
+  display: flex; flex-direction: column;
+  padding: var(--steg-3) var(--steg-2);
+  background: var(--yta-grupp);
+  border-right: var(--hårstreck);
+}
+.sm-namn { font-weight: var(--vikt-fet); text-decoration: none; padding: var(--steg-2) var(--steg-3) var(--steg-4); }
+.sm-lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.sidomeny [data-meny] {
+  display: flex; align-items: center; gap: var(--steg-2);
+  min-height: var(--klickyta); padding: 0 var(--steg-3);
+  border-radius: var(--rundning-kontroll);
+  color: var(--tyst); text-decoration: none;
+}
+.sidomeny [data-meny]:hover { background: var(--kontroll); color: var(--text); }
+.sidomeny [data-meny][aria-current="page"] { background: var(--kontroll); color: var(--text); font-weight: var(--vikt-fet); }
+.sidomeny svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.sm-inst { margin-top: auto; }
+
+/* Under ett tentaläge göms menyn, som nav och sidfot i sida/. */
+body.tentalage .sidomeny { display: none; }
+
+@media (max-width: 48rem) {
+  .skal { flex-direction: column; }
+  .sidomeny {
+    position: static; height: auto; flex: none;
+    flex-direction: row; flex-wrap: wrap; align-items: center; gap: 2px;
+    padding: var(--steg-2); border-right: 0; border-bottom: var(--hårstreck);
+  }
+  .sm-namn { padding: var(--steg-2); width: 100%; }
+  .sm-lista { flex-direction: row; flex-wrap: wrap; }
+  .sidomeny [data-meny] { padding: 0 var(--steg-2); }
+  .sm-inst { margin-top: 0; }
+}
+
+/* ---------- Hem ---------- */
+.hem-topp { display: flex; justify-content: space-between; align-items: baseline; gap: var(--steg-2) var(--steg-3); flex-wrap: wrap; width: 100%; }
+.hem-tid { margin-top: var(--steg-4); padding: var(--steg-3) var(--steg-4); border: var(--hårstreck); border-radius: var(--rundning-kontroll); }
+.hem-tid .tyst { font-size: var(--storlek-liten); }
+
+.tid { margin-top: var(--steg-3); }
+.tid-bana { position: relative; height: 34px; }
+.tid-spar, .tid-gjort { position: absolute; left: 0; top: 22px; height: 6px; border-radius: 3px; }
+.tid-spar { right: 0; background: var(--svag); }
+.tid-gjort { background: var(--tyst); }
+.tid-grans { position: absolute; top: 18px; height: 14px; width: 2px; margin-left: -1px; background: var(--bg); }
+.tid-pass { position: absolute; top: 23px; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: var(--tertiar); }
+.tid-pass.varit { background: var(--bg); }
+.tid-idag, .tid-tenta { position: absolute; top: 0; height: 34px; border-left: 2px solid var(--text); margin-left: -1px; }
+.tid-idag > span, .tid-tenta > span { position: absolute; top: -3px; font-size: var(--storlek-minst); font-weight: var(--vikt-fet); white-space: nowrap; }
+.tid-idag > span { left: 5px; }
+.tid-tenta > span { right: 5px; }
+.tid-etiketter { position: relative; height: 70px; margin-top: var(--steg-2); }
+.tid-etikett {
+  position: absolute; padding-left: 6px; border-left: 1px solid var(--svag);
+  font-size: var(--storlek-minst); line-height: 16px; color: var(--tyst);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.tid-etikett.rad0 { top: 0; }
+.tid-etikett.rad1 { top: 36px; }
+.tid-etikett.nu { color: var(--text); font-weight: var(--vikt-fet); border-left-color: var(--text); }
+.tid-datum { display: block; color: var(--tertiar); font-weight: var(--vikt); font-variant-numeric: tabular-nums; }
+
+.hem-rad { display: flex; flex-wrap: wrap; gap: var(--steg-3); margin-top: var(--steg-3); }
+.hem-kort {
+  display: flex; flex-direction: column; gap: var(--steg-2);
+  padding: var(--steg-3) var(--steg-4);
+  border: var(--hårstreck); border-radius: var(--rundning-kontroll);
+  color: inherit; text-decoration: none;
+}
+.hem-kort:first-child { flex: 3 1 20rem; }
+.hem-kort:last-child { flex: 2 1 16rem; }
+.hem-kort:hover { border-color: var(--pil); }
+.hem-namn { font-weight: var(--vikt-fet); }
+.hem-oppna { color: var(--tyst); font-size: var(--storlek-liten); }
+.hem-kort:hover .hem-oppna { color: var(--text); }
+.hem-tm-plats { display: block; margin-top: var(--steg-1); }
+.hem-tm { position: relative; display: block; }
+.hem-tm .tm-ruta:hover { filter: none; }
+.hem-not { color: var(--tertiar); font-size: var(--storlek-minst); }
+
+.hem-passlista { display: flex; flex-direction: column; gap: 6px; }
+.hem-pass {
+  display: grid; grid-template-columns: auto 1fr; gap: 0 var(--steg-2);
+  padding: var(--steg-2) var(--steg-3); background: var(--yta); border-radius: var(--rundning);
+  font-size: var(--storlek-liten);
+}
+.hem-pass-dag { font-weight: var(--vikt-fet); }
+.hem-pass-tid { color: var(--tyst); }
+.hem-pass-vad { grid-column: 1 / -1; }
+.hem-pass-tenta { background: none; border: 1px dashed var(--kant-kontroll); }
+
+/* ---------- Schema ---------- */
+.sch-vecka { margin-top: var(--steg-4); }
+.sch-lista { list-style: none; margin: var(--steg-1) 0 0; padding: 0; }
+.sch-rad {
+  display: grid; grid-template-columns: 6.5rem 6.5rem 1fr auto; gap: var(--steg-3);
+  padding: var(--steg-2) 0; border-bottom: var(--hårstreck); align-items: baseline;
+}
+.sch-rad.varit { color: var(--tyst); }
+.sch-rad.nasta, .sch-rad.tenta { font-weight: var(--vikt-fet); }
+.sch-kap { font-weight: var(--vikt); }
+.sch-markor { display: inline-block; margin-left: var(--steg-1); padding: 0 var(--steg-2); border-radius: var(--rundning-kapsel); background: var(--text); color: var(--bg); font-size: var(--storlek-minst); font-weight: var(--vikt-fet); }
+@media (max-width: 40rem) {
+  .sch-rad { grid-template-columns: auto 1fr auto; gap: 0 var(--steg-2); }
+  .sch-vad { grid-column: 1 / -1; grid-row: 2; }
+}

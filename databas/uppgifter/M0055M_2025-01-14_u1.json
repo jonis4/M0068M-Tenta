@@ -1,0 +1,296 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-01-14_u1",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-01-14",
+  "kurs": "M0055M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Normalvektor, tangentvektor och tangentlinje till en nivåkurva",
+  "kort": "Normal + tangentvektor + tangentlinje till kurva",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\nPunkten $P = (2, 5)$ ligger på kurvan\n\n$$\nC:\\ 4x^2 - 3xy + y^2 = 11.\n$$\n\n- (a) Bestäm en normalvektor $\\mathbf{n}$ till $C$ i punkten $P$.\n- (b) Bestäm en tangentvektor $\\mathbf{v}$ till $C$ i punkten $P$.\n- (c) Bestäm en ekvation för tangentlinjen till $C$ som går genom punkten $P$.",
+    "ingress_md": "<!-- s. 1 -->\nPunkten $P = (2, 5)$ ligger på kurvan\n\n$$\nC:\\ 4x^2 - 3xy + y^2 = 11.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm en normalvektor $\\mathbf{n}$ till $C$ i punkten $P$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm en tangentvektor $\\mathbf{v}$ till $C$ i punkten $P$.",
+        "poang": null
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "Bestäm en ekvation för tangentlinjen till $C$ som går genom punkten $P$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250114_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Kurvan $C$ genom $P$ med normalen $\\bar{n}$ och tangenten $\\bar{v}$ vinkelräta mot varandra.",
+      "beskrivning_md": "Kurvan $C$ genom $P$ med normalen $\\bar{n}$ och tangenten $\\bar{v}$ vinkelräta mot varandra.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C, en båge som går nedåt från vänster till höger.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Punkten P på kurvan.",
+            "exakthet": "ungefarlig",
+            "stil": "ring",
+            "orientering": null
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Normalen n̄ från P, snett uppåt höger.",
+            "exakthet": "ungefarlig",
+            "stil": "blå pil",
+            "orientering": "bort från kurvan"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Tangenten v̄ från P, snett uppåt vänster längs kurvan.",
+            "exakthet": "ungefarlig",
+            "stil": "blå pil",
+            "orientering": "åt vänster längs tangenten"
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Rätvinkelmarkering mellan n̄ och v̄.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "n̄",
+            "placering": "vid normalens spets"
+          },
+          {
+            "text": "v̄",
+            "placering": "till vänster under tangentpilen"
+          },
+          {
+            "text": "P",
+            "placering": "under punkten"
+          },
+          {
+            "text": "C",
+            "placering": "vid kurvans högra ände"
+          }
+        ],
+        "syns_i_figuren": [
+          "kurva genom P med två vinkelräta pilar (normal och tangent)"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Etiketten vid tangentpilen är handskriven och liknar en liggande triangel; den tolkas som v̄."
+        ],
+        "kontrollerad_mot": "tenta250114_losn.pdf s. 6, sidan som bild (90 och 200 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250114_losn",
+        "sidor": "6"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "Låt $f(x, y) = 4x^2 - 3xy + y^2$. $C$ är då nivåkurvan $f(x, y) = 11$ till $f$.\n\n**a)** $\\nabla f(x, y) = \\begin{pmatrix} 8x - 3y \\\\ -3x + 2y \\end{pmatrix}$ är normalvektor till $C$ i varje punkt. Således\n\n$$\n\\bar{n} = \\nabla f(2, 5) = \\begin{pmatrix} 16 - 15 \\\\ -6 + 10 \\end{pmatrix} = \\underline{\\begin{pmatrix} 1 \\\\ 4 \\end{pmatrix}}\n$$\n\n**b)** En normalvektor $\\bar{v}$ ska uppfylla $\\bar{n} \\cdot \\bar{v} = 0 \\implies \\bar{v} = t\\begin{pmatrix} -4 \\\\ 1 \\end{pmatrix}$ ($t \\in \\mathbb{R}$). Välj $t = 1 \\implies \\bar{v} = \\underline{\\begin{pmatrix} -4 \\\\ 1 \\end{pmatrix}}$.\n\n> **[Anm. vid konvertering]** \"En normalvektor $\\bar{v}$\" ska vara *tangentvektor* (skrivfel i originalet).\n\n> **[Handritad figur]** Kurvan $C$ genom $P$ med normalen $\\bar{n}$ och tangenten $\\bar{v}$ vinkelräta mot varandra.\n\n**c)** Tangentlinjens ekv. fås av\n\n$$\n\\bar{n} \\cdot \\begin{pmatrix} x - 2 \\\\ y - 5 \\end{pmatrix} = 0 \\iff 1 \\cdot (x - 2) + 4 \\cdot (y - 5) = 0 \\iff \\boxed{x + 4y = 22}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250114_losn",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\begin{pmatrix} 1 \\\\ 4 \\end{pmatrix}$",
+      "korrekt_md": "$\\mathbf{n} = \\nabla f(2, 5) = (1, 4)$ (eller varje nollskild multipel)",
+      "maskinlasbart": "[1, 4]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, a), understruket"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\begin{pmatrix} -4 \\\\ 1 \\end{pmatrix}$",
+      "korrekt_md": "$\\mathbf{v} = (-4, 1)$ (eller varje nollskild multipel)",
+      "maskinlasbart": "[-4, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, b), understruket"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$x + 4y = 22$",
+      "korrekt_md": "$x + 4y = 22$",
+      "maskinlasbart": "Eq(x + 4*y, 22)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "linjeekvation"
+      ],
+      "plats_i_losning": "s. 6, c), inramat"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-01-14_u1.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-01-14_u1.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "tangentplan-normal-linjar-approximation"
+    ],
+    "kursplanmoment": [
+      4
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåkurvan; tangentvektor och tangentlinje följer av den."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Normalvektor, tangentvektor och tangentlinje till en nivåkurva.\n- **Konstruktion:** kurvan $4x^2 - 3xy + y^2 = 11$ är samma som i M0055M 2024-08-29 u3. Normalen $(1, 4)$ har heltalskomponenter. Lösningen skriver \"En normalvektor $\\bar v$\" där det ska vara tangentvektor.\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-08-29_u3",
+        "typ": "samma-objekt",
+        "not_md": "Kurvan $4x^2 - 3xy + y^2 = 11$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Normalvektor (gradienten), tangentvektor (vinkelrät mot normalen) och tangentlinje till en nivåkurva i planet. Tre rutinsteg à 1 p utan fällor; lättare än alla ankarna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1,
+      "c": 1
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\mathbf{n} = (1, 4)$; (b) $\\mathbf{v} = (-4, 1)$; (c) $x + 4y = 22$",
+    "svar_omraknat": "(a) (1, 4); (b) (-4, 1); (c) x + 4y = 22",
+    "svarsform": "vektor; linjeekvation",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "1a",
+        "svar_md": "$\\mathbf{n} = (1, 4)$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "1b",
+        "svar_md": "$\\mathbf{v} = (-4, 1)$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "1c",
+        "svar_md": "$x + 4y = 22$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-01-14_u1.md",
+        "sha256": "a23052f3f764ae1158fad6838c7fab75fe997fd6001cf227ca3b823624ae5d19"
+      },
+      {
+        "fil": "tentor optimerade/tenta250114_losn.md",
+        "sha256": "0fbb3c919e2086d6bf104adea6bfd926c720785eed209e388496c244f798296c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

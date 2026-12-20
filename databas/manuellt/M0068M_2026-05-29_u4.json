@@ -1,0 +1,251 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Sfärisk kalott: volym och massa",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\operatorname{vol}(D) = \\frac{2\\pi\\left( 13\\sqrt{13} - 35 \\right)}{3} \\text{ v.e.}$",
+      "korrekt_md": "$\\operatorname{vol}(D) = \\dfrac{2\\pi\\left(13\\sqrt{13} - 35\\right)}{3}$ v.e.",
+      "maskinlasbart": "2*pi*(13*sqrt(13) - 35)/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 10, sista formeln under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{\\pi \\cdot (405 - 243)}{5} = \\frac{262\\pi}{5} \\text{ m.e.}$",
+      "korrekt_md": "$m = \\dfrac{162\\pi}{5}$ m.e.",
+      "maskinlasbart": "162*pi/5",
+      "status": "avviker",
+      "avvikelser": [
+        "AV-1"
+      ],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 11, sista raden under b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Volym och massa som trippelintegraler över kalotten, itererade med projektionen E på xy-planet."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Integralerna räknas i cylindriska koordinater (r, θ, z) över cirkelskivan med radie 3."
+      },
+      {
+        "id": "15.7",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Massa ur en given densitet är en tillämpning av multipelintegraler."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror.",
+          "vy": "Snett ovanifrån: z uppåt, y åt höger, x snett nedåt vänster."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Klotet (övre delen) med kalotten D överst, ovanför planet z = 2.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön kontur; kalotten rödskrafferad",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 \\le 13,\\ z \\ge 2$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Snittcirkeln vid z = 2.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 = 9,\\ z = 2$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Cirkelskivan E i xy-planet (projektionen), skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 9$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "D",
+            "placering": "uppe till höger, med pil mot kalotten"
+          },
+          {
+            "text": "z=2",
+            "placering": "till höger om snittcirkeln, röd, med pil"
+          },
+          {
+            "text": "E",
+            "placering": "i skivan"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "z",
+            "placering": "z-axeln"
+          },
+          {
+            "text": "4",
+            "placering": "till vänster, uppgiftsnumret"
+          }
+        ],
+        "syns_i_figuren": [
+          "kalotten överst rödskrafferad",
+          "markering z = 2",
+          "skivan E i xy-planet"
+        ],
+        "harlett": [
+          "radien 3 för snittcirkeln (ur lösningen)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l2",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -3.5,
+              3.5
+            ],
+            "y": [
+              -3.5,
+              3.5
+            ]
+          },
+          "skalstreck": "Inga siffror på axlarna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Cirkelskivan E centrerad i origo.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön cirkel, röd skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 3^2$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "E",
+            "placering": "uppe till höger, med vågig pil"
+          },
+          {
+            "text": "Radie 3",
+            "placering": "nere till höger, med streck mot cirkeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad cirkelskiva",
+          "texten \"Radie 3\""
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 10 av 18 (lättast = 1), kriteriesumma 5/10. Volym och massa av en sfärisk kalott. Gränserna följer av skärningen med $z = 2$; integralerna räknas i polära/cylindriska koordinater med substitution och ger otympliga tal ($13\\sqrt{13}$). Räknemängden är stor; själva lösningen har ett räknefel i (b).",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3
+    }
+  }
+}

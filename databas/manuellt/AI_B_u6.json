@@ -1,0 +1,109 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta B, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Känn igen ytan, orienterat ytelement och flöde genom en paraboloid",
+  "kort": "Vilken yta? + N̂ dS i r, θ + flöde",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$Y$ är alltså ingen av de tre uppräknade ytorna utan en (nedåtöppen) rotationsparaboloid med toppen i $(0, 0, 4)$",
+      "korrekt_md": "Ingen av de tre: $Y$ är den del av den nedåtöppna rotationsparaboloiden $z = 4 - x^2 - y^2$ som ligger ovanför $xy$-planet ($0 < z < 4$).",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ord"
+      ],
+      "plats_i_losning": "Uppgift 6 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\hat{\\mathbf{N}}\\, dS = \\begin{bmatrix} 2r^2\\cos\\theta \\\\ 2r^2\\sin\\theta \\\\ r \\end{bmatrix} dr\\, d\\theta$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\, dS = (2r^2\\cos\\theta,\\ 2r^2\\sin\\theta,\\ r)\\, dr\\, d\\theta$",
+      "maskinlasbart": "[2*r**2*cos(theta), 2*r**2*sin(theta), r]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "Uppgift 6 b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\frac{32\\pi}{3} + 8\\pi + 4\\pi = \\frac{68\\pi}{3}$",
+      "korrekt_md": "$\\dfrac{68\\pi}{3}$",
+      "maskinlasbart": "68*pi/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 6 c), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [
+          "b",
+          "c"
+        ],
+        "motivering": "Orienterat ytelement och flödesintegral för en parametriserad yta."
+      },
+      {
+        "id": "16.5",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Att känna igen en parametriserad yta."
+      }
+    ],
+    "uppgiftstyper": [
+      "parametriserad-yta",
+      "flodesintegral"
+    ],
+    "kursplanmoment": [
+      8,
+      1
+    ]
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Deluppgift (a) ber om en bild av ytan, men lösningsförslaget har ingen bild."
+    }
+  ],
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta B räknar kryssprodukten N dS = (2r² cos θ, 2r² sin θ, r) dr dθ och flödet med Gauss sats (div F = z + 1, botten med F·N̂ = −1) i stället för direkt. Det ger 68π/3. Svaret i (a) är ett resonemang och kontrolleras inte av skriptet (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) känna igen paraboloiden $z = 4 - r^2$ ur parametriseringen, en ovanlig fråga. (b) kryssprodukten $\\mathbf r_r \\times \\mathbf r_\\theta$ med orienteringskontroll. (c) flödet blir en polär integral där vinkeltermerna försvinner. Lättare än helikoiden i aug u6.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3,
+      "c": 3
+    }
+  }
+}

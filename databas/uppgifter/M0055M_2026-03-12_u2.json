@@ -1,0 +1,182 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-03-12_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-03-12",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Kedjeregeln för $w = f(xz, yz)$",
+  "kort": "Kedjeregeln: partiella derivator + visa en identitet",
+  "uppgift": {
+    "text_md": "<!-- s. 2 -->\nLåt\n\n$$\nw = f(xz, yz).\n$$\n\nAntag att $f: \\mathbb{R}^2 \\to \\mathbb{R}$ har kontinuerliga partiella derivator av ordning ett.\n\n- (a) Uttryck\n$$\nw_x = \\frac{\\partial w}{\\partial x}, \\qquad w_y = \\frac{\\partial w}{\\partial y}, \\qquad w_z = \\frac{\\partial w}{\\partial z}\n$$\ni partiella derivator av $f$.\n- (b) Visa att\n$$\nxw_x + yw_y = zw_z.\n$$",
+    "ingress_md": "<!-- s. 2 -->\nLåt\n\n$$\nw = f(xz, yz).\n$$\n\nAntag att $f: \\mathbb{R}^2 \\to \\mathbb{R}$ har kontinuerliga partiella derivator av ordning ett.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Uttryck\n$$\nw_x = \\frac{\\partial w}{\\partial x}, \\qquad w_y = \\frac{\\partial w}{\\partial y}, \\qquad w_z = \\frac{\\partial w}{\\partial z}\n$$\ni partiella derivator av $f$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Visa att\n$$\nxw_x + yw_y = zw_z.\n$$",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 7 -->\nSätt $\\begin{cases} u = xz \\\\ v = yz \\end{cases} \\implies w = f(u, v)$\n\n**(a)**\n\n$$\n\\begin{aligned}\n\\frac{\\partial w}{\\partial x} &= \\frac{\\partial f}{\\partial u}\\frac{\\partial u}{\\partial x} + \\frac{\\partial f}{\\partial v}\\frac{\\partial v}{\\partial x} = f_1 \\cdot z + f_2 \\cdot 0 = zf_1 \\\\\n\\frac{\\partial w}{\\partial y} &= \\frac{\\partial f}{\\partial u}\\frac{\\partial u}{\\partial y} + \\frac{\\partial f}{\\partial v}\\frac{\\partial v}{\\partial y} = f_1 \\cdot 0 + f_2 \\cdot z = zf_2 \\\\\n\\frac{\\partial w}{\\partial z} &= \\frac{\\partial f}{\\partial u}\\frac{\\partial u}{\\partial z} + \\frac{\\partial f}{\\partial v}\\frac{\\partial v}{\\partial z} = f_1 \\cdot x + f_2 \\cdot y = xf_1 + yf_2\n\\end{aligned}\n$$\n\n**(b)**\n\n$$\n\\text{VL} = xw_x + yw_y = x \\cdot zf_1 + y \\cdot zf_2 = z(xf_1 + yf_2) = zw_z = \\text{HL} \\quad \\text{v.s.v.}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$f_1 \\cdot z + f_2 \\cdot 0 = zf_1$\n\n$f_1 \\cdot 0 + f_2 \\cdot z = zf_2$\n\n$f_1 \\cdot x + f_2 \\cdot y = xf_1 + yf_2$",
+      "korrekt_md": "$w_x = zf_1$, $w_y = zf_2$, $w_z = xf_1 + yf_2$, där $f_1, f_2$ beräknas i $(xz, yz)$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\text{VL} = xw_x + yw_y = x \\cdot zf_1 + y \\cdot zf_2 = z(xf_1 + yf_2) = zw_z = \\text{HL} \\quad \\text{v.s.v.}$",
+      "korrekt_md": "Visat: $xw_x + yw_y = xzf_1 + yzf_2 = z(xf_1 + yf_2) = zw_z$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 7, under (b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-03-12_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-03-12_u2.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nsympy deriverar $w = f(xz, yz)$ med en abstrakt funktion $f$ och ger samma uttryck. Dessutom är $x w_x + y w_y - z w_z \\equiv 0$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kedjeregeln"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [
+      "kedjeregel-visa-identitet"
+    ],
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln för w = f(u, v) med u = xz, v = yz."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "13.5 Sats 2, Eulers sats (s. 726)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kedjeregeln för $w = f(xz, yz)$ följt av en identitet, alltså `kedjeregeln`.\n- **Knep:** `kedjeregel-visa-identitet`: (b) följer direkt av (a), eftersom $x \\cdot z f_1 + y \\cdot z f_2 = z(x f_1 + y f_2)$.\n- **Konstruktion:** Inre funktionerna $xz$ och $yz$ ger enkla partiella derivator. Identiteten $x w_x + y w_y = z w_z$ är en homogenitetsrelation.\n- **Lösningsmetod:** inför $u = xz$ och $v = yz$ och använd kedjeregeln i \"$\\partial f/\\partial u \\cdot \\partial u/\\partial x$\"-form.\n\n- **Adams:** 13.5 Sats 2, Eulers sats (s. 726), alltså `liknande-ide`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Kedjeregeln för $w = f(xz, yz)$ av första ordningen, och en identitet som följer direkt av (a). Inga fällor; lättare än kedjeregeluppgiften aug u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) w_x = z f_1, w_y = z f_2, w_z = x f_1 + y f_2; (b) visat",
+    "svar_omraknat": "w_x = z f_1, w_y = z f_2, w_z = x f_1 + y f_2; identiteten visad",
+    "svarsform": "uttryck i partiella derivator; visa-uppgift",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2a",
+        "svar_md": "$w_x = zf_1$, $w_y = zf_2$, $w_z = xf_1 + yf_2$",
+        "kalla": "tentor optimerade/tenta260312_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-03-12_u2.md",
+        "sha256": "b0c4735dee312dcefb587c3556549421e36d72bce583f76fd8ffd31a478c4cb3"
+      },
+      {
+        "fil": "tentor optimerade/tenta260312_losn.md",
+        "sha256": "27289b217244ad5dbfe352714cbf47606846b5058cfed87daa2096d88fb71b99"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

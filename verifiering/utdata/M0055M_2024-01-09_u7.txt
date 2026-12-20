@@ -1,0 +1,2 @@
+(a) div = x + 2
+(b) direkt flöde = 405*pi/4

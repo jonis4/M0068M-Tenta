@@ -1,0 +1,79 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 5, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Rotationen av två vektorfält; är något konservativt?",
+  "kort": "Beräkna rotation + avgör om fältet är konservativt",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\nabla \\times \\mathbf{F} = \\begin{pmatrix} 7 \\\\ -5 \\\\ 1 \\end{pmatrix}$, $\\mathbf{F}$ är inte konservativt.",
+      "korrekt_md": "$\\nabla \\times \\mathbf{F} = (7, -5, 1)$; fältet är inte konservativt.",
+      "maskinlasbart": "[7, -5, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor",
+        "ja-nej"
+      ],
+      "plats_i_losning": "ark 4, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\nabla \\times \\mathbf{F} = \\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix}$, $\\mathbf{F}$ är konservativt, $\\phi(x, y, z) = xe^{y + 2z}$.",
+      "korrekt_md": "$\\nabla \\times \\mathbf{F} = \\mathbf{0}$; fältet är konservativt med potentialen $\\phi(x, y, z) = xe^{y + 2z}$ (plus en konstant).",
+      "maskinlasbart": "[0, 0, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor",
+        "ja-nej",
+        "uttryck-e"
+      ],
+      "plats_i_losning": "ark 4, Svar under (b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Rotationen räknas uttryckligen."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Om fälten är konservativa; i (b) anges en potential."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Rotationen av två fält och om de är konservativa: (a) ger $(7, -5, 1) \\ne \\mathbf 0$, alltså inte konservativt; (b) $e^{y + 2z}(1, x, 2x)$ ger $\\mathbf 0$ och är konservativt på $\\mathbb R^3$ (potential $xe^{y + 2z}$). Rutin; klart lättare än okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1
+    }
+  }
+}

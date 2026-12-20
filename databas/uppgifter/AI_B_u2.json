@@ -1,0 +1,284 @@
+{
+  "schemaversion": 1,
+  "id": "AI_B_u2",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_B",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Minsta riktningsderivata, tangentplan och linjär approximation",
+  "kort": "Minsta riktningsderivata + tangentplan + linjär approximation",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\nf(x, y) = (x^2 + y^2)e^{-x}.\n$$\n\n**a)** Vilken enhetsvektor $\\mathbf{u}$ ger det *minsta* värdet hos riktningsderivatan $D_{\\mathbf{u}} f(1, 2)$? Ange också detta minsta värde. (2p)\n\n**b)** Bestäm en ekvation för tangentplanet till ytan $z = f(x, y)$ i den punkt på ytan där $(x, y) = (1, 2)$. (2p)\n\n**c)** Använd linjär approximation för att uppskatta $f(0{,}9;\\ 2{,}1)$. (1p)",
+    "ingress_md": "Låt\n\n$$\nf(x, y) = (x^2 + y^2)e^{-x}.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Vilken enhetsvektor $\\mathbf{u}$ ger det *minsta* värdet hos riktningsderivatan $D_{\\mathbf{u}} f(1, 2)$? Ange också detta minsta värde. (2p)\n",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Bestäm en ekvation för tangentplanet till ytan $z = f(x, y)$ i den punkt på ytan där $(x, y) = (1, 2)$. (2p)\n",
+        "poang": 2
+      },
+      {
+        "del": "c",
+        "markor": "**c)** ",
+        "text_md": "Använd linjär approximation för att uppskatta $f(0{,}9;\\ 2{,}1)$. (1p)",
+        "poang": 1
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_B",
+        "sidor": null,
+        "not": "### Uppgift 2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "$$\nf_1 = 2xe^{-x} - (x^2 + y^2)e^{-x} = (2x - x^2 - y^2)e^{-x}, \\qquad f_2 = 2ye^{-x}\n$$\n\n**a)**\n\n$$\n\\nabla f(1, 2) = \\begin{bmatrix} (2 - 1 - 4)e^{-1} \\\\ 4e^{-1} \\end{bmatrix} = \\frac{1}{e}\\begin{bmatrix} -3 \\\\ 4 \\end{bmatrix}, \\qquad \\lVert \\nabla f(1, 2) \\rVert = \\frac{5}{e}\n$$\n\nDet minsta värdet hos $D_{\\mathbf{u}} f(1, 2) = \\nabla f(1, 2) \\cdot \\mathbf{u}$ fås för\n\n$$\n\\mathbf{u} = -\\frac{1}{\\lVert \\nabla f(1, 2) \\rVert}\\nabla f(1, 2) = \\frac{1}{5}\\begin{bmatrix} 3 \\\\ -4 \\end{bmatrix},\n$$\n\noch detta minsta värde är $-\\lVert \\nabla f(1, 2) \\rVert = -\\dfrac{5}{e}$.\n\n**b)** I punkten är $f(1, 2) = 5e^{-1} = \\frac{5}{e}$. Tangentplanet till ytan $z = f(x, y)$ är\n\n$$\nz = f(1, 2) + f_1(1, 2)(x - 1) + f_2(1, 2)(y - 2) = \\frac{5}{e} - \\frac{3}{e}(x - 1) + \\frac{4}{e}(y - 2),\n$$\n\nalltså\n\n$$\nz = \\frac{4y - 3x}{e} \\qquad (\\text{eller } 3x - 4y + ez = 0).\n$$\n\n(Planet går genom origo.)\n\n**c)** Linjär approximation är att ersätta $f$ med tangentplanet nära $(1, 2)$:\n\n$$\nf(0{,}9;\\ 2{,}1) \\approx \\frac{4 \\cdot 2{,}1 - 3 \\cdot 0{,}9}{e} = \\frac{8{,}4 - 2{,}7}{e} = \\frac{5{,}7}{e} \\approx 2{,}10.\n$$\n\n(Det exakta värdet är $5{,}22\\,e^{-0{,}9} \\approx 2{,}12$.)",
+    "kallor": [
+      {
+        "dokument": "losning_B",
+        "sidor": null,
+        "not": "## Uppgift 2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{u} = -\\frac{1}{\\lVert \\nabla f(1, 2) \\rVert}\\nabla f(1, 2) = \\frac{1}{5}\\begin{bmatrix} 3 \\\\ -4 \\end{bmatrix}$\n\noch detta minsta värde är $-\\lVert \\nabla f(1, 2) \\rVert = -\\dfrac{5}{e}$.",
+      "korrekt_md": "$\\mathbf{u} = \\tfrac15(3, -4)$; det minsta värdet är $-\\dfrac{5}{e}$.",
+      "maskinlasbart": "[[3/5, -4/5], -5/E]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "enhetsvektor",
+        "uttryck-e"
+      ],
+      "plats_i_losning": "Uppgift 2 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$z = \\frac{4y - 3x}{e} \\qquad (\\text{eller } 3x - 4y + ez = 0)$",
+      "korrekt_md": "$z = \\dfrac{4y - 3x}{e}$, alltså $3x - 4y + ez = 0$",
+      "maskinlasbart": "Eq(z, (4*y - 3*x)/E)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "Uppgift 2 b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$f(0{,}9;\\ 2{,}1) \\approx \\frac{4 \\cdot 2{,}1 - 3 \\cdot 0{,}9}{e} = \\frac{8{,}4 - 2{,}7}{e} = \\frac{5{,}7}{e} \\approx 2{,}10$",
+      "korrekt_md": "$f(0{,}9;\\ 2{,}1) \\approx \\dfrac{5{,}7}{e} \\approx 2{,}10$",
+      "maskinlasbart": "57/(10*E)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "Uppgift 2 c)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_B.py",
+    "metod_md": "Kontrollskriptet för tenta B räknar gradienten (−3/e, 4/e) och den minsta riktningsderivatan −5/e, kontrollerar att planet z = (4y − 3x)/e har samma värde och lutning som f i (1, 2), och räknar den linjära approximationen 5,7/e ≈ 2,097 (exakt värde ≈ 2,122) (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "riktningsderivata-gradient",
+      "tangentplan-normal-linjar-approximation"
+    ],
+    "kursplanmoment": [
+      5,
+      4
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Riktningsderivatan är minst i motsatt riktning mot gradienten."
+      },
+      {
+        "id": "13.3",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Tangentplanet till grafen z = f(x, y)."
+      },
+      {
+        "id": "13.6",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Linjär approximation med tangentplanet."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u2 (*minsta*, kursivt), okt u2 (exponentialfaktor). (b) och (c) ersätter de kritiska punkterna, så att tentan inte blir för optimeringstung. Kursplanmoment 4, som bara berörts i maj u3"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u2 (*minsta*, kursivt), okt u2 (exponentialfaktor). (b) och (c) ersätter de kritiska punkterna, så att tentan inte blir för optimeringstung. Kursplanmoment 4, som bara berörts i maj u3"
+      },
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u2 (*minsta*, kursivt), okt u2 (exponentialfaktor). (b) och (c) ersätter de kritiska punkterna, så att tentan inte blir för optimeringstung. Kursplanmoment 4, som bara berörts i maj u3"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Gradienten av $(x^2 + y^2)e^{-x}$ (produktregeln). (a) minsta riktningsderivatan i riktningen $-\\nabla f$, med värdet $-\\frac5e$; fällan är tecknet. (b) tangentplan och (c) linjär approximation ur samma gradient. Tre korta rutindelar; ungefär som maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2,
+      "c": 2
+    }
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-05-29_u2",
+      "M0068M_2026-10-20_u2",
+      "M0068M_2026-05-29_u3"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "maj u2 (*minsta*, kursivt), okt u2 (exponentialfaktor). (b) och (c) ersätter de kritiska punkterna, så att tentan inte blir för optimeringstung. Kursplanmoment 4, som bara berörts i maj u3",
+    "knep_md": "gradient $\\frac1e(-3, 4)$; tangentplanet går genom origo",
+    "motivering_md": null,
+    "andringar": [
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "- B2b har bytts från kritiska punkter till tangentplan och linjär approximation, så att B inte har tre optimeringsuppgifter."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- B2 har tangentplan och linjär approximation i stället för kritiska punkter, så att B inte har tre optimeringsuppgifter."
+      }
+    ],
+    "kontrollskript": "verifiering/ai/kontroll_B.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "2a",
+        "svar_md": "$\\mathbf{u} = \\frac{1}{5}(3, -4)$, minsta värdet $-\\frac{5}{e}$",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2b",
+        "svar_md": "$z = \\frac{4y - 3x}{e}$",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2c",
+        "svar_md": "$f(0{,}9;\\ 2{,}1) \\approx \\frac{5{,}7}{e} \\approx 2{,}10$",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "$-5/e$; $z = (4y - 3x)/e$; $\\approx 5{,}7/e$"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_B.md",
+        "sha256": "47cadb8b88593ea20965b8334e2789672a56f9b5bb447a94ca388a0ef1047413"
+      },
+      {
+        "fil": "genererade-tentor/losning_B.md",
+        "sha256": "ee1ccd0cfc9288282328c8d9fdfcf0a6a1a5aa9981f59f52aab5a47d841e0b33"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      },
+      {
+        "fil": "PROGRESS.md",
+        "sha256": "d8715bf53fcc9affac2e259ac9d5f0010293b82e2423290d3914e43a416c20a7"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,252 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3a_u3",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3a",
+  "kurs": "M0068M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Dubbelintegral över en triangel given i en figur",
+  "kort": "Dubbelintegral över triangel (x-enkel beskrivning)",
+  "uppgift": {
+    "text_md": "Beräkna integralen\n\n$$\n\\iint_T (5 + 3y)\\, dA\n$$\n\nom $T$ är det triangulära område i $\\mathbb{R}^2$ som definieras i figuren nedan.\n\n*Tips:* Triangelns sidor definieras av linjerna $y = 0$, $y = 2x$ och $y = ?$\n\n> **[Figur: triangeln $T$]** Skuggad triangel med hörn i $(-1, 0)$, $(0, 0)$ och $(1, 2)$. Sidorna: från $(-1,0)$ till $(0,0)$ längs $x$-axeln, från $(0,0)$ till $(1,2)$ längs $y = 2x$, och från $(-1,0)$ till $(1,2)$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3a",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: triangeln $T$]** Skuggad triangel med hörn i $(-1, 0)$, $(0, 0)$ och $(1, 2)$. Sidorna: från $(-1,0)$ till $(0,0)$ längs $x$-axeln, från $(0,0)$ till $(1,2)$ längs $y = 2x$, och från $(-1,0)$ till $(1,2)$.",
+      "beskrivning_md": "Ett koordinatsystem med den blå triangeln $T$ med hörnen $(-1, 0)$, origo och $(1, 2)$; hörnen $(-1, 0)$ och $(1, 2)$ är utskrivna. Sidorna ligger på $y = 0$ (från $(-1, 0)$ till origo), $y = 2x$ (från origo till $(1, 2)$) och $y = x + 1$ (från $(-1, 0)$ till $(1, 2)$). Etiketten $T$ står till vänster med en pil in i triangeln.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen (−1, 0) och (1, 2) utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, fylld.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "ljusblå fyllning, svarta kanter",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(1, 2)",
+            "placering": "ovanför övre hörnet"
+          },
+          {
+            "text": "(−1, 0)",
+            "placering": "under vänstra hörnet"
+          },
+          {
+            "text": "T",
+            "placering": "till vänster om triangeln, med pil in i den"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå triangel med en sida längs x-axeln från (−1, 0) till origo och spetsen i (1, 2)"
+        ],
+        "harlett": [
+          "att sidorna ligger på y = 0, y = 2x och y = x + 1 (ur tipset och lösningen)"
+        ],
+        "osakert": [
+          "Origo är inte utskrivet men hörnet ligger där."
+        ],
+        "kontrollerad_mot": "PS3a.pdf s. 2, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS3a",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Triangelns tredje sida följer linjen $y = x + 1$. En $x$-enkel beskrivning av området blir enklast att integrera efter\n\n$$\nT:\\ \\begin{cases} y \\ge 0 \\\\ y \\ge 2x \\\\ y \\le x + 1 \\end{cases}\n\\iff\n\\begin{cases} 0 \\le y \\le 2 \\\\ y - 1 \\le x \\le \\frac{y}{2}. \\end{cases}\n$$\n\n<!-- s. 2 -->\nIntegralen kan beräknas enligt\n\n$$\n\\begin{aligned}\n\\iint_T (5 + 3y)\\, dA &= 5|T| + 3\\int_0^2 \\left( \\int_{y-1}^{y/2} y\\, dx \\right) dy \\\\\n&= 5 \\cdot \\frac{2 \\cdot 1}{2} + 3\\int_0^2 \\Big[ yx \\Big]_{x=y-1}^{y/2} dy \\\\\n&= 5 + 3\\int_0^2 \\left( y - \\frac{y^2}{2} \\right) dy = 5 + 3\\left[ \\frac{y^2}{2} - \\frac{y^3}{6} \\right]_{y=0}^{2} \\\\\n&= 5 + 3 \\cdot \\frac{2}{3} = 7.\n\\end{aligned}\n$$\n\n*Obs!* $|T|$ betecknar triangelns area.",
+    "kallor": [
+      {
+        "dokument": "PS3a_svar",
+        "sidor": "1–2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$5 + 3 \\cdot \\frac{2}{3} = 7$",
+      "korrekt_md": "$7$",
+      "maskinlasbart": "7",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 2, uppgift 3, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3a_u3.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3a_u3.py`.\n\nAffin parametrisering av triangeln.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "dela-upp-omrade"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad dubbelintegral över triangeln, beskriven som x-enkel; konstanttermen ger 5 gånger arean."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\iint_T (5 + 3y)$ över en triangel.\n- **Konstruktion:** $y$-enkel beskrivning undviker uppdelning. Tipset frågar efter den tredje linjen.\n\n- **Adams:** 15.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. $\\iint_T (5 + 3y)\\, dA$ över triangeln med hörn $(-1, 0)$, $(0, 0)$ och $(1, 2)$. Insikten är att den tredje sidan är $y = x + 1$ och att en $x$-enkel beskrivning ($y - 1 \\le x \\le \\frac y2$) undviker uppdelning; konstanttermen blir $5|T|$. Kort räkning; lättare än okt u3.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "7",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3a_u3.md",
+        "sha256": "c04e2cf1ae6449f6680062f334723169127a2d9f77c428ab2f677bda9b5b5952"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a.md",
+        "sha256": "d6a72fcf633a0f86ec0eb7c47940aaca4f9e0ac442032bfc0326a1e304e9c5c2"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a_svar.md",
+        "sha256": "2bed46aa8fcd15f4500272f72ccee972a0ad79903d47ccace5f6cf4220320678"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

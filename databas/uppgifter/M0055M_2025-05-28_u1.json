@@ -1,0 +1,238 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-05-28_u1",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-05-28",
+  "kurs": "M0055M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Tangentplan till ellipsoid och tangentvektor till en skärningskurva",
+  "kort": "Tangentplan + tangentvektor via kryssprodukt",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\nLåt $P$ beteckna den punkt i $\\mathbb{R}^3$ som har koordinaterna $(2, 1, -1)$.\n\n- (a) Bestäm en ekvation för tangentplanet till ellipsoiden $x^2 + 3y^2 + 3z^2 = 10$ i punkten $P$.\n- (b) Låt $C$ beteckna skärningskurvan mellan ellipsoiden i (a) och planet $x + 2y + 4z = 0$. Bestäm en tangentvektor till $C$ i punkten $P$.",
+    "ingress_md": "<!-- s. 1 -->\nLåt $P$ beteckna den punkt i $\\mathbb{R}^3$ som har koordinaterna $(2, 1, -1)$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm en ekvation för tangentplanet till ellipsoiden $x^2 + 3y^2 + 3z^2 = 10$ i punkten $P$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Låt $C$ beteckna skärningskurvan mellan ellipsoiden i (a) och planet $x + 2y + 4z = 0$. Bestäm en tangentvektor till $C$ i punkten $P$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$P = (2, 1, -1)$\n\n**(a)** Låt $f(x, y, z) = x^2 + 3y^2 + 3z^2$. Ellipsoiden är en nivåyta till $f$, ty $f(2, 1, -1) = 10$.\n\n$$\n\\nabla f(x, y, z) = \\begin{pmatrix} 2x \\\\ 6y \\\\ 6z \\end{pmatrix} = 2\\begin{pmatrix} x \\\\ 3y \\\\ 3z \\end{pmatrix}, \\qquad\n\\nabla f(P) = 2\\begin{pmatrix} 2 \\\\ 3 \\\\ -3 \\end{pmatrix} \\implies \\bar{N}_1 = \\begin{pmatrix} 2 \\\\ 3 \\\\ -3 \\end{pmatrix}\n$$\n\när en normalvektor till nivåytans tangentplan i $P$. Tangentplanets ekv. fås av\n\n$$\n\\bar{N}_1 \\cdot \\begin{pmatrix} x - 2 \\\\ y - 1 \\\\ z - (-1) \\end{pmatrix} = 0 \\iff 2(x - 2) + 3(y - 1) - 3(z + 1) = 0 \\iff \\boxed{2x + 3y - 3z = 10}\n$$\n\n**(b)** $P = (2, 1, -1)$ ligger i planet $x + 2y + 4z = 0$ och har normalvektor $\\bar{N}_2 = \\begin{pmatrix} 1 \\\\ 2 \\\\ 4 \\end{pmatrix}$. En tangentvektor till $C$ i $P$ är ortogonal mot $\\bar{N}_1$ och $\\bar{N}_2$, t ex\n\n$$\n\\bar{v} = \\bar{N}_1 \\times \\bar{N}_2 = \\begin{vmatrix} \\hat{\\imath} & \\hat{\\jmath} & \\hat{k} \\\\ 2 & 3 & -3 \\\\ 1 & 2 & 4 \\end{vmatrix} = \\begin{pmatrix} 12 - (-6) \\\\ -(8 - (-3)) \\\\ 4 - 3 \\end{pmatrix} = \\underline{\\begin{pmatrix} 18 \\\\ -11 \\\\ 1 \\end{pmatrix}}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$2x + 3y - 3z = 10$",
+      "korrekt_md": "$2x + 3y - 3z = 10$",
+      "maskinlasbart": "Eq(2*x + 3*y - 3*z, 10)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "s. 6, (a), inramat"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\begin{pmatrix} 18 \\\\ -11 \\\\ 1 \\end{pmatrix}$",
+      "korrekt_md": "$\\mathbf{v} = \\mathbf{N}_1 \\times \\mathbf{N}_2 = (18, -11, 1)$ (eller varje nollskild multipel)",
+      "maskinlasbart": "[18, -11, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, (b), understruket"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-05-28_u1.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-05-28_u1.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "tangentplan-normal-linjar-approximation",
+      "kurvor-ytor-parametrisering"
+    ],
+    "kursplanmoment": [
+      4,
+      1
+    ],
+    "knep": [
+      "kryssprodukt-ger-ortogonal-vektor"
+    ],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåytan: tangentplan och normalvektorer."
+      },
+      {
+        "id": "12.3",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Tangentvektor till skärningskurvan mellan två ytor, vinkelrät mot båda normalerna."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "12.3, 13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Tangentplan till en ellipsoid, och tangentvektor till skärningen med ett plan.\n- **Knep:** `kryssprodukt-ger-ortogonal-vektor`.\n- **Konstruktion:** samma mall som M0055M 2024-08-29 u1. Svaret är $(18, -11, 1)$.\n\n- **Adams:** 12.3, 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-03-14_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-10-23_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS1_u5",
+        "typ": "samma-mall",
+        "not_md": "Tangentvektor till en snittkurva via $\\mathbf N_1 \\times \\mathbf N_2$ (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "typ": "samma-mall",
+        "not_md": "$\\mathbf n \\times \\mathbf v$. Gemensamt knep. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2024-01-09_u1",
+        "typ": "samma-mall",
+        "not_md": "$\\mathbf n \\times \\mathbf v$. Gemensamt knep. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Tangentplan till ellipsoiden via gradienten, och tangentvektor till skärningskurvan som $\\mathbf N_1 \\times \\mathbf N_2$. Insikten är kryssprodukten av de två normalerna; räkningen är kort. Klart lättare än kurva-på-yta i maj u3.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $2x + 3y - 3z = 10$; (b) $\\mathbf{v} = (18, -11, 1)$",
+    "svar_omraknat": "(a) 2x + 3y - 3z = 10; (b) (18, -11, 1)",
+    "svarsform": "planekvation; vektor",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "1a",
+        "svar_md": "$2x + 3y - 3z = 10$",
+        "kalla": "tentor optimerade/tenta250528_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "1b",
+        "svar_md": "$\\mathbf{v} = (18, -11, 1)$",
+        "kalla": "tentor optimerade/tenta250528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-05-28_u1.md",
+        "sha256": "217d6ec7881a3cd6e453b0c7f55923d59d8beea120130670738102a953aad5fc"
+      },
+      {
+        "fil": "tentor optimerade/tenta250528_losn.md",
+        "sha256": "37787102482f8fe36b86b4780b0f78af2f8ca491b9ae4a91b9fd3d4a4d59580d"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

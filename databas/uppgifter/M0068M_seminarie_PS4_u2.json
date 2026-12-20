@@ -1,0 +1,150 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS4_u2",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS4",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Välj konstanter så att fältet blir konservativt, och bestäm en potential",
+  "kort": "Bestäm konstanter för konservativt fält + potential",
+  "uppgift": {
+    "text_md": "Välj konstanterna $A$ och $B$ så att vektorfältet\n\n$$\n\\mathbf{F}(x, y) = \\left( Axy - z^3 \\right)\\mathbf{i} + x^2\\,\\mathbf{j} + Bxz^2\\,\\mathbf{k}\n$$\n\nblir konservativt. Bestäm sedan en potential till fältet.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS4",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 2:** Vi ska välja konstanterna $A$ och $B$ så att vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} Axy - z^3 \\\\ x^2 \\\\ Bxz^2 \\end{pmatrix}\n$$\n\nblir konservativt, och därefter bestämma en potential till fältet.\n\nFör ett konservativt vektorfält i tre variabler måste komponenterna uppfylla villkoren\n\n$$\n\\frac{\\partial F_1}{\\partial y} = \\frac{\\partial F_2}{\\partial x}, \\qquad \\frac{\\partial F_1}{\\partial z} = \\frac{\\partial F_3}{\\partial x}, \\qquad \\frac{\\partial F_2}{\\partial z} = \\frac{\\partial F_3}{\\partial y}.\n$$\n\n<!-- ark 5 V -->\n(Man kan visa att eftersom vektorfältet är definierat av polynom på hela $\\mathbb{R}^3$ så är dessa villkor också tillräckliga för att fältet ska vara konservativt.[^1])\n\nVi beräknar först de aktuella partiella derivatorna:\n\n$$\n\\frac{\\partial F_1}{\\partial y}(x, y, z) = Ax, \\qquad \\frac{\\partial F_2}{\\partial x}(x, y, z) = 2x.\n$$\n\nVillkoret $\\dfrac{\\partial F_1}{\\partial y} = \\dfrac{\\partial F_2}{\\partial x}$ ger därför\n\n$$\nAx = 2x \\implies A = 2.\n$$\n\nVidare får vi\n\n$$\n\\frac{\\partial F_1}{\\partial z}(x, y, z) = -3z^2, \\qquad \\frac{\\partial F_3}{\\partial x}(x, y, z) = Bz^2.\n$$\n\nVillkoret $\\dfrac{\\partial F_1}{\\partial z} = \\dfrac{\\partial F_3}{\\partial x}$ ger därför\n\n$$\n-3z^2 = Bz^2 \\implies B = -3.\n$$\n\nDet tredje villkoret är automatiskt uppfyllt, eftersom\n\n$$\n\\frac{\\partial F_2}{\\partial z}(x, y, z) = 0, \\qquad \\frac{\\partial F_3}{\\partial y}(x, y, z) = 0.\n$$\n\nAlltså blir vektorfältet konservativt precis när\n\n$$\nA = 2, \\qquad B = -3.\n$$\n\nMed dessa värden blir vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} 2xy - z^3 \\\\ x^2 \\\\ -3xz^2 \\end{pmatrix}.\n$$\n\nVi söker nu en potential $\\phi(x, y, z)$ sådan att $\\nabla\\phi = \\mathbf{F}$.\n\n[^1]: Villkoren ovan är i tre variabler samma sak som att $\\operatorname{curl}\\mathbf{F} = \\mathbf{0}$, det vill säga att vektorfältet är irrotanellt. I kursboken påpekas i avsnitt 16.4, s. 911, att dessa villkor är ekvivalenta med konservativitet på enkelt sammanhängande områden, med hänvisning till sats 4 i avsnitt 17.2. Sats 4 i avsnitt 17.2, s. 943, ger att ett glatt irrotationellt vektorfält på ett enkelt sammanhängande område har en potential och alltså är konservativt. I detta fall är definitionsområdet hela $\\mathbb{R}^3$, som är enkelt sammanhängande, och vekfältets komponenter är polynom, alltså glatta funktioner. Se [AE22, avsnitt 16.4, s. 911; avsnitt 17.2, sats 4, s. 943].\n\n<!-- ark 5 H -->\nDetta betyder att\n\n$$\n\\begin{cases}\n\\frac{\\partial\\phi}{\\partial x}(x, y, z) = 2xy - z^3, \\\\[1mm]\n\\frac{\\partial\\phi}{\\partial y}(x, y, z) = x^2, \\\\[1mm]\n\\frac{\\partial\\phi}{\\partial z}(x, y, z) = -3xz^2.\n\\end{cases}\n$$\n\nDen andra ekvationen är enklast att integrera:\n\n$$\n\\begin{aligned}\n\\phi(x, y, z) &= x^2 y + C(x, z), \\\\\n\\frac{\\partial\\phi}{\\partial x}(x, y, z) &= 2xy + \\frac{\\partial C}{\\partial x}(x, z).\n\\end{aligned}\n$$\n\nJämförelse med den första ekvationen ger\n\n$$\n2xy + \\frac{\\partial C}{\\partial x}(x, z) = 2xy - z^3 \\implies \\frac{\\partial C}{\\partial x}(x, z) = -z^3.\n$$\n\nAlltså kan vi skriva\n\n$$\nC(x, z) = -xz^3 + D(z).\n$$\n\nDärmed är\n\n$$\n\\begin{aligned}\n\\phi(x, y, z) &= x^2 y - xz^3 + D(z), \\\\\n\\frac{\\partial\\phi}{\\partial z}(x, y, z) &= -3xz^2 + D'(z).\n\\end{aligned}\n$$\n\nJämförelse med den tredje ekvationen ger\n\n$$\n-3xz^2 + D'(z) = -3xz^2 \\implies D'(z) = 0.\n$$\n\nAlltså är $D(z) = K$, där $K$ är en konstant. En potential är därför\n\n$$\n\\phi(x, y, z) = x^2 y - xz^3 + K.\n$$\n\n> **Svar:** $A = 2$, $B = -3$, $\\phi(x, y, z) = x^2 y - xz^3 + K$.",
+    "kallor": [
+      {
+        "dokument": "PS4_sammanfattning",
+        "sidor": "ark 4–5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$A = 2$, $B = -3$, $\\phi(x, y, z) = x^2 y - xz^3 + K$.",
+      "korrekt_md": "$A = 2$, $B = -3$ och $\\phi(x, y, z) = x^2 y - xz^3 + K$",
+      "maskinlasbart": "[2, -3, x**2*y - x*z**3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "polynom"
+      ],
+      "plats_i_losning": "ark 5, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS4_u2.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS4_u2.py`.\n\nsympy löser rot $\\mathbf F = \\mathbf 0$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "konservativt-falt-potential"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Villkoren för konservativt fält bestämmer konstanterna; potentialen fås genom integration."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Välj konstanter $A$ och $B$ så att fältet blir konservativt, och bestäm potentialen.\n\n- **Adams:** 16.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Välj $A$ och $B$ så att $(Axy - z^3,\\ x^2,\\ Bxz^2)$ blir konservativt: korsderivatorna ger $A = 2$ och $B = -3$, och sedan potentialen $x^2y - xz^3$. Insikten är att villkoren bestämmer konstanterna; räkningen är kort. Lättare än okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "A = 2, B = -3, φ = x²y - xz³",
+    "svarsform": "heltal; uttryck",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS4_u2.md",
+        "sha256": "2017dcefadbaebe34576218297b41e982c06e8e44996423152bd5b8668b4c40d"
+      },
+      {
+        "fil": "Övningar optimerade/PS4.md",
+        "sha256": "331defd0536c27073b72658ed56e0087c822864f9e1ad591d1f042ae1e162630"
+      },
+      {
+        "fil": "Övningar optimerade/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].md",
+        "sha256": "62d5c81fe25a0ec9265eb7385d2b5bd9c75c08b3919ef562be40b43094ee5b5f"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

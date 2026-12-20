@@ -1,0 +1,217 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-10-23_u5",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-10-23",
+  "kurs": "M0055M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 4,
+  "titel": "Fyll i integrationsgränser i tre ordningar",
+  "kort": "Trippelintegral: gränser i tre integrationsordningar",
+  "uppgift": {
+    "text_md": "Låt $I$ beteckna integralen\n\n$$\nI = \\iiint_U f(x, y, z)\\, dV,\n$$\n\ndär $f$ är en godtycklig kontinuerlig funktion definierad på området\n\n$$\nU:\\ \\begin{cases} x^2 \\le y \\le 1, \\\\ 0 \\le z \\le 1 - y. \\end{cases}\n$$\n\nFyll i korrekta integrationsgränser i de itererade integralerna så att likhet gäller.\n\n- (a) Ange gränserna för $x$ så att (1 p)\n$$\nI = \\int_*^* \\int_{x^2}^{1} \\int_0^{1-y} f(x, y, z)\\, dz\\, dy\\, dx.\n$$\n- (b) Ange gränserna för $x$ så att (1 p)\n$$\nI = \\int_0^1 \\int_*^* \\int_0^{1-y} f(x, y, z)\\, dz\\, dx\\, dy.\n$$\n- (c) Ange gränserna för $x$ och $y$ så att (2 p)\n$$\nI = \\int_0^1 \\int_*^* \\int_*^* f(x, y, z)\\, dy\\, dx\\, dz.\n$$",
+    "ingress_md": "Låt $I$ beteckna integralen\n\n$$\nI = \\iiint_U f(x, y, z)\\, dV,\n$$\n\ndär $f$ är en godtycklig kontinuerlig funktion definierad på området\n\n$$\nU:\\ \\begin{cases} x^2 \\le y \\le 1, \\\\ 0 \\le z \\le 1 - y. \\end{cases}\n$$\n\nFyll i korrekta integrationsgränser i de itererade integralerna så att likhet gäller.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Ange gränserna för $x$ så att (1 p)\n$$\nI = \\int_*^* \\int_{x^2}^{1} \\int_0^{1-y} f(x, y, z)\\, dz\\, dy\\, dx.\n$$",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Ange gränserna för $x$ så att (1 p)\n$$\nI = \\int_0^1 \\int_*^* \\int_0^{1-y} f(x, y, z)\\, dz\\, dx\\, dy.\n$$",
+        "poang": 1
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "Ange gränserna för $x$ och $y$ så att (2 p)\n$$\nI = \\int_0^1 \\int_*^* \\int_*^* f(x, y, z)\\, dy\\, dx\\, dz.\n$$",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**5.** (a) En ekvivalent beskrivning av $U$ är\n\n$$\nU:\\ \\begin{cases} -1 \\le x \\le 1 \\\\ x^2 \\le y \\le 1 \\\\ 0 \\le z \\le 1 - y, \\end{cases} \\qquad\nI = \\int_{-1}^{1}\\int_{x^2}^{1}\\int_0^{1-y} f(x, y, z)\\, dz\\, dy\\, dx.\n$$\n\n(b) En ekvivalent beskrivning av $U$ är\n\n$$\nU:\\ \\begin{cases} 0 \\le y \\le 1 \\\\ -\\sqrt{y} \\le x \\le \\sqrt{y} \\\\ 0 \\le z \\le 1 - y, \\end{cases} \\qquad\nI = \\int_0^1\\int_{-\\sqrt{y}}^{\\sqrt{y}}\\int_0^{1-y} f(x, y, z)\\, dz\\, dx\\, dy.\n$$\n\n(c) En ekvivalent beskrivning av $U$ är\n\n$$\nU:\\ \\begin{cases} 0 \\le z \\le 1 \\\\ -\\sqrt{1 - z} \\le x \\le \\sqrt{1 - z} \\\\ x^2 \\le y \\le 1 - z, \\end{cases} \\qquad\nI = \\int_0^1\\int_{-\\sqrt{1-z}}^{\\sqrt{1-z}}\\int_{x^2}^{1-z} f(x, y, z)\\, dy\\, dx\\, dz.\n$$\n\nKommentar: Det finns ytterligare tre sätt att permutera integrationsordningen.",
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$I = \\int_{-1}^{1}\\int_{x^2}^{1}\\int_0^{1-y} f(x, y, z)\\, dz\\, dy\\, dx$",
+      "korrekt_md": "$-1 \\le x \\le 1$: $I = \\displaystyle\\int_{-1}^{1}\\int_{x^2}^{1}\\int_0^{1-y} f\\,dz\\,dy\\,dx$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "integrationsgranser"
+      ],
+      "plats_i_losning": "s. 7, svar 5 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$I = \\int_0^1\\int_{-\\sqrt{y}}^{\\sqrt{y}}\\int_0^{1-y} f(x, y, z)\\, dz\\, dx\\, dy$",
+      "korrekt_md": "$-\\sqrt{y} \\le x \\le \\sqrt{y}$: $I = \\displaystyle\\int_0^1\\int_{-\\sqrt{y}}^{\\sqrt{y}}\\int_0^{1-y} f\\,dz\\,dx\\,dy$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "integrationsgranser"
+      ],
+      "plats_i_losning": "s. 7, svar 5 (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$I = \\int_0^1\\int_{-\\sqrt{1-z}}^{\\sqrt{1-z}}\\int_{x^2}^{1-z} f(x, y, z)\\, dy\\, dx\\, dz$",
+      "korrekt_md": "$-\\sqrt{1 - z} \\le x \\le \\sqrt{1 - z}$ och $x^2 \\le y \\le 1 - z$: $I = \\displaystyle\\int_0^1\\int_{-\\sqrt{1-z}}^{\\sqrt{1-z}}\\int_{x^2}^{1-z} f\\,dy\\,dx\\,dz$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "integrationsgranser"
+      ],
+      "plats_i_losning": "s. 7, svar 5 (c)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-10-23_u5.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-10-23_u5.py`.\n\nAlla tre itererade integralerna ger samma värde för en testfunktion ($208/315$).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "byt-integrationsordning"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kroppen beskrivs med olikheter i olika ordningar för itererade trippelintegraler."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "15.5: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Fyll i integrationsgränser i tre olika ordningar.\n- **Knep:** `byt-integrationsordning` utan beräkning.\n- **Konstruktion:** samma område som M0055M 2024-08-29 u5 ($x^2 \\le y \\le 1$, $0 \\le z \\le 1 - y$). Lösningen kommenterar att det finns ytterligare tre ordningar.\n\n- **Adams:** 15.5: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-08-29_u5",
+        "typ": "samma-objekt",
+        "not_md": "Området $x^2 \\le y \\le 1$, $0 \\le z \\le 1 - y$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 4/10. Fyll i integrationsgränser för samma kropp i tre ordningar; ingen integral räknas. (a) och (b) är korta, (c) kräver att man ser att $x^2 \\le y \\le 1 - z$ ger $|x| \\le \\sqrt{1 - z}$. Ovanligt format men ingen räkning.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\int_{-1}^{1}\\int_{x^2}^{1}\\int_0^{1-y}$; (b) $\\int_0^1\\int_{-\\sqrt y}^{\\sqrt y}\\int_0^{1-y}$; (c) $\\int_0^1\\int_{-\\sqrt{1-z}}^{\\sqrt{1-z}}\\int_{x^2}^{1-z}$",
+    "svar_omraknat": "gränser enligt svaret",
+    "svarsform": "gränser",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "5a",
+        "svar_md": "$\\int_{-1}^{1}\\int_{x^2}^{1}\\int_0^{1-y}$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "5b",
+        "svar_md": "$\\int_0^1\\int_{-\\sqrt y}^{\\sqrt y}\\int_0^{1-y}$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "5c",
+        "svar_md": "$\\int_0^1\\int_{-\\sqrt{1-z}}^{\\sqrt{1-z}}\\int_{x^2}^{1-z}$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-10-23_u5.md",
+        "sha256": "be561e6ce9e5d21a9b4ec747b51edcd26f2e9ffa848b341114334c4551474eb0"
+      },
+      {
+        "fil": "tentor optimerade/tenta241023_svar.md",
+        "sha256": "cca4095aa30e1da876b6abee8b1d7e57e2e8bc8088e442520d16c5f2e346d7dd"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

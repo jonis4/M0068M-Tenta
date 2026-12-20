@@ -1,0 +1,1 @@
+numeriskt max 4.0 i (np.float64(0.0), np.float64(2.0))  min 0.0 i (np.float64(0.0), np.float64(0.0))

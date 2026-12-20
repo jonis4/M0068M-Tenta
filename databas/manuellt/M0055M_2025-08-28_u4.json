@@ -1,0 +1,148 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-08-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral där integrationsordningen måste bytas",
+  "kort": "Dubbelintegral: byt integrationsordning",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{1}{3}\\left( 1 - \\frac{1}{4} \\right) = \\underline{\\frac{1}{4}}$",
+      "korrekt_md": "$\\dfrac14$",
+      "maskinlasbart": "1/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 8, (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{2}{3} \\cdot \\frac{14 - 9}{18} = \\underline{\\frac{5}{27}}$",
+      "korrekt_md": "$\\dfrac{5}{27}$",
+      "maskinlasbart": "5/27",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 8, (b), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererade integraler; i (b) byts integrationsordningen över triangeln."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Linjerna y = x, y = 1 och x = 1 utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T under linjen y = x, ovanför x-axeln och till vänster om x = 1, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "skraffering",
+            "orientering": null,
+            "ekvation_md": "$0 \\le y \\le x \\le 1$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjen y = x.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$y = x$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjerna x = 1 (lodrät) och y = 1 (vågrät).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svart, tunna",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "y = x",
+            "placering": "uppe till höger"
+          },
+          {
+            "text": "y = 1",
+            "placering": "till höger om den vågräta linjen"
+          },
+          {
+            "text": "T",
+            "placering": "i triangeln"
+          },
+          {
+            "text": "x = 1",
+            "placering": "under den lodräta linjen"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad triangel under diagonalen y = x"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Bredvid texten \"Hmm… vad är primitiv funktion?\" finns en liten tecknad ansiktsfigur; den hör inte till matematiken och är inte med i rekonstruktionen."
+        ],
+        "kontrollerad_mot": "tenta250828_losn.pdf s. 8, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 2,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. (a) är en rak itererad integral. (b) saknar primitiv funktion i given ordning, så man måste byta integrationsordning över triangeln och sedan göra två substitutioner ($u = 1 + 3xy$, $v = 1 + 3x^2$). Deluppgift (b) är lika krävande som (a) i aug u3, men uppgiften som helhet är lättare.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 4
+    }
+  }
+}

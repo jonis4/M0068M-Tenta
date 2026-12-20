@@ -1,0 +1,2 @@
+g_xy - (f2 + 6f11 + (2x+3y)f12 + xy f22) = 0   med f1 (officiell sista rad): EJ noll
+g_xy - (f2 + 6f11 + (2x+3y)f12 + xy f22) = 0   med f1 (officiell sista rad): EJ noll

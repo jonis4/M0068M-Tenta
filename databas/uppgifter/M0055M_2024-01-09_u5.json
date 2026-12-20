@@ -1,0 +1,550 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-01-09_u5",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-01-09",
+  "kurs": "M0055M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Tolka en trippelintegral som massa och skriv den som itererad integral",
+  "kort": "Trippelintegral: tolkning (massa) + integrationsgränser",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\n> **[Figur]** En enhetskub (trådmodell) med den skuggade kroppen $U$ inritad – en tetraeder med hörn i $(0,0,0)$, $(0,0,1)$, $(1,0,1)$ och $(0,1,1)$ (hörnen är inte utskrivna i figuren men följer av olikheterna nedan).\n\nLåt $U$ beteckna det område i $\\mathbb{R}^3$ som definieras av\n\n$$\nU:\\ x + y \\le z \\le 1,\\ x \\ge 0,\\ y \\ge 0.\n$$\n\n- (a) Antag att $x$, $y$ och $z$ har enheten meter [m] och att den kontinuerliga funktionen $f(x, y, z)$ har enheten kilogram per kubikmeter [kg/m³]. Förklara med ord hur man kan tolka integralen (1 p)\n$$\nM = \\iiint_U f(x, y, z)\\, dV.\n$$\n- (b) Skriv integralen $M$ ovan som en itererad integral, d v s med integrationsgränser som faktiskt beskriver området $U$. *Obs! Det finns flera rätta svar, men här efterfrågas endast ett alternativ.* (2 p)",
+    "ingress_md": "<!-- s. 4 -->\n> **[Figur]** En enhetskub (trådmodell) med den skuggade kroppen $U$ inritad – en tetraeder med hörn i $(0,0,0)$, $(0,0,1)$, $(1,0,1)$ och $(0,1,1)$ (hörnen är inte utskrivna i figuren men följer av olikheterna nedan).\n\nLåt $U$ beteckna det område i $\\mathbb{R}^3$ som definieras av\n\n$$\nU:\\ x + y \\le z \\le 1,\\ x \\ge 0,\\ y \\ge 0.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Antag att $x$, $y$ och $z$ har enheten meter [m] och att den kontinuerliga funktionen $f(x, y, z)$ har enheten kilogram per kubikmeter [kg/m³]. Förklara med ord hur man kan tolka integralen (1 p)\n$$\nM = \\iiint_U f(x, y, z)\\, dV.\n$$",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Skriv integralen $M$ ovan som en itererad integral, d v s med integrationsgränser som faktiskt beskriver området $U$. *Obs! Det finns flera rätta svar, men här efterfrågas endast ett alternativ.* (2 p)",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** En enhetskub (trådmodell) med den skuggade kroppen $U$ inritad – en tetraeder med hörn i $(0,0,0)$, $(0,0,1)$, $(1,0,1)$ och $(0,1,1)$ (hörnen är inte utskrivna i figuren men följer av olikheterna nedan).",
+      "beskrivning_md": "En enhetskub ritad som trådmodell, utan axlar och koordinater, med den blåfyllda kroppen $U$ inritad: en tetraeder med en lodrät kant längs kubens främre vänstra kant och en triangel i kubens översida. Enligt olikheterna är hörnen $(0,0,0)$, $(0,0,1)$, $(1,0,1)$ och $(0,1,1)$.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Kub sedd snett ovanifrån; det lodräta i bilden är z."
+        },
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Enhetskub ritad som trådmodell med svarta kanter.",
+            "exakthet": "ungefarlig",
+            "stil": "svart, tunn",
+            "orientering": null
+          },
+          {
+            "slag": "kropp",
+            "beskrivning": "Tetraedern U, blåfylld, med ett hörn i kubens nedre främre vänstra hörn och tre hörn i kubens översida.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå fyllning",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "En tunn linje inne i den blå ytan från det nedre hörnet till ett av de övre bakre hörnen.",
+            "exakthet": "ungefarlig",
+            "stil": "mörkare blå, tunn",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Tetraederns hörn markerade med små prickar.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta prickar",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "kub i trådmodell",
+          "blå tetraeder med en lodrät kant längs kubens främre vänstra kant och en triangel i kubens översida"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur olikheterna; inga koordinater eller axlar i figuren)",
+          "vilket hörn som är origo och vilka kanter som är x, y och z"
+        ],
+        "osakert": [
+          "Vilka av kubens bakre kanter som är ritade och vilka som är dolda går inte att avgöra säkert."
+        ],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 4, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "4"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Ett litet rätblock med kantlängderna $dx$, $dy$, $dz$, märkt $dV$.",
+      "beskrivning_md": "Ett litet rätblock med kantlängderna $dx$, $dy$, $dz$, märkt $dV$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Ett litet rätblock med skrafferade sidor.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "dV",
+            "placering": "ovanför till höger"
+          },
+          {
+            "text": "dz",
+            "placering": "vid den lodräta kanten"
+          },
+          {
+            "text": "dx",
+            "placering": "under, vänster"
+          },
+          {
+            "text": "dy",
+            "placering": "under, höger"
+          }
+        ],
+        "syns_i_figuren": [
+          "litet volymelement med kantlängderna dx, dy, dz"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 11, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "11"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Triangeln i $xy$-planet med hörn $(0,0)$, $(1,0)$, $(0,1)$, begränsad av $x = 0$, $y = 0$ och $x + y = 1$.",
+      "beskrivning_md": "Triangeln i $xy$-planet med hörn $(0,0)$, $(1,0)$, $(0,1)$, begränsad av $x = 0$, $y = 0$ och $x + y = 1$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "(0,1) och (1,0) utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln i xy-planet, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(0,1)",
+            "placering": "vid övre hörnet"
+          },
+          {
+            "text": "(1,0)",
+            "placering": "vid högra hörnet"
+          },
+          {
+            "text": "x + y = 1",
+            "placering": "vid hypotenusan"
+          },
+          {
+            "text": "x = 0",
+            "placering": "till vänster om y-axeln"
+          },
+          {
+            "text": "y = 0",
+            "placering": "under x-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "rätvinklig triangel i första kvadranten"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 11, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "11"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l3",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritade figurer]** (1) Ett snitt i $yz$-planet för fixt $x$: området mellan linjen $z = y + x$ och $z = 1$, för $0 \\le y \\le 1 - x$ (hörn $(0, x)$ och $(1 - x, 1)$). (2) Ett snitt för fixt $z$ i $xy$-planet: triangeln under linjen $x + y = z$ (hörn $(0, z)$ och $(z, 0)$), jämförd med linjen $x + y = 1$.",
+      "beskrivning_md": "(1) Ett snitt i $yz$-planet för fixt $x$: området mellan linjen $z = y + x$ och $z = 1$, för $0 \\le y \\le 1 - x$ (hörn $(0, x)$ och $(1 - x, 1)$). (2) Ett snitt för fixt $z$ i $xy$-planet: triangeln under linjen $x + y = z$ (hörn $(0, z)$ och $(z, 0)$), jämförd med linjen $x + y = 1$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "y",
+            "z",
+            "x"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Skiss 1: y = 1 − x och y = 1 på y-axeln, z = 1 utskrivet. Skiss 2: (0, z) och (z, 0)."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 1 (yz-planet, x fixt): området mellan linjen z = y + x och z = 1, skrafferat.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 1: linjen z = y + x.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$z = y + x$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 1: linjen z = 1.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$z = 1$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Skiss 1: punkterna (0, x) och (1 − x, 1).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prickar",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 2 (xy-planet, z fixt): triangeln under linjen x + y = z, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 2: linjerna x + y = z och x + y = 1.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå, den ena streckad",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z = y + x",
+            "placering": "skiss 1, uppe till höger"
+          },
+          {
+            "text": "z = 1",
+            "placering": "skiss 1, till höger"
+          },
+          {
+            "text": "(1−x,1)",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "(0,x)",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "y = 1−x",
+            "placering": "skiss 1, under y-axeln"
+          },
+          {
+            "text": "y = 1",
+            "placering": "skiss 1, under y-axeln"
+          },
+          {
+            "text": "(0,z)",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "(z,0)",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "x + y = 1",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "x + y = z",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "z",
+            "placering": "skiss 1, axel"
+          },
+          {
+            "text": "y",
+            "placering": "skiss 1, axel och skiss 2, axel"
+          },
+          {
+            "text": "x",
+            "placering": "skiss 2, axel"
+          }
+        ],
+        "syns_i_figuren": [
+          "två snitt av kroppen: ett för fixt x och ett för fixt z"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Vilken av linjerna i skiss 2 som är streckad går inte att avgöra säkert i 75 dpi."
+        ],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 12, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "12"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "**a)** $f(x, y, z)$ har enheten massa per volymenhet och kan således tolkas som en massdensitet. Volymelementet $dV = dx\\, dy\\, dz$ kan tolkas som en \"liten\" volym inom området $U$ har därför enheten [m³]. Produkten\n\n$$\ndm = f(x, y, z)\\, dV\n$$\n\nhar enheten [kg] och representerar massan för ett volymelement.\n\n> **[Handritad figur]** Ett litet rätblock med kantlängderna $dx$, $dy$, $dz$, märkt $dV$.\n\nOm vi \"summerar\" alla massorna $dm$ för volymelement inom $U$ med en integral får vi\n\n$$\nM = \\iiint_U dm = \\iiint_U f(x, y, z)\\, dV\n$$\n\nsom representerar *den totala massan av kroppen $U$ med densitet $f(x, y, z)$*.\n\n**b)** För varje givet $(x, y)$ så kan $z$ varierar mellan planen $z = x + y$ och $z = 1$. Av detta följer att $x + y \\le 1$. Utöver detta gäller $x \\ge 0$ och $y \\ge 0$ vilket ger en triangel i $xy$-planet.\n\n> **[Handritad figur]** Triangeln i $xy$-planet med hörn $(0,0)$, $(1,0)$, $(0,1)$, begränsad av $x = 0$, $y = 0$ och $x + y = 1$.\n\n$$\n\\implies U:\\ \\begin{cases} 0 \\le x \\le 1 \\\\ 0 \\le y \\le 1 - x \\\\ x + y \\le z \\le 1 \\end{cases}\n\\implies M = \\iiint_U f(x, y, z)\\, dV = \\underbrace{\\int_0^1 \\left( \\int_0^{1-x} \\left( \\int_{x+y}^1 f(x, y, z)\\, dz \\right) dy \\right) dx}_{\\text{itererad integral}}\n$$\n\nMed liknande resonemang kan man ändra på integrationsordningen. Följande beskrivningar är\n\n<!-- s. 12 -->\nekvivalenta\n\n$$\n\\begin{aligned}\nU:\\ \\begin{cases} 0 \\le x \\le 1 \\\\ 0 \\le y \\le 1 - x \\\\ x + y \\le z \\le 1 \\end{cases}\n&\\iff \\begin{cases} 0 \\le x \\le 1 \\\\ x \\le z \\le 1 \\\\ 0 \\le y \\le z - x \\end{cases} \\\\\n\\iff \\begin{cases} 0 \\le y \\le 1 \\\\ 0 \\le x \\le 1 - y \\\\ x + y \\le z \\le 1 \\end{cases}\n&\\iff \\begin{cases} 0 \\le y \\le 1 \\\\ y \\le z \\le 1 \\\\ 0 \\le x \\le z - y \\end{cases} \\\\\n\\iff \\begin{cases} 0 \\le z \\le 1 \\\\ 0 \\le x \\le z \\\\ 0 \\le y \\le z - x \\end{cases}\n&\\iff \\begin{cases} 0 \\le z \\le 1 \\\\ 0 \\le y \\le z \\\\ 0 \\le x \\le z - y \\end{cases}\n\\end{aligned}\n$$\n\n> **[Handritade figurer]** (1) Ett snitt i $yz$-planet för fixt $x$: området mellan linjen $z = y + x$ och $z = 1$, för $0 \\le y \\le 1 - x$ (hörn $(0, x)$ och $(1 - x, 1)$). (2) Ett snitt för fixt $z$ i $xy$-planet: triangeln under linjen $x + y = z$ (hörn $(0, z)$ och $(z, 0)$), jämförd med linjen $x + y = 1$.\n\nDet går alltså att permutera integrationsordningen på $3! = 6$ olika sätt.",
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "11–12"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "*den totala massan av kroppen $U$ med densitet $f(x, y, z)$*",
+      "korrekt_md": "$M$ är den totala massan (i kg) av kroppen $U$ om $f$ är dess densitet: $f\\,dV$ är massan av ett litet volymelement, och integralen summerar dem.",
+      "maskinlasbart": null,
+      "status": "ej-verifierbar",
+      "avvikelser": [],
+      "svarsform": [
+        "ord"
+      ],
+      "plats_i_losning": "s. 11, sista meningen under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\int_0^1 \\left( \\int_0^{1-x} \\left( \\int_{x+y}^1 f(x, y, z)\\, dz \\right) dy \\right) dx$",
+      "korrekt_md": "$M = \\displaystyle\\int_0^1 \\int_0^{1-x} \\int_{x+y}^{1} f(x, y, z)\\,dz\\,dy\\,dx$ (en av sex möjliga integrationsordningar).",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "integrationsgranser"
+      ],
+      "plats_i_losning": "s. 11, under b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-01-09_u5.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-01-09_u5.py`.\n\n(b): den officiella integrationsordningen och en annan ordning ger samma volym, $1/6$. (a) är en tolkningsfråga och `ej-verifierbar` med skript.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6,
+      9
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kroppen beskrivs med olikheter och trippelintegralen skrivs som itererad integral."
+      },
+      {
+        "id": "15.7",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Massa som integralen av en densitet."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "15.5, 15.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Tolka $\\iiint f\\,dV$ som massa (enheter), och skriv den som en itererad integral.\n- **Konstruktion:** (a) är en ord- och enhetsfråga. (b) har flera rätta svar (\"här efterfrågas endast ett alternativ\"). Lösningen listar alla $3! = 6$ ordningar.\n\n- **Adams:** 15.5, 15.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. (a) Förklara med ord att integralen är massan (ovanligt för Thomas tentor, men lätt). (b) Skriv integralen som itererad integral över tetraedern; projektionen är triangeln $x + y \\le 1$. Ingen integral ska räknas ut.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $M$ = kroppens totala massa (densitet $f$); (b) $M = \\int_0^1\\int_0^{1-x}\\int_{x+y}^1 f\\, dz\\, dy\\, dx$ (en av 6 ordningar)",
+    "svar_omraknat": "(a) total massa (ord); (b) itererad integral, volymkontroll 1/6",
+    "svarsform": "uttryck/ord",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "5a",
+        "svar_md": "$M$ = kroppens totala massa (densitet $f$)",
+        "kalla": "tentor optimerade/tenta240109_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "5b",
+        "svar_md": "$M = \\int_0^1\\int_0^{1-x}\\int_{x+y}^1 f\\, dz\\, dy\\, dx$ (en av 6 ordningar)",
+        "kalla": "tentor optimerade/tenta240109_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-01-09_u5.md",
+        "sha256": "fd3d996618b5a38c228ac0817d9c66d4c0df174513216d37a0c0abc956b7e567"
+      },
+      {
+        "fil": "tentor optimerade/tenta240109_losn.md",
+        "sha256": "d8f7913bd3317d53301d7cc1bba9ec82aad9969d8ba28e1d7228b67f3487bb08"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

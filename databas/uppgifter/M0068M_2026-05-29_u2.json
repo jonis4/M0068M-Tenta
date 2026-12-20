@@ -1,0 +1,233 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-05-29_u2",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-05-29",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Minsta riktningsderivata och kritiska punkter",
+  "kort": "Riktningsderivata (min) + bestäm och klassificera kritiska punkter",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\nf(x, y) = 3x^2 + 3xy + y^2 + y^3.\n$$\n\n- (a) Vilken enhetsvektor $\\mathbf{u}$ ger det *minsta* värdet hos riktningsderivatan $D_{\\mathbf{u}} f(1, -1)$? Ange också detta minsta värde. (2 p)\n- (b) Bestäm och klassificera samtliga kritiska punkter till $f$. (3 p)",
+    "ingress_md": "Låt\n\n$$\nf(x, y) = 3x^2 + 3xy + y^2 + y^3.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Vilken enhetsvektor $\\mathbf{u}$ ger det *minsta* värdet hos riktningsderivatan $D_{\\mathbf{u}} f(1, -1)$? Ange också detta minsta värde. (2 p)",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm och klassificera samtliga kritiska punkter till $f$. (3 p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "1"
+      },
+      {
+        "dokument": "2026-05-29_M0055M",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 5 -->\n$$\n\\begin{aligned}\nf_1 &= 6x + 3y & &\\to\\quad f_{11} = 6, \\quad f_{12} = 3 \\\\\nf_2 &= 3x + 2y + 3y^2 & &\\to\\quad f_{22} = 2 + 6y\n\\end{aligned}\n$$\n\nGradienten\n\n$$\n\\nabla f = \\begin{bmatrix} f_1 \\\\ f_2 \\end{bmatrix} = \\begin{bmatrix} 6x + 3y \\\\ 3x + 2y + 3y^2 \\end{bmatrix}\n$$\n\n**a)**\n\n$$\n\\nabla f(1, -1) = \\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}\n$$\n\nFör enhetsvektorer $\\bar{u}$ ges riktningsderivatan av\n\n$$\nD_{\\bar{u}} f(1, -1) = \\nabla f(1, -1) \\cdot \\bar{u}.\n$$\n\nDet minsta värdet hos $D_{\\bar{u}} f(1, -1)$ fås för\n\n$$\n\\bar{u} = -\\frac{1}{\\lVert \\nabla f(1, -1) \\rVert}\\nabla f(1, -1) = -\\frac{1}{5}\\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}\n$$\n\nDetta minsta värde är\n\n$$\n-\\lVert \\nabla f(1, -1) \\rVert = -5.\n$$\n\n**b) Kritiska punkter**\n\n$$\n\\nabla f(x, y) = \\begin{bmatrix} 0 \\\\ 0 \\end{bmatrix}\n\\iff\n\\begin{cases} y = -2x \\\\ 3x + 2 \\cdot (-2x) + 3(-2x)^2 = 0 \\end{cases}\n\\iff\n\\begin{cases} y = -2x \\\\ x(-1 + 12x) = 0 \\end{cases}\n\\iff (x, y) = (0, 0) \\text{ eller } (x, y) = \\left( \\tfrac{1}{12}, -\\tfrac{1}{6} \\right)\n$$\n\n<!-- s. 6 -->\n**$(x, y) = (0, 0)$:**\n\n$$\n\\begin{aligned}\nQ(h, k) &= f_{11}(0,0)h^2 + 2f_{12}(0,0)hk + f_{22}(0,0)k^2 \\\\\n&= 6h^2 + 6hk + 2k^2 \\\\\n&= 6(h^2 + hk) + 2k^2 \\\\\n&= 6\\left( \\left( h + \\tfrac{k}{2} \\right)^2 - \\tfrac{k^3}{4} \\right) + 2k^2 \\\\\n&= \\underbrace{6\\left( h + \\tfrac{k}{2} \\right)^2}_{+} + \\underbrace{\\tfrac{1}{2}k^2}_{+}\n\\end{aligned}\n$$\n\n> **[Anm. vid konvertering]** Skrivfel i originalet: \"$\\tfrac{k^3}{4}$\" bör vara $\\tfrac{k^2}{4}$. Nästa rad är rätt. Se `analys/avvikelser.md` AV-3.\n\n$Q$ är positivt definit och därför är $(0, 0)$ en lokal minimipunkt.\n\n**$(x, y) = \\left( \\tfrac{1}{12}, -\\tfrac{1}{6} \\right)$:**\n\n$$\n\\begin{aligned}\nQ(h, k) &= 6h^2 + 6hk + k^2 \\\\\n&= \\underbrace{6\\left( h + \\tfrac{k}{2} \\right)^2}_{+} \\underbrace{- \\tfrac{1}{2}k^2}_{-}\n\\end{aligned}\n$$\n\n$Q$ är indefinit (t.ex. är $Q(1, 0) = 6 > 0$ medan $Q(-1, 2) = -2 < 0$), varför $\\left( \\tfrac{1}{12}, -\\tfrac{1}{6} \\right)$ är en sadelpunkt.",
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "5–6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$-\\frac{1}{5}\\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}$\n\n$-\\lVert \\nabla f(1, -1) \\rVert = -5$",
+      "korrekt_md": "$\\mathbf{u} = -\\tfrac{1}{5}(3, 4)$; det minsta värdet är $-5$.",
+      "maskinlasbart": "[[-3/5, -4/5], -5]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "enhetsvektor",
+        "heltal"
+      ],
+      "plats_i_losning": "s. 5, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "därför är $(0, 0)$ en lokal minimipunkt\n\nvarför $\\left( \\tfrac{1}{12}, -\\tfrac{1}{6} \\right)$ är en sadelpunkt",
+      "korrekt_md": "$(0, 0)$ är en lokal minimipunkt och $\\left(\\tfrac{1}{12}, -\\tfrac{1}{6}\\right)$ är en sadelpunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 6, sista meningen för respektive punkt"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-05-29_u2.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-05-29_u2.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nKlassificeringen görs med Hessianens egenvärden, inte med kvadratkomplettering. I $(0, 0)$ är egenvärdena $4 \\pm \\sqrt{13}$, båda positiva. I $(1/12, -1/6)$ är de $\\frac{7 \\pm \\sqrt{61}}{2}$ och har olika tecken.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "riktningsderivata-gradient",
+      "kritiska-punkter-klassificering"
+    ],
+    "kursplanmoment": [
+      5,
+      3
+    ],
+    "knep": [
+      "pythagoreisk-gradient",
+      "kvadratkomplettering-Q"
+    ],
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kritiska punkter klassificeras med andraderivatornas kvadratiska form."
+      },
+      {
+        "id": "13.7",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Riktningsderivata via gradienten; minsta värdet i riktningen −∇f."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "13.7",
+      "14.1"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "14.1 övn. 3, f = x^3 + y^3 - 3xy (s. 777)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:**\n  - (a) Riktning för minsta riktningsderivata, alltså `riktningsderivata-gradient`.\n  - (b) Kritiska punkter och deras typ, alltså `kritiska-punkter-klassificering`.\n- **Knep:**\n  - `pythagoreisk-gradient`: $\\nabla f(1, -1) = (3, 4)$ har längden $5$, så svaret blir heltal.\n  - `kvadratkomplettering-Q`: den kvadratiska formen klassificeras genom kvadratkomplettering, $Q = 6(h + k/2)^2 \\pm \\tfrac12 k^2$, och inte med determinanttest.\n- **Konstruktion:**\n  - $f = 3x^2 + 3xy + y^2 + y^3$. Enda icke-kvadratiska termen är $y^3$, så $f_1 = 0$ ger $y = -2x$ direkt.\n  - Insättningen ger $x(12x - 1) = 0$, alltså en punkt i origo och en med bråkkoordinater.\n  - Hessianen skiljer sig mellan punkterna bara i $f_{22} = 2 + 6y$, vilket ger $2$ i origo och $1$ i den andra punkten.\n- **Formulering:** \"Vilken enhetsvektor $\\mathbf{u}$ ger det *minsta* värdet …\", med kursiverat *minsta*.\n\n- **Adams:** 14.1 övn. 3, f = x^3 + y^3 - 3xy (s. 777), alltså `liknande-ide`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "typ": "samma-mall",
+        "not_md": "(a) extremal riktningsderivata + (b) klassificering: Två deluppgifter med 2 + 3 p. Pythagoreiska gradienter, $(3, 4)$ respektive $e(3, 1)$. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 11.1,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 3 av 18 (lättast = 1), kriteriesumma 3/10. (a) är rutin: minsta riktningsderivatan är $-\\lVert\\nabla f\\rVert$ i motsatt riktning mot gradienten (teckenfälla). (b) ger ett andragradssystem med två kritiska punkter, som klassificeras med kvadratkomplettering. Räknemängden är måttlig.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-3",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-3): där står $6\\left((h+\\frac k2)^2 - \\frac{k^3}{4}\\right) + 2k^2$; bör vara $\\frac{k^2}{4}$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) u = -(3, 4)/5, minsta värde -5; (b) (0, 0) lokalt minimum, (1/12, -1/6) sadelpunkt",
+    "svar_omraknat": "(a) u = (-3/5, -4/5), minsta värde -5; (b) (0, 0) lokalt minimum, (1/12, -1/6) sadelpunkt",
+    "svarsform": "enhetsvektor med rationella komponenter, heltal; punkter med typ",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2a",
+        "svar_md": "$\\mathbf{u} = -\\frac{1}{5}(3, 4)$, minsta värde $-5$",
+        "kalla": "tentor optimerade/M0068M_maj_26.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2b",
+        "svar_md": "$(0,0)$ lokal min, $(1/12, -1/6)$ sadelpunkt",
+        "kalla": "tentor optimerade/M0068M_maj_26.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-05-29_u2.md",
+        "sha256": "810ae8f19494cf9cd68db73a8cc411cd99d4d2ccf8c49b449d21b5d10ff2f8d8"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_maj_26.md",
+        "sha256": "7d6df4743ffe8ffa5920ddac2c32f4e28e8266ee54d46e7e630ef95f21b3aeac"
+      },
+      {
+        "fil": "tentor optimerade/2026-05-29 M0055M.md",
+        "sha256": "0387acceca4a87f93539655dfb824588e6b0c1fbbfa4b81316025d0f5ebd2433"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

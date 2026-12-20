@@ -1,0 +1,50 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-10-21, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Taylorpolynom av ordning två med cosinus och sinus",
+  "kort": "Taylorpolynom av ordning två kring origo",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$p(x, y) = 1 - 2x^2 - xy - \\frac{y^2}{2}$",
+      "korrekt_md": "$p(x, y) = 1 - 2x^2 - xy - \\tfrac12 y^2$",
+      "maskinlasbart": "1 - 2*x**2 - x*y - y**2/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 5, svar 3"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.9",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Taylorpolynom av ordning två (kan fås ur kända envariabelserier)."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Taylorpolynom av ordning två kring origo för $\\cos(2x + y) + \\sin(xy)$. Det går snabbast med kända serier ($\\cos t \\approx 1 - t^2/2$, $\\sin t \\approx t$), annars med sex derivator. Kort uppgift; lättare än maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

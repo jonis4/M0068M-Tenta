@@ -1,0 +1,189 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-01-14_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-01-14",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Kedjeregeln för $g(x, y) = f(x, x^2 y)$, första och blandad andraderivata",
+  "kort": "Kedjeregeln: g_x och g_xy uttryckta i f:s derivator",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\ng(x, y) = f(x, x^2 y),\n$$\n\ndär $f$ antas vara kontinuerligt deriverbar så många gånger som det krävs.\n\n- (a) Uttryck $g_x$ i partiella derivator av $f$. (1 p)\n- (b) Uttryck $g_{xy}$ i partiella derivator av $f$. (2 p)",
+    "ingress_md": "Låt\n\n$$\ng(x, y) = f(x, x^2 y),\n$$\n\ndär $f$ antas vara kontinuerligt deriverbar så många gånger som det krävs.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Uttryck $g_x$ i partiella derivator av $f$. (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Uttryck $g_{xy}$ i partiella derivator av $f$. (2 p)",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250114_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 7 -->\n$g(x, y) = f(u, v)$, $\\quad \\begin{cases} u(x, y) = x \\\\ v(x, y) = x^2 y \\end{cases}$\n\n**a)**\n\n$$\n\\begin{aligned}\ng_x &= \\frac{\\partial}{\\partial x}f(u, v) = \\frac{\\partial f}{\\partial u}\\frac{\\partial u}{\\partial x} + \\frac{\\partial f}{\\partial v}\\frac{\\partial v}{\\partial x} \\\\\n&= 1 \\cdot \\frac{\\partial f}{\\partial u} + 2xy\\frac{\\partial f}{\\partial v} = f_1(u, v) + 2xy\\, f_2(u, v)\n\\end{aligned}\n$$\n\nUtan funktion: $\\boxed{\\dfrac{\\partial}{\\partial x} = \\dfrac{\\partial}{\\partial u} + 2xy\\dfrac{\\partial}{\\partial v}}$\n\n**b)** Vi deriverar först m.a.p. $y$.\n\n$$\ng_y = \\frac{\\partial}{\\partial y}f(u, v) = \\frac{\\partial f}{\\partial u}\\frac{\\partial u}{\\partial y} + \\frac{\\partial f}{\\partial v}\\frac{\\partial v}{\\partial y} = 0 \\cdot \\frac{\\partial f}{\\partial u} + x^2\\frac{\\partial f}{\\partial v} = x^2 f_2(u, v)\n$$\n\nUtan funktion: $\\boxed{\\dfrac{\\partial}{\\partial y} = x^2\\dfrac{\\partial}{\\partial v}} \\quad (\\ast)$\n\nBlandad derivata\n\n$$\n\\begin{aligned}\ng_{xy} &= \\frac{\\partial}{\\partial y}(g_x) = \\frac{\\partial}{\\partial y}\\left( \\frac{\\partial f}{\\partial u} + 2xy\\frac{\\partial f}{\\partial v} \\right)\n= \\frac{\\partial}{\\partial y}\\left( \\frac{\\partial f}{\\partial u} \\right) + \\underbrace{\\frac{\\partial}{\\partial y}\\left( 2xy \\cdot \\frac{\\partial f}{\\partial v} \\right)}_{2x \\cdot \\frac{\\partial f}{\\partial v} + 2xy \\cdot \\frac{\\partial}{\\partial y}\\left( \\frac{\\partial f}{\\partial v} \\right)} \\\\\n&\\overset{(\\ast)}{=} x^2\\frac{\\partial}{\\partial v}\\left( \\frac{\\partial f}{\\partial u} \\right) + 2x\\frac{\\partial f}{\\partial v} + 2xy \\cdot x^2\\frac{\\partial}{\\partial v}\\left( \\frac{\\partial f}{\\partial v} \\right) \\\\\n&= \\boxed{x^2 f_{12}(u, v) + 2x\\, f_2(u, v) + 2x^3 y\\, f_{22}(u, v)}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250114_losn",
+        "sidor": "7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$f_1(u, v) + 2xy\\, f_2(u, v)$",
+      "korrekt_md": "$g_x = f_1(x, x^2y) + 2xy\\, f_2(x, x^2y)$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$x^2 f_{12}(u, v) + 2x\\, f_2(u, v) + 2x^3 y\\, f_{22}(u, v)$",
+      "korrekt_md": "$g_{xy} = x^2 f_{12} + 2x\\, f_2 + 2x^3 y\\, f_{22}$, alla derivator tagna i $(x, x^2y)$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, b), inramat"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-01-14_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-01-14_u2.py`.\n\nFormlerna testas mot direkt derivering för två konkreta testfunktioner. Skillnaden är $0$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kedjeregeln"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln för en sammansatt funktion av två variabler."
+      },
+      {
+        "id": "13.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Blandad andraderivata."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "13.5: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $g_x$ och $g_{xy}$ för $g = f(x, x^2y)$.\n- **Konstruktion:** blandad andraderivata med operatornotation och produktregel. Svaret har tre termer.\n\n- **Adams:** 13.5: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Kedjeregeln för $g(x, y) = f(x, x^2y)$: (a) $g_x$ är rutin, (b) den blandade derivatan $g_{xy}$ kräver produktregeln på $2xy\\,f_2$ och att derivatoperatorn tillämpas på $f_1$ och $f_2$. Ren kedjeregel; lättare än aug u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $g_x = f_1 + 2xy\\, f_2$; (b) $g_{xy} = x^2 f_{12} + 2x f_2 + 2x^3y\\, f_{22}$",
+    "svar_omraknat": "g_x = f₁ + 2xy f₂; g_xy = x² f₁₂ + 2x f₂ + 2x³y f₂₂",
+    "svarsform": "uttryck i partiella derivator",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2a",
+        "svar_md": "$g_x = f_1 + 2xy\\, f_2$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2b",
+        "svar_md": "$g_{xy} = x^2 f_{12} + 2x f_2 + 2x^3y\\, f_{22}$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-01-14_u2.md",
+        "sha256": "8eba7a088b20b8b861ccb7a3ff0c180b9a1969c200ad406640f2d58d686bcd5b"
+      },
+      {
+        "fil": "tentor optimerade/tenta250114_losn.md",
+        "sha256": "0fbb3c919e2086d6bf104adea6bfd926c720785eed209e388496c244f798296c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,69 @@
+[
+ {
+"bredd": 1100,
+"hojd": 900,
+"hash": "#/uppgifter/kalla",
+"js": "(() => { localStorage.clear(); localStorage.setItem('m0068m.tentasida.tema','light'); location.reload(); return 1; })()",
+"vanta": 1000
+},
+ {
+"js": "(() => ['första visningen, fokus på: '+(document.activeElement.id||document.activeElement.tagName)])()"
+},
+ {
+"hash": "#/uppgifter/kapitel",
+"vanta": 700,
+"js": "(() => ['vybyte till Kapitel, fokus på: '+(document.activeElement.id||document.activeElement.tagName)])()"
+},
+ {
+"js": "(() => { const a=document.querySelector('.tm-ruta[href$=\"/15.5\"]'); a.focus(); a.click(); return 1; })()",
+"vanta": 800
+},
+ {
+"js": "(() => ['utfällning på plats, fokus på: '+(document.activeElement.id||document.activeElement.tagName), 'kapitel utfällt: '+!!document.getElementById('kapitel-utfallt')])()"
+},
+ {
+"js": "(() => { const r=document.querySelectorAll('.tm-ruta'); const t=document.querySelector('.treemap'); return ['rutor '+r.length, 'a med role: '+[...r].filter(a=>a.hasAttribute('role')).length, 'treemap role: '+t.getAttribute('role'), 'listitem kvar: '+document.querySelectorAll('[role=listitem]').length]; })()"
+},
+ {
+"js": "(() => { const ut=[]; for (const sel of ['.tm-ruta.vald', '.tm-ruta:not(.vald)']) { const a=document.querySelector(sel); a.focus(); const c=getComputedStyle(a); ut.push(sel+': outline '+c.outlineStyle+' '+c.outlineColor+', inre ring '+c.boxShadow); } return ut; })()"
+},
+ {
+"hash": "#/uppgift/M0068M_2026-05-29_u4?fran=kapitel%3A15.5",
+"vanta": 800,
+"js": "(() => ['vybyte till uppgift, fokus på: '+(document.activeElement.id||document.activeElement.tagName)])()"
+},
+ {
+"js": "(() => { const h=document.querySelector('.hoppa'); const fore=h.getBoundingClientRect().bottom; h.focus(); const under=h.getBoundingClientRect().top; h.click(); return ['hoppa-länk först i body: '+(document.body.firstElementChild===h), 'dold utan fokus: '+(fore<=0), 'syns med fokus: '+(under>=0), 'efter klick fokus: '+document.activeElement.id, 'adress oförändrad: '+location.hash]; })()",
+"bild": "s71_hoppa"
+},
+ {
+"js": "(() => ['--tertiar ljust: '+getComputedStyle(document.documentElement).getPropertyValue('--tertiar').trim()])()"
+},
+ {
+"hash": "#/tentalage/ny/M0068M_2026-08-27",
+"vanta": 600
+},
+ {
+"js": "(() => { document.querySelector('[data-tl=\"starta\"]').click(); return 1; })()",
+"vanta": 800
+},
+ {
+"js": "(() => { document.querySelector('[data-tl=\"lamna\"]').click(); return 1; })()",
+"vanta": 300
+},
+ {
+"js": "(() => { document.querySelector('[data-tl=\"lamna-ok\"]').click(); return 1; })()",
+"vanta": 800
+},
+ {
+"js": "(() => { const i=document.getElementById('tl-poang'); const ref=document.getElementById(i.getAttribute('aria-labelledby')); return ['poängfältets namn: '+(ref&&ref.textContent), 'beskrivning: '+document.getElementById(i.getAttribute('aria-describedby')).textContent]; })()"
+},
+ {
+"js": "(() => { document.querySelector('[data-tl=\"avsluta\"], [data-tl=\"avsluta-ok\"]') && 0; localStorage.removeItem('m0068m.tentasida.tentalage'); localStorage.setItem('m0068m.tentasida.tema','dark'); location.hash='#/uppgifter/kapitel'; location.reload(); return 1; })()",
+"vanta": 1200
+},
+ {
+"js": "(() => { const v=getComputedStyle(document.documentElement).getPropertyValue('--tertiar').trim(); const a=document.querySelector('.tm-ruta.s1'); a.focus(); return ['--tertiar mörkt: '+v, 'mörk fokus: '+getComputedStyle(a).outlineColor+' / '+getComputedStyle(a).boxShadow]; })()",
+"bild": "s71_fokus_mork"
+}
+]

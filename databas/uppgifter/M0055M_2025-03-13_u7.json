@@ -1,0 +1,257 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-03-13_u7",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-03-13",
+  "kurs": "M0055M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Divergens, ytelement och flöde genom ett paraboloidstycke",
+  "kort": "Divergens + N̂ dS för graf + flöde (slut ytan, Gauss)",
+  "uppgift": {
+    "text_md": "<!-- s. 5 -->\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = z\\,\\mathbf{i} + 0\\,\\mathbf{j} + (x^2 + 2z)\\,\\mathbf{k}.\n$$\n\nLåt $Y$ beteckna paraboloidstycket\n\n$$\nY:\\ z = \\frac{1 - x^2 - y^2}{2},\\ z \\ge 0,\n$$\n\norienterad så att enhetsnormalen $\\hat{\\mathbf{N}}$ har positiv $z$-komponent.\n\n- (a) Beräkna divergensen av $\\mathbf{F}$.\n- (b) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ för ytan $Y$.\n- (c) Beräkna flödet av $\\mathbf{F}$ genom $Y$.",
+    "ingress_md": "<!-- s. 5 -->\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = z\\,\\mathbf{i} + 0\\,\\mathbf{j} + (x^2 + 2z)\\,\\mathbf{k}.\n$$\n\nLåt $Y$ beteckna paraboloidstycket\n\n$$\nY:\\ z = \\frac{1 - x^2 - y^2}{2},\\ z \\ge 0,\n$$\n\norienterad så att enhetsnormalen $\\hat{\\mathbf{N}}$ har positiv $z$-komponent.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna divergensen av $\\mathbf{F}$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ för ytan $Y$.",
+        "poang": null
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "Beräkna flödet av $\\mathbf{F}$ genom $Y$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250313_svar",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**7.** (a) Divergensen är\n\n$$\n\\nabla \\cdot \\mathbf{F} = \\frac{\\partial F_1}{\\partial x} + \\frac{\\partial F_2}{\\partial y} + \\frac{\\partial F_3}{\\partial z} = 0 + 0 + 2 = 2.\n$$\n\n(b) En formel för ytelementet ger\n\n$$\n\\hat{\\mathbf{N}}\\, dS = \\pm\\begin{pmatrix} -\\partial z/\\partial x \\\\ -\\partial z/\\partial y \\\\ 1 \\end{pmatrix} dx\\, dy = \\begin{pmatrix} x \\\\ y \\\\ 1 \\end{pmatrix} dx\\, dy.\n$$\n\n(c) En direkt beräkning är lite otymplig, så man vinner på att sluta till ytan och använda Gauss sats. Indirekt beräkning ger\n\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{3\\pi}{4}.\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250313_svar",
+        "sidor": "7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$0 + 0 + 2 = 2$",
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = 2$",
+      "maskinlasbart": "2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 7, svar 7 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\begin{pmatrix} x \\\\ y \\\\ 1 \\end{pmatrix} dx\\, dy$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\,dS = (x, y, 1)\\,dx\\,dy$",
+      "maskinlasbart": "[x, y, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 7, svar 7 (b), sista ledet"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{3\\pi}{4}$",
+      "korrekt_md": "$\\dfrac{3\\pi}{4}$",
+      "maskinlasbart": "3*pi/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 7, svar 7 (c)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-03-13_u7.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-03-13_u7.py`.\n\nDirekt flödesberäkning, utan Gauss sats.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "flodesintegral",
+      "gauss-sats"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "sluta-ytan-gauss"
+    ],
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [
+          "b",
+          "c"
+        ],
+        "motivering": "Orienterat ytelement för en graf och flödet genom ytan."
+      },
+      {
+        "id": "17.4",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Flödet räknas genom att sluta ytan och använda Gauss sats."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Divergensen räknas uttryckligen."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "16.6, 17.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Divergens, $\\hat N\\,dS$ och flöde genom ett paraboloidstycke.\n- **Knep:** `sluta-ytan-gauss` (\"En direkt beräkning är lite otymplig\").\n- **Konstruktion:** $\\operatorname{div} = 2$. Svaret är $3\\pi/4$.\n\n- **Adams:** 16.6, 17.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-01-13_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Divergens, ytelement för en graf och flöde genom ett paraboloidstycke. Svaret föreslår att sluta ytan och använda Gauss sats, men med (b) går även direkt beräkning snabbt ($\\iint (zx + x^2 + 2z)\\,dx\\,dy$ över enhetsskivan). Tre delsteg, ungefär som okt u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\nabla \\cdot \\mathbf{F} = 2$; (b) $\\hat{\\mathbf{N}}\\, dS = (x, y, 1)\\, dx\\, dy$; (c) Flöde $= \\frac{3\\pi}{4}$",
+    "svar_omraknat": "(a) 2; (b) (x, y, 1) dx dy; (c) 3π/4",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "7a",
+        "svar_md": "$\\nabla \\cdot \\mathbf{F} = 2$",
+        "kalla": "tentor optimerade/tenta250313_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7b",
+        "svar_md": "$\\hat{\\mathbf{N}}\\, dS = (x, y, 1)\\, dx\\, dy$",
+        "kalla": "tentor optimerade/tenta250313_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7c",
+        "svar_md": "Flöde $= \\frac{3\\pi}{4}$",
+        "kalla": "tentor optimerade/tenta250313_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-03-13_u7.md",
+        "sha256": "729cb257b7ac692b33ee4ed6dc2eb19a7c2287154d3f85a7bac95648bcfab78d"
+      },
+      {
+        "fil": "tentor optimerade/tenta250313_svar.md",
+        "sha256": "94749c9fc2fcd721cc5873a50ce512c5f9ab5fd10aa2344bba97f0689138c54a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

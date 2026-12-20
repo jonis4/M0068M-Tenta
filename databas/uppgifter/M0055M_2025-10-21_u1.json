@@ -1,0 +1,185 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-10-21_u1",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-10-21",
+  "kurs": "M0055M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Gradient och riktningar med riktningsderivata noll",
+  "kort": "Gradient + två riktningar med riktningsderivata noll",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\nLåt\n\n$$\nf(x, y, z) = \\frac{e^{xy}}{1 + z^2}, \\qquad P = (2, 0, 1).\n$$\n\n- (a) Bestäm gradienten till $f$ i $P$.\n- (b) Bestäm två linjärt oberoende riktningar $\\mathbf{v}_1$ och $\\mathbf{v}_2$ i vilka riktningsderivatan till $f$ i $P$ är noll.",
+    "ingress_md": "<!-- s. 1 -->\nLåt\n\n$$\nf(x, y, z) = \\frac{e^{xy}}{1 + z^2}, \\qquad P = (2, 0, 1).\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm gradienten till $f$ i $P$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm två linjärt oberoende riktningar $\\mathbf{v}_1$ och $\\mathbf{v}_2$ i vilka riktningsderivatan till $f$ i $P$ är noll.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**1.** (a) Gradienten till $f$ är\n\n$$\n\\nabla f(x, y, z) = \\frac{1}{(1 + z^2)}\\begin{pmatrix} ye^{xy} \\\\ xe^{xy} \\\\ -2ze^{xy}/(1 + z^2) \\end{pmatrix}, \\qquad \\nabla f(1, 0, 2) = \\begin{pmatrix} 0 \\\\ 1 \\\\ -1/2 \\end{pmatrix}\n$$\n\n> **[Anm. vid konvertering]** \"$\\nabla f(1, 0, 2)$\" ska vara $\\nabla f(2, 0, 1)$ (punkten $P$); vektorn $(0, 1, -1/2)$ är rätt värde i $P$.\n\n(b) Två linjärt oberoende riktningar i vilka riktningsderivatan blir noll är\n\n$$\n\\mathbf{v}_1 = \\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}, \\qquad \\mathbf{v}_2 = \\begin{pmatrix} 0 \\\\ 1 \\\\ 2 \\end{pmatrix}.\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\begin{pmatrix} 0 \\\\ 1 \\\\ -1/2 \\end{pmatrix}$",
+      "korrekt_md": "$\\nabla f(2, 0, 1) = \\left(0, 1, -\\tfrac12\\right)$",
+      "maskinlasbart": "[0, 1, -1/2]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 5, svar 1 (a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\mathbf{v}_1 = \\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}, \\qquad \\mathbf{v}_2 = \\begin{pmatrix} 0 \\\\ 1 \\\\ 2 \\end{pmatrix}.$",
+      "korrekt_md": "Till exempel $\\mathbf{v}_1 = (1, 0, 0)$ och $\\mathbf{v}_2 = (0, 1, 2)$; varje par linjärt oberoende vektorer vinkelräta mot $\\nabla f(P) = \\left(0, 1, -\\tfrac12\\right)$ duger.",
+      "maskinlasbart": "[[1, 0, 0], [0, 1, 2]]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 5, svar 1 (b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-10-21_u1.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-10-21_u1.py`.\n\nBåda riktningarna ger riktningsderivata $0$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "riktningsderivata-gradient"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradient; riktningsderivatan är noll i riktningar vinkelräta mot gradienten."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Gradient, och två linjärt oberoende riktningar med riktningsderivata noll.\n- **Konstruktion:** $\\nabla f(P) = (0, 1, -1/2)$. Riktningarna är vektorer i ortogonalkomplementet. Svaret har två vektorer.\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Gradienten av $\\frac{e^{xy}}{1 + z^2}$ i $P = (2, 0, 1)$ (kvotregeln), och två linjärt oberoende riktningar vinkelräta mot den. Insikten är att riktningsderivatan är noll precis vinkelrätt mot gradienten; fällan är att de två riktningarna måste vara oberoende. Ungefär som maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\nabla f(P) = (0, 1, -\\frac12)$; (b) $\\mathbf{v}_1 = (1, 0, 0)$, $\\mathbf{v}_2 = (0, 1, 2)$",
+    "svar_omraknat": "(a) (0, 1, -1/2); (b) (1, 0, 0), (0, 1, 2)",
+    "svarsform": "vektorer",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "1a",
+        "svar_md": "$\\nabla f(P) = (0, 1, -\\frac12)$",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "1b",
+        "svar_md": "$\\mathbf{v}_1 = (1, 0, 0)$, $\\mathbf{v}_2 = (0, 1, 2)$",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-10-21_u1.md",
+        "sha256": "027614d0b6bedfd6b179226b10adf57f2f206365ca0176577b59c00572033aa0"
+      },
+      {
+        "fil": "tentor optimerade/tenta251021_svar.md",
+        "sha256": "5c4db9be44276b9dbdfbcf6ebf70b0aa37f0f6f2affac87b507d0ccab7bed0eb"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

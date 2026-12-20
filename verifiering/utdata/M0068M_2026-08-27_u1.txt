@@ -1,0 +1,2 @@
+skillnad = -4*(x**2 + y**2 - 4)
+volym = 32*pi

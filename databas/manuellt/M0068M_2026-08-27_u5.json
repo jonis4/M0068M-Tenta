@@ -1,0 +1,200 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M 2026-08-27, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Icke-konservativt fält: kurvintegral längs halvcirkel med Greens sats",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\cos y + 2x - \\cos y - 2x - 2y = -2y$\n\nDärför är $\\bar{F}$ *inte* konservativt.",
+      "korrekt_md": "Nej. $\\dfrac{\\partial Q}{\\partial x} - \\dfrac{\\partial P}{\\partial y} = -2y \\ne 0$, så $\\mathbf{F}$ är inte konservativt och har ingen potential.",
+      "maskinlasbart": "False",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej"
+      ],
+      "plats_i_losning": "s. 8, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\int_\\gamma P\\, dx + Q\\, dy = \\frac{32}{3}$",
+      "korrekt_md": "$\\dfrac{32}{3}$",
+      "maskinlasbart": "32/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 9, inramat"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Bågen sluts med sträckan på x-axeln och Greens sats används på halvskivan; beslut F3 2026-12-19: huvudkapitlet är metoden, inte kurs.json."
+      },
+      {
+        "id": "16.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kurvintegral av ett vektorfält längs en orienterad halvcirkelbåge; sträckan på x-axeln räknas direkt."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Villkoret ∂Q/∂x = ∂P/∂y för konservativt fält."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Dubbelintegralen av −2y över halvskivan räknas i polära koordinater (π ≤ θ ≤ 2π)."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -2.9,
+              3.8
+            ],
+            "y": [
+              -2.4,
+              1.3
+            ]
+          },
+          "skalstreck": "−2 och 2 utskrivna ovanför x-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Nedre halvskivan D, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 4,\\ y \\le 0$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "γ: nedre halvcirkeln från (−2, 0) via (0, −2) till (2, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, heldragen",
+            "orientering": "moturs: den högra pilen pekar snett uppåt höger mot (2, 0); den vänstra pilspetsen är otydlig",
+            "ekvation_md": "$x^2 + y^2 = 4,\\ y \\le 0$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "σ: sträckan på x-axeln från (2, 0) till (−2, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön",
+            "orientering": "åt vänster: två pilar på x-axeln pekar åt vänster",
+            "ekvation_md": "$y = 0,\\ -2 \\le x \\le 2$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "-2",
+            "placering": "ovanför x-axeln, vänster"
+          },
+          {
+            "text": "2",
+            "placering": "ovanför x-axeln, höger"
+          },
+          {
+            "text": "σ",
+            "placering": "ovanför x-axeln, mellan y-axeln och 2"
+          },
+          {
+            "text": "D",
+            "placering": "i halvskivan"
+          },
+          {
+            "text": "γ",
+            "placering": "nedanför bågen, till höger"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad halvskiva under x-axeln",
+          "pilar åt vänster på x-axeln",
+          "pil uppåt höger på bågens högra del"
+        ],
+        "harlett": [
+          "att bågen har radie 2 och att γ är moturs (ur uppgiftstexten)"
+        ],
+        "osakert": [
+          "Pilspetsen på bågens vänstra del är otydligt ritad; dess riktning går inte att avgöra säkert ur bilden (400 dpi). Den högra pilen och texten anger moturs. Tredje jämförelsen (fas 6, 400 dpi, 2026-12-19): fortfarande inte entydig."
+        ],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18; tredje jämförelsen (fas 6, 110 och 400 dpi) 2026-12-19: axlarnas utsträckning mätt till x ≈ −2,9…3,8 och y ≈ −2,4…1,3 (skala 194 px per enhet)"
+      },
+      "kritisk": true,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 72.2,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 14 av 18 (lättast = 1), kriteriesumma 6/10. (a) visar att fältet inte är konservativt. (b) kräver insikten att sluta halvcirkelbågen med en sträcka och använda Green på halvskivan, i stället för att parametrisera; sträckans bidrag är noll och orienteringen måste hållas rätt. Polär integral av $-2y$ över nedre halvskivan.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 4
+    }
+  }
+}

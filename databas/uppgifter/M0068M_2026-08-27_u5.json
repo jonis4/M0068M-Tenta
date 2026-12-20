@@ -1,0 +1,336 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-08-27_u5",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-08-27",
+  "kurs": "M0068M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Icke-konservativt fält: kurvintegral längs halvcirkel med Greens sats",
+  "kort": "Konservativt fält? + kurvintegral längs halvcirkel",
+  "uppgift": {
+    "text_md": "Betrakta det plana vektorfältet\n\n$$\n\\mathbf{F}(x, y) = \\begin{bmatrix} \\sin y + 2xy + y^2 \\\\ x\\cos y + x^2 + 2y^2 \\end{bmatrix}.\n$$\n\n**a)** Är $\\mathbf{F}$ ett konservativt vektorfält? Ange i så fall en potential. (1 p)\n\n**b)** Beräkna kurvintegralen (4 p)\n\n$$\n\\int_\\gamma \\mathbf{F} \\cdot d\\mathbf{r} = \\int_\\gamma (\\sin y + 2xy + y^2)\\, dx + (x\\cos y + x^2 + 2y^2)\\, dy\n$$\n\ndär $\\gamma$ är den moturs orienterade cirkelbågen $x^2 + y^2 = 4$, $y \\le 0$.",
+    "ingress_md": "Betrakta det plana vektorfältet\n\n$$\n\\mathbf{F}(x, y) = \\begin{bmatrix} \\sin y + 2xy + y^2 \\\\ x\\cos y + x^2 + 2y^2 \\end{bmatrix}.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Är $\\mathbf{F}$ ett konservativt vektorfält? Ange i så fall en potential. (1 p)\n",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Beräkna kurvintegralen (4 p)\n\n$$\n\\int_\\gamma \\mathbf{F} \\cdot d\\mathbf{r} = \\int_\\gamma (\\sin y + 2xy + y^2)\\, dx + (x\\cos y + x^2 + 2y^2)\\, dy\n$$\n\ndär $\\gamma$ är den moturs orienterade cirkelbågen $x^2 + y^2 = 4$, $y \\le 0$.",
+        "poang": 4
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta",
+        "sidor": "2"
+      },
+      {
+        "dokument": "M0055M",
+        "sidor": "3–5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Nedre halvcirkelskivan $D$ med radie 2 (skrafferad). $\\gamma$ är halvcirkelbågen från $(-2, 0)$ via $(0, -2)$ till $(2, 0)$ (moturs); $\\sigma$ är sträckan på $x$-axeln från $(2, 0)$ tillbaka till $(-2, 0)$.",
+      "beskrivning_md": "Nedre halvcirkelskivan $D$ med radie 2 (skrafferad). $\\gamma$ är halvcirkelbågen från $(-2, 0)$ via $(0, -2)$ till $(2, 0)$ (moturs); $\\sigma$ är sträckan på $x$-axeln från $(2, 0)$ tillbaka till $(-2, 0)$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -2.9,
+              3.8
+            ],
+            "y": [
+              -2.4,
+              1.3
+            ]
+          },
+          "skalstreck": "−2 och 2 utskrivna ovanför x-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Nedre halvskivan D, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 4,\\ y \\le 0$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "γ: nedre halvcirkeln från (−2, 0) via (0, −2) till (2, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, heldragen",
+            "orientering": "moturs: den högra pilen pekar snett uppåt höger mot (2, 0); den vänstra pilspetsen är otydlig",
+            "ekvation_md": "$x^2 + y^2 = 4,\\ y \\le 0$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "σ: sträckan på x-axeln från (2, 0) till (−2, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön",
+            "orientering": "åt vänster: två pilar på x-axeln pekar åt vänster",
+            "ekvation_md": "$y = 0,\\ -2 \\le x \\le 2$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "-2",
+            "placering": "ovanför x-axeln, vänster"
+          },
+          {
+            "text": "2",
+            "placering": "ovanför x-axeln, höger"
+          },
+          {
+            "text": "σ",
+            "placering": "ovanför x-axeln, mellan y-axeln och 2"
+          },
+          {
+            "text": "D",
+            "placering": "i halvskivan"
+          },
+          {
+            "text": "γ",
+            "placering": "nedanför bågen, till höger"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad halvskiva under x-axeln",
+          "pilar åt vänster på x-axeln",
+          "pil uppåt höger på bågens högra del"
+        ],
+        "harlett": [
+          "att bågen har radie 2 och att γ är moturs (ur uppgiftstexten)"
+        ],
+        "osakert": [
+          "Pilspetsen på bågens vänstra del är otydligt ritad; dess riktning går inte att avgöra säkert ur bilden (400 dpi). Den högra pilen och texten anger moturs. Tredje jämförelsen (fas 6, 400 dpi, 2026-12-19): fortfarande inte entydig."
+        ],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18; tredje jämförelsen (fas 6, 110 och 400 dpi) 2026-12-19: axlarnas utsträckning mätt till x ≈ −2,9…3,8 och y ≈ −2,4…1,3 (skala 194 px per enhet)"
+      },
+      "kalla": {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "8"
+      },
+      "kritisk": true,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 8 -->\n**a)** $\\bar{F} = \\begin{bmatrix} P \\\\ Q \\end{bmatrix}$\n\n$$\n\\begin{aligned}\n\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} &= \\frac{\\partial}{\\partial x}(x\\cos y + x^2 + 2y^2) - \\frac{\\partial}{\\partial y}(\\sin y + 2xy + y^2) \\\\\n&= \\cos y + 2x - \\cos y - 2x - 2y = -2y\n\\end{aligned}\n$$\n\nvilket *inte* är konstant $= 0$. Därför är $\\bar{F}$ *inte* konservativt.\n\n**b)**\n\n> **[Handritad figur]** Nedre halvcirkelskivan $D$ med radie 2 (skrafferad). $\\gamma$ är halvcirkelbågen från $(-2, 0)$ via $(0, -2)$ till $(2, 0)$ (moturs); $\\sigma$ är sträckan på $x$-axeln från $(2, 0)$ tillbaka till $(-2, 0)$.\n\nVi sluter integrationsvägen genom att lägga till $\\sigma$. Då är $\\partial D = \\gamma + \\sigma$ och, enligt Greens sats,\n\n$$\n\\begin{aligned}\n(\\ast) \\qquad \\oint_{\\gamma + \\sigma} P\\, dx + Q\\, dy &= \\iint_D \\left( \\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} \\right) dA \\\\\n&= \\iint_D (-2y)\\, dA = \\iint_{\\substack{0 \\le r \\le 2 \\\\ \\pi \\le \\theta \\le 2\\pi}} (-2r\\sin\\theta)\\, r\\, dr\\, d\\theta \\\\\n&= (-2) \\cdot \\left[ \\frac{r^3}{3} \\right]_0^2 \\cdot \\Big[ -\\cos\\theta \\Big]_\\pi^{2\\pi} = (-2) \\cdot \\frac{8}{3} \\cdot (-2) = \\frac{32}{3}\n\\end{aligned}\n$$\n\n<!-- s. 9 -->\n$$\n\\text{VL}(\\ast) = \\underbrace{\\int_\\gamma P\\, dx + Q\\, dy}_{\\text{söks!}} + \\underbrace{\\int_\\sigma P\\, dx + Q\\, dy}_{= 0}\n$$\n\nVi räknar ut\n\n$$\n\\int_\\sigma P\\, dx + Q\\, dy = \\left[ \\begin{array}{l} \\text{På } \\sigma \\text{ är } y = 0,\\ -2 \\le x \\le 2 \\\\ \\text{Orientering: från höger till vänster} \\\\ dy = 0 \\text{ längs } \\sigma \\end{array} \\right]\n= \\int_2^{-2} P(x, 0)\\, dx + Q(x, 0) \\cdot 0 = \\int_2^{-2} 0\\, dx + 0 = 0\n$$\n\n$$\n\\implies \\boxed{\\int_\\gamma P\\, dx + Q\\, dy = \\frac{32}{3}}\n$$",
+    "kallor": [
+      {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "8–9"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\cos y + 2x - \\cos y - 2x - 2y = -2y$\n\nDärför är $\\bar{F}$ *inte* konservativt.",
+      "korrekt_md": "Nej. $\\dfrac{\\partial Q}{\\partial x} - \\dfrac{\\partial P}{\\partial y} = -2y \\ne 0$, så $\\mathbf{F}$ är inte konservativt och har ingen potential.",
+      "maskinlasbart": "False",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej"
+      ],
+      "plats_i_losning": "s. 8, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\int_\\gamma P\\, dx + Q\\, dy = \\frac{32}{3}$",
+      "korrekt_md": "$\\dfrac{32}{3}$",
+      "maskinlasbart": "32/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 9, inramat"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-08-27_u5.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-08-27_u5.py`.\n\nKurvintegralen beräknas direkt längs halvcirkeln, alltså utan Greens sats. Den symboliska delen ger $32/3$ plus två integraler som tar ut varandra. Den numeriska kontrollen ger $10.6667$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "konservativt-falt-potential",
+      "kurvintegral",
+      "greens-sats"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "sluta-kurvan-green"
+    ],
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Bågen sluts med sträckan på x-axeln och Greens sats används på halvskivan; beslut F3 2026-12-19: huvudkapitlet är metoden, inte kurs.json."
+      },
+      {
+        "id": "16.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kurvintegral av ett vektorfält längs en orienterad halvcirkelbåge; sträckan på x-axeln räknas direkt."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Villkoret ∂Q/∂x = ∂P/∂y för konservativt fält."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Dubbelintegralen av −2y över halvskivan räknas i polära koordinater (π ≤ θ ≤ 2π)."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "16.2",
+      "16.4"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "17.4 övn. 1 (s. 951): Green över randen till en halvskiva",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Avgör om ett fält är konservativt. Kurvintegral längs en halvcirkel.\n- **Knep:** `sluta-kurvan-green`: halvcirkeln sluts med sträckan på $x$-axeln, där $P(x, 0) = 0$ och $dy = 0$, så integralen längs sträckan blir $0$.\n- **Konstruktion:** fältet är \"nästan konservativt\": $Q_x - P_y = -2y$, och Green ger $\\iint -2y\\,dA$ över den nedre halvskivan, alltså $32/3$. Termerna $\\sin y$ och $x\\cos y$ tar ut varandra.\n\n- **Adams:** 17.4 övn. 1 (s. 951): Green över randen till en halvskiva, alltså `liknande-ide`. Halvskiva och Green. Tentan har en öppen båge som sluts. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "typ": "samma-mall",
+        "not_md": "(a) konservativt? + (b)/(c) kurvintegral: Ett fält som \"nästan\" är konservativt och ett som är det. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 72.2,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 14 av 18 (lättast = 1), kriteriesumma 6/10. (a) visar att fältet inte är konservativt. (b) kräver insikten att sluta halvcirkelbågen med en sträcka och använda Green på halvskivan, i stället för att parametrisera; sträckans bidrag är noll och orienteringen måste hållas rätt. Polär integral av $-2y$ över nedre halvskivan.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 4
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\mathbf{F}$ är inte konservativt ($Q_x - P_y = -2y$); (b) $\\int_\\gamma \\mathbf{F} \\cdot d\\mathbf{r} = \\frac{32}{3}$",
+    "svar_omraknat": "(a) ej konservativt (Q_x - P_y = -2y); (b) 32/3",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-08-27_u5.md",
+        "sha256": "5e13b5f292af69717783b67e13fc81eb0c0c6ef9169ed6f78b9922abe2960373"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta.md",
+        "sha256": "09751c2cb07cab4197c3228a1dad6ccea3233950e1a52e0f5539edcc15edf58a"
+      },
+      {
+        "fil": "tentor optimerade/M0055M.md",
+        "sha256": "06e55c974943e967304eb3838ad32f97c277d0a08641ca9b825eb6110ce4f941"
+      },
+      {
+        "fil": "tentor optimerade/scan_strom_2026-09-16-10-53-54.md",
+        "sha256": "501e2c89c25dc2d7b3c29ac0b03083c808c6ff0eb576a0775a2233e48bd122ac"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

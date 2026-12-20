@@ -1,0 +1,2 @@
+(a) F2_x - F1_y = 0
+(b) direkt = 25  (start, slut) = (1, 2) (3, 1)

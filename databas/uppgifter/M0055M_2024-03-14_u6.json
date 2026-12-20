@@ -1,0 +1,222 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-03-14_u6",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-03-14",
+  "kurs": "M0055M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Kurvintegral runt en förskjuten ellips med Greens sats",
+  "kort": "Greens sats över ellips (symmetri, tyngdpunkt)",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\n> **[Figur]** Ellipsen $C$ med centrum i $(1, 0)$, halvaxel 2 i $x$-led och 1 i $y$-led (går från $x = -1$ till $x = 3$).\n\nLåt $C$ beteckna ellipsen som definieras av ekvationen\n\n$$\nC:\\ (x - 1)^2 + 4y^2 = 4.\n$$\n\nBeräkna kurvintegralen\n\n$$\n\\oint_C xy\\, dx + (x + y)^2\\, dy,\n$$\n\nom $C$ genomlöps moturs.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240314_svar",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Ellipsen $C$ med centrum i $(1, 0)$, halvaxel 2 i $x$-led och 1 i $y$-led (går från $x = -1$ till $x = 3$).",
+      "beskrivning_md": "Ellipsen $C$ i blått, utan riktningspilar, med centrum i $(1, 0)$, halvaxel 2 i $x$-led och 1 i $y$-led (från $x = -1$ till $x = 3$). Inga koordinater är utskrivna.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -1.5,
+              3.5
+            ],
+            "y": [
+              -1.2,
+              2.4
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Ellipsen C med centrum i (1, 0), halvaxlarna 2 (x-led) och 1 (y-led).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå, heldragen",
+            "orientering": "ingen riktning utritad; texten säger moturs",
+            "ekvation_md": "$(x - 1)^2 + 4y^2 = 4$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "C",
+            "placering": "inne i ellipsen till höger, ljusblå, med pil mot ellipsens övre del"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "liggande ellips som skär y-axeln till vänster om sitt centrum",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "centrum och halvaxlar (ur ekvationen); mätning i bilden ger samma skala i x- och y-led och centrum en enhet till höger om y-axeln"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240314_svar.pdf s. 4, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240314_svar",
+        "sidor": "4"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "endast-svar",
+    "form": "maskinskriven",
+    "rubrik": "Officiellt svar (endast svar)",
+    "text_md": "6. Greens sats ger\n$$\n\\oint_C xy\\, dx + (x + y)^2\\, dy = \\iint_D (x + 2y)\\, dx\\, dy = 2\\pi,\n$$\ndär $D:\\ (x - 1)^2 + 4y^2 \\le 4$.",
+    "kallor": [
+      {
+        "dokument": "tenta240314_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\oint_C xy\\, dx + (x + y)^2\\, dy = \\iint_D (x + 2y)\\, dx\\, dy = 2\\pi$",
+      "korrekt_md": "$2\\pi$",
+      "maskinlasbart": "2*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 6, svar 6"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-03-14_u6.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-03-14_u6.py`.\n\nDirekt kurvintegral med $x = 1 + 2\\cos t$, $y = \\sin t$, utan Greens sats.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral",
+      "greens-sats"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "udda-term-symmetri"
+    ],
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Greens sats gör kurvintegralen till ∬(x + 2y) dA över ellipsskivan."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "16.4, 17.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Greens sats över en ellips med förskjutet centrum.\n- **Knep:** `udda-term-symmetri`: $\\iint 2y\\,dA = 0$, och $\\iint x\\,dA = $ area gånger $\\bar x = 2\\pi \\cdot 1$.\n- **Konstruktion:** $(x + y)^2$ i $Q$ ger $Q_x - P_y = x + 2y$. Ellipsen har area $2\\pi$ och centrum i $(1, 0)$.\n\n- **Adams:** 16.4, 17.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Greens sats runt en förskjuten ellips: integranden blir $x + 2y$. Insikten är att $\\iint y\\,dA = 0$ av symmetri och $\\iint x\\,dA$ = arean gånger tyngdpunktens $x$-koordinat ($2\\pi \\cdot 1$), annars krävs ett variabelbyte. Fällan är att räkna $Q_x - P_y$ rätt.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$2\\pi$",
+    "svar_omraknat": "2π",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "6",
+        "svar_md": "$2\\pi$",
+        "kalla": "tentor optimerade/tenta240314_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-03-14_u6.md",
+        "sha256": "5115020af69ecf00a67c649a761548bdad6c2b331acecce5c6e8f42a69fb3e73"
+      },
+      {
+        "fil": "tentor optimerade/tenta240314_svar.md",
+        "sha256": "c26b622a9f23ecc12b95969504719e4c458434abcf0a71c68f11eea98f12e3ed"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

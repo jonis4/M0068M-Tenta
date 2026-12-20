@@ -1,0 +1,275 @@
+{
+  "schemaversion": 1,
+  "id": "AI_A_u3",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_A",
+  "kurs": "M0068M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Dubbelintegral över parallellogram (variabelbyte) och trippelintegral mellan kon och sfär",
+  "kort": "Variabelbyte med jacobian + trippelintegral med symmetri",
+  "uppgift": {
+    "text_md": "Beräkna följande integraler:\n\n**a) dubbelintegralen** (3p)\n\n$$\n\\iint_\\Omega x\\sin(2x - y)\\, dA\n$$\n\ndär $\\Omega$ är parallellogrammen\n\n$$\n\\Omega:\\ 0 \\le x + y \\le 2,\\ 0 \\le 2x - y \\le 3;\n$$\n\n*Ledning:* Inför de nya variablerna $u = x + y$ och $v = 2x - y$.\n\n**b) trippelintegralen** (2p)\n\n$$\n\\iiint_D \\left( 2z + y^3 e^{xz} \\right) dV\n$$\n\ndär\n\n$$\nD:\\ \\sqrt{x^2 + y^2} \\le z \\le \\sqrt{8 - x^2 - y^2}.\n$$",
+    "ingress_md": "Beräkna följande integraler:\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a) ",
+        "text_md": "dubbelintegralen** (3p)\n\n$$\n\\iint_\\Omega x\\sin(2x - y)\\, dA\n$$\n\ndär $\\Omega$ är parallellogrammen\n\n$$\n\\Omega:\\ 0 \\le x + y \\le 2,\\ 0 \\le 2x - y \\le 3;\n$$\n\n*Ledning:* Inför de nya variablerna $u = x + y$ och $v = 2x - y$.\n",
+        "poang": 3
+      },
+      {
+        "del": "b",
+        "markor": "**b) ",
+        "text_md": "trippelintegralen** (2p)\n\n$$\n\\iiint_D \\left( 2z + y^3 e^{xz} \\right) dV\n$$\n\ndär\n\n$$\nD:\\ \\sqrt{x^2 + y^2} \\le z \\le \\sqrt{8 - x^2 - y^2}.\n$$",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_A",
+        "sidor": null,
+        "not": "### Uppgift 3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "**a)** Med $u = x + y$, $v = 2x - y$ avbildas $\\Omega$ på rektangeln $R:\\ 0 \\le u \\le 2,\\ 0 \\le v \\le 3$. Omvänt är\n\n$$\nx = \\frac{u + v}{3}, \\qquad y = \\frac{2u - v}{3}.\n$$\n\n$$\n\\frac{\\partial(u, v)}{\\partial(x, y)} = \\begin{vmatrix} 1 & 1 \\\\ 2 & -1 \\end{vmatrix} = -3\n\\quad\\Longrightarrow\\quad\ndA = dx\\, dy = \\left| \\frac{\\partial(x, y)}{\\partial(u, v)} \\right| du\\, dv = \\frac{1}{3}\\, du\\, dv\n$$\n\n$$\n\\begin{aligned}\n\\iint_\\Omega x\\sin(2x - y)\\, dA &= \\iint_R \\frac{u + v}{3}\\sin v \\cdot \\frac13\\, du\\, dv \\\\\n&= \\frac19 \\int_{u=0}^{u=2} \\left( u\\int_0^3 \\sin v\\, dv + \\int_0^3 v\\sin v\\, dv \\right) du\n\\end{aligned}\n$$\n\ndär\n\n$$\n\\int_0^3 \\sin v\\, dv = 1 - \\cos 3, \\qquad\n\\int_0^3 v\\sin v\\, dv = \\Big[ -v\\cos v \\Big]_0^3 + \\int_0^3 \\cos v\\, dv = -3\\cos 3 + \\sin 3\n$$\n\n(partiell integration). Alltså är\n\n$$\n\\begin{aligned}\n\\iint_\\Omega x\\sin(2x - y)\\, dA &= \\frac19 \\int_0^2 \\Big( u(1 - \\cos 3) + \\sin 3 - 3\\cos 3 \\Big)\\, du \\\\\n&= \\frac19 \\Big( 2(1 - \\cos 3) + 2(\\sin 3 - 3\\cos 3) \\Big) \\\\\n&= \\frac{2(1 + \\sin 3 - 4\\cos 3)}{9}\n\\end{aligned}\n$$\n\n**b)** Skärningen mellan konen $z = \\sqrt{x^2 + y^2}$ och sfären $z = \\sqrt{8 - x^2 - y^2}$:\n\n$$\nx^2 + y^2 = 8 - x^2 - y^2 \\iff x^2 + y^2 = 2^2.\n$$\n\nProjektionen av $D$ på $xy$-planet är alltså cirkelskivan $E:\\ x^2 + y^2 \\le 2^2$.\n\nTermen $y^3 e^{xz}$ är udda i $y$, och $D$ ligger spegelsymmetriskt kring planet $y = 0$ ($xz$-planet). Därför är\n\n$$\n\\iiint_D y^3 e^{xz}\\, dV = 0\n$$\n\noch\n\n$$\n\\begin{aligned}\n\\iiint_D \\left( 2z + y^3 e^{xz} \\right) dV &= \\iiint_D 2z\\, dV\n= \\iint_E \\left( \\int_{z=\\sqrt{x^2+y^2}}^{z=\\sqrt{8 - x^2 - y^2}} 2z\\, dz \\right) dx\\, dy \\\\\n&= \\iint_E \\left( 8 - 2(x^2 + y^2) \\right) dx\\, dy\n= \\iint_{\\substack{0 \\le r \\le 2 \\\\ 0 \\le \\theta \\le 2\\pi}} (8 - 2r^2)\\, r\\, dr\\, d\\theta \\\\\n&= 2\\pi \\left[ 4r^2 - \\frac{r^4}{2} \\right]_0^2 = 2\\pi(16 - 8) = 16\\pi\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "losning_A",
+        "sidor": null,
+        "not": "## Uppgift 3"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{2(1 + \\sin 3 - 4\\cos 3)}{9}$",
+      "korrekt_md": "$\\dfrac{2(1 + \\sin 3 - 4\\cos 3)}{9}$",
+      "maskinlasbart": "2*(1 + sin(3) - 4*cos(3))/9",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-trig"
+      ],
+      "plats_i_losning": "Uppgift 3 a), sista raden"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$2\\pi(16 - 8) = 16\\pi$",
+      "korrekt_md": "$16\\pi$",
+      "maskinlasbart": "16*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 3 b), sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_A.py",
+    "metod_md": "Kontrollskriptet för tenta A räknar (a) dels med Monte Carlo direkt i x och y, dels med sympy via variabelbytet, och (b) numeriskt med den udda termen kvar. Allt stämmer (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "variabelbyte-jacobian",
+      "trippelintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "udda-term-symmetri"
+    ],
+    "kapitel": [
+      {
+        "id": "15.4",
+        "roll": "huvud",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Variabelbyte med jacobian över parallellogrammen."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Trippelintegralen itereras med z innerst; den udda termen ger noll av symmetri."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Efter z-integrationen räknas resten i cylindriska koordinater (0 ≤ r ≤ 2); beslut F2 2026-12-19."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': aug u3, okt u3 ((a)/(b)-mallen). (a) är den **avvikande** delen: kursplanmoment 6"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': aug u3, okt u3 ((a)/(b)-mallen). (a) är den **avvikande** delen: kursplanmoment 6"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 88.9,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 7/10. (a) variabelbytet $u = x + y$, $v = 2x - y$ är givet, men man måste själv lösa ut $x = \\frac{u + v}{3}$ och ta fram jacobianen $\\frac13$. Integralen av $(u + v)\\sin v$ kräver partiell integration. (b) sfäriska koordinater mellan kon och sfär, där $y^3e^{xz}$ försvinner av symmetri. Variabelbyte med jacobian är ovanligt i Thomas tentor. Ungefär som aug u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 4,
+      "b": 3
+    }
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-08-27_u3",
+      "M0068M_2026-10-20_u3"
+    ],
+    "avvikande": true,
+    "mall_och_belagg_md": "aug u3, okt u3 ((a)/(b)-mallen). (a) är den **avvikande** delen: kursplanmoment 6",
+    "knep_md": "Jacobian, omvänd avbildning och partiell integration; `udda-term-symmetri` ($y^3 e^{xz}$). (a) har tentans fula svar, som aug u3a",
+    "motivering_md": "   - **ett avsiktligt fult svar per tenta**, som hos honom ($2\\pi(13\\sqrt{13} - 35)/3$ i maj, $-6\\cos 8 + \\sin 8 - \\sin 2$ i aug, $3 - \\sin 3$ i okt). Här: A3a, B4a och C4.",
+    "andringar": [
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "**2026-12-18, granskning 1:** A3a, A5, B3 och B5 ändrade, B6a fick ett annat svarsalternativ och Adams-hänvisningarna är rättade."
+      },
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "- Ett avsiktligt fult svar per tenta: A3a ($\\sin 3$, $\\cos 3$, partiell integration), B4a ($\\sqrt2$) och C4 ($5\\pi - 3$)."
+      },
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "- Räkningarna är längre i A3a, A6, B4, B6c, C1 och C4."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- A3a: integranden ändrad så att man måste invertera variabelbytet."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- Ett avsiktligt fult svar per tenta, som hos Strömberg: A3a, B4a och C4."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- Räkningarna är längre i A3a, A6, B4, B6c, C1 och C4."
+      }
+    ],
+    "kontrollskript": "verifiering/ai/kontroll_A.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "3a",
+        "svar_md": "$\\frac{2(1 + \\sin 3 - 4\\cos 3)}{9}$",
+        "kalla": "genererade-tentor/losning_A.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "3b",
+        "svar_md": "$16\\pi$",
+        "kalla": "genererade-tentor/losning_A.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "$\\frac{2(1 + \\sin 3 - 4\\cos 3)}{9}$; $16\\pi$"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_A.md",
+        "sha256": "7191a883fd5805bc5720a5223579bdf0389a7764b94d1d2dddd2462a6192cfdd"
+      },
+      {
+        "fil": "genererade-tentor/losning_A.md",
+        "sha256": "506aa2c35dfec5a337a1b53a0641077095ce1fda9749ad1e4600df63072c6909"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      },
+      {
+        "fil": "PROGRESS.md",
+        "sha256": "d8715bf53fcc9affac2e259ac9d5f0010293b82e2423290d3914e43a416c20a7"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

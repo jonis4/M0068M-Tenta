@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-03-14, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Punkter på ellipsoid där tangentplanet är parallellt med ett plan",
+  "kort": "Tangentplan parallellt med givet plan (ellipsoid)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Planen är parallella i punkterna $(1, 0, -2)$ och $(-1, 0, 2)$.",
+      "korrekt_md": "$(1, 0, -2)$ och $(-1, 0, 2)$",
+      "maskinlasbart": "[[1, 0, -2], [-1, 0, 2]]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, svar 1"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåytan och ska vara parallell med planets normal (1, 0, −8)."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Punkter på en ellipsoid där tangentplanet är parallellt med ett givet plan: gradienten sätts parallell med $(1, 0, -8)$, och parametern bestäms ur ellipsoidens ekvation. Kort, med en enda idé (normalerna parallella).",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

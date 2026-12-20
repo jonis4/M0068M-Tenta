@@ -1,0 +1,70 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-03-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Gradient och riktningsderivata i tre variabler",
+  "kort": "Gradient + riktningsderivata",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\nabla f(1, 1, 1) = \\begin{pmatrix} 7 \\\\ -6 \\\\ 4 \\end{pmatrix}$",
+      "korrekt_md": "$\\nabla f(1, 1, 1) = (7, -6, 4)$",
+      "maskinlasbart": "[7, -6, 4]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, svar 1 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{\\partial f}{\\partial \\hat{\\mathbf{v}}}(P) = \\nabla f(P) \\cdot \\frac{\\mathbf{v}}{\\lVert \\mathbf{v} \\rVert} = \\begin{pmatrix} 7 \\\\ -6 \\\\ 4 \\end{pmatrix} \\cdot \\frac{1}{3}\\begin{pmatrix} 2 \\\\ -2 \\\\ 1 \\end{pmatrix} = 10$",
+      "korrekt_md": "$10$ (riktningen normeras: $\\lVert\\mathbf{v}\\rVert = 3$)",
+      "maskinlasbart": "10",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 6, svar 1 (b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradient och riktningsderivata med normerad riktningsvektor."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Ren rutin på 3 poäng: gradienten i $P$ och riktningsderivatan med normerad riktning. Den enda fällan är att normera $\\mathbf v$ ($\\lVert\\mathbf v\\rVert = 3$). Lättare än deluppgift (a) plus kritiska punkter i maj u2 och okt u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1
+    }
+  }
+}

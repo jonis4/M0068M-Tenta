@@ -1,0 +1,142 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3a, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegralen av $x$ mellan en parabel och en linje",
+  "kort": "Dubbelintegral mellan parabel och linje",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\left[ \\frac{x^3}{3} + x^2 - \\frac{x^4}{4} \\right]_{x=-1}^{2} = \\frac{9}{4}$",
+      "korrekt_md": "$\\dfrac94$",
+      "maskinlasbart": "9/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 1, uppgift 1, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad dubbelintegral över ett y-enkelt område; skärningspunkterna x = −1 och x = 2."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck eller koordinater."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Parabeln y = x², nedre gränsen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$y = x^2$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjen y = x + 2, övre gränsen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$y = x + 2$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Området U mellan kurvorna.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå fyllning",
+            "orientering": null,
+            "ekvation_md": "$-1 \\le x \\le 2,\\ x^2 \\le y \\le x + 2$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Skärningspunkterna, en lågt till vänster om y-axeln och en högt upp till höger.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                1
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "U",
+            "placering": "i området, nära y-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blått område mellan en parabel (nedtill) och en sned linje (upptill)",
+          "två markerade skärningspunkter"
+        ],
+        "harlett": [
+          "vilken kurva som är vilken och skärningspunkterna (ur texten och lösningen)"
+        ],
+        "osakert": [
+          "Kurvorna saknar etiketter i figuren."
+        ],
+        "kontrollerad_mot": "PS3a.pdf s. 1, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med det blå området $U$ mellan parabeln $y = x^2$ (nedtill, med botten i origo) och linjen $y = x + 2$ (upptill). Skärningspunkterna $(-1, 1)$ (lågt, till vänster om $y$-axeln) och $(2, 4)$ (högt, till höger) är markerade med prickar men inte utskrivna; kurvorna saknar etiketter."
+    }
+  ],
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. $\\iint_U x\\, dA$ mellan $y = x^2$ och $y = x + 2$; tipset pekar ut skärningspunkterna $x = -1, 2$, och sedan återstår en $y$-enkel integral av ett polynom. Klart lättare än okt u3 (a) och aug u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS4_u4",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS4",
+  "kurs": "M0068M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Kurvintegral av ett konservativt fält längs en krånglig kurva",
+  "kort": "Kurvintegral med potential (start- och slutpunkt)",
+  "uppgift": {
+    "text_md": "Låt $C$ beteckna parameterkurvan\n\n$$\nC:\\ \\mathbf{r}(t) = \\frac{t^2 + t - 1}{t^2 + 1}\\,\\mathbf{i} + \\frac{t^3 - t}{t + 1}\\,\\mathbf{j} \\qquad (0 \\le t \\le 2),\n$$\n\n<!-- s. 2 -->\nsom genomlöps från $t = 0$ till $t = 2$. Beräkna kurvintegralen\n\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r}, \\qquad \\mathbf{F}(x, y) = (1 + xy)e^{xy}\\,\\mathbf{i} + x^2 e^{xy}\\,\\mathbf{j}.\n$$\n\n*Tips:* Är vektorfältet konservativt? I vilka punkter börjar och slutar kurvan?",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS4",
+        "sidor": "1–2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 4:** Vi ska beräkna kurvintegralen\n\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r},\n$$\n\ndär\n\n$$\n\\mathbf{F}(x, y) = \\begin{pmatrix} (1 + xy)e^{xy} \\\\ x^2 e^{xy} \\end{pmatrix}\n$$\n\noch $C$ är den parametriserade kurvan\n\n$$\n\\mathbf{r}(t) = \\begin{pmatrix} \\frac{t^2 + t - 1}{t^2 + 1} \\\\[1mm] \\frac{t^3 - t}{t + 1} \\end{pmatrix}, \\qquad 0 \\le t \\le 2.\n$$\n\nDetta är samma vektorfält som i problem 1(c). Där såg vi att $\\mathbf{F}$ är konservativt och att en potential ges av\n\n$$\n\\phi(x, y) = xe^{xy}.\n$$\n\nEftersom $\\nabla\\phi = \\mathbf{F}$,\n\n<!-- ark 6 H -->\nkan vi använda potentialen för att beräkna kurvintegralen. Då behöver vi bara bestämma kurvans start- och slutpunkt.\n\nKurvan genomlöps från $t = 0$ till $t = 2$. Startpunkten är\n\n$$\n\\mathbf{r}(0) = \\begin{pmatrix} \\frac{0^2 + 0 - 1}{0^2 + 1} \\\\[1mm] \\frac{0^3 - 0}{0 + 1} \\end{pmatrix} = \\begin{pmatrix} -1 \\\\ 0 \\end{pmatrix},\n$$\n\noch slutpunkten är\n\n$$\n\\mathbf{r}(2) = \\begin{pmatrix} \\frac{2^2 + 2 - 1}{2^2 + 1} \\\\[1mm] \\frac{2^3 - 2}{2 + 1} \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}.\n$$\n\nFör konservativa fält gäller att kurvintegralen bara beror på kurvans start- och slutpunkt. Alltså får vi\n\n$$\n\\begin{aligned}\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r} &= \\phi(\\mathbf{r}(2)) - \\phi(\\mathbf{r}(0)) = \\phi(1, 2) - \\phi(-1, 0) = 1 \\cdot e^{1 \\cdot 2} - (-1)e^{(-1) \\cdot 0} \\\\\n&= e^2 - (-1) = e^2 + 1.\n\\end{aligned}\n$$\n\n> **Svar:** $\\displaystyle\\int_C \\mathbf{F} \\cdot d\\mathbf{r} = e^2 + 1$.",
+    "kallor": [
+      {
+        "dokument": "PS4_sammanfattning",
+        "sidor": "ark 6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\int_C \\mathbf{F} \\cdot d\\mathbf{r} = e^2 + 1$",
+      "korrekt_md": "$e^2 + 1$",
+      "maskinlasbart": "E**2 + 1",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "ark 6, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS4_u4.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS4_u4.py`.\n\nDirekt numerisk kurvintegral, utan potential. Ändpunkterna är $(-1, 0)$ och $(1, 2)$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral",
+      "konservativt-falt-potential"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "potential-ger-slutpunkt-minus-startpunkt"
+    ],
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegral av ett vektorfält längs en parametriserad kurva."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Fältet är konservativt (potentialen från problem 1 c), så integralen är potentialens ändring mellan ändpunkterna (−1, 0) och (1, 2)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.2, 16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kurvintegral längs en avsiktligt krånglig rationell kurva.\n- **Knep:** potential och ändpunkter (\"I vilka punkter börjar och slutar kurvan?\"). Samma mall som M0055M 2024-01-09 u6.\n\n- **Adams:** 16.2, 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_seminarie_PS4_u1",
+        "typ": "samma-objekt",
+        "not_md": "$\\mathbf F = (1 + xy)e^{xy}\\mathbf i + x^2e^{xy}\\mathbf j$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      },
+      {
+        "id": "M0055M_2024-01-09_u6",
+        "typ": "samma-mall",
+        "not_md": "Kurvintegral med potential längs en krånglig polynom- eller rationell kurva (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u6",
+        "typ": "samma-mall",
+        "not_md": "Kurvintegral med potential längs en krånglig polynom- eller rationell kurva (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Kurvintegral av fältet från u1(c) längs en krånglig rationell parametrisering. Insikten (som tipset ger) är att använda potentialen $xe^{xy}$ och bara räkna start- och slutpunkt, $(-1, 0)$ och $(1, 2)$, vilket ger $e^2 + 1$. Fällan är att börja parametrisera direkt. Lättare än okt u5, där potentialen ska tas fram.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "import",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Analystexten hade artefakten \\\" (backslash före citattecken) från förra projektets skript; ersatt med \" vid import."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "e² + 1",
+    "svarsform": "uttryck med e",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS4_u4.md",
+        "sha256": "ead85ee93d485588a8fb61118cfdf9807a33e25be5cf8de6a0fddc8af145a7e9"
+      },
+      {
+        "fil": "Övningar optimerade/PS4.md",
+        "sha256": "331defd0536c27073b72658ed56e0087c822864f9e1ad591d1f042ae1e162630"
+      },
+      {
+        "fil": "Övningar optimerade/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].md",
+        "sha256": "62d5c81fe25a0ec9265eb7385d2b5bd9c75c08b3919ef562be40b43094ee5b5f"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

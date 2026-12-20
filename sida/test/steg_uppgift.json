@@ -1,0 +1,9 @@
+[
+{"bredd":1100,"hojd":900,"hash":"#/uppgift/M0068M_2026-05-29_u1?fran=tillfalle:M0068M_2026-05-29","js":"(() => { const tr=(k)=>document.dispatchEvent(new KeyboardEvent('keydown',{key:k,bubbles:true})); const id='M0068M_2026-05-29_u1', r=[]; tr('1'); r.push(Status.status(id)); tr('2'); r.push(Status.status(id)); tr('2'); r.push(Status.status(id)); tr('3'); r.push(Status.status(id)); r.push(document.querySelector('.statusval[aria-pressed=true]').textContent); tr('s'); r.push(Status.arSparad(id)); tr('l'); r.push(!document.querySelector('#losning').hidden); r.push(document.querySelector('[data-kopiera]').textContent); r.push(JSON.parse(localStorage.getItem('m0068m.tentasida.status.v1')).uppgifter[id].historik.length); r.push(document.querySelector('.sidfot').textContent); return r; })()"},
+{"js":"document.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true})); 1","vanta":700},
+{"js":"location.hash + ' | ' + document.querySelector('h1').textContent"},
+{"js":"document.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowLeft',bubbles:true})); 1","vanta":700},
+{"js":"location.hash + ' | ' + document.querySelector('h1').textContent + ' | vald: ' + document.querySelector('.statusval[aria-pressed=true]').textContent + ' | bokmärke: ' + document.querySelector('[data-spara]').getAttribute('aria-pressed')"},
+{"js":"document.querySelector('.statusval[data-status=sjalv]').click(); Status.status('M0068M_2026-05-29_u1') + ' efter klick på vald'"},
+{"hash":"#/uppgift/M0068M_2026-05-29_u6?fran=kapitel:15.5","js":"document.querySelector('.kontext').textContent + ' | ' + document.querySelector('.uv-gjort .uv-nasta').textContent"}
+]

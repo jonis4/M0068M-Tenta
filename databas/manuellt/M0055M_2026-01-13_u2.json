@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2026-01-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritiska punkter till ett fjärdegradspolynom",
+  "kort": "Kritiska punkter + klassificering",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": null,
+      "korrekt_md": "$(0, 0)$ är en sadelpunkt; $(1, 1)$ och $(-1, -1)$ är lokala maximipunkter.",
+      "maskinlasbart": null,
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter och klassificering med hessianen."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Kritiska punkter till $4xy - 2y^2 - x^4$: $x = y$ ger $x^3 = x$, alltså tre punkter, som klassificeras med hessianen (en sadelpunkt och två maxpunkter). Ren mall; lättare än maj u2.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

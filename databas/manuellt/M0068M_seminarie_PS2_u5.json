@@ -1,0 +1,184 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 2, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritiska punkter klassificerade med hjälp av nivåkurvor",
+  "kort": "Kritiska punkter + klassificering ur nivåkurvor",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\left(0,\\ \\frac{1}{2\\sqrt{2}}\\right)$ sadelpunkt,\n\n$\\left(0,\\ -\\frac{1}{2\\sqrt{2}}\\right)$ lok. min.,\n\n$\\left(\\pm\\frac{\\sqrt{7}}{2\\sqrt{2}},\\ \\frac{1}{8}\\right)$ båda lok. max.",
+      "korrekt_md": "$\\left(0, \\tfrac{1}{2\\sqrt2}\\right)$ är en sadelpunkt, $\\left(0, -\\tfrac{1}{2\\sqrt2}\\right)$ en lokal minimipunkt och $\\left(\\pm\\tfrac{\\sqrt7}{2\\sqrt2}, \\tfrac18\\right)$ två lokala maximipunkter.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 2, uppgift 5, listan"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter; klassificeringen läses av ur nivåkurvorna."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "nivakurvor",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -2.5,
+              2.5
+            ],
+            "y": [
+              -1,
+              1
+            ]
+          },
+          "skalstreck": "x: −2,5 till 2,5 i steg om 0,5; y: −1 till 1 i steg om 0,2; färgskalan: −0,2 till 0,3 i steg om 0,1."
+        },
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Fylld konturplot med svarta nivåkurvor; bakgrunden (nära värdet 0) är ljust turkos.",
+            "exakthet": "ungefarlig",
+            "stil": "färgskala blå–turkos–gul–röd",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Sadelpunkten, där nivåkurvorna korsar varandra i ett X mellan de två röda kullarna.",
+            "exakthet": "ungefarlig",
+            "stil": "svart prick",
+            "orientering": null,
+            "koordinater": [
+              0,
+              0.3536
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Maximipunkterna, mitt i var sitt slutet mörkrött ovalt område.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -0.9354,
+                0.125
+              ],
+              [
+                0.9354,
+                0.125
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Minimipunkten, mitt i ett slutet mörkblått droppformat område.",
+            "exakthet": "ungefarlig",
+            "stil": "svart prick",
+            "orientering": null,
+            "koordinater": [
+              0,
+              -0.3536
+            ]
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Ett ljusblått kilformat band som går från minimiområdet nedåt till underkanten y = −1 och vidgas nedåt.",
+            "exakthet": "ungefarlig",
+            "stil": "ljusblått",
+            "orientering": null
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Färgskala till höger om plotten.",
+            "exakthet": "ungefarlig",
+            "stil": "stapel från mörkblått (nederst, ca −0,22) till mörkrött (överst, ca 0,37)",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "0.3",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0.2",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0.1",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "-0.1",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "-0.2",
+            "placering": "färgskalan"
+          }
+        ],
+        "syns_i_figuren": [
+          "konturplot med fyra markerade kritiska punkter",
+          "axlar med skalstreck",
+          "färgskala"
+        ],
+        "harlett": [
+          "punkternas exakta koordinater (ur lösningen); mätningen i bilden stämmer: ca (0, 0,35), (±0,93, 0,13), (0, −0,35)"
+        ],
+        "osakert": [
+          "Axlarna har skalstreck men inga axelnamn."
+        ],
+        "kontrollerad_mot": "PS2.pdf s. 2, sidan som bild (80 och 220 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Nivåkurvor till $f$ i en fylld konturplot över $-2{,}5 \\le x \\le 2{,}5$, $-1 \\le y \\le 1$, med färgskala från blått (ungefär $-0{,}2$) till rött (ungefär $0{,}37$); långt från origo är värdet nära $0$ (ljust turkos). Fyra punkter är markerade: två i mitten av var sitt slutet mörkrött ovalt område, ungefär i $(\\pm 0{,}93,\\ 0{,}13)$ (maxima); en i mitten av ett slutet mörkblått droppformat område, ungefär i $(0, -0{,}35)$ (minimum); och en ungefär i $(0, 0{,}35)$ mellan de röda områdena, där nivåkurvorna korsar varandra i ett X (sadelpunkt). Under minimiområdet går ett ljusblått band ned till underkanten."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. Fyra kritiska punkter till $(x^2 + y)e^{-x^2 - 4y^2}$: faktorn $e^{\\ldots}$ ska brytas ut, och systemet $x(1 - x^2 - y) = 0$, $1 - 8y(x^2 + y) = 0$ ger en fallindelning med andragradsekvationer. Klassificeringen sker ovanligt nog ur en nivåkurvefigur i stället för med hessianen. Ungefär som okt u2 ($e^{x+y}$-typ), svårare än maj u2.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

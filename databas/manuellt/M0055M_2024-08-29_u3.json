@@ -1,0 +1,55 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-08-29, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på en ellips (Lagrange)",
+  "kort": "Lagrange: linjär funktion på ellips",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Största värdet är $f(2, 5) = 22$. Minsta värdet är $f(-2, -5) = -22$.",
+      "korrekt_md": "Största värdet är $f(2, 5) = 22$ och minsta värdet är $f(-2, -5) = -22$.",
+      "maskinlasbart": "[22, -22]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 7, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under bivillkor med Lagranges metod."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Lagranges metod för $x + 4y$ på en sned ellips: λ elimineras genom att kombinera ekvationerna ($2y = 5x$), sedan insättning i bivillkoret. Standardmall för extremvärden under bivillkor, med en enda kurva och ingen rand att dela upp.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta C, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegral runt en cirkelsektor med Greens sats",
+  "kort": "Greens sats över cirkelsektor (polära koordinater)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$4\\left( \\frac{9\\pi}{8} - \\frac34 \\right) + \\frac{\\pi}{2} = 5\\pi - 3$",
+      "korrekt_md": "$5\\pi - 3$",
+      "maskinlasbart": "5*pi - 3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 4, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Greens sats för sektorn; de fula termerna försvinner vid deriveringen."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Dubbelintegralen över sektorn π/4 ≤ θ ≤ π/2 räknas i polära koordinater."
+      }
+    ],
+    "uppgiftstyper": [
+      "greens-sats",
+      "kurvintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      7
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta C räknar kurvintegralen direkt runt sektorns rand, numeriskt och utan Greens sats. Det ger 5π − 3 (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Greens sats på sektorn $0 \\le x \\le y$ i cirkelskivan med radie 2: $Q_x - P_y = 6x^2 + 3y^2 + 1$, polärt över $\\frac{\\pi}{4} \\le \\theta \\le \\frac{\\pi}{2}$, där $\\cos^2\\theta$ och $\\sin^2\\theta$ inte tar ut varandra. Ger $5\\pi - 3$. Samma mall som maj u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,7 @@
+# Originalen (47 MB) följer inte med: de filer sidan länkar till kopieras till docs/kallmaterial/ av bygg_webb.py.
+/kallmaterial/
+
+__pycache__/
+*.pyc
+desktop.ini
+Thumbs.db

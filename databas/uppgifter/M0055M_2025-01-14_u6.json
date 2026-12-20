@@ -1,0 +1,227 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-01-14_u6",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-01-14",
+  "kurs": "M0055M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Rotation, potential och kurvintegral för ett fält med logaritm",
+  "kort": "Rotation + potential + kurvintegral (konservativt fält)",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\nLåt $\\mathbf{F}$ beteckna vektorfältet som definieras av\n\n$$\n\\mathbf{F}(x, y, z) = (2x\\ln y - yz)\\,\\mathbf{i} + \\left( \\frac{x^2}{y} - xz \\right)\\mathbf{j} - xy\\,\\mathbf{k}.\n$$\n\n- (a) Beräkna rotationen $\\nabla \\times \\mathbf{F}$.\n- (b) Visa att fältet är konservativt genom att bestämma en potential till $\\mathbf{F}$.\n- (c) Beräkna kurvintegralen\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r},\n$$\ndär den orienterade kurvan $C$ går en rät linje från punkten $(1, 1, 1)$ till punkten $(5, 2, 3)$.",
+    "ingress_md": "<!-- s. 4 -->\nLåt $\\mathbf{F}$ beteckna vektorfältet som definieras av\n\n$$\n\\mathbf{F}(x, y, z) = (2x\\ln y - yz)\\,\\mathbf{i} + \\left( \\frac{x^2}{y} - xz \\right)\\mathbf{j} - xy\\,\\mathbf{k}.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna rotationen $\\nabla \\times \\mathbf{F}$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Visa att fältet är konservativt genom att bestämma en potential till $\\mathbf{F}$.",
+        "poang": null
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "Beräkna kurvintegralen\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r},\n$$\ndär den orienterade kurvan $C$ går en rät linje från punkten $(1, 1, 1)$ till punkten $(5, 2, 3)$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250114_losn",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 11 -->\n$\\bar{F}(x, y, z) = \\begin{pmatrix} 2x\\ln y - yz \\\\ x^2/y - xz \\\\ -xy \\end{pmatrix}$\n\n**a)**\n\n$$\n\\begin{aligned}\n\\nabla \\times \\bar{F} &= \\left( \\frac{\\partial F_3}{\\partial y} - \\frac{\\partial F_2}{\\partial z} \\right)\\hat{\\imath} + \\left( \\frac{\\partial F_1}{\\partial z} - \\frac{\\partial F_3}{\\partial x} \\right)\\hat{\\jmath} + \\left( \\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} \\right)\\hat{k} \\\\\n&= \\big( -x - (-x) \\big)\\hat{\\imath} + \\big( -y - (-y) \\big)\\hat{\\jmath} + \\left( \\frac{2x}{y} - z - \\left( \\frac{2x}{y} - z \\right) \\right)\\hat{k} \\\\\n&= \\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix} = \\underline{\\bar{0}}\n\\end{aligned}\n$$\n\n**b)** Vi vet att $\\bar{F} = \\nabla\\phi \\implies \\nabla \\times \\bar{F} = \\bar{0}$ (enligt a)), men för att avgöra om $\\bar{F}$ är konservativt måste vi lösa ekv.\n\n$$\n\\nabla\\phi = \\bar{F} \\iff \\begin{cases} \\phi_x = 2x\\ln y - yz & (1) \\\\ \\phi_y = \\frac{x^2}{y} - xz & (2) \\\\ \\phi_z = -xy & (3) \\end{cases}\n$$\n\n$(1) \\implies \\phi = \\int (2x\\ln y - yz)\\, dx = x^2\\ln y - xyz + C(y, z)$, där $C(y, z)$ är en godtycklig funktion av $(y, z)$. Insättning av $\\phi$ i (2) ger $\\frac{\\partial C}{\\partial y} = 0 \\implies C(y, z) = C(z)$. Insättning av $\\phi$ i (3) ger $C'(z) = 0 \\implies C$ är en godtycklig konstant.\n\n> **Svar:** $\\bar{F} = \\nabla\\phi$, $\\quad \\boxed{\\phi(x, y, z) = x^2\\ln y - xyz + C}$\n\n<!-- s. 12 -->\n**c)** Det är enklast att beräkna kurvintegralen om vi utnyttjar att $\\bar{F} = \\nabla\\phi$, ty\n\n$$\n\\begin{aligned}\n\\int_C \\bar{F} \\cdot d\\bar{r} &= \\underbrace{\\phi(5, 2, 3)}_{\\text{slut}} - \\underbrace{\\phi(1, 1, 1)}_{\\text{start}} \\\\\n&= 5^2\\ln 2 - 5 \\cdot 2 \\cdot 3 - (1^2\\ln 1 - 1 \\cdot 1 \\cdot 1) \\\\\n&= 25\\ln 2 - 30 + 1 = \\underline{25\\ln 2 - 29}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250114_losn",
+        "sidor": "11–12"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix} = \\underline{\\bar{0}}$",
+      "korrekt_md": "$\\nabla \\times \\mathbf{F} = \\mathbf{0}$",
+      "maskinlasbart": "[0, 0, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 11, a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\boxed{\\phi(x, y, z) = x^2\\ln y - xyz + C}$",
+      "korrekt_md": "$\\phi(x, y, z) = x^2\\ln y - xyz + C$",
+      "maskinlasbart": "x**2*log(y) - x*y*z",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "s. 11, b), Svar"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$25\\ln 2 - 29$",
+      "korrekt_md": "$25\\ln 2 - 29$",
+      "maskinlasbart": "25*log(2) - 29",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "s. 12, c), sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-01-14_u6.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-01-14_u6.py`.\n\n(c) räknas direkt längs sträckan, utan potential. Resultatet är $\\ln 2^{25} - 29$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "konservativt-falt-potential",
+      "kurvintegral"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "potential-ger-slutpunkt-minus-startpunkt"
+    ],
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [
+          "b",
+          "c"
+        ],
+        "motivering": "Konservativt fält: potential och kurvintegral som potentialskillnad."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Rotationen räknas uttryckligen."
+      },
+      {
+        "id": "16.4",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Kurvintegral av ett vektorfält."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "16.2, 16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Rotation, potential och kurvintegral.\n- **Knep:** `potential-ger-slutpunkt-minus-startpunkt` med $\\phi = x^2\\ln y - xyz$.\n- **Konstruktion:** startpunkten har $y = 1$, så $\\ln 1 = 0$. Svaret är $25\\ln 2 - 29$.\n\n- **Adams:** 16.2, 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Samma mall som okt u5: rotationen (noll), en potential $x^2\\ln y - xyz$ steg för steg, och kurvintegralen som potentialskillnad mellan ändpunkterna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2,
+      "c": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\nabla \\times \\mathbf{F} = \\mathbf{0}$; (b) $\\phi = x^2\\ln y - xyz + C$; (c) $25\\ln 2 - 29$",
+    "svar_omraknat": "(a) 0; (b) φ = x² ln y - xyz + C; (c) 25 ln 2 - 29",
+    "svarsform": "uttryck med ln",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "6a",
+        "svar_md": "$\\nabla \\times \\mathbf{F} = \\mathbf{0}$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "6b",
+        "svar_md": "$\\phi = x^2\\ln y - xyz + C$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "6c",
+        "svar_md": "$25\\ln 2 - 29$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-01-14_u6.md",
+        "sha256": "7e1f422f6760ef45437c33ddb93fdd308b2f5a627cdc9092715780410a53e5b9"
+      },
+      {
+        "fil": "tentor optimerade/tenta250114_losn.md",
+        "sha256": "0fbb3c919e2086d6bf104adea6bfd926c720785eed209e388496c244f798296c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

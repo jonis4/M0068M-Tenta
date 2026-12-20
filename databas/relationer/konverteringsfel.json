@@ -1,0 +1,524 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "Konverteringsfel (rättade i fas 1 av förra projektet), ordagrant ur analys/konverteringsfel.md.",
+  "poster": [
+    {
+      "id": "KF-1",
+      "kolumner": {
+        "#": "KF-1",
+        "Sida": "s. 3",
+        "Uppg.": "1 (rand $\\gamma_1$)",
+        "Konverteringen": "I löptexten står \"$x^2 + 4y^2 = 4$\" och \"$f = 2 \\cdot 4 - x = 8 - x$\". En anmärkning säger att raden är \"svårläst\" och \"ser närmast ut som\" $=1$.",
+        "Originalet": "Fullt läsbart: \"Längs $\\gamma_1$ är $x^2+4y^2=1$ och därför är $f(x,y) = 2(x^2+4y^2) - x = 2\\cdot1 - x = 2-x$\". Konverteringen har ersatt originaltexten med den avsedda och beskrivit felet som en läsfråga.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "M0068M_maj_26.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-2",
+      "kolumner": {
+        "#": "KF-2",
+        "Sida": "s. 6",
+        "Uppg.": "2b, $Q(h,k)$ i $(0,0)$",
+        "Konverteringen": "\"$6\\left((h+\\tfrac{k}{2})^2 - \\tfrac{k^2}{4}\\right) + 2k^2$\"",
+        "Originalet": "\"$6\\left((h+\\tfrac{k}{2})^2 - \\tfrac{k^3}{4}\\right) + 2k^2$\" (exponenten 3, tydlig i 250 dpi). Tyst rättelse utan anmärkning.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "M0068M_maj_26.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-3",
+      "kolumner": {
+        "#": "KF-3",
+        "Sida": "s. 4",
+        "Uppg.": "1, figur",
+        "Konverteringen": "\"de **fyra** kandidatpunkterna markerade\", men sedan räknas fem punkter upp",
+        "Originalet": "Fem röda punkter: $(0,1)$, $(0,-1)$, $(0,0)$, $(1/4,0)$, $(2,0)$",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "M0068M_maj_26.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-4",
+      "kolumner": {
+        "#": "KF-4",
+        "Sida": "s. 4",
+        "Uppg.": "6, figur",
+        "Konverteringen": "\"den **börjar** i en punkt på positiva $x$-axeln … gör en ögla genom origo (där den **korsar sig själv nära $(0,0)$** …) och **slutar** i en punkt uppe till höger\"",
+        "Originalet": "Figuren har inga riktningspilar, bara två ändpunkter markerade med prickar. Kurvan går genom origo, men den korsar sig själv vid ungefär $(1.8,\\ 1)$, till höger om $y$-axeln. Beskrivningen hittar alltså på en orientering som inte finns i figuren. Den motsäger också lösningen (s. 9), där startpunkten är $(2,2)$ och slutpunkten $(4,0)$. Uppgift 6a går just ut på att bestämma orienteringen.",
+        "Grad": "**A**",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta260312_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-5",
+      "kolumner": {
+        "#": "KF-5",
+        "Sida": "s. 1",
+        "Uppg.": "1, bild",
+        "Konverteringen": "\"Fotografi (**gråskala**)\"",
+        "Originalet": "Färgfotografi",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta260312_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-6",
+      "kolumner": {
+        "#": "KF-6",
+        "Sida": "s. 6",
+        "Uppg.": "1b",
+        "Konverteringen": "\"Fisken börjar …\", \"kommer fisken att …\"",
+        "Originalet": "\"Fishen börjar …\", \"kommer fishen att …\" (stavfel i originalet, två gånger). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta260312_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-7",
+      "kolumner": {
+        "#": "KF-7",
+        "Sida": "s. 7",
+        "Uppg.": "3",
+        "Konverteringen": "\"Singulära punkter: saknas.\" Inga småskisser.",
+        "Originalet": "\"Singulärapunkter: saknas\" (hopskrivet). I marginalen finns tre små skisser av graferna till $g_1$ (sträcka), $g_2$ (båge) och $g_3$ (sträcka). De är inte beskrivna.",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta260312_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-8",
+      "kolumner": {
+        "#": "KF-8",
+        "Sida": "s. 10",
+        "Uppg.": "7a",
+        "Konverteringen": "\"(tredje komponenten $s \\ge 0$, alltså plustecken)\"",
+        "Originalet": "Ingen sådan mening. Originalet har bara en rödstreckad ring runt $s$ med pilen \"$\\geq 0$\" och \"$(+)$\". Konverteringen har skrivit om anteckningen till löptext.",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta260312_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-9",
+      "kolumner": {
+        "#": "KF-9",
+        "Sida": "s. 5",
+        "Uppg.": "6a",
+        "Konverteringen": "\"rotationsparaboloid\"",
+        "Originalet": "\"rotionsparaboloid\" (stavfel i originalet). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "M0055M.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-10",
+      "kolumner": {
+        "#": "KF-10",
+        "Sida": "s. 10",
+        "Uppg.": "6b",
+        "Konverteringen": "\"$(\\text{tredje komponenten } r > 0)$\" inskrivet i formeln",
+        "Originalet": "Ingen sådan text. $r$ är streckat inringat med pilen \"$>0$\". Konverteringen har skrivit om markeringen till löptext.",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "scan_strom_2026-09-16-10-53-54.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-11",
+      "kolumner": {
+        "#": "KF-11",
+        "Sida": "s. 2",
+        "Uppg.": "2, figur",
+        "Konverteringen": "Texten \"Radie 3\" i figuren saknas",
+        "Originalet": "Figuren har texten \"Radie 3\"",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "scan_strom_2026-09-16-10-53-54.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-12",
+      "kolumner": {
+        "#": "KF-12",
+        "Sida": "s. 1",
+        "Uppg.": "försättsblad",
+        "Konverteringen": "\"Kurskod: M0068M, M0055M\"",
+        "Originalet": "\"M0068M M0055M\" (utan komma)",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "M0055M_okt_26.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-13",
+      "kolumner": {
+        "#": "KF-13",
+        "Sida": "s. 5",
+        "Uppg.": "6, figur",
+        "Konverteringen": "\"Kurvan $C$ … **startar** uppe till vänster …\"",
+        "Originalet": "Figuren har inga riktningspilar, bara två markerade ändpunkter och etiketten $C$ med en pil som pekar på kurvan. Orienteringen framgår bara av texten ($t$ från 0 till 1). Beskrivningen läser in en riktning som inte finns i figuren. Den råkar dock stämma med parametriseringen.",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta240109_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-14",
+      "kolumner": {
+        "#": "KF-14",
+        "Sida": "s. 11",
+        "Uppg.": "5b",
+        "Konverteringen": "\"så kan $z$ variera mellan planen\"",
+        "Originalet": "\"så kan z varierar mellan planen\" (grammatiskt fel i originalet). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta240109_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-15",
+      "kolumner": {
+        "#": "KF-15",
+        "Sida": "s. 2",
+        "Uppg.": "4, figur",
+        "Konverteringen": "Vänster triangel \"ljusgrå\", höger \"mörkgrå\"",
+        "Originalet": "Vänster rosa, höger blå",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta240528_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-16",
+      "kolumner": {
+        "#": "KF-16",
+        "Sida": "s. 3",
+        "Uppg.": "5, figur",
+        "Konverteringen": "Överlappet \"är mörkare\"",
+        "Originalet": "Sfärerna är grå, överlappet blått och skärningscirkeln röd",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta240528_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-17",
+      "kolumner": {
+        "#": "KF-17",
+        "Sida": "s. 12",
+        "Uppg.": "7a",
+        "Konverteringen": "\"$(\\text{tredje komponenten positiv!})$\" inskrivet i formeln",
+        "Originalet": "$1$ är streckat inringat med pilen \"positiv!\". Omskrivet till löptext.",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta240528_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-18",
+      "kolumner": {
+        "#": "KF-18",
+        "Sida": "s. 4",
+        "Uppg.": "7b, kommentar",
+        "Konverteringen": "\"det sammanlagda flödet\"",
+        "Originalet": "\"det sammanlagd flödet\" (grammatiskt fel i originalet). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta240829_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-19",
+      "kolumner": {
+        "#": "KF-19",
+        "Sida": "s. 10",
+        "Uppg.": "7c",
+        "Konverteringen": "\"$(+)\\begin{pmatrix}2\\1\\1\\end{pmatrix}$\"",
+        "Originalet": "\"$(\\pm)$\" (författarens notation: plus över ett understruket minus) med pilen \"pekar bort från T\".",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta240829_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-20",
+      "kolumner": {
+        "#": "KF-20",
+        "Sida": "s. 2",
+        "Uppg.": "3, figur",
+        "Konverteringen": "\"Konturplot i gråskala\"",
+        "Originalet": "Konturplot i färg, där rött är maximum och blått minimum",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta241023_svar.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-21",
+      "kolumner": {
+        "#": "KF-21",
+        "Sida": "s. 7",
+        "Uppg.": "6, svar",
+        "Konverteringen": "\"$F_3\\frac{dz}{dt}$\"",
+        "Originalet": "\"$F_3\\frac{dy}{dt}$\" (skrivfel i originalet). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24, anmärkning tillagd",
+        "Fil (avsnittsrubrik)": "tenta241023_svar.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-22",
+      "kolumner": {
+        "#": "KF-22",
+        "Sida": "s. 5",
+        "Uppg.": "7, figur",
+        "Konverteringen": "Överlappet \"är mörkare\"",
+        "Originalet": "Sfärerna är grå, överlappet blått och skärningscirkeln röd",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta241023_svar.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-23",
+      "kolumner": {
+        "#": "KF-23",
+        "Sida": "s. 3, s. 5",
+        "Uppg.": "5 och 7, figurer",
+        "Konverteringen": "Kurvan $C$ saknar färg- och stilangivelse. Kalotten \"är mörkare\".",
+        "Originalet": "$C$ är ritad streckad i rött. Kalotten är blå på en grå sfär.",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta250114_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-24",
+      "kolumner": {
+        "#": "KF-24",
+        "Sida": "s. 8",
+        "Uppg.": "3",
+        "Konverteringen": "\"$f_{xx} = -\\frac{1}{(x+y)^2} + 2$\"",
+        "Originalet": "\"$-\\frac{1}{(x+y^2)} + 2$\" (felplacerad exponent i originalet). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24, anmärkning tillagd",
+        "Fil (avsnittsrubrik)": "tenta250114_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-25",
+      "kolumner": {
+        "#": "KF-25",
+        "Sida": "s. 9",
+        "Uppg.": "5a, även figur",
+        "Konverteringen": "\"$z = x^2 + 3y^2$\"",
+        "Originalet": "\"$z = x^2 + 3x^2$\" i både ekvationssystemet och figuretiketten (skrivfel i originalet). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24, anmärkning tillagd",
+        "Fil (avsnittsrubrik)": "tenta250114_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-26",
+      "kolumner": {
+        "#": "KF-26",
+        "Sida": "s. 12",
+        "Uppg.": "7b",
+        "Konverteringen": "Under klammern: \"$= c\\cos s$\"",
+        "Originalet": "\"$= \\cos s$\" ($c$ saknas i originalet). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24, anmärkning tillagd",
+        "Fil (avsnittsrubrik)": "tenta250114_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-27",
+      "kolumner": {
+        "#": "KF-27",
+        "Sida": "s. 12",
+        "Uppg.": "7a",
+        "Konverteringen": "\"($z$-komponenten skall vara $>0$, alltså plustecken.)\"",
+        "Originalet": "Ingen sådan mening. $z$ är streckat inringat med pilen \"Skall vara $>0$\", och under $\\sin s$ står \"$\\geq 0$\". Omskrivet till löptext.",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "tenta250114_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-28",
+      "kolumner": {
+        "#": "KF-28",
+        "Sida": "s. 6",
+        "Uppg.": "5a/5b, svar",
+        "Konverteringen": "Ren text och \"$dz$\"",
+        "Originalet": "\"Om $1 \\le z \\le 2$ $D(z)$ så är …\", \"en triangel triangel\" och \"$dx$\" i stället för $dz$ i 5(b) (skrivfel i originalet). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24, anmärkning tillagd",
+        "Fil (avsnittsrubrik)": "tenta250313_svar.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-29",
+      "kolumner": {
+        "#": "KF-29",
+        "Sida": "s. 2–3",
+        "Uppg.": "4 och 5, figurer",
+        "Konverteringen": "Kurvor och streckade linjer namngivna som om figuren hade etiketter",
+        "Originalet": "Figuren i uppg. 4 saknar axlar och kurvetiketter. De streckade linjerna i uppg. 5 är omärkta. Namnen är tolkningar utifrån texten.",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24 (markerat som tolkning)",
+        "Fil (avsnittsrubrik)": "tenta250313_svar.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-30",
+      "kolumner": {
+        "#": "KF-30",
+        "Sida": "s. 4",
+        "Uppg.": "6, figur",
+        "Konverteringen": "Ändpunkterna anges med koordinater och $t$-värden som om de stod i figuren",
+        "Originalet": "Figuren har inga etiketter, koordinater eller pilar. Koordinaterna följer bara av parametriseringen.",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24 (markerat som härlett)",
+        "Fil (avsnittsrubrik)": "tenta250528_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-31",
+      "kolumner": {
+        "#": "KF-31",
+        "Sida": "s. 11",
+        "Uppg.": "7",
+        "Konverteringen": "\"$+ 4e^{x+y}\\hat{k}$\"",
+        "Originalet": "\"$+ 4e^{x+y}\\hat{\\jmath}$\" (skrivfel i originalet, bekräftat i 220 dpi). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24, anmärkning tillagd",
+        "Fil (avsnittsrubrik)": "tenta250828_losn.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-32",
+      "kolumner": {
+        "#": "KF-32",
+        "Sida": "s. 3",
+        "Uppg.": "6, figur",
+        "Konverteringen": "Koordinater och $t$-värden angivna som om de stod i figuren",
+        "Originalet": "Figuren saknar koordinater. Värdena följer av parametriseringen.",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24 (markerat som härlett)",
+        "Fil (avsnittsrubrik)": "tenta251021_svar.md"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-33",
+      "kolumner": {
+        "#": "KF-33",
+        "Sida": "`PS2_svar`",
+        "Uppg.": "uppg. 3, uppg. 10",
+        "Konverteringen": "\"Klassificering\", \"Ändpunkter\"",
+        "Originalet": "\"Klassificiering\", \"Änpunkter\" (stavfel i originalet). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24, anmärkning tillagd",
+        "Fil (avsnittsrubrik)": "Övningar/*.pdf"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-34",
+      "kolumner": {
+        "#": "KF-34",
+        "Sida": "`PS4; sammanfattning…`",
+        "Uppg.": "fotnot, referenser",
+        "Konverteringen": "\"irrotationellt\", \"vektorfältets\", \"Christopher\"",
+        "Originalet": "\"irrota-nellt\", \"vek-fältets\", \"Cristopher\" (stavfel i originalet). Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24, anmärkning tillagd",
+        "Fil (avsnittsrubrik)": "Övningar/*.pdf"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-35",
+      "kolumner": {
+        "#": "KF-35",
+        "Sida": "`PS5; sammanfattning…`",
+        "Uppg.": "referenser",
+        "Konverteringen": "\"Christopher Essex\"",
+        "Originalet": "\"Cristopher Essex\". Tyst rättelse.",
+        "Grad": "B",
+        "Status": "rättad 2026-11-24, anmärkning tillagd",
+        "Fil (avsnittsrubrik)": "Övningar/*.pdf"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-36",
+      "kolumner": {
+        "#": "KF-36",
+        "Sida": "`PS2`",
+        "Uppg.": "uppg. 6, figur",
+        "Konverteringen": "\"Konturplot (gråskala) … mörkt i båda ändar\"",
+        "Originalet": "Konturplot i färg, från blått (negativt) till rött (positivt)",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24",
+        "Fil (avsnittsrubrik)": "Övningar/*.pdf"
+      },
+      "uppgifter": []
+    },
+    {
+      "id": "KF-37",
+      "kolumner": {
+        "#": "KF-37",
+        "Sida": "`PS4; sammanfattning…`",
+        "Uppg.": "uppg. 4, figur",
+        "Konverteringen": "Ändpunkternas koordinater och $t$-värden som om de stod i figuren",
+        "Originalet": "Figuren saknar koordinater och pilar",
+        "Grad": "C",
+        "Status": "rättad 2026-11-24 (markerat som härlett)",
+        "Fil (avsnittsrubrik)": "Övningar/*.pdf"
+      },
+      "uppgifter": []
+    }
+  ]
+}

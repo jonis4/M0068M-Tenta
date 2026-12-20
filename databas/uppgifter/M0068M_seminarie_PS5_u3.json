@@ -1,0 +1,155 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS5_u3",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS5",
+  "kurs": "M0068M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Divergensfritt fält och en vektorpotential",
+  "kort": "Visa div F = 0 + bestäm G med rot G = F",
+  "uppgift": {
+    "text_md": "Kontrollera att vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = 0\\,\\mathbf{i} + (x - 3z)\\,\\mathbf{j} + y\\,\\mathbf{k}\n$$\n\när divergensfritt. Bestäm sedan ett vektorfält $\\mathbf{G} = G_1\\,\\mathbf{i} + G_2\\,\\mathbf{j} + G_3\\,\\mathbf{k}$ sådant att $\\nabla \\times \\mathbf{G} = \\mathbf{F}$, givet att $G_1 = xz$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS5",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 3:** Vi ska först kontrollera att vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} 0 \\\\ x - 3z \\\\ y \\end{pmatrix}\n$$\n\när divergensfritt. Sedan ska vi bestämma ett vektorfält $\\mathbf{G}$ sådant att $\\nabla \\times \\mathbf{G} = \\mathbf{F}$, givet att $G_1 = xz$.\n\nVi börjar med att beräkna divergensen:\n\n$$\n\\nabla \\cdot \\mathbf{F} = \\frac{\\partial}{\\partial x}(0) + \\frac{\\partial}{\\partial y}(x - 3z) + \\frac{\\partial}{\\partial z}(y) = 0 + 0 + 0 = 0.\n$$\n\nAlltså är vektorfältet divergensfritt (nödvändigt villkor för att kunna skriva $\\mathbf{F}$ på formen $\\nabla \\times \\mathbf{G}$ [AE22, Sats 3 (g), sid 941]). Vi söker nu\n\n$$\n\\mathbf{G}(x, y, z) = \\begin{pmatrix} G_1(x, y, z) \\\\ G_2(x, y, z) \\\\ G_3(x, y, z) \\end{pmatrix} = \\begin{pmatrix} xz \\\\ G_2(x, y, z) \\\\ G_3(x, y, z) \\end{pmatrix}\n$$\n\nsådant att\n\n$$\n\\nabla \\times \\mathbf{G} = \\begin{pmatrix} \\frac{\\partial G_3}{\\partial y} - \\frac{\\partial G_2}{\\partial z} \\\\[1mm] \\frac{\\partial G_1}{\\partial z} - \\frac{\\partial G_3}{\\partial x} \\\\[1mm] \\frac{\\partial G_2}{\\partial x} - \\frac{\\partial G_1}{\\partial y} \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ x - 3z \\\\ y \\end{pmatrix}.\n$$\n\n<!-- ark 5 V -->\nEftersom $G_1 = xz$ får vi\n\n$$\n\\frac{\\partial G_1}{\\partial z} = x, \\qquad \\frac{\\partial G_1}{\\partial y} = 0.\n$$\n\nDen andra komponenten i ekvationen $\\nabla \\times \\mathbf{G} = \\mathbf{F}$ ger därför\n\n$$\nx - \\frac{\\partial G_3}{\\partial x} = x - 3z \\iff \\frac{\\partial G_3}{\\partial x} = 3z.\n$$\n\nVi kan då välja\n\n$$\nG_3(x, y, z) = 3xz.\n$$\n\nDen tredje komponenten ger\n\n$$\n\\frac{\\partial G_2}{\\partial x} - 0 = y \\iff \\frac{\\partial G_2}{\\partial x} = y.\n$$\n\nVi kan därför välja\n\n$$\nG_2(x, y, z) = xy.\n$$\n\nMed dessa val blir den första komponenten\n\n$$\n\\frac{\\partial G_3}{\\partial y} - \\frac{\\partial G_2}{\\partial z} = \\frac{\\partial}{\\partial y}(3xz) - \\frac{\\partial}{\\partial z}(xy) = 0 - 0 = 0,\n$$\n\nvilket stämmer med den första komponenten i $\\mathbf{F}$.\n\nAlltså kan vi välja\n\n$$\n\\mathbf{G}(x, y, z) = \\begin{pmatrix} xz \\\\ xy \\\\ 3xz \\end{pmatrix}.\n$$\n\nEn kontroll ger\n\n$$\n\\nabla \\times \\mathbf{G} = \\begin{pmatrix} 0 \\\\ x - 3z \\\\ y \\end{pmatrix} = \\mathbf{F}.\n$$\n\n> **Svar:** $\\nabla \\cdot \\mathbf{F} = 0$, $\\quad \\mathbf{G}(x, y, z) = \\begin{pmatrix} xz \\\\ xy \\\\ 3xz \\end{pmatrix}$ är ett möjligt val.",
+    "kallor": [
+      {
+        "dokument": "PS5_sammanfattning",
+        "sidor": "ark 4–5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\nabla \\cdot \\mathbf{F} = 0$, $\\quad \\mathbf{G}(x, y, z) = \\begin{pmatrix} xz \\\\ xy \\\\ 3xz \\end{pmatrix}$ är ett möjligt val.",
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = 0$. Ett möjligt val är $\\mathbf{G} = (xz,\\ xy,\\ 3xz)$; svaret är inte entydigt (man kan till exempel lägga till en gradient $\\nabla\\psi$ med $\\psi_x = 0$).",
+      "maskinlasbart": "[x*z, x*y, 3*x*z]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektorfalt"
+      ],
+      "plats_i_losning": "ark 5, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS5_u3.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS5_u3.py`.\n\nrot $\\mathbf G = \\mathbf F$ kontrolleras med sympy.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "annat"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "17.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Vektorpotential: ett divergensfritt fält skrivs som en rotation."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Divergensen och rotationen räknas."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "17.1: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** `annat`: vektorpotential. Kontrollera att fältet är divergensfritt och bestäm $\\mathbf G$ med $\\nabla \\times \\mathbf G = \\mathbf F$, givet $G_1$.\n- **Konstruktion:** ett ämne som inte finns på någon tenta.\n\n- **Adams:** 17.1: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. Visa att $(0,\\ x - 3z,\\ y)$ är divergensfritt och bestäm $\\mathbf G$ med $\\nabla \\times \\mathbf G = \\mathbf F$, givet $G_1 = xz$. Komponentekvationerna ger $\\partial G_3/\\partial x = 3z$ och $\\partial G_2/\\partial x = y$, och insikten är att välja de fria funktionerna som noll och kontrollera den första komponenten. Vektorpotential förekommer inte i ankarna, därav ovanlighet 1. Ungefär som okt u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "div F = 0; G = (xz, xy, 3xz)",
+    "svarsform": "vektorfält",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS5_u3.md",
+        "sha256": "bc0b827a8ffa3a40756a84b3f48d958a8e4cf61104ad4876034c23225b30cbf2"
+      },
+      {
+        "fil": "Övningar optimerade/PS5.md",
+        "sha256": "7645d3f42d8d2734ed7ccc7b85716be9970319d7175ee15005210c0bad31aa9b"
+      },
+      {
+        "fil": "Övningar optimerade/PS5; sammanfattning, uppgifter och svar [2-on-1].md",
+        "sha256": "47bb8da71a400ce4d611e17db187b390fc8a79597adfd8733badf45a27bcdc4c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,286 @@
+/* Prototyp: uppgiftsvyn omgjord (2026-12-20, andra varvet). Egen vy i prototyp.js; sida/ är orörd.
+   A Fokus (html[data-pv="a"]) och B Arbetsyta (html[data-pv="b"]). Allt här gäller bara .pv och .pv-uppg. */
+
+/* ---------- Ytor (ljust och mörkt) ---------- */
+:root {
+  --pv-ark: #ffffff;
+  --pv-kant: rgba(0, 0, 0, 0.08);
+  --pv-skugga: 0 1px 2px rgba(0, 0, 0, 0.05), 0 10px 30px -8px rgba(0, 0, 0, 0.10);
+  --pv-fot: #f6f6f5;                 /* arkets fot (lösningen) */
+  --pv-segment: #ebebea;
+  --pv-segment-val: #ffffff;
+  --pv-list: rgba(250, 250, 249, 0.84);
+  --pv-accent: #207788;              /* statusskalans steg 4: den blågröna som redan finns på sidan */
+  --pv-accent-svag: #e4eff1;
+  --pv-rund: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --pv-ark: #262628; --pv-kant: rgba(255, 255, 255, 0.08); --pv-fot: #2b2b2e;
+    --pv-skugga: 0 1px 2px rgba(0, 0, 0, 0.5), 0 12px 32px -10px rgba(0, 0, 0, 0.6);
+    --pv-segment: #2c2c2e; --pv-segment-val: #5a5a5f; --pv-list: rgba(28, 28, 30, 0.84);
+    --pv-accent: #69c2d3; --pv-accent-svag: #303e41;
+  }
+}
+:root[data-theme="dark"] {
+  --pv-ark: #262628; --pv-kant: rgba(255, 255, 255, 0.08); --pv-fot: #2b2b2e;
+  --pv-skugga: 0 1px 2px rgba(0, 0, 0, 0.5), 0 12px 32px -10px rgba(0, 0, 0, 0.6);
+  --pv-segment: #2c2c2e; --pv-segment-val: #5a5a5f; --pv-list: rgba(28, 28, 30, 0.84);
+  --pv-accent: #69c2d3; --pv-accent-svag: #303e41;
+}
+
+/* ---------- Prototypens etikett ---------- */
+.prototyp-markering { position: fixed; right: 0.75rem; bottom: 0.75rem; padding: 0.25rem 0.7rem; border-radius: 999px;
+  background: var(--yta); color: var(--tyst); font-size: var(--storlek-liten); z-index: 5; }
+body.pv-uppg .prototyp-markering { display: none; }
+.pv-byt { border: 0; padding: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 0.18em; cursor: pointer; }
+.pv-etikett-proto { display: inline-block; margin: 0 0 var(--steg-2); padding: 0.2rem 0.7rem; border-radius: 999px;
+  background: var(--pv-accent-svag); color: var(--text); font-size: var(--storlek-liten); }
+
+/* ---------- Gemensamt ---------- */
+body.pv-uppg main { padding-top: var(--steg-4); }
+.pv { max-width: none; }
+.pv .text > :not(.formel):not(.tabell):not(.fig) { max-width: 40rem; }
+.pv kbd { display: inline-flex; align-items: center; justify-content: center; min-width: 1.35rem; height: 1.35rem; padding: 0 0.3rem;
+  border: 1px solid var(--kant-kontroll); border-bottom-width: 2px; border-radius: 5px; color: var(--tyst);
+  font: 500 0.6875rem/1 var(--font); }
+@media (pointer: coarse) { .pv kbd { display: none; } }
+
+.pv-topp { display: flex; align-items: center; justify-content: space-between; gap: var(--steg-3); margin: 0 0 var(--steg-2); }
+.pv-tillbaka { display: inline-flex; align-items: center; gap: 0.35rem; min-height: var(--klickyta); color: var(--tyst); text-decoration: none;
+  font-size: 0.875rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pv-tillbaka span { font-size: 1.25rem; line-height: 1; }
+.pv-tillbaka:hover { color: var(--text); }
+
+.pv-stegare { display: inline-flex; align-items: center; flex: none; color: var(--tyst); font-size: 0.8125rem; }
+.pv-pil { display: inline-flex; align-items: center; justify-content: center; width: 2.25rem; height: 2.25rem; border-radius: 8px;
+  color: var(--text); text-decoration: none; font-size: 1.35rem; line-height: 1; }
+.pv-pil:hover { background: var(--yta); }
+.pv-pil.av { color: var(--svag); }
+.pv-pos { padding: 0 0.25rem; white-space: nowrap; }
+
+.pv-overrad { margin: 0 0 0.35rem; color: var(--tyst); font-size: 0.75rem; font-weight: var(--vikt-fet); letter-spacing: 0.06em; text-transform: uppercase; }
+.pv-titelrad { display: flex; align-items: baseline; gap: 0.6rem; }
+.pv-titelrad h1 { margin: 0; font-size: 2rem; letter-spacing: -0.02em; }
+.pv-poang { flex: none; padding: 0.1rem 0.55rem; border-radius: 999px; background: var(--yta); color: var(--text);
+  font-size: 0.8125rem; font-weight: var(--vikt-fet); font-variant-numeric: tabular-nums; transform: translateY(-0.2rem); }
+.pv .spara { margin: 0 -0.5rem 0 auto; align-self: center; }
+
+.pv-kap { display: inline-flex; align-items: center; min-height: 1.6rem; padding: 0 0.6rem; border-radius: 999px;
+  border: 1px solid var(--kant-kontroll); color: var(--tyst); font-size: 0.75rem; text-decoration: none; font-variant-numeric: tabular-nums; }
+.pv-kap.huvud { color: var(--text); border-color: var(--text); }
+.pv-kap:hover { background: var(--yta); color: var(--text); }
+@media (pointer: coarse) { .pv-kap { min-height: 2.25rem; padding: 0 0.8rem; } }
+
+.pv-anm { margin: var(--steg-3) 0; color: var(--tyst); font-size: 0.8125rem; }
+.pv-anm p { margin: 0 0 var(--steg-1); }
+
+/* Uppgiftstexten: lite större, mer radavstånd. */
+.pv-uppgift { font-size: 1.125rem !important; line-height: 1.6; }
+.pv-uppgift > :first-child { margin-top: 0; }
+.pv-uppgift > :last-child { margin-bottom: 0; }
+
+/* Kopiera och PDF: små textknappar i arkets nederkant. */
+.pv-verktyg { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--steg-3); margin: var(--steg-4) 0 0; font-size: 0.8125rem; }
+.pv-verktyg-knapp, .pv-pdf a { display: inline-flex; align-items: center; min-height: 2rem; border: 0; padding: 0; background: none;
+  color: var(--tyst); font: inherit; text-decoration: none; cursor: pointer; }
+.pv-verktyg-knapp:hover, .pv-pdf a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 0.18em; }
+
+/* Lösningen: en utfällning i arkets/kortets fot, hela bredden, lätt att träffa. */
+.pv-losning { margin: var(--steg-3) calc(-1 * var(--pv-pad)) calc(-1 * var(--pv-pad)); border-top: 1px solid var(--pv-kant);
+  background: var(--pv-fot); border-radius: 0 0 var(--pv-rund) var(--pv-rund); --yta-bakom: var(--pv-fot); }
+.pv-visa { display: flex; align-items: center; gap: 0.6rem; width: 100%; min-height: 3.5rem; padding: 0 var(--pv-pad);
+  border: 0; background: none; color: var(--pv-accent); font: inherit; font-size: 1rem; font-weight: var(--vikt-fet); text-align: left; cursor: pointer;
+  border-radius: 0 0 var(--pv-rund) var(--pv-rund); }
+.pv-visa[aria-expanded="true"] { border-radius: 0; }
+.pv-visa:hover { background: color-mix(in srgb, var(--pv-accent) 7%, transparent); }
+.pv-visa kbd { margin-left: auto; }
+.pv-visa-not { color: var(--tyst); font-size: 0.75rem; font-weight: var(--vikt); }
+.pv-chev { flex: none; width: 0.5rem; height: 0.5rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg); transition: transform 160ms var(--rorelse); }
+[aria-expanded="true"] > .pv-chev { transform: rotate(45deg) translate(-0.1rem, -0.1rem); }
+.pv-losningstext { padding: var(--steg-2) var(--pv-pad) var(--pv-pad); font-size: 1rem; }
+.pv-losningstext .text { font-size: 1rem; }
+.pv-losningstext .fel-i-original { background: var(--pv-ark); }
+.pv-losningstext details.strategi { margin-bottom: 0; }
+.pv-ingen { margin: 0; padding: 1rem var(--pv-pad); color: var(--tyst); font-size: 0.875rem; }
+
+/* Hjälpen: en tyst knapp; innehållet först efter klick. */
+.pv-hjalp-knapp { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; width: 100%; min-height: var(--klickyta);
+  padding: 0; border: 0; background: none; color: var(--tyst); font: inherit; font-size: 0.875rem; text-align: left; cursor: pointer; }
+.pv-hjalp-knapp:hover, .pv-hjalp-knapp[aria-expanded="true"] { color: var(--text); }
+.pv-hjalp-knapp .pv-chev { width: 0.4rem; height: 0.4rem; border-width: 0 1.5px 1.5px 0; }
+.pv-hjalp-vad { flex-basis: 100%; padding-left: 1.05rem; color: var(--tyst); font-size: 0.75rem; }
+.pv-hjalp-knapp[aria-expanded="true"] .pv-hjalp-vad { display: none; }
+.pv-hjalp-not { margin: 0 0 var(--steg-2); color: var(--tyst); font-size: 0.8125rem; }
+details.pv-disc { border-top: 1px solid var(--pv-kant); }
+details.pv-disc:last-child { border-bottom: 1px solid var(--pv-kant); }
+details.pv-disc > summary { display: flex; align-items: center; gap: 0.6rem; min-height: var(--klickyta); cursor: pointer; list-style: none; font-size: 0.9375rem; }
+details.pv-disc > summary::-webkit-details-marker { display: none; }
+details.pv-disc > summary::before { content: ""; flex: none; width: 0.4rem; height: 0.4rem; border-right: 1.5px solid var(--tyst); border-bottom: 1.5px solid var(--tyst);
+  transform: rotate(-45deg); transition: transform 160ms var(--rorelse); }
+details.pv-disc[open] > summary::before { transform: rotate(45deg); }
+details.pv-disc > .text { padding: 0 0 var(--steg-3) 1.05rem; font-size: 0.9375rem; line-height: 1.55; }
+details.pv-disc h3 { margin: var(--steg-3) 0 var(--steg-1); font-size: 0.8125rem; color: var(--tyst); }
+details.pv-disc h3:first-child { margin-top: 0; }
+
+/* Hur gick det? Knapparna har sida/:s klass statusval; här får de nytt utseende. */
+.pv .pv-val { border: 0; border-radius: 8px; background: none; color: var(--text); font-weight: var(--vikt); cursor: pointer; }
+.pv .pv-val .markor { flex: none; }
+.pv-nasta { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-height: 2.5rem; padding: 0 1.1rem;
+  border-radius: 999px; background: var(--text); color: var(--bg); font-size: 0.9375rem; font-weight: var(--vikt-fet); text-decoration: none; white-space: nowrap; }
+.pv-nasta:hover { opacity: 0.85; }
+
+/* ==========================================================================
+   A · Fokus
+   ========================================================================== */
+.pv-a { --pv-pad: 2.5rem; max-width: 46rem; margin: 0 auto; }
+html[data-pv="a"] body.pv-uppg main { max-width: 48rem; padding-bottom: 7rem; }
+html[data-pv="a"] body.pv-uppg .sidfot { padding-bottom: 6rem; }
+html[data-pv="a"] body.pv-uppg { scroll-padding-bottom: 5rem; }
+html[data-pv="a"] .pv-etikett-proto { margin-left: max(0px, calc((100% - 46rem) / 2)); }
+.pv-a .pv-huvud { margin: var(--steg-2) 0 var(--steg-4); }
+.pv-a .pv-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: var(--steg-2) 0 0; }
+.pv-a .pv-meta .chili-rating { margin-left: 0.5rem; color: var(--text); }
+.pv-ark { --yta-bakom: var(--pv-ark); background: var(--pv-ark); border: 1px solid var(--pv-kant); border-radius: var(--pv-rund);
+  box-shadow: var(--pv-skugga); padding: var(--pv-pad) var(--pv-pad) var(--pv-pad); }
+.pv-a .pv-hjalp { margin: var(--steg-5) 0 0; }
+.pv-a .pv-hjalp-knapp { justify-content: flex-start; }
+
+/* Listen i nederkant: Hur gick det? + Nästa. Alltid nåbar, tar ingen plats i texten. */
+.pv-list { position: fixed; left: 0; right: 0; bottom: 0; z-index: 4; padding: 0.6rem var(--kant) calc(0.6rem + env(safe-area-inset-bottom));
+  background: var(--pv-list); -webkit-backdrop-filter: saturate(1.6) blur(18px); backdrop-filter: saturate(1.6) blur(18px);
+  border-top: 1px solid var(--pv-kant); }
+.pv-list-inre { display: flex; align-items: center; gap: 0.75rem; max-width: 46rem; margin: 0 auto; }
+.pv-list-fraga { color: var(--tyst); font-size: 0.8125rem; white-space: nowrap; }
+.pv-segment { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; flex: 0 1 25rem; padding: 2px; border-radius: 10px; background: var(--pv-segment); }
+.pv-a .pv-val { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-height: 2.25rem; padding: 0 0.5rem; font-size: 0.8125rem; white-space: nowrap; }
+.pv-a .pv-val:hover { background: color-mix(in srgb, var(--pv-segment-val) 50%, transparent); }
+.pv-a .pv-val[aria-pressed="true"] { background: var(--pv-segment-val); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14); font-weight: var(--vikt-fet); }
+.pv-a .pv-nasta { margin-left: auto; }
+
+@media (max-width: 40rem) {
+  .pv-a { --pv-pad: 1.25rem; }
+  .pv-ark { margin: 0 calc(-1 * var(--kant)); border-radius: 0; border-left: 0; border-right: 0; }
+  .pv-a .pv-losning { border-radius: 0; }
+  .pv-a .pv-visa { border-radius: 0; }
+  .pv-titelrad h1 { font-size: 1.6rem; }
+  .pv-list-fraga { display: none; }
+  .pv-list-inre { gap: 0.5rem; }
+  .pv-segment { flex: 1 1 auto; }
+  .pv-a .pv-val { flex-direction: column; gap: 0.2rem; min-height: var(--klickyta); padding: 0.25rem 0.1rem; font-size: 0.6875rem; white-space: normal; text-align: center; line-height: 1.15; }
+  .pv-a .pv-nasta { min-height: var(--klickyta); padding: 0 0.9rem; }
+}
+@media (max-width: 22rem) {
+  .pv-a .pv-nasta-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .pv-a .pv-nasta { padding: 0; width: var(--klickyta); font-size: 1.1rem; }
+}
+
+/* ==========================================================================
+   B · Arbetsyta
+   ========================================================================== */
+html[data-pv="b"] body.pv-uppg main, html[data-pv="b"] body.pv-uppg .sidfot, html[data-pv="b"] body.pv-uppg .topp { max-width: 72rem; }
+.pv-b { --pv-pad: 2.25rem; display: grid; grid-template-columns: minmax(0, 1fr) 18rem; gap: var(--steg-4); align-items: start; }
+.pv-kort { --yta-bakom: var(--pv-ark); background: var(--pv-ark); border: 1px solid var(--pv-kant); border-radius: var(--pv-rund);
+  box-shadow: var(--pv-skugga); padding: var(--pv-pad) var(--pv-pad) var(--pv-pad); min-width: 0; }
+.pv-b .pv-huvud { display: flex; align-items: flex-start; gap: var(--steg-3); margin: 0 0 var(--steg-4); padding-bottom: var(--steg-3); border-bottom: 1px solid var(--pv-kant); }
+.pv-b .pv-huvud .spara { margin-top: -0.25rem; }
+
+.pv-panel { position: sticky; top: var(--steg-3); display: flex; flex-direction: column; gap: var(--steg-3); }
+.pv-gjort, .pv-info, .pv-panel .pv-hjalp { background: var(--pv-ark); border: 1px solid var(--pv-kant); border-radius: 12px; padding: 0.9rem 1rem; }
+.pv-gjort-topp { display: flex; align-items: center; justify-content: space-between; gap: var(--steg-2); margin: 0 0 0.4rem; }
+.pv-rubrik { font-size: 0.8125rem; font-weight: var(--vikt-fet); margin: 0; }
+.pv-gjort .pv-stegare { margin-right: -0.5rem; }
+.pv-gjort .pv-pil { width: 2rem; height: 2rem; }
+.pv-lista { display: flex; flex-direction: column; gap: 2px; margin: 0 0 0.75rem; }
+.pv-b .pv-val { display: flex; align-items: center; gap: 0.6rem; width: 100%; min-height: 2.4rem; padding: 0 0.6rem; font-size: 0.875rem; text-align: left; }
+.pv-b .pv-val kbd { margin-left: auto; }
+.pv-b .pv-val:hover { background: var(--yta); }
+.pv-b .pv-val[aria-pressed="true"] { background: var(--pv-accent-svag); font-weight: var(--vikt-fet); }
+.pv-b .pv-nasta { display: flex; width: 100%; }
+
+.pv-info dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.55rem 0.9rem; margin: 0; font-size: 0.8125rem; }
+.pv-info dt { color: var(--tyst); }
+.pv-info dd { margin: 0; min-width: 0; }
+.pv-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.pv-info .chili-rating { vertical-align: -0.2em; }
+.pv-panel .pv-hjalp { padding: 0.25rem 1rem; }
+.pv-panel .pv-hjalp-knapp { color: var(--text); font-weight: var(--vikt-fet); font-size: 0.8125rem; }
+.pv-panel .pv-hjalp-vad { font-weight: var(--vikt); }
+.pv-panel #pv-hjalp-innehall { padding-bottom: 0.5rem; }
+.pv-panel details.pv-disc > summary { font-size: 0.875rem; }
+.pv-panel details.pv-disc > .text { font-size: 0.875rem; padding-left: 0; }
+.pv-panel details.pv-disc:last-child { border-bottom: 0; }
+
+@media (max-width: 60rem) {
+  .pv-b { grid-template-columns: minmax(0, 1fr); }
+  .pv-panel { position: static; }
+}
+@media (max-width: 40rem) {
+  .pv-b { --pv-pad: 1.25rem; gap: var(--steg-3); }
+  .pv-kort { margin: 0 calc(-1 * var(--kant)); border-radius: 0; border-left: 0; border-right: 0; }
+  .pv-b .pv-losning, .pv-b .pv-visa { border-radius: 0; }
+}
+
+/* ---------- B, tredje varvet (2026-12-20, Jonatans svar på punkt 1–3) ---------- */
+/* 3: Tillbaka ovanför rubriken (dit man kommer), i stället för källraden. */
+.pv-bak { margin: -0.6rem 0 0.1rem -0.1rem; }
+.pv-bak .pv-tillbaka { min-height: 2rem; }
+/* 2: panelen får aldrig bli högre än fönstret; bara en hjälpdel utfälld åt gången (name på details). */
+@media (min-width: 60.01rem) {
+  .pv-panel { max-height: calc(100vh - 2 * var(--steg-3)); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+}
+/* 1: smal skärm. Kompakt rad i kortet direkt efter lösningen; panelens ruta "Hur gick det?" göms. */
+.pv-smalrad { display: none; }
+@media (max-width: 60rem) {
+  html[data-smal="rad"] .pv-smalrad { display: flex; align-items: center; gap: 0.5rem; margin: var(--steg-3) 0 0; }
+  html[data-smal="rad"] .pv-b:not(.pv-tl) .pv-panel .pv-gjort { display: none; }
+  .pv-smalrad .pv-segment { flex: 1 1 auto; }
+  .pv-smalrad .pv-val { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-height: 2.25rem; padding: 0 0.5rem;
+    font-size: 0.8125rem; white-space: nowrap; }
+  .pv-smalrad .pv-val:hover { background: color-mix(in srgb, var(--pv-segment-val) 50%, transparent); }
+  .pv-smalrad .pv-val[aria-pressed="true"] { background: var(--pv-segment-val); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14); font-weight: var(--vikt-fet); }
+  .pv-smalrad .pv-nasta { display: inline-flex; width: auto; flex: none; min-height: 2.25rem; padding: 0 0.9rem; }
+}
+@media (max-width: 40rem) {
+  .pv-smalrad .pv-val { flex-direction: column; gap: 0.2rem; min-height: var(--klickyta); padding: 0.25rem 0.1rem; font-size: 0.6875rem;
+    white-space: normal; text-align: center; line-height: 1.15; }
+  .pv-smalrad .pv-nasta { min-height: var(--klickyta); }
+}
+@media (pointer: coarse) { .pv-smalrad .pv-val, .pv-smalrad .pv-nasta { min-height: var(--klickyta); } }
+
+/* ---------- 4: tentaläget i B (prototyp-tenta.js) ---------- */
+html[data-pv="b"] body.pv-tlb main { max-width: 72rem; }
+.pv-tl-kort { max-width: none; }
+.pv-tl-kort .uppg-text { --yta-bakom: var(--pv-ark); background: none; padding: 0; margin: 0; }
+.pv-tl-kort .uppg-huvud { padding-bottom: var(--steg-3); border-bottom: 1px solid var(--pv-kant); margin-bottom: var(--steg-4); }
+.pv-tl-kort .tl-losning { border-top: 1px solid var(--pv-kant); }
+.pv-tl-panel .pv-tl-tid { display: flex; flex-direction: column; gap: 0.35rem; }
+.pv-tl-namn { color: var(--tyst); font-size: 0.8125rem; }
+.pv-tl-timer { font-size: 1.6rem; font-weight: var(--vikt-fet); color: var(--text); letter-spacing: -0.01em; line-height: 1.2; }
+.pv-tl-genomgang .pv-tl-timer { font-size: 0.875rem; font-weight: var(--vikt); color: var(--tyst); }
+.pv-tl-res { font-size: 1.15rem; font-weight: var(--vikt-fet); }
+.pv-tl-panel .pv-tl-nr { display: grid; grid-template-columns: repeat(auto-fit, minmax(2rem, 1fr)); gap: 0.35rem; margin: 0.6rem 0 0.4rem; }
+.pv-tl-panel .pv-tl-nr a { min-width: 0; }
+.pv-tl-panel .tl-nasta { display: flex; flex-direction: column-reverse; align-items: stretch; gap: 0.3rem; margin: 0; }
+.pv-tl-panel .tl-nasta .huvudhandling, .pv-tl-panel .tl-nasta > button.lank { width: 100%; justify-content: center; text-align: center; white-space: nowrap; }
+.pv-tl-panel .tl-nasta > a.lank { align-self: center; font-size: 0.8125rem; }
+.pv-tl-panel .tl-nasta > span:empty { display: none; }
+.pv-tl-knappar { margin: 0.5rem 0 0; padding-top: 0.6rem; border-top: 1px solid var(--pv-kant); display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.8125rem; }
+.pv-tl-fraga { margin: 0; max-width: none; border: 1px solid var(--pv-kant); }
+.pv-tl-gor .tl-poang p { margin: 0 0 var(--steg-3); }
+.pv-tl-gor .status .etikett, .pv-tl-gor .tl-poang .etikett { font-size: 0.8125rem; }
+.pv-tl-gor .statusvalen { display: grid; grid-template-columns: 1fr; gap: 0.35rem; margin: 0 0 var(--steg-3); }
+.pv-tl-gor .tl-nasta { display: flex; flex-direction: column-reverse; align-items: stretch; gap: 0.4rem; }
+.pv-tl-gor .tl-nasta .huvudhandling { width: 100%; justify-content: center; text-align: center; }
+.pv-tl-gor .tl-nasta > .lank { text-align: center; }
+.pv-tl-gor .tl-nasta > span:empty { display: none; }
+@media (max-width: 60rem) {
+  /* Smal skärm: tiden och numren ovanför uppgiften, bedömningen under den. */
+  .pv-tl-panel { display: contents; }
+  .pv-tl-panel .pv-tl-fraga { order: -2; }
+  .pv-tl-panel .pv-tl-tid { order: -1; }
+  .pv-tl-panel .pv-tl-timer { font-size: 1.25rem; }
+  .pv-tl-panel .pv-tl-nr { grid-template-columns: repeat(auto-fit, minmax(2.75rem, 1fr)); }
+  .pv-tl-gor .statusvalen { grid-template-columns: repeat(3, 1fr); }
+}

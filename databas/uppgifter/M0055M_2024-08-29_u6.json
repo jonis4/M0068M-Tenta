@@ -1,0 +1,325 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-08-29_u6",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-08-29",
+  "kurs": "M0055M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Kurvintegral längs parabelbåge: dela fältet i konservativ del och rest",
+  "kort": "Kurvintegral: fält = konservativ del + rest (parabelbåge)",
+  "uppgift": {
+    "text_md": "<!-- s. 3 -->\n> **[Figur]** Parabelbågen $C$ från $(0, 0)$ upp till toppen $(1, 1)$ och ned till $(2, 0)$; ändpunkterna markerade.\n\nLåt $C$ beteckna den del av kurvan $y = 2x - x^2$ som genomlöps från punkten $(0, 0)$ till punkten $(2, 0)$. Beräkna kurvintegralen\n\n$$\n\\int_C \\left( y - 2xe^{y - x^2} \\right) dx + \\left( x^2 + e^{y - x^2} \\right) dy.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240829_losn",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Parabelbågen $C$ från $(0, 0)$ upp till toppen $(1, 1)$ och ned till $(2, 0)$; ändpunkterna markerade.",
+      "beskrivning_md": "Parabelbågen $C$ från $(0, 0)$ upp till toppen $(1, 1)$ och ned till $(2, 0)$; ändpunkterna markerade.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -0.5,
+              2.5
+            ],
+            "y": [
+              -0.3,
+              1.5
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Parabelbågen C från (0, 0) via toppen (1, 1) till (2, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå, heldragen",
+            "orientering": "ingen riktning utritad; texten säger från (0, 0) till (2, 0)",
+            "ekvation_md": "$y = 2x - x^2,\\ 0 \\le x \\le 2$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna markerade med svarta prickar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "C",
+            "placering": "under bågen, ljusblå, med pil mot bågens vänstra del"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "parabelbåge med prickar i ändpunkterna på x-axeln",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "ändpunkternas och toppens koordinater (ur ekvationen); mätning i bilden ger samma skala i båda leden"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240829_losn.pdf s. 3, sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240829_losn",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Parabelbågen $C$ från $(0, 0)$ till $(2, 0)$ med riktningspilar.",
+      "beskrivning_md": "Parabelbågen $C$ från $(0, 0)$ till $(2, 0)$ med riktningspilar.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Ändpunkternas koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Parabelbågen C.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": "från (0, 0) till (2, 0): pilspetsar på bågen pekar åt höger"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(0,0)",
+            "placering": "vid vänstra ändpunkten"
+          },
+          {
+            "text": "(2,0)",
+            "placering": "vid högra ändpunkten"
+          },
+          {
+            "text": "C",
+            "placering": "ovanför till höger, med streck"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "parabelbåge med riktningspilar från (0, 0) mot (2, 0)"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Hur många pilspetsar som är ritade går inte att avgöra säkert i 75 dpi (minst en, på toppen)."
+        ],
+        "kontrollerad_mot": "tenta240829_losn.pdf s. 8, sidan som bild (75 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240829_losn",
+        "sidor": "8"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$C:\\ y = 2x - x^2$, $0 \\le x \\le 2$\n\n> **[Handritad figur]** Parabelbågen $C$ från $(0, 0)$ till $(2, 0)$ med riktningspilar.\n\nLåt $\\bar{F}(x, y) = \\begin{pmatrix} y - 2xe^{y - x^2} \\\\ x^2 + e^{y - x^2} \\end{pmatrix}$.\n\nÄr $\\bar{F}$ konservativt?\n\n$$\n\\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} = \\frac{\\partial}{\\partial x}\\left( x^2 + e^{y - x^2} \\right) - \\frac{\\partial}{\\partial y}\\left( y - 2xe^{y - x^2} \\right) = 2x - 1 \\ne 0\n$$\n\nNej, men\n\n$$\n\\bar{F}(x, y) = \\underbrace{\\begin{pmatrix} y \\\\ x^2 \\end{pmatrix}}_{\\text{ej konservativ}} + \\underbrace{\\nabla\\phi(x, y)}_{\\text{konservativ}}\n$$\n\ndär $\\phi(x, y) = e^{y - x^2} + C$ ($C$ godtycklig konstant) är en potential till den konservativa delen av $\\bar{F}$.\n\n<!-- s. 9 -->\n$$\nI = \\int_C \\left( y - 2xe^{y - x^2} \\right) dx + \\left( x^2 + e^{y - x^2} \\right) dy\n= \\underbrace{\\int_C y\\, dx + x^2\\, dy}_{= I_1} + \\underbrace{\\int_C -2xe^{y - x^2}\\, dx + e^{y - x^2}\\, dy}_{= I_2}\n$$\n\n$$\n\\begin{aligned}\nI_1 &\\overset{\\text{direkt beräkning}}{=} \\int_{x=0}^{2} \\left( y + x^2\\frac{dy}{dx} \\right) dx = \\int_0^2 \\left( (2x - x^2) + x^2(2 - 2x) \\right) dx \\\\\n&= \\int_0^2 (2x + x^2 - 2x^3)\\, dx = \\left[ x^2 + \\frac{x^3}{3} - \\frac{x^4}{2} \\right]_{x=0}^{2} = 4 + \\frac{8}{3} - 8 \\\\\n&= \\frac{8 - 12}{3} = \\underline{-\\frac{4}{3}}\n\\end{aligned}\n$$\n\n$$\nI_2 = \\int_C \\phi_x\\, dx + \\phi_y\\, dy \\overset{\\text{konservativt fält}}{=} \\underbrace{\\phi(2, 0)}_{\\text{slutpunkt}} - \\underbrace{\\phi(0, 0)}_{\\text{startpunkt}} = e^{0 - 4} - e^0 = e^{-4} - 1\n$$\n\n> **Svar:** $I = I_1 + I_2 = e^{-4} - \\dfrac{7}{3}$",
+    "kallor": [
+      {
+        "dokument": "tenta240829_losn",
+        "sidor": "8–9"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$I = I_1 + I_2 = e^{-4} - \\dfrac{7}{3}$",
+      "korrekt_md": "$e^{-4} - \\dfrac{7}{3}$",
+      "maskinlasbart": "exp(-4) - 7/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 9, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-08-29_u6.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-08-29_u6.py`.\n\nDirekt kurvintegral längs parabeln, utan uppdelning av fältet.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral",
+      "konservativt-falt-potential"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "dela-falt-konservativt-plus-rest"
+    ],
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegral av ett vektorfält längs en parabelbåge; den icke-konservativa delen räknas direkt."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Den konservativa delen ∇e^{y−x²} ger slutpunkt minus startpunkt."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "16.2, 16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kurvintegral längs en parabelbåge där fältet inte är konservativt.\n- **Knep:** `dela-falt-konservativt-plus-rest`: $\\mathbf F = (y, x^2) + \\nabla e^{y - x^2}$. Resten räknas direkt, och den konservativa delen ger slutpunkt minus startpunkt.\n- **Konstruktion:** svaret är $e^{-4} - 7/3$.\n\n- **Adams:** 16.2, 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 6/10. Fältet är inte konservativt, men det kan delas i en konservativ del ($\\nabla e^{y - x^2}$) och en enkel rest $(y, x^2)$. Resten integreras direkt längs parabelbågen, och den konservativa delen ger potentialskillnaden. Uppdelningen är en ovanlig idé, jämförbar med att sluta kurvan i aug u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$e^{-4} - \\frac{7}{3}$",
+    "svar_omraknat": "e⁻⁴ - 7/3",
+    "svarsform": "uttryck med e",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "6",
+        "svar_md": "$e^{-4} - \\frac{7}{3}$",
+        "kalla": "tentor optimerade/tenta240829_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-08-29_u6.md",
+        "sha256": "3e944774488205810214e037c91c7c53cc98128c2834ad97f9943d3b74485c3b"
+      },
+      {
+        "fil": "tentor optimerade/tenta240829_losn.md",
+        "sha256": "d2548abebe51d210147f55112ad6cef75d40ddd0defb56873d676f3459086c6e"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

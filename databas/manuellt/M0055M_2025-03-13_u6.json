@@ -1,0 +1,149 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-03-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegral runt en triangel med Greens sats",
+  "kort": "Greens sats runt triangel",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\int_C F_1\\, dx + F_2\\, dy = \\iint_T \\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y}\\, dA = \\iint_T (x + 3)\\, dA = \\frac{9}{2}$",
+      "korrekt_md": "$\\dfrac{9}{2}$",
+      "maskinlasbart": "9/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 6, svar 6"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Greens sats gör kurvintegralen till ∬(x + 3) dA över triangeln."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen markerade med prickar och bokstäver."
+        },
+        "objekt": [
+          {
+            "slag": "stracka",
+            "beskrivning": "Triangelns tre sidor AB, BP och PA.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta sträckor, ingen fyllning",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "A",
+            "placering": "ovanför vänstra hörnet, på x-axeln"
+          },
+          {
+            "text": "B",
+            "placering": "till höger om nedersta hörnet, på y-axeln"
+          },
+          {
+            "text": "P",
+            "placering": "till höger om övre hörnet"
+          },
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "ofylld triangel genom A på negativa x-axeln och B på negativa y-axeln",
+          "inga pilar för orienteringen"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250313_svar.pdf s. 4, övre halvan av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med triangeln som har hörnen $A = (-1, 0)$ på negativa $x$-axeln, $B = (0, -1)$ på negativa $y$-axeln och $P = (1, 1)$ i första kvadranten. Triangeln är ofylld och orienteringen är inte utritad."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Greens sats runt en triangel ger $\\iint_T (x + 3)\\,dA$; integralen av $x$ blir noll (tyngdpunkten har $x = 0$) eller räknas med två delområden. Orienteringen $A \\to B \\to P$ måste kontrolleras. Mindre räkning än sektorn i maj u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schemaversion": 1,
+  "id": "AI_C_u5",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_C",
+  "kurs": "M0068M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Flödet genom en kon (slut ytan, Gauss sats)",
+  "kort": "Flöde genom kon med Gauss sats",
+  "uppgift": {
+    "text_md": "Låt $Y$ vara konen $z = 3 - \\sqrt{x^2 + y^2}$, $z \\ge 0$. Denna yta är orienterad med snett uppåtpekande normal (så att normalvektorns tredje komponent är positiv). Beräkna flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{bmatrix} ye^z \\\\ x^2 + \\sin z \\\\ z^2 + 1 \\end{bmatrix}\n$$\n\ngenom $Y$. *Ledning:* Gauss sats kan underlätta beräkningen.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_C",
+        "sidor": null,
+        "not": "### Uppgift 5 (5p)"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "För att kunna använda Gauss sats sluter vi ytan med \"botten\" $B:\\ x^2 + y^2 \\le 3^2,\\ z = 0$.\n\nLåt $K:\\ 0 \\le z \\le 3 - \\sqrt{x^2 + y^2}$. Då är $\\partial K = Y \\cup B$, orienterad med utåtpekande normal $\\hat{\\mathbf{N}}$, som pekar snett uppåt på $Y$ och nedåt på $B$. Enligt Gauss sats är\n\n$$\n(\\ast) \\qquad \\underbrace{\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS}_{\\text{söks}} = \\underbrace{\\iiint_K \\operatorname{div}\\mathbf{F}\\, dV}_{(1)} - \\underbrace{\\iint_B \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS}_{(2)}\n$$\n\n**(1)** $ye^z$ beror inte på $x$ och $x^2 + \\sin z$ beror inte på $y$, så $\\operatorname{div}\\mathbf{F} = 0 + 0 + 2z = 2z$. Med $E:\\ x^2 + y^2 \\le 3^2$:\n\n$$\n\\begin{aligned}\n\\iiint_K 2z\\, dV &= \\iint_E \\Big[ z^2 \\Big]_0^{3 - \\sqrt{x^2 + y^2}} dx\\, dy = \\iint_{\\substack{0 \\le r \\le 3 \\\\ 0 \\le \\theta \\le 2\\pi}} (3 - r)^2\\, r\\, dr\\, d\\theta \\\\\n&= 2\\pi \\int_0^3 (9r - 6r^2 + r^3)\\, dr = 2\\pi \\left[ \\frac{9r^2}{2} - 2r^3 + \\frac{r^4}{4} \\right]_0^3 \\\\\n&= 2\\pi\\left( \\frac{81}{2} - 54 + \\frac{81}{4} \\right) = \\frac{27\\pi}{2}\n\\end{aligned}\n$$\n\n**(2)** På $B$ är $z = 0$ och $\\hat{\\mathbf{N}} = \\begin{bmatrix} 0 \\\\ 0 \\\\ -1 \\end{bmatrix}$, så $\\mathbf{F} \\cdot \\hat{\\mathbf{N}} = -(0^2 + 1) = -1$ och\n\n$$\n\\iint_B \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = -\\pi \\cdot 3^2 = -9\\pi.\n$$\n\nTill sist är, enligt $(\\ast)$,\n\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{27\\pi}{2} + 9\\pi = \\frac{45\\pi}{2}.\n$$",
+    "kallor": [
+      {
+        "dokument": "losning_C",
+        "sidor": null,
+        "not": "## Uppgift 5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\frac{27\\pi}{2} + 9\\pi = \\frac{45\\pi}{2}$",
+      "korrekt_md": "$\\dfrac{45\\pi}{2}$",
+      "maskinlasbart": "45*pi/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 5, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_C.py",
+    "metod_md": "Kontrollskriptet för tenta C räknar flödet direkt som ytintegral över konen, numeriskt och utan Gauss sats. Det ger 45π/2 (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "gauss-sats",
+      "flodesintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "sluta-ytan-gauss"
+    ],
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats; ytan sluts med bottenskivan."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Volymintegralen itereras med z innerst."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Efter z-integrationen räknas resten i cylindriska koordinater över skivan; beslut F2 2026-12-19."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Flödet genom bottenskivan räknas direkt."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u6 (kon), okt u4 (botten)"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u6 (kon), okt u4 (botten)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Flöde genom konen $z = 3 - \\sqrt{x^2 + y^2}$ med Gauss sats, med ledning. Man sluter med bottenskivan ($\\mathbf F \\cdot (-\\mathbf k) = -1$) och integrerar $\\operatorname{div}\\mathbf F = 2z$ över konkroppen. Samma mall som okt u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-05-29_u6",
+      "M0068M_2026-10-20_u4"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "maj u6 (kon), okt u4 (botten)",
+    "knep_md": "`sluta-ytan-gauss`, $\\operatorname{div}\\mathbf F = 2z$",
+    "motivering_md": null,
+    "andringar": [],
+    "kontrollskript": "verifiering/ai/kontroll_C.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "5",
+        "svar_md": "Flödet genom $Y$ är $\\frac{45\\pi}{2}$",
+        "kalla": "genererade-tentor/losning_C.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "$45\\pi/2$"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_C.md",
+        "sha256": "bca8266ceb9ed43c1b9d619a96dcbf43e1fa53aa5ad6c20b0e6908977a4f87fb"
+      },
+      {
+        "fil": "genererade-tentor/losning_C.md",
+        "sha256": "ae956dad22b6a061fc2e0f78964f729b9569aec4acbc3fd6404292d4d70f4b35"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

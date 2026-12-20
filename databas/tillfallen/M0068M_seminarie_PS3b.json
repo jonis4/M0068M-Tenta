@@ -1,0 +1,55 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3b",
+  "kategori": "problemseminarium",
+  "typ": "seminarium",
+  "namn": "Problemseminarium 3b",
+  "kurs": "M0068M",
+  "datum": null,
+  "datum_not": "V26 (John Fabricius)",
+  "kurskoder_forsattsblad": [],
+  "jourhavande_ordagrant": null,
+  "antal_uppgifter": 6,
+  "totalpoang": null,
+  "betygsgranser": null,
+  "skrivtid_h": null,
+  "hjalpmedel": null,
+  "uppgifter": [
+    "M0068M_seminarie_PS3b_u1",
+    "M0068M_seminarie_PS3b_u2",
+    "M0068M_seminarie_PS3b_u3",
+    "M0068M_seminarie_PS3b_u4",
+    "M0068M_seminarie_PS3b_u5",
+    "M0068M_seminarie_PS3b_u6"
+  ],
+  "alternativa_uppgifter": [],
+  "fragedokument": [
+    {
+      "dokument": "PS3b",
+      "sidor": "1–4"
+    }
+  ],
+  "losningsdokument": [
+    {
+      "dokument": "PS3b_svar",
+      "sidor": "1–7"
+    }
+  ],
+  "losning_typ": "officiell",
+  "forfattare": {
+    "uppgifter": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losningar": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "ai": null,
+  "beskrivning_md": "Trippelintegraler. Uppgifter av tentamenskaraktär med lösningsförslag av John Fabricius. Ingen poäng.",
+  "anmarkningar": [],
+  "osakert": []
+}

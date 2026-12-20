@@ -1,0 +1,2 @@
+div F = 0
+G = (xz, xy, 3xz): rot G = [0, x - 3*z, y]  = F: [0, 0, 0]

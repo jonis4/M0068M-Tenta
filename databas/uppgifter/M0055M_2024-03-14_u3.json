@@ -1,0 +1,180 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-03-14_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-03-14",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största och minsta värde på triangel",
+  "kort": "Största/minsta värde på område (triangel)",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\nf(x, y) = xy - x - 3y.\n$$\n\nBestäm det största och minsta värde som $f$ antar på det triangulära området $T$ i $\\mathbb{R}^2$ vars hörn ligger i punkterna $(0, 0)$, $(5, 0)$ och $(0, 5)$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240314_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "endast-svar",
+    "form": "maskinskriven",
+    "rubrik": "Officiellt svar (endast svar)",
+    "text_md": "3. Största värdet är $f(0, 0) = 0$, minsta värdet är $f(0, 5) = -15$.",
+    "kallor": [
+      {
+        "dokument": "tenta240314_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Största värdet är $f(0, 0) = 0$, minsta värdet är $f(0, 5) = -15$.",
+      "korrekt_md": "Största värdet är $f(0, 0) = 0$ och minsta värdet är $f(0, 5) = -15$.",
+      "maskinlasbart": "[0, -15]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, svar 3"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-03-14_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-03-14_u3.py`.\n\nKandidatpunkterna räknas fram.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i tre delar."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "14.2 övn. 6 (s. 783): max/min över en triangel",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Största och minsta värde av $xy - x - 3y$ på en triangel.\n- **Knep:** `bivillkor-forenklar-f`: på axlarna blir $f$ linjär.\n- **Konstruktion:** svaren är heltalen $0$ och $-15$ i hörnen.\n\n- **Adams:** 14.2 övn. 6 (s. 783): max/min över en triangel, alltså `liknande-ide`. Polynom över en triangel med hörn på axlarna. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u2",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u3",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Samma mall som okt u1: max/min på en triangel. En inre kritisk punkt $(3, 1)$ och tre randsegment, där hypotenusan $x + y = 5$ ger en egen kritisk punkt. Många steg men ingen särskild insikt.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$f_{\\max} = f(0,0) = 0$, $f_{\\min} = f(0,5) = -15$",
+    "svar_omraknat": "max 0 i (0, 0), min -15 i (0, 5)",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3",
+        "svar_md": "$f_{\\max} = f(0,0) = 0$, $f_{\\min} = f(0,5) = -15$",
+        "kalla": "tentor optimerade/tenta240314_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-03-14_u3.md",
+        "sha256": "8b817c6dc04b3ad07c27c25f1f823f4f8b1837ee863f7e054dc12f23ff5d8688"
+      },
+      {
+        "fil": "tentor optimerade/tenta240314_svar.md",
+        "sha256": "c26b622a9f23ecc12b95969504719e4c458434abcf0a71c68f11eea98f12e3ed"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

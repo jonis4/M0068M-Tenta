@@ -1,0 +1,66 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 5, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegral längs randen till sadelytan med Stokes sats",
+  "kort": "Stokes sats: kurvintegral via flöde av rotationen",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\int_C \\mathbf{F} \\cdot d\\mathbf{r} = -\\frac{7\\pi}{2}$",
+      "korrekt_md": "$-\\dfrac{7\\pi}{2}$",
+      "maskinlasbart": "-7*pi/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "ark 8, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Stokes sats: kurvintegralen blir flödet av rot F genom sadelytan."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Flödet av rot F räknas direkt med parametriseringen (x, y, xy)."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Dubbelintegralen över enhetsskivan räknas i polära koordinater."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Stokes för $(xz + y,\\ -(x + yz),\\ y^2 - x^2)$ längs $z = xy$, $x^2 + y^2 = 1$. Kommentaren ger ytan (sadelytan från u5) och dess normal $(-y, -x, 1)$; rotationen $(3y, 3x, -2)$ ger integranden $-3(x^2 + y^2) - 2$ och svaret $-\\tfrac{7\\pi}{2}$ i polära koordinater. Fällan är att kontrollera att normalen stämmer med orienteringen sedd från $(0, 0, 1)$. Lättare än maj u5 och okt u4, eftersom ytan är given och inget behöver slutas.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

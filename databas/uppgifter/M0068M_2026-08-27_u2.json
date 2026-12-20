@@ -1,0 +1,388 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-08-27_u2",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-08-27",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största och minsta värde på halv cirkelskiva",
+  "kort": "Största/minsta värde på område (halv cirkelskiva)",
+  "uppgift": {
+    "text_md": "Bestäm det största och det minsta värde som funktionen\n\n$$\nf(x, y) = (x^2 + y^2)^2 + 32y\n$$\n\nantar på området\n\n$$\nK:\\ x^2 + y^2 \\le 9,\\ y \\le 0.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta",
+        "sidor": "1"
+      },
+      {
+        "dokument": "M0055M",
+        "sidor": "3–5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Nedre halvan av cirkelskivan med radie 3 (skrafferad, märkt $K$); markeringar $-3$ och $3$ på $x$-axeln och $-3$ på $y$-axeln, samt texten \"Radie 3\".",
+      "beskrivning_md": "Nedre halvan av cirkelskivan med radie 3 (skrafferad, märkt $K$); markeringar $-3$ och $3$ på $x$-axeln och $-3$ på $y$-axeln, samt texten \"Radie 3\".",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -3.5,
+              3.8
+            ],
+            "y": [
+              -3.4,
+              1.2
+            ]
+          },
+          "skalstreck": "−3 och 3 vid x-axeln (ovanför axeln), −3 på y-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Nedre halvan av cirkelskivan med radie 3, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 9,\\ y \\le 0$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Nedre halvcirkeln från (−3, 0) via (0, −3) till (3, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, heldragen",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 = 9,\\ y \\le 0$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Diametern längs x-axeln från (−3, 0) till (3, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, kraftig",
+            "orientering": null,
+            "ekvation_md": "$y = 0,\\ -3 \\le x \\le 3$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "-3",
+            "placering": "ovanför x-axeln vid vänstra ändpunkten"
+          },
+          {
+            "text": "3",
+            "placering": "ovanför x-axeln vid högra ändpunkten"
+          },
+          {
+            "text": "-3",
+            "placering": "på y-axeln vid halvcirkelns lägsta punkt"
+          },
+          {
+            "text": "Radie 3",
+            "placering": "till höger om bågen"
+          },
+          {
+            "text": "K",
+            "placering": "nere till höger, med pil in i området"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "halv cirkelskiva under x-axeln, skrafferad",
+          "axlarna gröna, kurvorna svarta"
+        ],
+        "harlett": [
+          "att området är x² + y² ≤ 9, y ≤ 0 (ur uppgiftstexten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Randen består av $\\gamma_1$ (sträckan på $x$-axeln från $-3$ till $3$) och $\\gamma_2$ (nedre halvcirkeln med radie 3).",
+      "beskrivning_md": "Randen består av $\\gamma_1$ (sträckan på $x$-axeln från $-3$ till $3$) och $\\gamma_2$ (nedre halvcirkeln med radie 3).",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -3.5,
+              3.8
+            ],
+            "y": [
+              -3.4,
+              1.2
+            ]
+          },
+          "skalstreck": "−3 och 3 vid x-axeln, −3 på y-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "stracka",
+            "beskrivning": "γ₁: diametern på x-axeln från (−3, 0) till (3, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, kraftig",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$y = 0,\\ -3 \\le x \\le 3$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "γ₂: nedre halvcirkeln med radie 3.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, heldragen",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$x^2 + y^2 = 9,\\ y \\le 0$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Området, svagt skrafferat.",
+            "exakthet": "ungefarlig",
+            "stil": "grön skraffering",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "γ₁",
+            "placering": "ovanför x-axeln, med pil mot diametern"
+          },
+          {
+            "text": "γ₂",
+            "placering": "nedanför, med pil mot bågen"
+          },
+          {
+            "text": "-3",
+            "placering": "vid x-axeln, vänster"
+          },
+          {
+            "text": "3",
+            "placering": "vid x-axeln, höger"
+          },
+          {
+            "text": "-3",
+            "placering": "på y-axeln, nederst"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "randen uppdelad i diametern γ₁ och halvcirkeln γ₂",
+          "inga riktningspilar på randen"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 2 -->\n> **[Handritad figur]** Nedre halvan av cirkelskivan med radie 3 (skrafferad, märkt $K$); markeringar $-3$ och $3$ på $x$-axeln och $-3$ på $y$-axeln, samt texten \"Radie 3\".\n\n$$\nf(x, y) = (x^2 + y^2)^2 + 32y\n$$\n\n**i) Inre kritiska punkter**\n\n$$\n\\begin{cases} f_1 = 0 \\\\ f_2 = 0 \\end{cases}\n\\iff\n\\begin{cases} 2(x^2 + y^2) \\cdot 2x = 0 \\\\ 2(x^2 + y^2) \\cdot 2y + 32 = 0 \\end{cases}\n\\iff\n\\begin{cases} x = 0 \\\\ 2 \\cdot (0^2 + y^2) \\cdot 2y + 32 = 0 \\end{cases}\n\\iff\n\\begin{cases} x = 0 \\\\ y^3 = -8 \\end{cases}\n\\iff (x, y) = (0, -2)\n$$\n\nDetta är en punkt i det inre av $K$.\n\n**ii)** Singulära punkter saknas.\n\n**iii) Randen**\n\n> **[Handritad figur]** Randen består av $\\gamma_1$ (sträckan på $x$-axeln från $-3$ till $3$) och $\\gamma_2$ (nedre halvcirkeln med radie 3).\n\nLängs $\\gamma_1$ är $y = 0$, $-3 \\le x \\le 3$ och\n\n$$\nf(x, y) = f(x, 0) = (x^2 + 0^2)^2 + 32 \\cdot 0 = x^4 \\quad \\begin{cases} \\text{max för } x = \\pm 3 \\\\ \\text{min för } x = 0 \\end{cases}\n$$\n\n*Intressanta punkter:* $(\\pm 3, 0)$ och $(0, 0)$.\n\n<!-- s. 3 -->\nLängs $\\gamma_2$ är $x^2 + y^2 = 9$ och $-3 \\le y \\le 0$, varför\n\n$$\nf(x, y) = 9^2 + 32y \\quad \\begin{cases} \\text{max för } y = 0 \\\\ \\text{min för } y = -3 \\end{cases}\n$$\n\n*Intressanta punkter:* $(\\pm 3, 0)$ och $(0, -3)$.\n\nTabell över de intressanta punkterna:\n\n| $(x, y)$ | $f(x, y)$ | |\n|---|---|---|\n| $(0, -2)$ | $-48$ | ← minst |\n| $(\\pm 3, 0)$ | $81$ | ← störst |\n| $(0, 0)$ | $0$ | |\n| $(0, -3)$ | $-15$ | |\n\n> **Svar:** Det största värdet är $f(\\pm 3, 0) = 81$, det minsta är $f(0, -2) = -48$.",
+    "kallor": [
+      {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "2–3"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Det största värdet är $f(\\pm 3, 0) = 81$, det minsta är $f(0, -2) = -48$.",
+      "korrekt_md": "Största värdet är $f(\\pm 3, 0) = 81$ och minsta värdet är $f(0, -2) = -48$.",
+      "maskinlasbart": "[81, -48]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 3, sista raden (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-08-27_u2.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-08-27_u2.py`.\n\nKandidaterna tas fram med en parametriserad cirkelbåge och diametern. Rutnätskontrollen ger $81$ och $-48$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i två delar."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "14.2"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "14.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Största och minsta värde på en halv cirkelskiva ($x^2 + y^2 \\le 9$, $y \\le 0$).\n- **Knep:** `bivillkor-forenklar-f`: på cirkelbågen blir $f = 81 + 32y$, alltså linjär. På diametern ($y = 0$) blir $f = x^4$.\n- **Konstruktion:** $f_1 = 4x(x^2 + y^2) = 0$ ger $x = 0$, och sedan $4y^3 + 32 = 0$, alltså $y = -2$ (heltal). Svaren är heltal: max $81$ i $(\\pm3, 0)$ och min $-48$ i $(0, -2)$. Samma formulering som maj u1 (\"Bestäm det största och det minsta värde som funktionen … antar på området\").\n\n- **Adams:** 14.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "typ": "samma-mall",
+        "not_md": "Extremvärden på kompakt område: Formuleringen \"Bestäm det största och det minsta värde som funktionen … antar på området $K$\". $f$ förenklas på den krökta eller sneda randen. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "typ": "samma-mall",
+        "not_md": "Extremvärden på kompakt område: Formuleringen \"Bestäm det största och det minsta värde som funktionen … antar på området $K$\". $f$ förenklas på den krökta eller sneda randen. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u3",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u2",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u3",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 22.2,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 5 av 18 (lättast = 1), kriteriesumma 4/10. Max/min på en halv cirkelskiva: en inre kritisk punkt ($y^3 = -8$), och randen i två delar där $f = 81 + 32y$ på bågen. Insikten är att bivillkoret förenklar $f$ på bågen; fällan är att glömma diametern eller hörnen.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$f_{\\max} = f(\\pm 3, 0) = 81$, $f_{\\min} = f(0, -2) = -48$",
+    "svar_omraknat": "max f(±3, 0) = 81, min f(0, -2) = -48",
+    "svarsform": "heltal (med punkter)",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-08-27_u2.md",
+        "sha256": "5d181b6fe9a5f275163c3910fcab41073cdbd1776651d3fc64fe93abb2e9e6f6"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta.md",
+        "sha256": "09751c2cb07cab4197c3228a1dad6ccea3233950e1a52e0f5539edcc15edf58a"
+      },
+      {
+        "fil": "tentor optimerade/M0055M.md",
+        "sha256": "06e55c974943e967304eb3838ad32f97c277d0a08641ca9b825eb6110ce4f941"
+      },
+      {
+        "fil": "tentor optimerade/scan_strom_2026-09-16-10-53-54.md",
+        "sha256": "501e2c89c25dc2d7b3c29ac0b03083c808c6ff0eb576a0775a2233e48bd122ac"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

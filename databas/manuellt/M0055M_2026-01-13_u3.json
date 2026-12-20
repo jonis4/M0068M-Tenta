@@ -1,0 +1,55 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2026-01-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde av en linjär funktion på en sfär",
+  "kort": "Lagrange: extremvärden på sfär",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": null,
+      "korrekt_md": "Största värdet är $f(2, 1, -2) = 9$ och minsta värdet är $f(-2, -1, 2) = -9$.",
+      "maskinlasbart": "[9, -9]",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor med Lagranges metod."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Max och min av en linjär funktion på sfären $x^2 + y^2 + z^2 = 9$: Lagrange ger $(x, y, z) \\parallel (2, 1, -2)$ direkt, och värdena blir $\\pm 9$. Kort; lättare än max/min på område (maj u1, aug u2).",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta A, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegral runt randen till en halvring med Greens sats",
+  "kort": "Greens sats över halvring (polära koordinater)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$3\\pi + \\frac{45\\pi}{8} = \\frac{69\\pi}{8}$",
+      "korrekt_md": "$\\dfrac{69\\pi}{8}$",
+      "maskinlasbart": "69*pi/8",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 6, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Greens sats för halvringen; de fula termerna försvinner vid deriveringen."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Dubbelintegralen räknas i polära koordinater."
+      }
+    ],
+    "uppgiftstyper": [
+      "greens-sats",
+      "kurvintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      7
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta A räknar kurvintegralen direkt längs halvringens fyra delar (yttre båge moturs, inre båge medurs, två sträckor), numeriskt och utan Greens sats. Det ger 69π/8 (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Greens sats på den halva ringen: $Q_x - P_y = 2 + 2x^2 + y^2$, polärt över $1 \\le r \\le 2$, $0 \\le \\theta \\le \\pi$, med $\\cos^2\\theta$ och $r^3$ som ger $3\\pi + \\frac{45\\pi}{8}$. Orienteringen (inre bågen medurs) är förklarad i texten. Ungefär som maj u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,2 @@
+div = z
+(b) int_U z dV (cylindriska koord.) = 5*pi/24  (a) ej-verifierbar: formulering av Gauss sats

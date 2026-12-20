@@ -1,0 +1,479 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-05-29_u1",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-05-29",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största och minsta värde på halv ellipsskiva",
+  "kort": "Största/minsta värde på område (halv ellipsskiva)",
+  "uppgift": {
+    "text_md": "Bestäm det största och det minsta värde som funktionen\n\n$$\nf(x, y) = 2x^2 - x + 8y^2\n$$\n\nantar på området\n\n$$\nK:\\ x^2 + 4y^2 \\le 4,\\ x \\ge 0.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "1"
+      },
+      {
+        "dokument": "2026-05-29_M0055M",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Halva ellipsskivan till höger om $y$-axeln, skrafferad, märkt $K$; markeringar $1$ och $-1$ på $y$-axeln och $2$ på $x$-axeln.",
+      "beskrivning_md": "Halva ellipsskivan till höger om $y$-axeln, skrafferad, märkt $K$; markeringar $1$ och $-1$ på $y$-axeln och $2$ på $x$-axeln.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              2.3
+            ],
+            "y": [
+              -1.2,
+              1.4
+            ]
+          },
+          "skalstreck": "Röda markeringar: 1 och −1 på y-axeln, 2 på x-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Högra halvan av ellipsskivan, rödskrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + 4y^2 \\le 4,\\ x \\ge 0$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Ellipsbågen från (0, 1) via (2, 0) till (0, −1).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön, heldragen",
+            "orientering": null,
+            "ekvation_md": "$x^2 + 4y^2 = 4,\\ x \\ge 0$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Vänsterkanten längs y-axeln från (0, −1) till (0, 1).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd",
+            "orientering": null,
+            "ekvation_md": "$x = 0,\\ -1 \\le y \\le 1$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "K",
+            "placering": "uppe till höger, med en böjd pil in i området"
+          },
+          {
+            "text": "1",
+            "placering": "på y-axeln, röd"
+          },
+          {
+            "text": "-1",
+            "placering": "på y-axeln, röd"
+          },
+          {
+            "text": "2",
+            "placering": "på x-axeln, röd"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "halv ellipsskiva till höger om y-axeln",
+          "skrafferad",
+          "etiketterna 1, −1, 2 och K"
+        ],
+        "harlett": [
+          "ellipsens ekvation och halvaxlarna 2 och 1 (från uppgiftstexten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0068M_maj_26",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Randen $\\partial K = \\gamma_1 \\cup \\gamma_2$: $\\gamma_1$ är ellipsbågen från $(0, 1)$ via $(2, 0)$ till $(0, -1)$, $\\gamma_2$ är sträckan på $y$-axeln från $(0,-1)$ till $(0,1)$.",
+      "beskrivning_md": "Randen $\\partial K = \\gamma_1 \\cup \\gamma_2$: $\\gamma_1$ är ellipsbågen från $(0, 1)$ via $(2, 0)$ till $(0, -1)$, $\\gamma_2$ är sträckan på $y$-axeln från $(0,-1)$ till $(0,1)$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              2.3
+            ],
+            "y": [
+              -1.2,
+              1.3
+            ]
+          },
+          "skalstreck": "1 och −1 på y-axeln, 2 på x-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "γ₁: ellipsbågen från (0, 1) via (2, 0) till (0, −1).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön, heldragen",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$x^2 + 4y^2 = 4,\\ x \\ge 0$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "γ₂: sträckan på y-axeln från (0, −1) till (0, 1).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$x = 0,\\ -1 \\le y \\le 1$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "γ₁",
+            "placering": "uppe till höger, med pil mot ellipsbågen"
+          },
+          {
+            "text": "γ₂",
+            "placering": "till vänster, med pil mot y-axeln"
+          },
+          {
+            "text": "1",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "-1",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "2",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "∂K = γ₁ ∪ γ₂",
+            "placering": "text till höger om figuren"
+          }
+        ],
+        "syns_i_figuren": [
+          "randen uppdelad i en ellipsbåge (grön) och en sträcka på y-axeln (röd)",
+          "inga riktningspilar på randen"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0068M_maj_26",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l3",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Området $K$ (skrafferat) med de fem kandidatpunkterna markerade i rött: $(0, 1)$, $(0, -1)$, $(0, 0)$, $(1/4, 0)$ och $(2, 0)$.",
+      "beskrivning_md": "Området $K$ (skrafferat) med de fem kandidatpunkterna markerade i rött: $(0, 1)$, $(0, -1)$, $(0, 0)$, $(1/4, 0)$ och $(2, 0)$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              2.3
+            ],
+            "y": [
+              -1.2,
+              1.4
+            ]
+          },
+          "skalstreck": "1 och −1 på y-axeln; 1 och 2 på x-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Halva ellipsskivan, grönskrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + 4y^2 \\le 4,\\ x \\ge 0$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Fem kandidatpunkter markerade med röda ringar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röda ringar/prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                -1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0.25,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "K",
+            "placering": "uppe till höger, med böjd pil in i området"
+          },
+          {
+            "text": "1",
+            "placering": "y-axeln och x-axeln"
+          },
+          {
+            "text": "-1",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "2",
+            "placering": "x-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "fem röda markeringar: två på y-axeln vid ±1, en i origo, en strax till höger om origo och en vid x = 2"
+        ],
+        "harlett": [
+          "punkternas exakta koordinater (ur tabellen bredvid figuren)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0068M_maj_26",
+        "sidor": "4"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$$\nK:\\ x^2 + 4y^2 \\le 4, \\quad x \\ge 0\n$$\n\n> **[Handritad figur]** Halva ellipsskivan till höger om $y$-axeln, skrafferad, märkt $K$; markeringar $1$ och $-1$ på $y$-axeln och $2$ på $x$-axeln.\n\n$$\nf(x, y) = 2x^2 - x + 8y^2\n$$\n\n**1. Inre kritiska punkter**\n\n$$\n\\begin{cases} f_1 = 0 \\\\ f_2 = 0 \\end{cases}\n\\iff\n\\begin{cases} 4x - 1 = 0 \\\\ 16y = 0 \\end{cases}\n\\iff (x, y) = \\left( \\tfrac{1}{4}, 0 \\right)\n$$\n\nDetta är en inre punkt.\n\n**2.** Inre singulära punkter saknas.\n\n**3. Randgenomsökning**\n\n> **[Handritad figur]** Randen $\\partial K = \\gamma_1 \\cup \\gamma_2$: $\\gamma_1$ är ellipsbågen från $(0, 1)$ via $(2, 0)$ till $(0, -1)$, $\\gamma_2$ är sträckan på $y$-axeln från $(0,-1)$ till $(0,1)$.\n\n$$\n\\partial K = \\gamma_1 \\cup \\gamma_2\n$$\n\n- Längs $\\gamma_1$ är $x^2 + 4y^2 = 1$ och därför är\n$$\nf(x, y) = 2(x^2 + 4y^2) - x = 2 \\cdot 1 - x = 2 - x.\n$$\nDet minsta värdet hos detta uttryck fås för $x = 2$ (och $y = 0$), det största för $x = 0$ (och $y = \\pm 1$).\n\n> **[Anm. vid konvertering]** Skrivfel i originalet (tydligt läsbart): randen är $x^2 + 4y^2 = 4$, så det bör stå $f = 2 \\cdot 4 - x = 8 - x$. Tabellen nedan ($f(2,0) = 6$, $f(0, \\pm 1) = 8$) bygger på det rätta uttrycket. Se `analys/avvikelser.md` AV-2.\n\n<!-- s. 4 -->\n- Längs $\\gamma_2$ är $x = 0$, $-1 \\le y \\le 1$ och\n$$\nf(x, y) = 2 \\cdot 0^2 - 0 + 8y^2.\n$$\nDet minsta värdet av detta uttryck nås för $y = 0$ (och $x = 0$), det största för $y = \\pm 1$ (och $x = 0$).\n\nVi samlar de intressanta punkterna:\n\n| $(x, y)$ | $f(x, y)$ |\n|---|---|\n| $(1/4, 0)$ | $-1/8$ |\n| $(2, 0)$ | $6$ |\n| $(0, \\pm 1)$ | $8$ |\n| $(0, 0)$ | $0$ |\n\n> **[Handritad figur]** Området $K$ (skrafferat) med de fem kandidatpunkterna markerade i rött: $(0, 1)$, $(0, -1)$, $(0, 0)$, $(1/4, 0)$ och $(2, 0)$.\n\n> **Svar:** Det största värdet är $f(0, \\pm 1) = 8$, det minsta är $f\\left( \\tfrac{1}{4}, 0 \\right) = -\\tfrac{1}{8}$.",
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "3–4"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Det största värdet är $f(0, \\pm 1) = 8$, det minsta är $f\\left( \\tfrac{1}{4}, 0 \\right) = -\\tfrac{1}{8}$.",
+      "korrekt_md": "Största värdet är $f(0, \\pm 1) = 8$ och minsta värdet är $f\\left(\\tfrac14, 0\\right) = -\\tfrac18$.",
+      "maskinlasbart": "[8, -1/8]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "rationellt",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 4, sista raden (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-05-29_u1.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-05-29_u1.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nSkriptet tar fram kandidaterna med inre kritiska punkter och en parametriserad rand ($x = 2\\cos t$, $y = \\sin t$), alltså inte genom att sätta in bivillkoret. Max $8$ i $(0, \\pm1)$ och min $-1/8$ i $(1/4, 0)$. Kontrollerat numeriskt på ett rutnät (2001×2001): max $8.0$, min $-0.125$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritiska punkter och randgenomsökning."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "14.2"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "14.2 (s. 779–783), inget motsvarande exempel",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Största och minsta värde av ett polynom på ett kompakt område (en halv ellipsskiva), alltså `extremvarden-kompakt-omrade`.\n- **Knep:**\n  - `bivillkor-forenklar-f`: $f = 2x^2 - x + 8y^2 = 2(x^2 + 4y^2) - x$. Längs ellipsbågen $x^2 + 4y^2 = 4$ blir $f = 8 - x$, alltså linjär (lösningen s. 3).\n  - Längs $y$-axeln blir $f = 8y^2$.\n- **Konstruktion:**\n  - Koefficienterna $2$ och $8 = 2 \\cdot 4$ är valda så att $f$ innehåller exakt randens uttryck $x^2 + 4y^2$.\n  - Den inre kritiska punkten $(1/4, 0)$ ger ett \"udda\" minsta värde $-1/8$, medan randen ger heltalen $6$, $8$ och $0$.\n  - Halvellipsen ($x \\ge 0$) ger två randdelar: en båge och en sträcka.\n- **Lösningsmetod (officiell):** 1. inre kritiska punkter, 2. singulära punkter, 3. randgenomsökning, och därefter en tabell över kandidatpunkterna.\n- **Notering:** Den handskrivna lösningen har skrivfelet $x^2 + 4y^2 = 1$ (AV-2). Det påverkar inte svaret.\n\n- **Adams:** 14.2 (s. 779–783), inget motsvarande exempel, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "typ": "samma-mall",
+        "not_md": "Extremvärden på kompakt område: Formuleringen \"Bestäm det största och det minsta värde som funktionen … antar på området $K$\". $f$ förenklas på den krökta eller sneda randen. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "typ": "samma-mall",
+        "not_md": "Extremvärden på kompakt område: Formuleringen \"Bestäm det största och det minsta värde som funktionen … antar på området $K$\". $f$ förenklas på den krökta eller sneda randen. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u3",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u2",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u3",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 6 av 18 (lättast = 1), kriteriesumma 4/10. Max/min på en halv ellipsskiva: en inre kritisk punkt, och randen i två delar där $f = 2(x^2 + 4y^2) - x$ förenklas på bågen. Samma mall som aug u2. Lösningen har ett skrivfel (AV-2) men räkningen är kort.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-2",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-2): där står \"Längs $\\gamma_1$ är $x^2+4y^2=1$ … $f = 2\\cdot1 - x = 2-x$\"; bör vara $x^2+4y^2=4$, $f = 8-x$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "f_max = f(0, ±1) = 8, f_min = f(1/4, 0) = -1/8",
+    "svar_omraknat": "f_max = f(0, ±1) = 8, f_min = f(1/4, 0) = -1/8",
+    "svarsform": "heltal och rationellt (med punkter)",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "1",
+        "svar_md": "$f_{\\max} = f(0, \\pm 1) = 8$, $f_{\\min} = f(1/4, 0) = -1/8$",
+        "kalla": "tentor optimerade/M0068M_maj_26.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-05-29_u1.md",
+        "sha256": "d07bf7863d713ee47b5ffeb8e5c5ba691ff05bbaf32b4ff46586f937d64cb3dd"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_maj_26.md",
+        "sha256": "7d6df4743ffe8ffa5920ddac2c32f4e28e8266ee54d46e7e630ef95f21b3aeac"
+      },
+      {
+        "fil": "tentor optimerade/2026-05-29 M0055M.md",
+        "sha256": "0387acceca4a87f93539655dfb824588e6b0c1fbbfa4b81316025d0f5ebd2433"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

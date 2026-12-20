@@ -1,0 +1,398 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "Fel i originalen, ordagrant ur analys/avvikelser.md, med kopplade uppgifter.",
+  "poster": [
+    {
+      "id": "AV-1",
+      "dokument": [
+        "M0068M_maj_26"
+      ],
+      "kalla_md": "`M0068M_maj_26.pdf` s. 11 (handskriven lösning)",
+      "uppgifter": [
+        "M0068M_2026-05-29_u4"
+      ],
+      "uppg_md": "4b",
+      "star_i_originalet_md": "$m = \\frac{\\pi(405-243)}{5} = \\frac{262\\pi}{5}$ m.e.",
+      "bor_vara_md": "$405 - 243 = 162$, så $m = \\frac{162\\pi}{5}$",
+      "paverkar_svaret": true,
+      "paverkar_md": "**ja**",
+      "upptackt_md": "`_INDEX.md`/`PLAN.md`, bekräftad visuellt i fas 1",
+      "status_md": "**bekräftad i fas 3** (2026-11-25): `verifiering/M0068M_2026-05-29_u4.py` ger $162\\pi/5$ både symboliskt (skivning i $z$-led) och numeriskt (scipy). Rätt svar: $162\\pi/5$. Säkerhet: hög."
+    },
+    {
+      "id": "AV-2",
+      "dokument": [
+        "M0068M_maj_26"
+      ],
+      "kalla_md": "`M0068M_maj_26.pdf` s. 3 (handskriven lösning)",
+      "uppgifter": [
+        "M0068M_2026-05-29_u1"
+      ],
+      "uppg_md": "1",
+      "star_i_originalet_md": "\"Längs $\\gamma_1$ är $x^2+4y^2=1$ … $f = 2\\cdot1 - x = 2-x$\"",
+      "bor_vara_md": "$x^2+4y^2=4$, $f = 8-x$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej. Tabellen på s. 4 ($f(2,0)=6$, $f(0,\\pm1)=8$) och svaret bygger på det rätta uttrycket.",
+      "upptackt_md": "fas 1",
+      "status_md": "skrivfel"
+    },
+    {
+      "id": "AV-3",
+      "dokument": [
+        "M0068M_maj_26"
+      ],
+      "kalla_md": "`M0068M_maj_26.pdf` s. 6 (handskriven lösning)",
+      "uppgifter": [
+        "M0068M_2026-05-29_u2"
+      ],
+      "uppg_md": "2b",
+      "star_i_originalet_md": "$6\\left((h+\\frac k2)^2 - \\frac{k^3}{4}\\right) + 2k^2$",
+      "bor_vara_md": "$\\frac{k^2}{4}$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej. Nästa rad, $6(h+\\frac k2)^2 + \\frac12 k^2$, är rätt.",
+      "upptackt_md": "fas 1",
+      "status_md": "skrivfel"
+    },
+    {
+      "id": "AV-4",
+      "dokument": [
+        "tenta260312_losn"
+      ],
+      "kalla_md": "`tenta260312_losn.pdf` s. 4 (uppgiften)",
+      "uppgifter": [
+        "M0055M_2026-03-12_u6"
+      ],
+      "uppg_md": "6",
+      "star_i_originalet_md": "Två deluppgifter är märkta \"(b)\"",
+      "bor_vara_md": "Den andra ska vara (c)",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej",
+      "upptackt_md": "konverteringen och fas 1",
+      "status_md": "numreringsfel i uppgiften. Lösningen använder (c)."
+    },
+    {
+      "id": "AV-5",
+      "dokument": [
+        "tenta260312_losn"
+      ],
+      "kalla_md": "`tenta260312_losn.pdf` s. 6 (handskriven lösning)",
+      "uppgifter": [
+        "M0055M_2026-03-12_u1"
+      ],
+      "uppg_md": "1b",
+      "star_i_originalet_md": "\"Fishen\" (två gånger)",
+      "bor_vara_md": "\"Fisken\"",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej",
+      "upptackt_md": "fas 1",
+      "status_md": "stavfel"
+    },
+    {
+      "id": "AV-6",
+      "dokument": [
+        "M0055M"
+      ],
+      "kalla_md": "`M0055M.pdf` s. 5 (uppgiften, LTU-arkivets kopia)",
+      "uppgifter": [
+        "M0068M_2026-08-27_u6"
+      ],
+      "uppg_md": "6a",
+      "star_i_originalet_md": "\"rotionsparaboloid\"",
+      "bor_vara_md": "\"rotationsparaboloid\"",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej",
+      "upptackt_md": "fas 0/1",
+      "status_md": "stavfel. Rätt i klassrumskopian `M0068M_tenta.pdf`."
+    },
+    {
+      "id": "AV-7",
+      "dokument": [
+        "tenta241023_svar"
+      ],
+      "kalla_md": "`tenta241023_svar.pdf` s. 7 (svar)",
+      "uppgifter": [
+        "M0055M_2024-10-23_u6"
+      ],
+      "uppg_md": "6",
+      "star_i_originalet_md": "$\\int_{t=1}^{2}\\left(F_1\\frac{dx}{dt} + F_2\\frac{dy}{dt} + F_3\\frac{dy}{dt}\\right)dt$",
+      "bor_vara_md": "$F_3\\frac{dz}{dt}$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej. Nästa rad räknar med $dz/dt = 4t^3$.",
+      "upptackt_md": "fas 1",
+      "status_md": "skrivfel"
+    },
+    {
+      "id": "AV-8",
+      "dokument": [
+        "tenta250114_losn"
+      ],
+      "kalla_md": "`tenta250114_losn.pdf` s. 8 (handskriven lösning)",
+      "uppgifter": [
+        "M0055M_2025-01-14_u3"
+      ],
+      "uppg_md": "3",
+      "star_i_originalet_md": "$f_{xx} = -\\frac{1}{(x+y^2)} + 2$",
+      "bor_vara_md": "$-\\frac{1}{(x+y)^2} + 2$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej. Hessianen räknar rätt.",
+      "upptackt_md": "fas 1",
+      "status_md": "skrivfel"
+    },
+    {
+      "id": "AV-9",
+      "dokument": [
+        "tenta250114_losn"
+      ],
+      "kalla_md": "`tenta250114_losn.pdf` s. 9 (handskriven lösning)",
+      "uppgifter": [
+        "M0055M_2025-01-14_u5"
+      ],
+      "uppg_md": "5a",
+      "star_i_originalet_md": "$z = x^2 + 3x^2$ (två gånger)",
+      "bor_vara_md": "$z = x^2 + 3y^2$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej. Nästa steg räknar rätt.",
+      "upptackt_md": "fas 1",
+      "status_md": "skrivfel"
+    },
+    {
+      "id": "AV-10",
+      "dokument": [
+        "tenta250114_losn"
+      ],
+      "kalla_md": "`tenta250114_losn.pdf` s. 12 (handskriven lösning)",
+      "uppgifter": [
+        "M0055M_2025-01-14_u7"
+      ],
+      "uppg_md": "7b",
+      "star_i_originalet_md": "$(0,0,c)\\cdot(\\ldots) = \\cos s$",
+      "bor_vara_md": "$c\\cos s$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej. Nästa rad räknar med $c$.",
+      "upptackt_md": "fas 1",
+      "status_md": "skrivfel"
+    },
+    {
+      "id": "AV-11",
+      "dokument": [
+        "tenta250313_svar"
+      ],
+      "kalla_md": "`tenta250313_svar.pdf` s. 6 (svar)",
+      "uppgifter": [
+        "M0055M_2025-03-13_u5"
+      ],
+      "uppg_md": "5",
+      "star_i_originalet_md": "\"Om $1 \\le z \\le 2$ $D(z)$ så är …\", \"triangel triangel\", samt $\\int (z-1)^2\\,dx$ och $\\int (z-2)^2\\,dx$",
+      "bor_vara_md": "utan överflödigt $D(z)$, ett \"triangel\", $dz$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej",
+      "upptackt_md": "fas 1",
+      "status_md": "skrivfel"
+    },
+    {
+      "id": "AV-12",
+      "dokument": [
+        "tenta250828_losn"
+      ],
+      "kalla_md": "`tenta250828_losn.pdf` s. 11 (handskriven lösning)",
+      "uppgifter": [
+        "M0055M_2025-08-28_u7"
+      ],
+      "uppg_md": "7",
+      "star_i_originalet_md": "$\\bar F = \\ldots + 4e^{x+y}\\hat{\\jmath}$",
+      "bor_vara_md": "$\\hat{k}$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej. Divergensen räknas rätt.",
+      "upptackt_md": "fas 1",
+      "status_md": "skrivfel"
+    },
+    {
+      "id": "AV-13",
+      "dokument": [
+        "PS2_svar"
+      ],
+      "kalla_md": "`PS2_svar.pdf` (Fabricius)",
+      "uppgifter": [
+        "M0068M_seminarie_PS2_u3",
+        "M0068M_seminarie_PS2_u9"
+      ],
+      "uppg_md": "3, 10",
+      "star_i_originalet_md": "\"Klassificiering\", \"Änpunkter\"",
+      "bor_vara_md": "klassificering, ändpunkter",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej",
+      "upptackt_md": "fas 1",
+      "status_md": "stavfel"
+    },
+    {
+      "id": "AV-14",
+      "dokument": [
+        "PS4_sammanfattning",
+        "PS5_sammanfattning"
+      ],
+      "kalla_md": "`PS4; sammanfattning….pdf`, `PS5; sammanfattning….pdf` (Fabricius)",
+      "uppgifter": [],
+      "uppg_md": "fotnot, referenser",
+      "star_i_originalet_md": "\"irrotanellt\", \"vekfältets\", \"Cristopher Essex\"",
+      "bor_vara_md": "irrotationellt, vektorfältets, Christopher",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej",
+      "upptackt_md": "fas 1",
+      "status_md": "stavfel"
+    },
+    {
+      "id": "AV-15",
+      "dokument": [
+        "PS1_svar"
+      ],
+      "kalla_md": "`PS1_svar.pdf` (Fabricius)",
+      "uppgifter": [
+        "M0068M_seminarie_PS1_u12"
+      ],
+      "uppg_md": "12",
+      "star_i_originalet_md": "sista raden: $f_1 + 6f_{11} + \\ldots$",
+      "bor_vara_md": "$f_2 + \\ldots$",
+      "paverkar_svaret": true,
+      "paverkar_md": "ja (slutsvaret)",
+      "upptackt_md": "`_INDEX.md`, bevarat i fas 1",
+      "status_md": "**PS1 u12: bekräftad i fas 3 (testfunktioner), rätt är f₂** (2026-11-25), säkerhet hög"
+    },
+    {
+      "id": "AV-16",
+      "dokument": [
+        "PS2_svar"
+      ],
+      "kalla_md": "`PS2_svar.pdf` (Fabricius)",
+      "uppgifter": [
+        "M0068M_seminarie_PS2_u8"
+      ],
+      "uppg_md": "8",
+      "star_i_originalet_md": "\"$g_2(1/3)$\"",
+      "bor_vara_md": "$g_3(1/3)$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej",
+      "upptackt_md": "`_INDEX.md`",
+      "status_md": "tryckfel"
+    },
+    {
+      "id": "AV-17",
+      "dokument": [
+        "PS2_svar"
+      ],
+      "kalla_md": "`PS2_svar.pdf` (Fabricius)",
+      "uppgifter": [
+        "M0068M_seminarie_PS2_u10"
+      ],
+      "uppg_md": "10",
+      "star_i_originalet_md": "min och max anges med samma punkt",
+      "bor_vara_md": "max i $(-1/\\sqrt7, 3/\\sqrt7)$",
+      "paverkar_svaret": true,
+      "paverkar_md": "ja",
+      "upptackt_md": "`_INDEX.md`",
+      "status_md": "**PS2 u10: bekräftad i fas 3, maxpunkten är (-1/√7, 3/√7)** (2026-11-25), säkerhet hög"
+    },
+    {
+      "id": "AV-18",
+      "dokument": [
+        "PS2_svar"
+      ],
+      "kalla_md": "`PS2_svar.pdf` (Fabricius)",
+      "uppgifter": [
+        "M0068M_seminarie_PS2_u12"
+      ],
+      "uppg_md": "12",
+      "star_i_originalet_md": "\"$4z^2 = 16 \\iff x = \\pm 2$\"",
+      "bor_vara_md": "$z = \\pm 2$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej",
+      "upptackt_md": "`_INDEX.md`",
+      "status_md": "tryckfel"
+    },
+    {
+      "id": "AV-19",
+      "dokument": [
+        "PS3a_svar"
+      ],
+      "kalla_md": "`PS3a_svar.pdf` (Fabricius)",
+      "uppgifter": [
+        "M0068M_seminarie_PS3a_u8"
+      ],
+      "uppg_md": "8",
+      "star_i_originalet_md": "$2(2u - v) + (3u + 2v) = 4u$, svar $14/3$",
+      "bor_vara_md": "$7u$, svar $49/6$",
+      "paverkar_svaret": true,
+      "paverkar_md": "**ja**",
+      "upptackt_md": "`_INDEX.md`, bevarat i fas 1",
+      "status_md": "**PS3a u8: bekräftad i fas 3 (affin parametrisering), rätt är 49/6** (2026-11-25), säkerhet hög"
+    },
+    {
+      "id": "AV-20",
+      "dokument": [
+        "PS3b_svar"
+      ],
+      "kalla_md": "`PS3b_svar.pdf` (Fabricius)",
+      "uppgifter": [
+        "M0068M_seminarie_PS3b_u3"
+      ],
+      "uppg_md": "3",
+      "star_i_originalet_md": "radie $\\sqrt{1-z}$",
+      "bor_vara_md": "$1 - z$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej (arean i nästa rad stämmer)",
+      "upptackt_md": "`_INDEX.md`",
+      "status_md": "skrivfel"
+    },
+    {
+      "id": "AV-21",
+      "dokument": [
+        "PS3b_svar"
+      ],
+      "kalla_md": "`PS3b_svar.pdf` (Fabricius)",
+      "uppgifter": [
+        "M0068M_seminarie_PS3b_u5"
+      ],
+      "uppg_md": "5a",
+      "star_i_originalet_md": "\"$3y^3$\"",
+      "bor_vara_md": "$3y^2$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej",
+      "upptackt_md": "`_INDEX.md`",
+      "status_md": "tryckfel"
+    },
+    {
+      "id": "AV-22",
+      "dokument": [
+        "PS3b_svar"
+      ],
+      "kalla_md": "`PS3b_svar.pdf` (Fabricius)",
+      "uppgifter": [
+        "M0068M_seminarie_PS3b_u6"
+      ],
+      "uppg_md": "6",
+      "star_i_originalet_md": "$x = 3u$, $y = 4v$",
+      "bor_vara_md": "$x = 4u$, $y = 3v$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej (Jacobianen blir densamma)",
+      "upptackt_md": "`_INDEX.md`",
+      "status_md": "ska verifieras i fas 3"
+    },
+    {
+      "id": "AV-23",
+      "dokument": [
+        "PS5",
+        "PS5_sammanfattning"
+      ],
+      "kalla_md": "`PS5.pdf` och `PS5; sammanfattning….pdf` (Fabricius)",
+      "uppgifter": [
+        "M0068M_seminarie_PS5_u8"
+      ],
+      "uppg_md": "8",
+      "star_i_originalet_md": "\"$\\mathbf F(x, y, x)$\"",
+      "bor_vara_md": "$\\mathbf F(x, y, z)$",
+      "paverkar_svaret": false,
+      "paverkar_md": "nej",
+      "upptackt_md": "`_INDEX.md`",
+      "status_md": "tryckfel i uppgiften"
+    }
+  ]
+}

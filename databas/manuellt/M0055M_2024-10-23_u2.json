@@ -1,0 +1,94 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-10-23, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Gradient, snabbast växande och taylorpolynom av ordning ett",
+  "kort": "Gradient + riktning för snabbast växande + linjärt taylorpolynom",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\nabla f(x, y) = \\frac{1}{2\\sqrt{2x + 3y}}\\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}$",
+      "korrekt_md": "$\\nabla f(x, y) = \\dfrac{1}{2\\sqrt{2x + 3y}}(2, 3)$; i $P$ är $\\nabla f(-1, 2) = \\tfrac14(2, 3)$.",
+      "maskinlasbart": "[1/sqrt(2*x + 3*y), 3/(2*sqrt(2*x + 3*y))]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektorfalt"
+      ],
+      "plats_i_losning": "s. 6, svar 2 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$f$ växer snabbast i riktningen $\\nabla f(P)$ d v s i riktningen $\\mathbf{v} = 2\\mathbf{i} + 3\\mathbf{j}$.",
+      "korrekt_md": "I riktningen $\\nabla f(P)$, alltså längs $(2, 3)$.",
+      "maskinlasbart": "[2, 3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, svar 2 b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$p(x, y) = 2 + \\frac{1}{2}(x + 1) + \\frac{3}{4}(y - 2) = 1 + \\frac{1}{2}x + \\frac{3}{4}y$",
+      "korrekt_md": "$p(x, y) = 1 + \\tfrac12 x + \\tfrac34 y$",
+      "maskinlasbart": "1 + x/2 + 3*y/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 6, svar 2 c)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Gradienten och riktningen för snabbast växande."
+      },
+      {
+        "id": "13.9",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Taylorpolynomet av ordning ett kring P."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Tre rutinsteg à 1 p för $\\sqrt{2x + 3y}$: gradient, riktningen för snabbast växande ($\\nabla f(P)$) och taylorpolynom av ordning ett. Ingen fälla; lättare än alla ankarna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1,
+      "c": 1
+    }
+  }
+}

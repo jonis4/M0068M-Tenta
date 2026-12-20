@@ -1,0 +1,232 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-08-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Divergens och flöde ut ur en tetraeder (Gauss sats)",
+  "kort": "Divergens + flöde ut ur tetraeder med Gauss sats",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$2e^z + 3e^z + 0 = 5e^z$",
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = 5e^z$",
+      "maskinlasbart": "5*exp(z)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 11, (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{\\underline{\\frac{5(e - 2)}{2}}}$",
+      "korrekt_md": "$\\dfrac{5(e - 2)}{2}$",
+      "maskinlasbart": "5*(E - 2)/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 11, (b), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Gauss sats: flödet ut ur tetraedern är volymintegralen av 5e^z."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Divergensen räknas uttryckligen."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymintegralen räknas med skivor i z-led (triangulära tvärsnitt med arean z²/2)."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett från sidan och ovanifrån; inga axlar."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Enhetskuben som trådmodell (bara kanterna).",
+            "exakthet": "ungefarlig",
+            "stil": "svarta linjer",
+            "orientering": null
+          },
+          {
+            "slag": "kropp",
+            "beskrivning": "Tetraedern U inne i kuben, med ett hörn i kubens nedre hörn (origo) och tre i kubens översida.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, halvgenomskinlig",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Tetraederns fyra hörn.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta prickar",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "trådmodell av en kub",
+          "blå tetraeder med fyra markerade hörn",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur olikheterna i texten)"
+        ],
+        "osakert": [
+          "Figuren har inga axlar, så vilket hörn som är origo framgår bara av texten."
+        ],
+        "kontrollerad_mot": "tenta250828_losn.pdf s. 3, sidan som bild (100 och 110 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "En enhetskub ritad som trådmodell (bara kanterna) med den blå tetraedern $U$ inuti: $U$ har hörnen $(0, 0, 0)$, $(0, 0, 1)$, $(1, 0, 1)$ och $(0, 1, 1)$, alltså ett hörn i kubens nedre hörn och tre i kubens översida. De fyra hörnen är markerade med prickar. Figuren har inga axlar eller etiketter; hörnens koordinater följer av olikheterna i texten."
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Tvärsnittet T(z): triangeln i första kvadranten under linjen x + y = z, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "skraffering",
+            "orientering": null,
+            "ekvation_md": "$x, y \\ge 0,\\ x + y \\le z$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjen x + y = z.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svart",
+            "orientering": null
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjen x + y = 1, längre ut.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "streckad",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "T(z)",
+            "placering": "till vänster, med pil mot triangeln"
+          },
+          {
+            "text": "x + y = 1",
+            "placering": "uppe till höger"
+          },
+          {
+            "text": "x + y = z",
+            "placering": "till höger"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "liten skrafferad triangel innanför en större streckad"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250828_losn.pdf s. 11, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Divergensen $5e^z$ och flödet ut ur tetraedern med Gauss sats. Ytan är redan sluten, så ingen bit behöver läggas till eller dras ifrån; volymintegralen räknas med triangulära tvärsnitt ($z^2/2$) och två partiella integrationer. Lättare än okt u4 och maj u6, där ytan måste slutas.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 3
+    }
+  }
+}

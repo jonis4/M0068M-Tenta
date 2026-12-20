@@ -1,0 +1,83 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta C, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Flödet genom en kon (slut ytan, Gauss sats)",
+  "kort": "Flöde genom kon med Gauss sats",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\frac{27\\pi}{2} + 9\\pi = \\frac{45\\pi}{2}$",
+      "korrekt_md": "$\\dfrac{45\\pi}{2}$",
+      "maskinlasbart": "45*pi/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 5, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats; ytan sluts med bottenskivan."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Volymintegralen itereras med z innerst."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Efter z-integrationen räknas resten i cylindriska koordinater över skivan; beslut F2 2026-12-19."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Flödet genom bottenskivan räknas direkt."
+      }
+    ],
+    "uppgiftstyper": [
+      "gauss-sats",
+      "flodesintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      8
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta C räknar flödet direkt som ytintegral över konen, numeriskt och utan Gauss sats. Det ger 45π/2 (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Flöde genom konen $z = 3 - \\sqrt{x^2 + y^2}$ med Gauss sats, med ledning. Man sluter med bottenskivan ($\\mathbf F \\cdot (-\\mathbf k) = -1$) och integrerar $\\operatorname{div}\\mathbf F = 2z$ över konkroppen. Samma mall som okt u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

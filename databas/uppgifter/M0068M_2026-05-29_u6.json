@@ -1,0 +1,377 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-05-29_u6",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-05-29",
+  "kurs": "M0068M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Flöde genom kon med Gauss sats",
+  "kort": "Flöde genom kon (Gauss sats)",
+  "uppgift": {
+    "text_md": "Låt $Y$ vara konen $z = \\sqrt{x^2 + y^2}$, $z \\le 1$, orienterad med utåtriktad normal. Beräkna flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{bmatrix} e^{y + z} \\\\ 4e^{xz} \\\\ z^2 + 2 \\end{bmatrix}\n$$\n\ngenom $Y$. *Ledning:* Gauss sats kan underlätta beräkningen.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "2"
+      },
+      {
+        "dokument": "2026-05-29_M0055M",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Konen $Y$ ($z = \\sqrt{x^2 + y^2}$, spetsen i origo, öppningen vid $z = 1$) med en utåtpekande normal $\\hat{N}$, samt skivan $E$ i $xy$-planet. En mindre figur visar konen sluten med \"locket\" $L$ upptill och kroppen $K$ inuti.",
+      "beskrivning_md": "Konen $Y$ ($z = \\sqrt{x^2 + y^2}$, spetsen i origo, öppningen vid $z = 1$) med en utåtpekande normal $\\hat{N}$, samt skivan $E$ i $xy$-planet. En mindre figur visar konen sluten med \"locket\" $L$ upptill och kroppen $K$ inuti.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "1 på z-axeln.",
+          "vy": "Snett ovanifrån: z uppåt, y åt höger, x snett nedåt vänster."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Skiss 1: konen Y med spetsen i origo och öppningen vid z = 1.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön, med inre linjer",
+            "orientering": null,
+            "ekvation_md": "$z = \\sqrt{x^2 + y^2},\\ z \\le 1$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Skiss 1: utåtriktad normal N̂ från konytan snett nedåt höger.",
+            "exakthet": "ungefarlig",
+            "stil": "mörk, pilspets",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 1: skivan E i xy-planet under konen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 1$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 1: lodräta linjer från konens kant ned till skivan E.",
+            "exakthet": "ungefarlig",
+            "stil": "röd",
+            "orientering": null
+          },
+          {
+            "slag": "yta",
+            "beskrivning": "Skiss 2 (mindre, till höger): konen med locket L upptill och kroppen K inuti.",
+            "exakthet": "ungefarlig",
+            "stil": "grön kon, rött lock, röda linjer från spetsen",
+            "orientering": null
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Skiss 2: axlarna x, y, z.",
+            "exakthet": "ungefarlig",
+            "stil": "grön",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z",
+            "placering": "z-axeln (båda skisserna)"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "1",
+            "placering": "på z-axeln, skiss 1"
+          },
+          {
+            "text": "Y",
+            "placering": "till höger om konen, med böjd pil"
+          },
+          {
+            "text": "N̂",
+            "placering": "vid normalen, skiss 1"
+          },
+          {
+            "text": "E",
+            "placering": "under skivan, röd"
+          },
+          {
+            "text": "L",
+            "placering": "vid locket, skiss 2, röd"
+          },
+          {
+            "text": "K",
+            "placering": "skiss 2, med pil in i konen"
+          }
+        ],
+        "syns_i_figuren": [
+          "konen med en utåtriktad normal",
+          "skivan E rödskrafferad",
+          "en andra, mindre skiss med lock L och kropp K"
+        ],
+        "harlett": [
+          "konens ekvation (ur uppgiften)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0068M_maj_26",
+        "sidor": "13"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Konen med locket; $\\hat{N}$ pekar uppåt på locket och snett nedåt-utåt på konytan.",
+      "beskrivning_md": "Konen med locket; $\\hat{N}$ pekar uppåt på locket och snett nedåt-utåt på konytan.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett ovanifrån."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Konen med locket, locket skrafferat.",
+            "exakthet": "ungefarlig",
+            "stil": "grön",
+            "orientering": null
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "N̂ på locket, rakt uppåt.",
+            "exakthet": "ungefarlig",
+            "stil": "röd, pilspets",
+            "orientering": "uppåt (utåt från kroppen)"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "N̂ på konytan, snett nedåt-utåt (höger).",
+            "exakthet": "ungefarlig",
+            "stil": "röd/mörk, pilspets",
+            "orientering": "utåt från kroppen"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "N̂",
+            "placering": "ovanför locket, röd"
+          },
+          {
+            "text": "N̂",
+            "placering": "vid konytans normal, röd"
+          }
+        ],
+        "syns_i_figuren": [
+          "två utåtriktade normaler: uppåt på locket och snett nedåt på konen"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0068M_maj_26",
+        "sidor": "13"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 13 -->\n> **[Handritad figur]** Konen $Y$ ($z = \\sqrt{x^2 + y^2}$, spetsen i origo, öppningen vid $z = 1$) med en utåtpekande normal $\\hat{N}$, samt skivan $E$ i $xy$-planet. En mindre figur visar konen sluten med \"locket\" $L$ upptill och kroppen $K$ inuti.\n\nFör att kunna använda Gauss sats sluter vi ytan med \"locket\" $L$:\n\nLåt nu $K:\\ \\sqrt{x^2 + y^2} \\le z \\le 1$. $K$ har randen $\\partial K = Y \\cup L$ som orienteras med utåtpekande normal $\\hat{N}$.\n\n> **[Handritad figur]** Konen med locket; $\\hat{N}$ pekar uppåt på locket och snett nedåt-utåt på konytan.\n\nEnligt Gauss sats är\n\n$$\n\\underbrace{\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS}_{\\text{söks}} + \\iint_L \\bar{F} \\cdot \\hat{N}\\, dS = \\iint_{\\partial K} \\bar{F} \\cdot \\hat{N}\\, dS = \\iiint_K \\operatorname{div}\\bar{F}\\, dV\n$$\n\noch därför är det sökta flödet genom $Y$:\n\n$$\n(\\ast) \\qquad \\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS = \\underbrace{\\iiint_K \\operatorname{div}\\bar{F}\\, dV}_{\\text{(1)}} - \\underbrace{\\iint_L \\bar{F} \\cdot \\hat{N}\\, dS}_{\\text{(2)}}\n$$\n\n<!-- s. 14 -->\nVi räknar nu ut integralerna (1) och (2) i högerled var för sig:\n\n**(1)** Divergensen av vektorfältet $\\bar{F}$ ges av\n\n$$\n\\operatorname{div}\\bar{F} = \\nabla \\cdot \\bar{F} = \\begin{bmatrix} \\partial/\\partial x \\\\ \\partial/\\partial y \\\\ \\partial/\\partial z \\end{bmatrix} \\cdot \\begin{bmatrix} e^{y+z} \\\\ 4e^{xz} \\\\ z^2 + 2 \\end{bmatrix} = 0 + 0 + 2z = 2z\n$$\n\noch därför är\n\n$$\n\\begin{aligned}\n\\iiint_K \\operatorname{div}\\bar{F}\\, dV &= \\iint_E \\left( \\int_{z=\\sqrt{x^2+y^2}}^{z=1} 2z\\, dz \\right) dx\\, dy \\\\\n&= \\iint_E \\Big[ z^2 \\Big]_{\\sqrt{x^2+y^2}}^{1} dx\\, dy = \\iint_E \\left( 1 - (x^2 + y^2) \\right) dx\\, dy \\\\\n&= \\iint_{\\substack{0 \\le r \\le 1 \\\\ 0 \\le \\theta \\le 2\\pi}} (1 - r^2)\\, r\\, dr\\, d\\theta = \\int_0^1 (r - r^3)\\, dr \\cdot \\int_0^{2\\pi} d\\theta \\\\\n&= \\left[ \\frac{r^2}{2} - \\frac{r^4}{4} \\right]_0^1 \\cdot 2\\pi = \\frac{\\pi}{2}\n\\end{aligned}\n$$\n\n**(2)** På $L$ är $z = 1$ och\n\n$$\n\\hat{N}\\, dS = \\pm\\begin{bmatrix} -\\partial z/\\partial x \\\\ -\\partial z/\\partial y \\\\ 1 \\end{bmatrix} dx\\, dy = (+)\\begin{bmatrix} 0 \\\\ 0 \\\\ 1 \\end{bmatrix} dx\\, dy\n$$\n\noch\n\n<!-- s. 15 -->\n$$\n\\begin{aligned}\n\\iint_L \\bar{F} \\cdot \\hat{N}\\, dS &= \\iint_E \\begin{bmatrix} e^{y+1} \\\\ 4e^{x \\cdot 1} \\\\ 1^2 + 2 \\end{bmatrix} \\cdot \\begin{bmatrix} 0 \\\\ 0 \\\\ 1 \\end{bmatrix} dx\\, dy \\\\\n&= \\iint_E 3\\, dA = 3\\pi \\cdot 1^2 = 3\\pi\n\\end{aligned}\n$$\n\nTill sist är, enligt $(\\ast)$,\n\n$$\n\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS = \\frac{\\pi}{2} - 3\\pi = -\\frac{5\\pi}{2}\n$$",
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "13–15"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS = \\frac{\\pi}{2} - 3\\pi = -\\frac{5\\pi}{2}$",
+      "korrekt_md": "$-\\dfrac{5\\pi}{2}$",
+      "maskinlasbart": "-5*pi/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 15, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-05-29_u6.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-05-29_u6.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nFlödet beräknas som en direkt numerisk ytintegral över konen (scipy, normalen $(r\\cos\\theta, r\\sin\\theta, -r)$ som pekar bort från axeln), alltså utan Gauss sats och lock. Resultatet är $-7.853981634 = -5\\pi/2$. Det bekräftar också tolkningen att \"utåtriktad\" här betyder att normalen har negativ $z$-komponent.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "flodesintegral",
+      "gauss-sats"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "sluta-ytan-gauss",
+      "div-dodar-fula-komponenter"
+    ],
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats efter att konen slutits med ett lock."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Flödet genom locket z = 1 med uppåtriktad normal räknas direkt."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Trippelintegralen av div F = 2z över kroppen räknas i cylindriska koordinater."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "17.4"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "17.4 Example (s. 954), övn. 11 (s. 956)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Flöde genom en öppen konyta, beräknat med Gauss sats och ett lock. Typerna är `flodesintegral` och `gauss-sats`.\n- **Knep:**\n  - `sluta-ytan-gauss`: konen sluts med locket $L$ ($z = 1$).\n  - `div-dodar-fula-komponenter`: $e^{y+z}$ (beror inte på $x$) och $4e^{xz}$ (beror inte på $y$) försvinner i divergensen, som blir $2z$.\n- **Konstruktion:**\n  - På locket är $F_3 = z^2 + 2 = 3$ konstant, så locket ger $3\\pi$.\n  - Divergensintegralen ger $\\pi/2$, och svaret blir $\\pi/2 - 3\\pi = -5\\pi/2$, alltså negativt.\n  - Ledningen säger uttryckligen: \"*Ledning:* Gauss sats kan underlätta beräkningen.\"\n\n- **Adams:** 17.4 Example (s. 954), övn. 11 (s. 956), alltså `liknande-ide`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2026-01-13_u7",
+        "typ": "samma-objekt",
+        "not_md": "Konytan $z = \\sqrt{x^2 + y^2}$ med Gauss sats och lock (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "typ": "samma-mall",
+        "not_md": "Gauss sats med lock eller botten: \"*Ledning:* Gauss sats kan underlätta beräkningen.\" **ordagrant**. Konstant term i $F_3$. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 66.7,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 2,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 13 av 18 (lättast = 1), kriteriesumma 6/10. Flöde genom en kon med Gauss sats: slut med locket, divergensen $2z$ integreras över konkroppen och lockets flöde dras ifrån. Ledningen ger metoden, men orienteringen (utåt på konen, uppåt på locket) och tecknet i slutsteget är fällor.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "Flöde genom Y = -5π/2",
+    "svar_omraknat": "-5π/2",
+    "svarsform": "π-multipel (rationell)",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "6",
+        "svar_md": "Flöde genom $Y$ $= -\\frac{5\\pi}{2}$",
+        "kalla": "tentor optimerade/M0068M_maj_26.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-05-29_u6.md",
+        "sha256": "f52788bd571b8a6e95472bf0d8a20dc36ecfefcb5748752d69a068830fa87441"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_maj_26.md",
+        "sha256": "7d6df4743ffe8ffa5920ddac2c32f4e28e8266ee54d46e7e630ef95f21b3aeac"
+      },
+      {
+        "fil": "tentor optimerade/2026-05-29 M0055M.md",
+        "sha256": "0387acceca4a87f93539655dfb824588e6b0c1fbbfa4b81316025d0f5ebd2433"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

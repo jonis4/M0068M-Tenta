@@ -1,0 +1,187 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-01-09_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-01-09",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 4,
+  "titel": "Kritiska punkter till $xye^{-x-y}$",
+  "kort": "Bestäm och klassificera kritiska punkter",
+  "uppgift": {
+    "text_md": "Bestäm och klassificera samtliga kritiska punkter till\n\n$$\nf(x, y) = xye^{-x-y}.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$f(x, y) = xye^{-x-y}$. Kritiska punkter:\n\n$$\n\\begin{cases}\nf_x = 1 \\cdot ye^{-x-y} + xy(-e^{-x-y}) = y(1 - x)e^{-x-y} = 0 \\\\\nf_y = x \\cdot 1 \\cdot e^{-x-y} + xy(-e^{-x-y}) = x(1 - y)e^{-x-y} = 0\n\\end{cases}\n\\implies\n\\begin{cases} y(1 - x) = 0 & (1) \\implies \\boxed{y = 0} \\text{ eller } \\boxed{x = 1} \\\\ x(1 - y) = 0 & (2) \\end{cases}\n$$\n\nAntag $y = 0$ i (2) $\\implies \\boxed{x = 0}$. Antag $x = 1$ i (2) ger $\\boxed{y = 1}$. Således har $f$ 2 st. k.p. $(0, 0)$ och $(1, 1)$.\n\n**Klassificering:**\n\n$$\n\\begin{cases}\nf_{xx} = y \\cdot (-1)e^{-x-y} + y(1 - x)(-e^{-x-y}) = -y(2 - x)e^{-x-y} \\\\\nf_{xy} = f_{yx} = 1 \\cdot (1 - x)e^{-x-y} + y(1 - x)(-e^{-x-y}) = (1 - x)(1 - y)e^{-x-y} \\\\\nf_{yy} = x \\cdot (-1)e^{-x-y} + x(1 - y)(-e^{-x-y}) = -x(2 - y)e^{-x-y}\n\\end{cases}\n$$\n\n$\\implies$ Hessian:\n\n$$\nD^2 f(x, y) = e^{-x-y}\\begin{pmatrix} -y(2 - x) & (1 - x)(1 - y) \\\\ (1 - x)(1 - y) & -x(2 - y) \\end{pmatrix}\n$$\n\nKlassificering av $(0, 0)$:\n\n$$\nD^2 f(0, 0) = e^0\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix} \\implies Q(h, k) = 2hk \\ (\\text{kvadratisk form, växlar tecken})\n$$\n\n$\\implies \\boxed{(0, 0) \\text{ är en sadelpunkt}}$\n\nKlassificering av $(1, 1)$:\n\n$$\nD^2 f(1, 1) = e^{-2}\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix} \\implies Q(h, k) = e^{-2}(-h^2 - k^2)\n$$\n\n<!-- s. 10 -->\nEftersom $Q(h, k) < 0$ för alla $(h, k) \\ne (0, 0)$ så är $\\boxed{(1, 1) \\text{ ett lok. max.}}$\n\n> **Svar:** $(0, 0)$ sadelpunkt, $(1, 1)$ lok. max.",
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "9–10"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$(0, 0)$ sadelpunkt, $(1, 1)$ lok. max.",
+      "korrekt_md": "$(0, 0)$ är en sadelpunkt och $(1, 1)$ är en lokal maximipunkt (med $f(1, 1) = e^{-2}$).",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 10, första raderna (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-01-09_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-01-09_u3.py`.\n\nKlassificeringen görs med Hessianens egenvärden.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kritiska-punkter-klassificering"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter klassificeras med Hessianens kvadratiska form."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "14.1 Example (s. 776): f = xy e^{-(x²+y²)/2}",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kritiska punkter till $xye^{-x-y}$ och klassificering med Hessian.\n- **Konstruktion:** faktoriseringen $y(1 - x)$ och $x(1 - y)$ ger $(0, 0)$ (sadel, $Q = 2hk$) och $(1, 1)$ (max, diagonal Hessian).\n\n- **Adams:** 14.1 Example (s. 776): f = xy e^{-(x²+y²)/2}, alltså `liknande-ide`. Produkt av ett polynom och en exponentialfunktion. Klassificering. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-03-14_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-05-28_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-01-14_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-10-21_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-01-13_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Kritiska punkter till $xye^{-x-y}$: produktregeln med exponentialfaktor ger två punkter, $(0,0)$ och $(1,1)$. Hessianen i $(0,0)$ har nollor på diagonalen ($Q = 2hk$), vilket kräver att man ser teckenväxlingen. Mindre räkning än okt u2 (b), som har två exponentialklassificeringar och en riktningsderivata.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$(0,0)$ sadelpunkt, $(1,1)$ lokalt max",
+    "svar_omraknat": "(0, 0) sadel, (1, 1) lokalt max",
+    "svarsform": "punkter med typ",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3",
+        "svar_md": "$(0,0)$ sadelpunkt, $(1,1)$ lokalt max",
+        "kalla": "tentor optimerade/tenta240109_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-01-09_u3.md",
+        "sha256": "48c84755bf6ec0f5c4f60cf4d44a1c31e1668f745fbe310ed3f012fd57173714"
+      },
+      {
+        "fil": "tentor optimerade/tenta240109_losn.md",
+        "sha256": "d8f7913bd3317d53301d7cc1bba9ec82aad9969d8ba28e1d7228b67f3487bb08"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

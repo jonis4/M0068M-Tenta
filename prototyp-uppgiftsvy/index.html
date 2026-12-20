@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M0068M Tentaträning</title>
+  <script>
+    // Valt tema sätts innan sidan ritas, så att den inte blinkar till i fel färg.
+    try { var t = localStorage.getItem("m0068m.tentasida.tema"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../sida/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../sida/style.css?v=pu3"><link rel="stylesheet" href="prototyp.css?v=pu4">
+</head>
+<body>
+  <a class="hoppa" href="#app">Hoppa till innehållet</a>
+  <header class="topp">
+    <nav class="huvudnav" aria-label="Huvudnavigering">
+      <a href="#/hem" data-meny="hem">Hem</a>
+      <a href="#/uppgifter/kapitel" data-meny="kapitel">Kapitel</a>
+      <a href="#/uppgifter/tentan" data-meny="tentan">Tentan</a>
+      <a href="#/uppgifter/kalla" data-meny="kalla">Uppgifter</a>
+      <a href="#/schema" data-meny="schema">Schema</a>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer id="sidfot" class="sidfot"></footer>
+
+  <dialog id="hjalp" class="hjalp" aria-labelledby="hjalp-rubrik"></dialog>
+
+  <noscript>Sidan behöver JavaScript.</noscript>
+
+  <!-- Uppgiftsdatan byggs av ../build.py och ändras aldrig härifrån (AI/backend.md §0). -->
+  <script src="../dist/uppgiftsbank.js?v=pu3"></script>
+  <script src="../dist/kursdata.js?v=pu3"></script>
+  <script src="../dist/strategi.js?v=pu3"></script>
+  <script src="../sida/vendor/katex/katex.min.js"></script>
+  <script src="../sida/js/text.js?v=pu3"></script>
+  <script src="../sida/js/bank.js?v=pu3"></script>
+  <script src="../sida/js/status.js?v=pu3"></script>
+  <script src="../sida/js/sparfil.js?v=pu3"></script>
+  <script src="../sida/figurer/figurer.js?v=pu3"></script>
+  <script src="../sida/js/delar.js?v=pu3"></script>
+  <script src="../sida/js/filter.js?v=pu3"></script>
+  <script src="../sida/js/kurs.js?v=pu3"></script>
+  <script src="../sida/js/vyer/uppgifter.js?v=pu3"></script>
+  <script src="../sida/js/vyer/hem.js?v=pu3"></script>
+  <script src="../sida/js/vyer/kalla.js?v=pu3"></script>
+  <script src="../sida/js/vyer/kapitel.js?v=pu3"></script>
+  <script src="../sida/js/vyer/tentan.js?v=pu3"></script>
+  <script src="../sida/js/vyer/schema.js?v=pu3"></script>
+  <script src="../sida/js/vyer/uppgift.js?v=pu3"></script>
+  <script src="../sida/js/vyer/tentalage.js?v=pu3"></script>
+  <script src="../sida/js/vyer/installningar.js?v=pu3"></script>
+  <script src="../sida/js/vyer/strategi.js?v=pu3"></script>
+  <script src="prototyp.js?v=pu4"></script>
+  <script src="prototyp-tenta.js?v=pu4"></script>
+  <script src="../sida/js/router.js?v=pu3"></script>
+  <script src="../sida/js/hjalp.js?v=pu3"></script>
+</body>
+</html>

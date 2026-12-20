@@ -1,0 +1,66 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-08-29, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Tangentplan till nivåyta och tangentvektor till en skärningskurva",
+  "kort": "Tangentplan + tangentvektor till skärningskurva (kryssprodukt)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$3x - 2y + 2z = 1$",
+      "korrekt_md": "$3x - 2y + 2z = 1$",
+      "maskinlasbart": "Eq(3*x - 2*y + 2*z, 1)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "s. 5, inramat under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\begin{pmatrix} 2 \\\\ 6 \\\\ 3 \\end{pmatrix}$",
+      "korrekt_md": "$\\mathbf{v} = (2, 6, 3)$, eller en nollskild multipel av den.",
+      "maskinlasbart": "[2, 6, 3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 5, understruket under b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåytan; tangentvektorn till skärningskurvan är vinkelrät mot båda ytornas normaler."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. (a) Tangentplan till en nivåyta via gradienten. (b) Tangentvektor till skärningskurvan med ett plan, som kryssprodukten av de två normalerna. Kort och rutinartat; maj u3 har samma tema men en parameterfälla och fler steg.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2
+    }
+  }
+}

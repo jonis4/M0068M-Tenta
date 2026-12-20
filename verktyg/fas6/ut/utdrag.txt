@@ -1,0 +1,5 @@
+M0055M_2024-03-14_u4 b|1: del av en längre formel, avklippt mitt i ett led
+    utdrag: '$\\int_1^2 \\int_{1/2}^{1/y} ye^{xy}\\, dx\\, dy$'
+    i lösningen: '4. $$ I = \\int_1^2 \\int_{1/2}^{1/y} ye^{xy}\\, dx\\, dy = 2e^{1/2} - e. $$'
+    FÖRKLARING: Deluppgift (b) frågar bara efter integralen med omvänd integrationsordning. Värdet ”= 2e^{1/2} − e” som följer i lösningen är svaret på en annan deluppgift.
+303 utdrag lästa, 1 flaggade, 0 oförklarade, 0 inaktuella förklaringar []

@@ -1,0 +1,137 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-01-13_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-01-13",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 4,
+  "titel": "Största och minsta värde av en linjär funktion på en sfär",
+  "kort": "Lagrange: extremvärden på sfär",
+  "uppgift": {
+    "text_md": "Bestäm största och minsta värdet av målfunktionen\n\n$$\nf(x, y, z) = 2x + y - 2z,\n$$\n\nunder bivillkoret $x^2 + y^2 + z^2 = 9$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0055M_260113",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "saknas",
+    "form": null,
+    "rubrik": "Ingen officiell lösning",
+    "text_md": null,
+    "kallor": []
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": null,
+      "korrekt_md": "Största värdet är $f(2, 1, -2) = 9$ och minsta värdet är $f(-2, -1, 2) = -9$.",
+      "maskinlasbart": "[9, -9]",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-01-13_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-01-13_u3.py`.\n\nDet finns ingen officiell lösning. Resultatet är omräknat med Lagrange.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "lagrange-bivillkor"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor med Lagranges metod."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": null
+  },
+  "bok": {
+    "adams_md": "14.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Lagranges metod: en linjär målfunktion på sfären $x^2 + y^2 + z^2 = 9$.\n- **Konstruktion:** normalen $(2, 1, -2)$ har längden $3$ (pythagoreisk), så extrempunkterna blir $\\pm(2, 1, -2)$ och värdena $\\pm 9$.\n\n- **Adams:** 14.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Max och min av en linjär funktion på sfären $x^2 + y^2 + z^2 = 9$: Lagrange ger $(x, y, z) \\parallel (2, 1, -2)$ direkt, och värdena blir $\\pm 9$. Kort; lättare än max/min på område (maj u1, aug u2).",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "saknas",
+    "svar_omraknat": "max 9 i (2, 1, -2), min -9 i (-2, -1, 2)",
+    "svarsform": "heltal (med punkter)",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-01-13_u3.md",
+        "sha256": "5ac7a7f2234702da849a3af8dc35f33917d4d746cf0229f6813d41676c5dadc3"
+      },
+      {
+        "fil": "tentor optimerade/M0055M 260113.md",
+        "sha256": "39546260c105b2b9c5c4d6e8b8a8c1bce0df55601beb470bfc27130babb737ca"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

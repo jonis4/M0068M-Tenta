@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-10-21, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritisk punkt för en funktion med logaritm",
+  "kort": "Kritisk punkt + klassificering",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Funktionen har en kritisk punkt $(1/2, 2)$ som är ett lokalt minimum.",
+      "korrekt_md": "Den enda kritiska punkten är $\\left(\\tfrac12, 2\\right)$, och den är en lokal minimipunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 5, svar 2"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter och klassificering med andraderivatorna."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. En kritisk punkt till $xy + 2x - \\ln(x^2y)$: systemet ger $(\\tfrac12, 2)$, och hessianen visar att det är ett minimum. Fällan är definitionsmängden ($y > 0$). Ungefär som (b) i maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

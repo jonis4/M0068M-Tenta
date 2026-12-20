@@ -1,0 +1,73 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M 2026-10-20, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Flöde genom halvsfär med Gauss sats",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}_Y\\, dS = 12\\pi$",
+      "korrekt_md": "$12\\pi$",
+      "maskinlasbart": "12*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 8, sista raden (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats efter att halvsfären slutits med bottenskivan."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Flödet genom bottenskivan med nedåtriktad normal räknas direkt."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Trippelintegralen av div F = 2z över halvkulan räknas i cylindriska koordinater."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 38.9,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 8 av 18 (lättast = 1), kriteriesumma 5/10. Flöde genom en halvsfär med Gauss sats: slut med bottenskivan, divergensen $2z$ integreras i cylindriska koordinater, och bottenflödet räknas med nedåtriktad normal. Ledningen talar om att Gauss ska användas, vilket sänker insiktskravet. Bottenintegralen är enkel (konstant integrand).",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

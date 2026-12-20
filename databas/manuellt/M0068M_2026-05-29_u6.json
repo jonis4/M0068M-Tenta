@@ -1,0 +1,241 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Flöde genom kon med Gauss sats",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS = \\frac{\\pi}{2} - 3\\pi = -\\frac{5\\pi}{2}$",
+      "korrekt_md": "$-\\dfrac{5\\pi}{2}$",
+      "maskinlasbart": "-5*pi/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 15, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats efter att konen slutits med ett lock."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Flödet genom locket z = 1 med uppåtriktad normal räknas direkt."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Trippelintegralen av div F = 2z över kroppen räknas i cylindriska koordinater."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "1 på z-axeln.",
+          "vy": "Snett ovanifrån: z uppåt, y åt höger, x snett nedåt vänster."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Skiss 1: konen Y med spetsen i origo och öppningen vid z = 1.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön, med inre linjer",
+            "orientering": null,
+            "ekvation_md": "$z = \\sqrt{x^2 + y^2},\\ z \\le 1$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Skiss 1: utåtriktad normal N̂ från konytan snett nedåt höger.",
+            "exakthet": "ungefarlig",
+            "stil": "mörk, pilspets",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 1: skivan E i xy-planet under konen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 1$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 1: lodräta linjer från konens kant ned till skivan E.",
+            "exakthet": "ungefarlig",
+            "stil": "röd",
+            "orientering": null
+          },
+          {
+            "slag": "yta",
+            "beskrivning": "Skiss 2 (mindre, till höger): konen med locket L upptill och kroppen K inuti.",
+            "exakthet": "ungefarlig",
+            "stil": "grön kon, rött lock, röda linjer från spetsen",
+            "orientering": null
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Skiss 2: axlarna x, y, z.",
+            "exakthet": "ungefarlig",
+            "stil": "grön",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z",
+            "placering": "z-axeln (båda skisserna)"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "1",
+            "placering": "på z-axeln, skiss 1"
+          },
+          {
+            "text": "Y",
+            "placering": "till höger om konen, med böjd pil"
+          },
+          {
+            "text": "N̂",
+            "placering": "vid normalen, skiss 1"
+          },
+          {
+            "text": "E",
+            "placering": "under skivan, röd"
+          },
+          {
+            "text": "L",
+            "placering": "vid locket, skiss 2, röd"
+          },
+          {
+            "text": "K",
+            "placering": "skiss 2, med pil in i konen"
+          }
+        ],
+        "syns_i_figuren": [
+          "konen med en utåtriktad normal",
+          "skivan E rödskrafferad",
+          "en andra, mindre skiss med lock L och kropp K"
+        ],
+        "harlett": [
+          "konens ekvation (ur uppgiften)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l2",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett ovanifrån."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Konen med locket, locket skrafferat.",
+            "exakthet": "ungefarlig",
+            "stil": "grön",
+            "orientering": null
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "N̂ på locket, rakt uppåt.",
+            "exakthet": "ungefarlig",
+            "stil": "röd, pilspets",
+            "orientering": "uppåt (utåt från kroppen)"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "N̂ på konytan, snett nedåt-utåt (höger).",
+            "exakthet": "ungefarlig",
+            "stil": "röd/mörk, pilspets",
+            "orientering": "utåt från kroppen"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "N̂",
+            "placering": "ovanför locket, röd"
+          },
+          {
+            "text": "N̂",
+            "placering": "vid konytans normal, röd"
+          }
+        ],
+        "syns_i_figuren": [
+          "två utåtriktade normaler: uppåt på locket och snett nedåt på konen"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 66.7,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 2,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 13 av 18 (lättast = 1), kriteriesumma 6/10. Flöde genom en kon med Gauss sats: slut med locket, divergensen $2z$ integreras över konkroppen och lockets flöde dras ifrån. Ledningen ger metoden, men orienteringen (utåt på konen, uppåt på locket) och tecknet i slutsteget är fällor.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

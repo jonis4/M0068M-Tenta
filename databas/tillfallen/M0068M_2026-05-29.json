@@ -1,0 +1,80 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-05-29",
+  "kategori": "stromberg",
+  "typ": "tenta",
+  "namn": "Tenta 29 maj 2026",
+  "kurs": "M0068M",
+  "datum": "2026-05-29",
+  "datum_not": null,
+  "kurskoder_forsattsblad": [],
+  "jourhavande_ordagrant": null,
+  "antal_uppgifter": 6,
+  "totalpoang": 30,
+  "betygsgranser": null,
+  "skrivtid_h": null,
+  "hjalpmedel": null,
+  "uppgifter": [
+    "M0068M_2026-05-29_u1",
+    "M0068M_2026-05-29_u2",
+    "M0068M_2026-05-29_u3",
+    "M0068M_2026-05-29_u4",
+    "M0068M_2026-05-29_u5",
+    "M0068M_2026-05-29_u6"
+  ],
+  "alternativa_uppgifter": [
+    "M0072M_2026-05-29_u6"
+  ],
+  "fragedokument": [
+    {
+      "dokument": "M0068M_maj_26",
+      "sidor": "1–2"
+    },
+    {
+      "dokument": "2026-05-29_M0055M",
+      "sidor": "4–5"
+    }
+  ],
+  "losningsdokument": [
+    {
+      "dokument": "M0068M_maj_26",
+      "sidor": "3–15"
+    }
+  ],
+  "losning_typ": "officiell",
+  "forfattare": {
+    "uppgifter": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losningar": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "ai": null,
+  "beskrivning_md": "Thomas Strömbergs M0068M-tenta. Uppgifterna finns både i klassrummets fil och i LTU-arkivets kopia (identiska).",
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Försättsblad saknas i materialet, så kurskoder, betygsgränser, skrivtid och hjälpmedel är okända för just den här tentan."
+    },
+    {
+      "typ": "alternativ-uppgift",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "LTU-arkivets digitala version har en alternativ uppgift 6 för M0072M (lärarutbildning)."
+    },
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Det digitala tentasystemet anger \"Totalpoäng: 10\" för varje uppgift, medan uppgifts-pdf:en anger 5 p."
+    }
+  ],
+  "osakert": []
+}

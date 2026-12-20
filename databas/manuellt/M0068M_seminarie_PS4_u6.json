@@ -1,0 +1,156 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 4, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegral runt en triangel med Greens sats",
+  "kort": "Greens sats: 2 · arean av triangeln",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\oint_C (x - y)\\, dx + (x + y)\\, dy = 7$",
+      "korrekt_md": "$7$",
+      "maskinlasbart": "7",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "ark 7, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Greens sats ger ∬2 dA, alltså dubbla arean av triangeln."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen (1, 3) och (−2, 1) är utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "stracka",
+            "beskrivning": "Triangelns tre sidor, kurvan C.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "ljusblå",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                -2,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen (0, 0), (1, 3) och (−2, 1).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                -2,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "pil",
+            "beskrivning": "En pil från etiketten C till sidan mellan (0, 0) och (1, 3).",
+            "exakthet": "ungefarlig",
+            "stil": "ljusblå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(1,3)",
+            "placering": "till höger om övre hörnet"
+          },
+          {
+            "text": "(−2,1)",
+            "placering": "till vänster om vänstra hörnet"
+          },
+          {
+            "text": "C",
+            "placering": "till höger, med pil mot sidan från origo till (1, 3)"
+          },
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "ofylld triangel med ett hörn i origo",
+          "etiketten C med pil"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Orienteringen är inte utritad; \"moturs\" står i texten. Origo saknar etikett."
+        ],
+        "kontrollerad_mot": "PS4.pdf s. 3, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med en ofylld triangel med hörnen $(0, 0)$, $(1, 3)$ och $(-2, 1)$; de två senare är utskrivna. Triangelns rand är kurvan $C$, och etiketten $C$ har en pil mot sidan mellan origo och $(1, 3)$. Orienteringen är inte utritad (texten säger moturs)."
+    }
+  ],
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. $\\oint_C (x - y)\\, dx + (x + y)\\, dy$ runt triangeln med hörn $(0, 0)$, $(1, 3)$ och $(-2, 1)$. Tipset nämner Greens sats; integranden blir konstant $2$, så svaret är $2 \\cdot \\tfrac72 = 7$ via triangelns area. Klart lättare än Green-ankarna maj u5 och aug u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

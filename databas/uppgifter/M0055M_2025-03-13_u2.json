@@ -1,0 +1,177 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-03-13_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-03-13",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Taylorpolynom av ordning två för en funktion med logaritm",
+  "kort": "Taylorpolynom av ordning två",
+  "uppgift": {
+    "text_md": "Bestäm taylorpolynomet av ordning två till\n\n$$\nf(x, y) = \\ln(x + y) + x^2 - y\n$$\n\nkring punkten $P = (-1/2, 3/2)$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250313_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**2.** Taylorpolynom av ordning två:\n\n$$\n\\begin{aligned}\np(x, y) &= f(P) + f_x(P)h + f_y(P)k + \\frac{1}{2}\\left( f_{xx}(P)h^2 + 2f_{xy}(P)hk + f_{yy}(P)k^2 \\right) \\\\\n&= -\\frac{5}{4} + \\frac{1}{2}\\left( h^2 - 2hk - k^2 \\right),\n\\end{aligned}\n$$\n\ndär $h = x + 1/2$ och $k = y - 3/2$.",
+    "kallor": [
+      {
+        "dokument": "tenta250313_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$-\\frac{5}{4} + \\frac{1}{2}\\left( h^2 - 2hk - k^2 \\right),$\n\ndär $h = x + 1/2$ och $k = y - 3/2$.",
+      "korrekt_md": "$p(x, y) = -\\tfrac54 + \\tfrac12\\left(h^2 - 2hk - k^2\\right)$ med $h = x + \\tfrac12$, $k = y - \\tfrac32$",
+      "maskinlasbart": "-Rational(5, 4) + ((x + Rational(1, 2))**2 - 2*(x + Rational(1, 2))*(y - Rational(3, 2)) - (y - Rational(3, 2))**2)/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 6, svar 2"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-03-13_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-03-13_u2.py`.\n\nTaylorserien räknas med sympy. Skillnaden mot svaret är $0$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "taylorutveckling"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.9",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Taylorpolynom av ordning två kring en punkt."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "13.9: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Taylorpolynom av ordning två.\n- **Konstruktion:** funktionen och punkten är samma som i M0055M 2025-01-14 u3 (en kritisk punkt). Därför saknas förstagradstermer.\n\n- **Adams:** 13.9: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": {
+    "av": null,
+    "kopierad_till": [
+      "M0068M_seminarie_PS2_u2"
+    ],
+    "grad": "ordagrann",
+    "not_md": "Uppgiften har kopierats till problemseminarium 2, uppgift 2."
+  },
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2025-01-14_u3",
+        "typ": "samma-objekt",
+        "not_md": "$f = \\ln(x + y) + x^2 - y$, punkten $(-1/2, 3/2)$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS2_u2",
+        "typ": "samma-objekt",
+        "not_md": "$f = \\ln(x + y) + x^2 - y$, punkten $(-1/2, 3/2)$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS2_u4",
+        "typ": "samma-objekt",
+        "not_md": "$f = \\ln(x + y) + x^2 - y$, punkten $(-1/2, 3/2)$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Taylorpolynom av ordning två kring $(-\\tfrac12, \\tfrac32)$: fem partiella derivator av $\\ln(x + y) + x^2 - y$ i punkten och insättning i formeln. Mekaniskt utan knep; lättare än maj u2, som också kräver klassificering.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "kopia",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "Den här uppgiften finns också i problemseminarium 2, uppgift 2."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$p = -\\frac54 + \\frac12(h^2 - 2hk - k^2)$, $h = x + \\frac12$, $k = y - \\frac32$",
+    "svar_omraknat": "-5/4 + (h² - 2hk - k²)/2",
+    "svarsform": "polynom",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2",
+        "svar_md": "$p = -\\frac54 + \\frac12(h^2 - 2hk - k^2)$, $h = x + \\frac12$, $k = y - \\frac32$",
+        "kalla": "tentor optimerade/tenta250313_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-03-13_u2.md",
+        "sha256": "3e5831a88afc983b7c5d64c0f3cbd147f39d669c6638f493e56cd18877ab178b"
+      },
+      {
+        "fil": "tentor optimerade/tenta250313_svar.md",
+        "sha256": "94749c9fc2fcd721cc5873a50ce512c5f9ab5fd10aa2344bba97f0689138c54a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,314 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-10-23_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-10-23",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Kritiska punkter ur nivåkurvor och största/minsta värde på en skiva",
+  "kort": "Visa kritiska punkter + största/minsta värde på cirkelskiva",
+  "uppgift": {
+    "text_md": "<!-- s. 2 -->\n> **[Figur: nivåkurvor till $f$]** Konturplot i färg (färgskala från blått till rött, ca $-0.45$ till $0.45$). Två kritiska punkter är markerade med prickar: en i övre högra delen (centrum för slutna nivåkurvor i det röda området, alltså maximum) och en i nedre vänstra delen (centrum för slutna nivåkurvor i det blå området, alltså minimum). Övriga nivåkurvor är bågar som går diagonalt mellan dem.\n\nFunktionen\n\n$$\nf(x, y) = \\frac{3x + 4y}{x^2 + y^2 + 25}\n$$\n\nhar två st kritiska punkter, vilket framgår av nivåkurvorna (se figur ovan).\n\n- (a) Visa att $(3, 4)$ och $(-3, -4)$ är kritiska punkter till $f$. (2 p)\n- (b) Bestäm det största och minsta värde som $f$ antar på området $D:\\ x^2 + y^2 \\le 100$. (3 p)",
+    "ingress_md": "<!-- s. 2 -->\n> **[Figur: nivåkurvor till $f$]** Konturplot i färg (färgskala från blått till rött, ca $-0.45$ till $0.45$). Två kritiska punkter är markerade med prickar: en i övre högra delen (centrum för slutna nivåkurvor i det röda området, alltså maximum) och en i nedre vänstra delen (centrum för slutna nivåkurvor i det blå området, alltså minimum). Övriga nivåkurvor är bågar som går diagonalt mellan dem.\n\nFunktionen\n\n$$\nf(x, y) = \\frac{3x + 4y}{x^2 + y^2 + 25}\n$$\n\nhar två st kritiska punkter, vilket framgår av nivåkurvorna (se figur ovan).\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Visa att $(3, 4)$ och $(-3, -4)$ är kritiska punkter till $f$. (2 p)",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm det största och minsta värde som $f$ antar på området $D:\\ x^2 + y^2 \\le 100$. (3 p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: nivåkurvor till $f$]** Konturplot i färg (färgskala från blått till rött, ca $-0.45$ till $0.45$). Två kritiska punkter är markerade med prickar: en i övre högra delen (centrum för slutna nivåkurvor i det röda området, alltså maximum) och en i nedre vänstra delen (centrum för slutna nivåkurvor i det blå området, alltså minimum). Övriga nivåkurvor är bågar som går diagonalt mellan dem.",
+      "beskrivning_md": "Nivåkurvor till $f$ i en fylld konturplot (färgskala från blått, ungefär $-0{,}5$, till rött, ungefär $0{,}5$; skalstreck $-0{,}4$ till $0{,}4$). Två punkter är markerade: en uppe till höger i mitten av slutna nivåkurvor i det röda området (maximum) och en nere till vänster i mitten av slutna nivåkurvor i det blå området (minimum). Övriga nivåkurvor är bågar som går diagonalt mellan dem. Plotten saknar axlar.",
+      "rekonstruktion": {
+        "typ": "nivakurvor",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": false,
+          "skalstreck": "Inga axlar eller skalstreck i plotten; färgskalan till höger har skalstrecken −0,4, −0,3, …, 0,4."
+        },
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Fylld konturplot med svarta nivåkurvor; färgen går från mörkblått (lägst) nere till vänster till mörkrött (högst) uppe till höger.",
+            "exakthet": "ungefarlig",
+            "stil": "färgskala blå–cyan–grön–gul–röd",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Maximipunkten, svart prick mitt i slutna nivåkurvor i det mörkröda området, uppe till höger.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart prick",
+            "orientering": null,
+            "koordinater": [
+              3,
+              4
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Minimipunkten, svart prick mitt i slutna nivåkurvor i det mörkblå området, nere till vänster.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart prick",
+            "orientering": null,
+            "koordinater": [
+              -3,
+              -4
+            ]
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Övriga nivåkurvor är bågar som går diagonalt (uppifrån vänster nedåt höger) mellan de två områdena.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta, tunna",
+            "orientering": null
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Färgskala till höger om plotten.",
+            "exakthet": "ungefarlig",
+            "stil": "stapel från mörkblått (nederst) till mörkrött (överst)",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "0.4",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0.3",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0.2",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0.1",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "-0.1",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "-0.2",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "-0.3",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "-0.4",
+            "placering": "färgskalan"
+          }
+        ],
+        "syns_i_figuren": [
+          "konturplot med två markerade extrempunkter",
+          "färgskala med skalstreck −0,4 till 0,4"
+        ],
+        "harlett": [
+          "punkternas koordinater (ur uppgiften; mätning i bilden stämmer med ett utsnitt ungefär −10 ≤ x, y ≤ 10)",
+          "att färgskalans ändar ligger nära ±0,5 = f(±3, ±4)"
+        ],
+        "osakert": [
+          "Plottens exakta utsnitt går inte att läsa, eftersom axlarna saknas."
+        ],
+        "kontrollerad_mot": "tenta241023_svar.pdf s. 2, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta241023_svar",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**3.** a) $\\nabla f = f_x\\,\\mathbf{i} + f_y\\,\\mathbf{j}$, där\n\n$$\n\\begin{aligned}\nf_x(x, y) &= \\frac{3(x^2 + y^2 + 25) - (3x + 4y)2x}{(x^2 + y^2 + 25)^2} \\\\\nf_y(x, y) &= \\frac{4(x^2 + y^2 + 25) - (3x + 4y)2y}{(x^2 + y^2 + 25)^2}.\n\\end{aligned}\n$$\n\nInsättning visar att $\\nabla f(3, 4) = \\nabla f(-3, -4) = \\mathbf{0}$.\n\nb) Värdena i de kritiska punkterna är $f(3, 4) = \\frac{1}{2}$ och $f(-3, -4) = -\\frac{1}{2}$. Singulära punkter saknas. På randen $x^2 + y^2 = 100$ antar $f$ samma värden som\n\n$$\ng(t) = \\frac{2}{25}(3\\cos t + 4\\sin t) \\quad (0 \\le t \\le 2\\pi), \\qquad g_{\\max} = \\frac{2}{5}, \\quad g_{\\min} = -\\frac{2}{5}.\n$$\n\nAlltså $f_{\\max} = \\frac{1}{2}$ och $f_{\\min} = -\\frac{1}{2}$.",
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "Insättning visar att $\\nabla f(3, 4) = \\nabla f(-3, -4) = \\mathbf{0}$.",
+      "korrekt_md": "Visat: med $f_x$ och $f_y$ enligt kvotregeln blir $\\nabla f(3, 4) = \\nabla f(-3, -4) = \\mathbf{0}$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 6, svar 3 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "Alltså $f_{\\max} = \\frac{1}{2}$ och $f_{\\min} = -\\frac{1}{2}$.",
+      "korrekt_md": "Största värdet är $f(3, 4) = \\tfrac12$ och minsta värdet är $f(-3, -4) = -\\tfrac12$.",
+      "maskinlasbart": "[1/2, -1/2]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, svar 3 b), sista meningen"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-10-23_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-10-23_u3.py`.\n\nKontrollerat med ett numeriskt rutnät över skivan.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kritiska-punkter-klassificering",
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Största och minsta värde på en sluten skiva: kritiska punkter och randen (parametriserad cirkel)."
+      },
+      {
+        "id": "14.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Kritiska punkter: gradienten är noll."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "14.1, 14.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Visa att två punkter är kritiska, och bestäm max och min på skivan $x^2 + y^2 \\le 100$.\n- **Knep:** `bivillkor-forenklar-f`: på randen är nämnaren konstant $125$, så $f = \\frac{2}{25}(3\\cos t + 4\\sin t)$.\n- **Konstruktion:** pythagoreiskt: $(3, 4)$ och $|(3, 4)| = 5$. En färgad konturplot visar punkterna. Svaren är $\\pm\\frac12$.\n\n- **Adams:** 14.1, 14.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) Visa genom insättning att två givna punkter är kritiska (kvotregeln). (b) Max/min på skivan $x^2 + y^2 \\le 100$: randen parametriseras och $f$ förenklas till $\\tfrac{2}{25}(3\\cos t + 4\\sin t)$, som jämförs med de inre värdena $\\pm\\tfrac12$. Samma mall som aug u2.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(b) $f_{\\max} = \\frac12$ (i $(3,4)$), $f_{\\min} = -\\frac12$ (i $(-3,-4)$)",
+    "svar_omraknat": "(a) grad = 0 i båda punkterna; (b) max 1/2, min -1/2",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3b",
+        "svar_md": "$f_{\\max} = \\frac12$ (i $(3,4)$), $f_{\\min} = -\\frac12$ (i $(-3,-4)$)",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-10-23_u3.md",
+        "sha256": "d00ad1de93033b101b997fef65af3262a1f5a10294e5eea37037bf37df3f03ad"
+      },
+      {
+        "fil": "tentor optimerade/tenta241023_svar.md",
+        "sha256": "cca4095aa30e1da876b6abee8b1d7e57e2e8bc8088e442520d16c5f2e346d7dd"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

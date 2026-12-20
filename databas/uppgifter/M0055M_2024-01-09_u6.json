@@ -1,0 +1,368 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-01-09_u6",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-01-09",
+  "kurs": "M0055M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Konservativt fält och kurvintegral längs en krånglig parameterkurva",
+  "kort": "Konservativt fält: potential + kurvintegral (bara ändpunkterna)",
+  "uppgift": {
+    "text_md": "<!-- s. 5 -->\n> **[Figur]** Blå kurva märkt $C$ i första kvadranten, **utan riktningspilar**. Två ändpunkter är markerade med prickar: en uppe till vänster och en längre till höger. Från den övre vänstra ändpunkten går kurvan nedåt-vänster, vänder nära $y$-axeln och fortsätter svagt stigande åt höger till den andra ändpunkten.\n\nLåt $\\mathbf{F}$ beteckna vektorfältet som definieras av\n\n$$\n\\mathbf{F}(x, y) = (3x^2 + y^2)\\,\\mathbf{i} + 2xy\\,\\mathbf{j}.\n$$\n\n- (a) Är $\\mathbf{F}$ konservativt eller inte? Om svaret är \"Ja\", bestäm en potential till $\\mathbf{F}$.\n- (b) Beräkna kurvintegralen\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r},\n$$\ndär $C$ är parameterkurvan\n$$\nC:\\ \\begin{cases} x = 3t(2t - 1) + (t - 1)^2 \\\\ y = t(2t - 1) + 2(t - 1)^2 \\end{cases} \\quad (0 \\le t \\le 1)\n$$\nsom genomlöps från $t = 0$ till $t = 1$.",
+    "ingress_md": "<!-- s. 5 -->\n> **[Figur]** Blå kurva märkt $C$ i första kvadranten, **utan riktningspilar**. Två ändpunkter är markerade med prickar: en uppe till vänster och en längre till höger. Från den övre vänstra ändpunkten går kurvan nedåt-vänster, vänder nära $y$-axeln och fortsätter svagt stigande åt höger till den andra ändpunkten.\n\nLåt $\\mathbf{F}$ beteckna vektorfältet som definieras av\n\n$$\n\\mathbf{F}(x, y) = (3x^2 + y^2)\\,\\mathbf{i} + 2xy\\,\\mathbf{j}.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Är $\\mathbf{F}$ konservativt eller inte? Om svaret är \"Ja\", bestäm en potential till $\\mathbf{F}$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna kurvintegralen\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r},\n$$\ndär $C$ är parameterkurvan\n$$\nC:\\ \\begin{cases} x = 3t(2t - 1) + (t - 1)^2 \\\\ y = t(2t - 1) + 2(t - 1)^2 \\end{cases} \\quad (0 \\le t \\le 1)\n$$\nsom genomlöps från $t = 0$ till $t = 1$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Blå kurva märkt $C$ i första kvadranten, **utan riktningspilar**. Två ändpunkter är markerade med prickar: en uppe till vänster och en längre till höger. Från den övre vänstra ändpunkten går kurvan nedåt-vänster, vänder nära $y$-axeln och fortsätter svagt stigande åt höger till den andra ändpunkten.",
+      "beskrivning_md": "Blå kurva märkt $C$ i första kvadranten, **utan riktningspilar**. Två ändpunkter är markerade med prickar: en uppe till vänster och en längre till höger. Från den övre vänstra ändpunkten går kurvan nedåt-vänster, vänder nära $y$-axeln och fortsätter svagt stigande åt höger till den andra ändpunkten.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              3.6
+            ],
+            "y": [
+              0,
+              2.6
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå, heldragen",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$x = 3t(2t - 1) + (t - 1)^2,\\ y = t(2t - 1) + 2(t - 1)^2,\\ 0 \\le t \\le 1$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna markerade med prickar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Kurvans vänstra vändpunkt nära y-axeln, ungefär (0,11; 0,98) (t = 5/14).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "C",
+            "placering": "inne i kurvans båge, ljusblå, med pil mot kurvans nedre del"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå kurva från en prick uppe till vänster ned mot y-axeln och sedan svagt stigande åt höger till en prick",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "ändpunkternas koordinater (1, 2) och (3, 1) och vändpunkten (ur parametriseringen); mätning i bilden ger samma skala i båda leden"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 5, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "5"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Kurvan $C$ från $(1, 2)$ till $(3, 1)$.",
+      "beskrivning_md": "Kurvan $C$ från $(1, 2)$ till $(3, 1)$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Ändpunkternas koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C från (1, 2) ned åt vänster, runt och åt höger till (3, 1).",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": "från (1, 2) till (3, 1): en pil nedåt vänster nära startpunkten och en pil åt höger på den nedre delen"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(1,2)",
+            "placering": "vid startpunkten"
+          },
+          {
+            "text": "(3,1)",
+            "placering": "vid slutpunkten"
+          },
+          {
+            "text": "C",
+            "placering": "ovanför kurvan, med streck"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "kurva från (1, 2) till (3, 1) med två riktningspilar"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 13, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "13"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$\\bar{F}(x, y) = F_1\\hat{\\imath} + F_2\\hat{\\jmath} = (3x^2 + y^2)\\hat{\\imath} + 2xy\\hat{\\jmath}$\n\n**a)**\n\n$$\n\\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} = 2y - (0 + 2y) = 0.\n$$\n\nVi vet att konservativa fält måste uppfylla detta villkor. Kan vi bestämma en potential till $\\bar{F}$?\n\n$$\n\\begin{cases} \\phi_x = F_1 = 3x^2 + y^2 & (1) \\\\ \\phi_y = F_2 = 2xy & (2) \\end{cases}\n\\implies \\phi = \\int 2xy\\, dy = xy^2 + C(x) \\quad (\\text{Obs!})\n$$\n\nInsättning i (1) ger\n\n$$\n\\frac{\\partial}{\\partial x}\\left( xy^2 + C(x) \\right) = 3x^2 + y^2 \\implies y^2 + C'(x) = 3x^2 + y^2 \\implies C'(x) = 3x^2 \\implies C(x) = x^3 + D \\ (D \\text{ konstant})\n$$\n\nAlltså är $\\boxed{\\phi(x, y) = xy^2 + x^3 + D}$ (en potential).\n\n*Kontroll:* $\\nabla\\phi = \\phi_x\\hat{\\imath} + \\phi_y\\hat{\\jmath} = (y^2 + 3x^2)\\hat{\\imath} + 2xy\\hat{\\jmath} = \\bar{F}$ OK\n\n<!-- s. 13 -->\n**b)** Eftersom $\\bar{F}$ är konservativt är kurvintegralen oberoende av väg och beror endast på potentialens värde i start- och slutpunkt, dvs.\n\nStartpunkt: $\\begin{cases} x(0) = 1 \\\\ y(0) = 2 \\end{cases}$ $\\quad$ Slutpunkt: $\\begin{cases} x(1) = 3 \\\\ y(1) = 1 \\end{cases}$\n\n> **[Handritad figur]** Kurvan $C$ från $(1, 2)$ till $(3, 1)$.\n\nSåledes (välj $D = 0$)\n\n$$\n\\int_C \\bar{F} \\cdot d\\bar{r} = \\underbrace{\\phi(3, 1)}_{\\text{slut}} - \\underbrace{\\phi(1, 2)}_{\\text{start}} = 3 \\cdot 1^2 + 3^3 - (1 \\cdot 2^2 + 1^3) = 30 - 5 = \\underline{25}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "12–13"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\phi(x, y) = xy^2 + x^3 + D$",
+      "korrekt_md": "Ja, $\\mathbf{F}$ är konservativt med potentialen $\\phi(x, y) = x^3 + xy^2$ (plus en godtycklig konstant).",
+      "maskinlasbart": "x**3 + x*y**2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej",
+        "polynom"
+      ],
+      "plats_i_losning": "s. 12, inramat under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$30 - 5 = \\underline{25}$",
+      "korrekt_md": "$25$",
+      "maskinlasbart": "25",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 13, sista raden under b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-01-09_u6.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-01-09_u6.py`.\n\nKurvintegralen räknas direkt längs parameterkurvan, utan potential. Den ger $25$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "konservativt-falt-potential",
+      "kurvintegral"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "potential-ger-slutpunkt-minus-startpunkt"
+    ],
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Villkor för konservativt fält och bestämning av potential."
+      },
+      {
+        "id": "16.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kurvintegralen fås som potentialens slutvärde minus startvärde."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "16.2, 16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Konservativt fält, potential och kurvintegral längs en parameterkurva.\n- **Knep:** `potential-ger-slutpunkt-minus-startpunkt`: kurvan $(3t(2t-1) + (t-1)^2, \\ldots)$ är avsiktligt krånglig, men bara ändpunkterna $(1, 2)$ och $(3, 1)$ behövs.\n- **Konstruktion:** $\\phi = xy^2 + x^3$, och svaret är heltalet $25$.\n\n- **Adams:** 16.2, 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2026-03-12_u6",
+        "typ": "samma-mall",
+        "not_md": "Kurvintegral med potential längs en krånglig polynom- eller rationell kurva (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS4_u4",
+        "typ": "samma-mall",
+        "not_md": "Kurvintegral med potential längs en krånglig polynom- eller rationell kurva (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Samma mall som okt u5: villkoret för konservativt fält, potential steg för steg, och kurvintegralen som potentialskillnad mellan ändpunkterna (parametriseringen behövs bara för start- och slutpunkt). Figuren saknar riktningspilar, men riktningen följer av parametriseringen.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) Konservativt, $\\phi = xy^2 + x^3 + D$; (b) $25$",
+    "svar_omraknat": "(a) konservativt, φ = xy² + x³; (b) 25",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "6a",
+        "svar_md": "Konservativt, $\\phi = xy^2 + x^3 + D$",
+        "kalla": "tentor optimerade/tenta240109_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "6b",
+        "svar_md": "$25$",
+        "kalla": "tentor optimerade/tenta240109_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-01-09_u6.md",
+        "sha256": "dac76abf76085f8bbd22648d6ce1c6e2076ce4ad98b4763166d929310d684b74"
+      },
+      {
+        "fil": "tentor optimerade/tenta240109_losn.md",
+        "sha256": "d8f7913bd3317d53301d7cc1bba9ec82aad9969d8ba28e1d7228b67f3487bb08"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,141 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-10-23, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Gauss sats för linsen mellan två sfärer",
+  "kort": "Formulera Gauss sats + flöde ut ur lins (skivning)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "Ytan $Y$ är styckvis slät och orienterbar, så flödet beräknas med Gauss sats enligt\n\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\iiint_U (\\nabla \\cdot \\mathbf{F})\\, dV\n$$\n\nförutsatt att enhetsnormalen $\\hat{\\mathbf{N}}$ pekar bort från $U$.",
+      "korrekt_md": "Gauss sats: om $U$ är ett begränsat område vars rand $\\partial U$ är en styckvis slät, sluten yta med utåtriktad enhetsnormal $\\hat{\\mathbf{N}}$, och $\\mathbf{F}$ är kontinuerligt deriverbart på $U$, så är $\\displaystyle\\iint_{\\partial U}\\mathbf{F}\\cdot\\hat{\\mathbf{N}}\\,dS = \\iiint_U \\nabla\\cdot\\mathbf{F}\\,dV$. Ja, satsen kan användas: randen består av två sfäriska delytor som möts längs cirkeln i planet $z = \\tfrac12$, och $\\mathbf{F}$ är ett polynomfält.",
+      "maskinlasbart": null,
+      "status": "ej-verifierbar",
+      "avvikelser": [],
+      "svarsform": [
+        "essa",
+        "ja-nej"
+      ],
+      "plats_i_losning": "s. 7, svar 7 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{5\\pi}{24}$",
+      "korrekt_md": "$\\dfrac{5\\pi}{24}$",
+      "maskinlasbart": "5*pi/24",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 8, svar 7 b), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats: flödet ut ur linsen är volymintegralen av div F = z."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymintegralen räknas med skivor i z-led, med olika radie under och över z = 1/2."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Från sidan, något ovanifrån; den gemensamma axeln lodrät."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Två grå sfärer med radie 1 ovanför varandra, som överlappar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusgrå",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 = 1$ och $x^2 + y^2 + (z - 1)^2 = 1$"
+          },
+          {
+            "slag": "kropp",
+            "beskrivning": "Det linsformade överlappet U.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Skärningscirkeln, sedd snett som en ellips mitt i linsen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd, kraftig",
+            "orientering": null,
+            "ekvation_md": "$z = \\tfrac12,\\ x^2 + y^2 = \\tfrac34$"
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "två överlappande grå klot, blå lins i mitten, röd ellips längs linsens mitt",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "vilken sfär som är vilken, och cirkelns läge (ur texten)"
+        ],
+        "osakert": [
+          "Figuren ser ut att vara samma som i M0055M 2024-05-28 u5."
+        ],
+        "kontrollerad_mot": "tenta241023_svar.pdf s. 5, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Två överlappande grå sfärer med radie 1, den ena ovanför den andra (centrum i origo och i $(0, 0, 1)$). Det linsformade gemensamma området $U$ är blått och skärningscirkeln är ritad i rött som en ellips mitt i linsen. Figuren har inga axlar eller etiketter."
+    }
+  ],
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 88.9,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 7/10. (a) Formulera Gauss sats och motivera att den får användas (ovanligt för Thomas tentor). (b) Flödet ut ur linsen mellan två sfärer: divergensen $z$ integreras genom skivning, med olika tvärsnittsradie under och över $z = 1/2$, vilket ger två integraler. Mer räkning än Gaussuppgifterna maj u6 och okt u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 4
+    }
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Fas 6 (2026-12-19): i (b) står de två delintegralernas värden i omvänd ordning, $\\frac{9\\pi}{4 \\cdot 16} + \\frac{13\\pi}{4 \\cdot 3 \\cdot 16}$. Integralen över $0 \\le z \\le \\tfrac12$ är $\\tfrac{13\\pi}{192}$ och integralen över $\\tfrac12 \\le z \\le 1$ är $\\tfrac{9\\pi}{64}$ (omräknat). Summan $\\tfrac{5\\pi}{24}$ är rätt."
+    }
+  ]
+}

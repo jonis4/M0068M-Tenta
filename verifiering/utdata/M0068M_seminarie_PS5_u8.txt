@@ -1,0 +1,1 @@
+direkt kurvintegral (utan Stokes) = -7*pi/2

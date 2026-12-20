@@ -1,0 +1,149 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS1_u11",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS1",
+  "kurs": "M0068M",
+  "nummer": 11,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Kedjeregeln för en sammansättning i flera led",
+  "kort": "Kedjeregeln: g′(x) för nästlad sammansättning",
+  "uppgift": {
+    "text_md": "Låt $g$ beteckna den sammansatta funktionen\n\n$$\ng(x) = f\\big(x,\\, y(x),\\, u(x, y(x))\\big),\n$$\n\ndär $y(x)$, $u(x, y)$ och $f(x, y, u)$ är givna funktioner. Vad blir $g'(x)$ uttryckt i partiella derivator av $f$?",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS1",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "<!-- s. 3 -->\nKedjeregeln ger\n\n$$\n\\begin{aligned}\ng'(x) &= \\frac{\\partial f}{\\partial x} + \\frac{\\partial f}{\\partial y}\\frac{dy}{dx} + \\frac{\\partial f}{\\partial u}\\frac{d}{dx}\\big(u(x, y)\\big) \\\\\n&= \\frac{\\partial f}{\\partial x} + \\frac{\\partial f}{\\partial y}\\frac{dy}{dx} + \\frac{\\partial f}{\\partial u}\\left(\\frac{\\partial u}{\\partial x} + \\frac{\\partial u}{\\partial y}\\frac{dy}{dx}\\right) \\\\\n&= f_1 + y' f_2 + (u_1 + y' u_2) f_3.\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS1_svar",
+        "sidor": "3"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_1 + y' f_2 + (u_1 + y' u_2) f_3$",
+      "korrekt_md": "$g'(x) = f_1 + y' f_2 + (u_1 + y' u_2) f_3$, där $u_1 = \\partial u/\\partial x$ och $u_2 = \\partial u/\\partial y$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 3, uppgift 11, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS1_u11.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS1_u11.py`.\n\nFormeln testas med en konkret testfunktion.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kedjeregeln"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln med beroenden i flera led."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "13.5: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kedjeregeln med nästlade beroenden, $g(x) = f(x, y(x), u(x, y(x)))$.\n- **Konstruktion:** ett beroendeträd behövs.\n\n- **Adams:** 13.5: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. $g'(x)$ för $g(x) = f(x, y(x), u(x, y(x)))$: man ska hålla isär det direkta $x$-beroendet och vägen genom $y$ i $u$, så $u_x + u_y y'$ kommer in. Fällan är att missa ett led. Ungefär som maj u2, lättare än aug u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "g' = f₁ + y' f₂ + (u₁ + y' u₂) f₃",
+    "svarsform": "uttryck",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS1_u11.md",
+        "sha256": "70984226d0603f0fec8d6600d130ff1afcc164ba06591e83512e9782bc4db58a"
+      },
+      {
+        "fil": "Övningar optimerade/PS1.md",
+        "sha256": "e61197a2a87aa3d44496692acbcf962603017d1304a01b3c15a4744b537eb4b5"
+      },
+      {
+        "fil": "Övningar optimerade/PS1_svar.md",
+        "sha256": "a00847a707275bc9f00757c7f65aa1c47fd83fdd2f14a6d8956a0b6122454b2c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

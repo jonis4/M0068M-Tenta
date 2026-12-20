@@ -1,0 +1,2 @@
+(a) r_s x r_t = [-s - t, 2, s - t] (byt tecken om y-komp < 0)
+(b) flöde = 8/3

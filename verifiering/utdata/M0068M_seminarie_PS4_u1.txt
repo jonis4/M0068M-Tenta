@@ -1,0 +1,5 @@
+(a) 0  (b) x  (c) 0
+(d) rot = [0, 0, 0]  (e) rot = [z, 2*x, -3*y]
+  potential a x**2*y - y**3/3 : [0, 0]
+  potential c x*exp(x*y) : [0, 0]
+  potential d y*log(x**2 + exp(z)) : [0, 0, 0]

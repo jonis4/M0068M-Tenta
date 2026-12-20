@@ -1,0 +1,114 @@
+{
+  "schemaversion": 1,
+  "id": "M0072M_2026-05-29_u6",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-05-29",
+  "kurs": "M0072M",
+  "nummer": 6,
+  "alternativ_till": "M0068M_2026-05-29_u6",
+  "poang": null,
+  "titel": "Didaktisk uppgift för lärarutbildningen (M0072M)",
+  "kort": "Alternativ uppgift 6 för M0072M: svårigheter med argument om tredimensionella figurer",
+  "uppgift": {
+    "text_md": "Om din kurskod är M0072M skall du istället lösa följande didaktiska uppgift för lärarutbildning:\n  *Vilka svårigheter möter gymnasie- och universitetsstudenter när de konstruerar motiveringar och argument som involverar tredimensionella figurer och deras egenskaper?*",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "2026-05-29_M0055M",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "saknas",
+    "form": null,
+    "rubrik": "Ingen officiell lösning",
+    "text_md": null,
+    "kallor": []
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": null,
+      "korrekt_md": "Essäfråga utan facit. Ingen officiell lösning finns.",
+      "maskinlasbart": null,
+      "status": "ej-verifierbar",
+      "avvikelser": [],
+      "svarsform": [
+        "essa"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "verifiering": {
+    "skript": null,
+    "metod_md": "Essäfråga om didaktik. Kan inte verifieras.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "annat"
+    ],
+    "kursplanmoment": [],
+    "knep": [],
+    "kapitel": [],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "okand",
+      "sakerhet": "hog",
+      "not": "finns bara i LTU-arkivets digitala kopia; författaren framgår inte"
+    },
+    "losning": null
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": null,
+    "percentil_mot_stromberg": null,
+    "jamfort_med": [],
+    "kriterier": {},
+    "motivering_md": "Essäfråga om didaktik; den går inte att jämföra med Thomas matteuppgifter (beslut 2026-12-18).",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": "essäfråga, inte en matteuppgift"
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "alternativ-uppgift",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "Alternativ uppgift 6 för kurskod M0072M (lärarutbildning) i LTU-arkivets digitala version av tentan 2026-05-29. M0072M-studenter löste den här i stället för uppgift 6."
+    }
+  ],
+  "osakert": [
+    {
+      "falt": "poang",
+      "text": "Tentasystemet anger \"Totalpoäng: 10\" för alla sex uppgifter, medan uppgifts-pdf:en anger 5 p per uppgift. M0072M-uppgiften har bara systemets \"10\". Ingen poäng är vald (beslut 2026-12-18)."
+    }
+  ],
+  "forra_analysen": null,
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "tentor optimerade/2026-05-29 M0055M.md",
+        "sha256": "0387acceca4a87f93539655dfb824588e6b0c1fbbfa4b81316025d0f5ebd2433"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

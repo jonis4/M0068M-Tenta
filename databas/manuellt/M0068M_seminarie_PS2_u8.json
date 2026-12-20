@@ -1,0 +1,55 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 2, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde av $y(1 - 3xy)$ på en triangel",
+  "kort": "Max/min på triangel (randen i tre delar)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Största värdet är $f_{\\max} = f(1/3, 1/3) = 2/9$. Minsta värdet är $f_{\\min} = f(1, 1) = -2$.",
+      "korrekt_md": "Största värdet är $f\\left(\\tfrac13, \\tfrac13\\right) = \\tfrac29$ och minsta värdet är $f(1, 1) = -2$.",
+      "maskinlasbart": "[2/9, -2]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 3, uppgift 8, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inga kritiska punkter, randen i tre delar."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Max och min av $y(1 - 3xy)$ på triangeln $0 \\le y \\le x \\le 1$: inre kritiska punkter (inga i det inre) och tre randsträckor, varav $y = x$ ger $x - 3x^3$ och $x = 1$ ger $y - 3y^2$, plus hörnen. Samma typ och omfattning som triangeln i okt u1 och ellipshalvan i maj u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

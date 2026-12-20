@@ -1,0 +1,137 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3b, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Volymen av området $0 \\le x \\le y \\le z \\le 1$",
+  "kort": "Volym som trippelintegral (tetraeder)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\left[ \\frac{x}{2} - \\frac{x^2}{2} + \\frac{x^3}{6} \\right]_{x=0}^{1} = \\frac{1}{6}$",
+      "korrekt_md": "$|U| = \\dfrac16$ v.e.",
+      "maskinlasbart": "1/6",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 1, uppgift 1, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad trippelintegral med gränser ur olikhetskedjan."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan; z uppåt, y åt höger, x snett mot betraktaren."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Tetraedern U.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, med en inre kant synlig",
+            "orientering": null,
+            "ekvation_md": "$0 \\le x \\le y \\le z \\le 1$",
+            "koordinater": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Tre av hörnen markerade.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta prickar",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå tetraeder med en kant längs z-axeln från origo till (0, 0, 1)",
+          "inga koordinater utskrivna"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur olikheterna)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS3b_svar.pdf s. 1, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "3D-figur med axlarna $x$, $y$ och $z$ och den blå tetraedern $U$ med hörnen $(0, 0, 0)$, $(0, 0, 1)$, $(0, 1, 1)$ och $(1, 1, 1)$. En kant ligger längs $z$-axeln från origo till $(0, 0, 1)$. Koordinaterna är inte utskrivna i figuren."
+    }
+  ],
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Volymen av $0 \\le x \\le y \\le z \\le 1$ som trippelintegral. Tipset skriver ut gränserna ($0 \\le x \\le 1$, $x \\le y \\le 1$, $y \\le z \\le 1$), så det som återstår är tre enkla integrationer till $\\tfrac16$. Klart lättare än okt u3 (b) och aug u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

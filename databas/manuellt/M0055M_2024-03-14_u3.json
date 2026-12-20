@@ -1,0 +1,55 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-03-14, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på triangel",
+  "kort": "Största/minsta värde på område (triangel)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Största värdet är $f(0, 0) = 0$, minsta värdet är $f(0, 5) = -15$.",
+      "korrekt_md": "Största värdet är $f(0, 0) = 0$ och minsta värdet är $f(0, 5) = -15$.",
+      "maskinlasbart": "[0, -15]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, svar 3"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i tre delar."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Samma mall som okt u1: max/min på en triangel. En inre kritisk punkt $(3, 1)$ och tre randsegment, där hypotenusan $x + y = 5$ ger en egen kritisk punkt. Många steg men ingen särskild insikt.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

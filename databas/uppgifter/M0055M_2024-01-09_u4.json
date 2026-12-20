@@ -1,0 +1,533 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-01-09_u4",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-01-09",
+  "kurs": "M0055M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Dubbelintegral av $x$ över en triangel",
+  "kort": "Dubbelintegral över triangel (dela upp området)",
+  "uppgift": {
+    "text_md": "<!-- s. 3 -->\n> **[Figur]** Skuggad triangel $T$ med hörn i $(1, 0)$, $(2, 2)$ och $(0, 1)$.\n\nLåt $T$ beteckna det triangulära område i $\\mathbb{R}^2$ vars hörn ligger i punkterna $(1, 0)$, $(2, 2)$ och $(0, 1)$. Beräkna integralen\n\n$$\n\\iint_T x\\, dA.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Skuggad triangel $T$ med hörn i $(1, 0)$, $(2, 2)$ och $(0, 1)$.",
+      "beskrivning_md": "Skuggad triangel $T$ med hörn i $(1, 0)$, $(2, 2)$ och $(0, 1)$.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -0.2,
+              2.4
+            ],
+            "y": [
+              -0.2,
+              2.3
+            ]
+          },
+          "skalstreck": "Inga skalstreck; hörnen har koordinatetiketter."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, fylld.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "ljusblå fyllning, svart kontur",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen markerade med prickar.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(0,1)",
+            "placering": "till vänster om y-axeln vid hörnet"
+          },
+          {
+            "text": "(1,0)",
+            "placering": "under x-axeln vid hörnet"
+          },
+          {
+            "text": "(2,2)",
+            "placering": "uppe till höger vid hörnet"
+          },
+          {
+            "text": "T",
+            "placering": "i triangeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "fylld triangel med två hörn på axlarna och ett i (2, 2)"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 3, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Triangeln $T$ med hörn $(0,1)$, $(1,0)$, $(2,2)$ och sidorna $y = \\frac{x}{2} + 1$ (övre), $y = 2x - 2$ (höger) och $x + y = 1$ (vänster nedre). Bredvid: samma triangel delad av linjen $x = 1$ i $T_1$ (vänster) och $T_2$ (höger).",
+      "beskrivning_md": "Triangeln $T$ med hörn $(0,1)$, $(1,0)$, $(2,2)$ och sidorna $y = \\frac{x}{2} + 1$ (övre), $y = 2x - 2$ (höger) och $x + y = 1$ (vänster nedre). Bredvid: samma triangel delad av linjen $x = 1$ i $T_1$ (vänster) och $T_2$ (höger).",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Hörnens koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 1: triangeln T, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 1: sidornas ekvationer utskrivna vid sidorna.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 2 (till höger): samma triangel utan axlar, delad av en lodrät linje genom (1, 0).",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 2: delningslinjen x = 1.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå, tunn",
+            "orientering": null,
+            "ekvation_md": "$x = 1$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "y = x/2 + 1",
+            "placering": "skiss 1, ovanför övre sidan, med pil"
+          },
+          {
+            "text": "y = 2x − 2",
+            "placering": "skiss 1, till höger, med pil"
+          },
+          {
+            "text": "x + y = 1",
+            "placering": "skiss 1, under figuren"
+          },
+          {
+            "text": "T",
+            "placering": "skiss 1, nere till vänster, med pil"
+          },
+          {
+            "text": "(0,1)",
+            "placering": "vid hörnet"
+          },
+          {
+            "text": "(1,0)",
+            "placering": "vid hörnet"
+          },
+          {
+            "text": "(2,2)",
+            "placering": "vid hörnet"
+          },
+          {
+            "text": "T₁",
+            "placering": "skiss 2, vänster del, med pil"
+          },
+          {
+            "text": "T₂",
+            "placering": "skiss 2, höger del, med pil"
+          },
+          {
+            "text": "x = 1",
+            "placering": "skiss 2, under delningslinjen"
+          }
+        ],
+        "syns_i_figuren": [
+          "triangeln med sidornas ekvationer",
+          "samma triangel delad i T₁ och T₂ av x = 1"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 10, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "10"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Triangeln $T$ i $xy$-planet (hörn $(0,1)$, $(1,0)$, $(2,2)$) avbildas på triangeln $T'$ i $uv$-planet med hörn $(-1, 1)$, $(1, 1)$ och $(0, 4)$ – en triangel med en sida parallell med $u$-axeln.",
+      "beskrivning_md": "Triangeln $T$ i $xy$-planet (hörn $(0,1)$, $(1,0)$, $(2,2)$) avbildas på triangeln $T'$ i $uv$-planet med hörn $(-1, 1)$, $(1, 1)$ och $(0, 4)$ – en triangel med en sida parallell med $u$-axeln.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "u",
+            "v"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Hörnens koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T i xy-planet, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Böjd pil från xy-planet till uv-planet (avbildningen).",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T′ i uv-planet, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                4
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "T",
+            "placering": "vid triangeln i xy-planet"
+          },
+          {
+            "text": "(0,1)",
+            "placering": "xy-planet"
+          },
+          {
+            "text": "(1,0)",
+            "placering": "xy-planet"
+          },
+          {
+            "text": "(2,2)",
+            "placering": "xy-planet"
+          },
+          {
+            "text": "T′",
+            "placering": "vid triangeln i uv-planet"
+          },
+          {
+            "text": "(-1,1)",
+            "placering": "uv-planet"
+          },
+          {
+            "text": "(1,1)",
+            "placering": "uv-planet"
+          },
+          {
+            "text": "(0,4)",
+            "placering": "uv-planet"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "u",
+            "placering": "u-axeln"
+          },
+          {
+            "text": "v",
+            "placering": "v-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "två trianglar med en pil emellan; T′ har en vågrät sida"
+        ],
+        "harlett": [
+          "att avbildningen är u = x − y, v = x + y (ur texten bredvid)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 11, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "11"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "> **[Handritad figur]** Triangeln $T$ med hörn $(0,1)$, $(1,0)$, $(2,2)$ och sidorna $y = \\frac{x}{2} + 1$ (övre), $y = 2x - 2$ (höger) och $x + y = 1$ (vänster nedre). Bredvid: samma triangel delad av linjen $x = 1$ i $T_1$ (vänster) och $T_2$ (höger).\n\nVi delar upp området i två delområden:\n\n$$\nT_1:\\ \\begin{cases} 0 \\le x \\le 1 \\\\ 1 - x \\le y \\le \\frac{x}{2} + 1 \\end{cases}, \\qquad\nT_2:\\ \\begin{cases} 1 \\le x \\le 2 \\\\ 2x - 2 \\le y \\le \\frac{x}{2} + 1 \\end{cases}\n$$\n\n$$\n\\begin{aligned}\n\\iint_{T_1} x\\, dA &= \\int_0^1 \\int_{1-x}^{\\frac{x}{2}+1} x\\, dy\\, dx = \\int_0^1 x\\Big[ y \\Big]_{y=1-x}^{\\frac{x}{2}+1} dx \\\\\n&= \\int_0^1 x\\left( \\frac{x}{2} + 1 - (1 - x) \\right) dx = \\int_0^1 x \\cdot \\frac{3x}{2}\\, dx = \\frac{3}{2}\\int_0^1 x^2\\, dx \\\\\n&= \\frac{1}{2}\\Big[ x^3 \\Big]_{x=0}^{1} = \\frac{1}{2}(1^3 - 0^3) = \\underline{\\frac{1}{2}}\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\n\\iint_{T_2} x\\, dA &= \\int_1^2 \\int_{2x-2}^{x/2+1} x\\, dy\\, dx = \\int_1^2 x\\left( \\frac{x}{2} + 1 - (2x - 2) \\right) dx \\\\\n&= \\int_1^2 x\\left( 3 - \\frac{3x}{2} \\right) dx = \\int_1^2 \\left( 3x - \\frac{3x^2}{2} \\right) dx = \\left[ \\frac{3x^2}{2} - \\frac{x^3}{2} \\right]_{x=1}^{2} \\\\\n&= \\frac{1}{2}\\left( 3 \\cdot 2^2 - 2^3 - (3 \\cdot 1^2 - 1^3) \\right) = \\frac{1}{2}(4 - 2) = \\underline{1}\n\\end{aligned}\n$$\n\n> **Svar:** $\\displaystyle\\iint_T x\\, dA = \\iint_{T_1} x\\, dA + \\iint_{T_2} x\\, dA = \\frac{1}{2} + 1 = \\frac{3}{2}$\n\n*Kommentar:* Om man vill undvika att dela upp triangeln i två områden så kan man göra ↗ (fortsätter på nästa sida)\n\n<!-- s. 11 -->\n… ett variabelbyte, t ex\n\n$$\n\\begin{cases} u = x - y \\\\ v = x + y \\end{cases} \\iff \\begin{cases} x = \\frac{u + v}{2} \\\\ y = \\frac{v - u}{2} \\end{cases}\n$$\n\n> **[Handritad figur]** Triangeln $T$ i $xy$-planet (hörn $(0,1)$, $(1,0)$, $(2,2)$) avbildas på triangeln $T'$ i $uv$-planet med hörn $(-1, 1)$, $(1, 1)$ och $(0, 4)$ – en triangel med en sida parallell med $u$-axeln.",
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "10–11"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\iint_T x\\, dA = \\iint_{T_1} x\\, dA + \\iint_{T_2} x\\, dA = \\frac{1}{2} + 1 = \\frac{3}{2}$",
+      "korrekt_md": "$\\dfrac{3}{2}$",
+      "maskinlasbart": "3/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 10, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-01-09_u4.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-01-09_u4.py`.\n\nIntegralen räknas via en affin parametrisering av triangeln, utan uppdelning.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "dela-upp-omrade"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad dubbelintegral; triangeln delas vid x = 1 i två y-enkla delar."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\iint_T x\\,dA$ över en triangel med hörn som inte ligger i origo.\n- **Knep:** `dela-upp-omrade` vid $x = 1$. Lösningen kommenterar ett alternativ: variabelbytet $u = x - y$, $v = x + y$.\n- **Konstruktion:** svaret är $3/2$, alltså arean $3/2$ gånger tyngdpunktens $x$-koordinat $1$.\n\n- **Adams:** 15.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-05-28_u4",
+        "typ": "samma-mall",
+        "not_md": "Integral över en triangel \"vars hörn ligger i punkterna …\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-01-14_u4",
+        "typ": "samma-mall",
+        "not_md": "Integral över en triangel \"vars hörn ligger i punkterna …\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u4",
+        "typ": "samma-mall",
+        "not_md": "Integral över en triangel \"vars hörn ligger i punkterna …\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. $\\iint_T x\\,dA$ över en triangel utan hörn på axlarna: tre linjeekvationer ska tas fram och området delas vid $x = 1$ i två delar. Integranden är enkel. Insikten är uppdelningen; fällan är fel gränslinje i någon del.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$\\iint_T x\\, dA = \\frac{3}{2}$",
+    "svar_omraknat": "3/2",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "4",
+        "svar_md": "$\\iint_T x\\, dA = \\frac{3}{2}$",
+        "kalla": "tentor optimerade/tenta240109_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-01-09_u4.md",
+        "sha256": "9236daf82efac50e8964e5011f8f44a8ed989a469c89340659a6c8212151fe25"
+      },
+      {
+        "fil": "tentor optimerade/tenta240109_losn.md",
+        "sha256": "d8f7913bd3317d53301d7cc1bba9ec82aad9969d8ba28e1d7228b67f3487bb08"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

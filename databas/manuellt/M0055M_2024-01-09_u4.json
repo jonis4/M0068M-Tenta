@@ -1,0 +1,398 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-01-09, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral av $x$ över en triangel",
+  "kort": "Dubbelintegral över triangel (dela upp området)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\iint_T x\\, dA = \\iint_{T_1} x\\, dA + \\iint_{T_2} x\\, dA = \\frac{1}{2} + 1 = \\frac{3}{2}$",
+      "korrekt_md": "$\\dfrac{3}{2}$",
+      "maskinlasbart": "3/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 10, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad dubbelintegral; triangeln delas vid x = 1 i två y-enkla delar."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -0.2,
+              2.4
+            ],
+            "y": [
+              -0.2,
+              2.3
+            ]
+          },
+          "skalstreck": "Inga skalstreck; hörnen har koordinatetiketter."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, fylld.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "ljusblå fyllning, svart kontur",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen markerade med prickar.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(0,1)",
+            "placering": "till vänster om y-axeln vid hörnet"
+          },
+          {
+            "text": "(1,0)",
+            "placering": "under x-axeln vid hörnet"
+          },
+          {
+            "text": "(2,2)",
+            "placering": "uppe till höger vid hörnet"
+          },
+          {
+            "text": "T",
+            "placering": "i triangeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "fylld triangel med två hörn på axlarna och ett i (2, 2)"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 3, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Hörnens koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 1: triangeln T, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 1: sidornas ekvationer utskrivna vid sidorna.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 2 (till höger): samma triangel utan axlar, delad av en lodrät linje genom (1, 0).",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Skiss 2: delningslinjen x = 1.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå, tunn",
+            "orientering": null,
+            "ekvation_md": "$x = 1$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "y = x/2 + 1",
+            "placering": "skiss 1, ovanför övre sidan, med pil"
+          },
+          {
+            "text": "y = 2x − 2",
+            "placering": "skiss 1, till höger, med pil"
+          },
+          {
+            "text": "x + y = 1",
+            "placering": "skiss 1, under figuren"
+          },
+          {
+            "text": "T",
+            "placering": "skiss 1, nere till vänster, med pil"
+          },
+          {
+            "text": "(0,1)",
+            "placering": "vid hörnet"
+          },
+          {
+            "text": "(1,0)",
+            "placering": "vid hörnet"
+          },
+          {
+            "text": "(2,2)",
+            "placering": "vid hörnet"
+          },
+          {
+            "text": "T₁",
+            "placering": "skiss 2, vänster del, med pil"
+          },
+          {
+            "text": "T₂",
+            "placering": "skiss 2, höger del, med pil"
+          },
+          {
+            "text": "x = 1",
+            "placering": "skiss 2, under delningslinjen"
+          }
+        ],
+        "syns_i_figuren": [
+          "triangeln med sidornas ekvationer",
+          "samma triangel delad i T₁ och T₂ av x = 1"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 10, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l2",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "u",
+            "v"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Hörnens koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T i xy-planet, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Böjd pil från xy-planet till uv-planet (avbildningen).",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T′ i uv-planet, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                4
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "T",
+            "placering": "vid triangeln i xy-planet"
+          },
+          {
+            "text": "(0,1)",
+            "placering": "xy-planet"
+          },
+          {
+            "text": "(1,0)",
+            "placering": "xy-planet"
+          },
+          {
+            "text": "(2,2)",
+            "placering": "xy-planet"
+          },
+          {
+            "text": "T′",
+            "placering": "vid triangeln i uv-planet"
+          },
+          {
+            "text": "(-1,1)",
+            "placering": "uv-planet"
+          },
+          {
+            "text": "(1,1)",
+            "placering": "uv-planet"
+          },
+          {
+            "text": "(0,4)",
+            "placering": "uv-planet"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "u",
+            "placering": "u-axeln"
+          },
+          {
+            "text": "v",
+            "placering": "v-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "två trianglar med en pil emellan; T′ har en vågrät sida"
+        ],
+        "harlett": [
+          "att avbildningen är u = x − y, v = x + y (ur texten bredvid)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 11, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. $\\iint_T x\\,dA$ över en triangel utan hörn på axlarna: tre linjeekvationer ska tas fram och området delas vid $x = 1$ i två delar. Integranden är enkel. Insikten är uppdelningen; fällan är fel gränslinje i någon del.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

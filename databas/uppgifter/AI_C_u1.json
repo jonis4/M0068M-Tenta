@@ -1,0 +1,208 @@
+{
+  "schemaversion": 1,
+  "id": "AI_C_u1",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_C",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största och minsta värde på en halv cirkelskiva",
+  "kort": "Max/min på halv cirkelskiva (kritisk punkt + randen)",
+  "uppgift": {
+    "text_md": "Bestäm det största och det minsta värde som funktionen\n\n$$\nf(x, y) = xy^2 + x^2 - 3x\n$$\n\nantar på området\n\n$$\nK:\\ x^2 + y^2 \\le 4,\\ x \\ge 0.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_C",
+        "sidor": null,
+        "not": "### Uppgift 1 (5p)"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "$$\nK:\\ x^2 + y^2 \\le 4, \\quad x \\ge 0 \\qquad f(x, y) = xy^2 + x^2 - 3x\n$$\n\n**i) Inre kritiska punkter**\n\n$$\n\\begin{cases} f_1 = 0 \\\\ f_2 = 0 \\end{cases}\n\\iff\n\\begin{cases} y^2 + 2x - 3 = 0 \\\\ 2xy = 0 \\end{cases}\n$$\n\nDen andra ekvationen ger $x = 0$ eller $y = 0$.\n\n- $x = 0$ ger $y^2 = 3$, alltså $(0, \\pm\\sqrt3)$. De punkterna ligger på randen ($x = 0$) och behandlas där.\n- $y = 0$ ger $2x - 3 = 0$, alltså $\\left( \\frac32, 0 \\right)$. Det är en inre punkt, eftersom $\\frac94 < 4$ och $\\frac32 > 0$.\n\n$f\\left( \\frac32, 0 \\right) = \\frac94 - \\frac92 = -\\frac94$.\n\n**ii)** Singulära punkter saknas.\n\n**iii) Randen:** $\\partial K = \\gamma_1 \\cup \\gamma_2$, där $\\gamma_1$ är halvcirkelbågen och $\\gamma_2$ är sträckan på $y$-axeln.\n\nLängs $\\gamma_1$ är $y^2 = 4 - x^2$ och $0 \\le x \\le 2$, varför\n\n$$\nf(x, y) = x(4 - x^2) + x^2 - 3x = -x^3 + x^2 + x =: g(x).\n$$\n\n$g'(x) = -3x^2 + 2x + 1 = -(3x + 1)(x - 1)$, som är noll för $x = 1$ i intervallet. Där är $y^2 = 3$.\n\n*Intressanta punkter:* $(1, \\pm\\sqrt3)$ med $g(1) = 1$, samt ändpunkterna $(0, \\pm 2)$ med $g(0) = 0$ och $(2, 0)$ med $g(2) = -2$.\n\nLängs $\\gamma_2$ är $x = 0$, $-2 \\le y \\le 2$, och $f(0, y) = 0$.\n\n*Intressanta punkter:* hela sträckan, där $f = 0$.\n\n| $(x, y)$ | $f(x, y)$ | |\n|---|---|---|\n| $\\left( \\frac32, 0 \\right)$ | $-\\frac94$ | ← minst |\n| $(1, \\pm\\sqrt3)$ | $1$ | ← störst |\n| $(2, 0)$ | $-2$ | |\n| $(0, y)$, $-2 \\le y \\le 2$ | $0$ | |\n\n> **Svar:** Det största värdet är $f(1, \\pm\\sqrt3) = 1$, det minsta är $f\\left( \\frac32, 0 \\right) = -\\frac94$.",
+    "kallor": [
+      {
+        "dokument": "losning_C",
+        "sidor": null,
+        "not": "## Uppgift 1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Det största värdet är $f(1, \\pm\\sqrt3) = 1$, det minsta är $f\\left( \\frac32, 0 \\right) = -\\frac94$.",
+      "korrekt_md": "Största värdet är $f(1, \\pm\\sqrt3) = 1$ och minsta värdet är $f\\left(\\tfrac32, 0\\right) = -\\tfrac94$.",
+      "maskinlasbart": "[1, -9/4]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "punkter"
+      ],
+      "plats_i_losning": "Uppgift 1, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_C.py",
+    "metod_md": "Kontrollskriptet för tenta C söker max och min med ett numeriskt rutnät över halvskivan och räknar f(1, √3) = 1 och f(3/2, 0) = −9/4 exakt (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i två delar."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': aug u2 (samma områdestyp, ny funktionstyp)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Max och min av $xy^2 + x^2 - 3x$ på den halva cirkelskivan: en inre kritisk punkt, cirkelbågen (där $y^2 = 4 - x^2$ ger en funktion av $x$) och sträckan $x = 0$. Samma mall som aug u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-08-27_u2"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "aug u2 (samma områdestyp, ny funktionstyp)",
+    "knep_md": "`bivillkor-forenklar-f`: på bågen blir $f = -x^3 + x^2 + x$, med en egen kritisk punkt. Kritiska punkter på randen $(0, \\pm\\sqrt3)$ som fälla",
+    "motivering_md": null,
+    "andringar": [
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "- C1 har fått en ny funktion, så att den inte längre kopierar funktionstypen i aug u2."
+      },
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "- Räkningarna är längre i A3a, A6, B4, B6c, C1 och C4."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- C1 har fått en ny funktionstyp."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- Räkningarna är längre i A3a, A6, B4, B6c, C1 och C4."
+      }
+    ],
+    "kontrollskript": "verifiering/ai/kontroll_C.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "1",
+        "svar_md": "$f_{\\max} = f(1, \\pm\\sqrt3) = 1$, $f_{\\min} = f(\\frac32, 0) = -\\frac94$",
+        "kalla": "genererade-tentor/losning_C.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "max 1, min $-9/4$"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_C.md",
+        "sha256": "bca8266ceb9ed43c1b9d619a96dcbf43e1fa53aa5ad6c20b0e6908977a4f87fb"
+      },
+      {
+        "fil": "genererade-tentor/losning_C.md",
+        "sha256": "ae956dad22b6a061fc2e0f78964f729b9569aec4acbc3fd6404292d4d70f4b35"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      },
+      {
+        "fil": "PROGRESS.md",
+        "sha256": "d8715bf53fcc9affac2e259ac9d5f0010293b82e2423290d3914e43a416c20a7"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

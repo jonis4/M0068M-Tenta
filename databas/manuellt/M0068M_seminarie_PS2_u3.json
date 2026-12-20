@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 2, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritiska punkter till $4xy - 2y^2 - x^4$",
+  "kort": "Kritiska punkter + klassificering (hessian)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Kritiska punkter: $(0, 0)$, $(1, 1)$ och $(-1, -1)$.\n\n$(0, 0) \\text{ sadelpunkt!}$\n\n$(\\pm 1, \\pm 1) \\text{ lok. max.!}$",
+      "korrekt_md": "$(0, 0)$ är en sadelpunkt; $(1, 1)$ och $(-1, -1)$ är lokala maximipunkter.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 2, uppgift 3"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter och klassificering med hessianen (kvadratisk form)."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Kopia av M0055M_2026-01-13_u2 med tillägget att tipset nämner hessianen. Kritiska punkter till $4xy - 2y^2 - x^4$: $y = x$ ger $x^3 = x$ och tre punkter, sedan klassificering med hessianen (en sadel, två maxima). Fällan är att tappa $x = 0$ eller teckenfel i determinanten. Ungefär som maj u2, lättare än okt u2 där ekvationerna är svårare. Tipset ändrar inte summan, eftersom hessianen är standardmetoden.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

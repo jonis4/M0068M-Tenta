@@ -1,0 +1,150 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS5_u6",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS5",
+  "kurs": "M0068M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Flödet genom en halvsfär (direkt i sfäriska koordinater)",
+  "kort": "Flöde genom halvsfär, direkt beräkning",
+  "uppgift": {
+    "text_md": "Bestäm flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = x\\,\\mathbf{i} - z\\,\\mathbf{j} + y\\,\\mathbf{k}\n$$\n\ngenom halvsfären $x^2 + y^2 + z^2 = 1$, $z \\ge 0$. Ytan antas vara orienterad så att enhetsnormalen $\\hat{\\mathbf{N}}$ pekar bort från origo.\n\n*Tips:* Enhetsnormalen till sfären är $\\hat{\\mathbf{N}} = x\\,\\mathbf{i} + y\\,\\mathbf{j} + z\\,\\mathbf{k}$. Använd sfäriska koordinater för beräkningen.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS5",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 6:** Vi ska bestämma flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} x \\\\ -z \\\\ y \\end{pmatrix}\n$$\n\ngenom halvsfären\n\n$$\nx^2 + y^2 + z^2 = 1, \\qquad z \\ge 0,\n$$\n\ndär enhetsnormalen pekar bort från origo.\n\nFlödet genom ytan ges av\n\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS.\n$$\n\nPå enhetssfären är den utåtriktade enhetsnormalen\n\n$$\n\\hat{\\mathbf{N}} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}.\n$$\n\nDärför får vi\n\n$$\n\\mathbf{F} \\cdot \\hat{\\mathbf{N}} = \\begin{pmatrix} x \\\\ -z \\\\ y \\end{pmatrix} \\cdot \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = x^2 - zy + yz = x^2.\n$$\n\nFlödesintegralen reduceras alltså till\n\n$$\n\\iint_Y x^2\\, dS.\n$$\n\nVi använder sfäriska koordinater på enhetssfären:\n\n$$\nx = \\sin(\\varphi)\\cos(\\theta), \\qquad y = \\sin(\\varphi)\\sin(\\theta), \\qquad z = \\cos(\\varphi),\n$$\n\n<!-- ark 7 V -->\ndär $0 \\le \\theta \\le 2\\pi$ och $0 \\le \\varphi \\le \\frac{\\pi}{2}$. För enhetssfären är $dS = \\sin(\\varphi)\\, d\\varphi\\, d\\theta$. Alltså blir flödet\n\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\int_0^{2\\pi}\\int_0^{\\pi/2} \\sin^2(\\varphi)\\cos^2(\\theta)\\sin(\\varphi)\\, d\\varphi\\, d\\theta.\n$$\n\nVi separerar integralen:\n\n$$\n\\int_0^{2\\pi} \\cos^2(\\theta)\\, d\\theta = \\pi,\n$$\n\noch\n\n$$\n\\int_0^{\\pi/2} \\sin^3(\\varphi)\\, d\\varphi = \\int_0^{\\pi/2} \\sin(\\varphi)\\left( 1 - \\cos^2(\\varphi) \\right) d\\varphi = \\frac{2}{3}.\n$$\n\nDärmed blir flödet\n\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\pi \\cdot \\frac{2}{3} = \\frac{2\\pi}{3}.\n$$\n\n> **Svar:** $\\displaystyle\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{2\\pi}{3}$.",
+    "kallor": [
+      {
+        "dokument": "PS5_sammanfattning",
+        "sidor": "ark 6–7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{2\\pi}{3}$",
+      "korrekt_md": "$\\dfrac{2\\pi}{3}$",
+      "maskinlasbart": "2*pi/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "ark 7, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS5_u6.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS5_u6.py`.\n\nDirekt ytintegral i sfäriska koordinater.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "flodesintegral",
+      "sfariska-koordinater"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Flödesintegral genom halvsfären med N̂ = (x, y, z) och dS = sin φ dφ dθ."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.6, 16.6: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Flöde genom en halvsfär (direkt beräkning i sfäriska koordinater).\n- **Konstruktion:** tipset anger enhetsnormalen.\n\n- **Adams:** 15.6, 16.6: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Flödet av $(x, -z, y)$ ut genom övre enhetshalvsfären, direkt. Tipset ger $\\hat{\\mathbf N} = (x, y, z)$ och att sfäriska koordinater ska användas; $\\mathbf F \\cdot \\hat{\\mathbf N} = x^2$, och $\\int\\!\\!\\int \\sin^3\\varphi\\cos^2\\theta\\, d\\varphi\\, d\\theta = \\tfrac{2\\pi}{3}$. Lättare än okt u4, där halvsfären ska slutas och Gauss användas.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "2π/3",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS5_u6.md",
+        "sha256": "e7db994f4c272e1ab060f664a9ab447521c5f9f4dac1ab449365c5103b51ece9"
+      },
+      {
+        "fil": "Övningar optimerade/PS5.md",
+        "sha256": "7645d3f42d8d2734ed7ccc7b85716be9970319d7175ee15005210c0bad31aa9b"
+      },
+      {
+        "fil": "Övningar optimerade/PS5; sammanfattning, uppgifter och svar [2-on-1].md",
+        "sha256": "47bb8da71a400ce4d611e17db187b390fc8a79597adfd8733badf45a27bcdc4c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

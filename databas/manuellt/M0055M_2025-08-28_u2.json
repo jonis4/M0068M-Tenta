@@ -1,0 +1,168 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-08-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på en rektangel",
+  "kort": "Max/min på rektangel (kritisk punkt + randen)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Största värdet är $f(0, 2) = 4$. Minsta värdet är $f(0, 0) = 0$.",
+      "korrekt_md": "Största värdet är $f(0, 2) = 4$ och minsta värdet är $f(0, 0) = 0$.",
+      "maskinlasbart": "[4, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i fyra delar."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Linjerna x = 3 och y = 2 utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Rektangeln R, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "skraffering",
+            "orientering": null,
+            "ekvation_md": "$0 \\le x \\le 3,\\ 0 \\le y \\le 2$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Överkanten y = 2 och högerkanten x = 3.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svart",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "y = 2",
+            "placering": "till höger om överkanten"
+          },
+          {
+            "text": "R",
+            "placering": "till höger om rektangeln"
+          },
+          {
+            "text": "x = 3",
+            "placering": "under högerkanten"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad rektangel i första kvadranten"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250828_losn.pdf s. 5, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l2",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "stracka",
+            "beskrivning": "Rektangelns fyra sidor, med en pil på varje sida.",
+            "exakthet": "ungefarlig",
+            "stil": "svart",
+            "orientering": "moturs: nederkanten åt höger, högerkanten uppåt, överkanten åt vänster, vänsterkanten nedåt"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "C₁: y = 0",
+            "placering": "under nederkanten"
+          },
+          {
+            "text": "C₂ = x = 3",
+            "placering": "till höger"
+          },
+          {
+            "text": "C₃: y = 2",
+            "placering": "ovanför överkanten"
+          },
+          {
+            "text": "C₄:",
+            "placering": "till vänster, med pil mot vänsterkanten"
+          },
+          {
+            "text": "x = 0",
+            "placering": "under C₄"
+          }
+        ],
+        "syns_i_figuren": [
+          "rektangelns rand i fyra namngivna delar"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Pilen på vänsterkanten syns inte tydligt i 80 dpi; etiketten C₄ har en pil som pekar mot kanten."
+        ],
+        "kontrollerad_mot": "tenta250828_losn.pdf s. 5, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Max och min av $x + 2y - xy$ på en rektangel: en inre kritisk punkt och fyra randsidor där $f$ blir linjär. Inga knep; fällan är att glömma hörnen. Lättare än maj u1 och okt u1, eftersom randfunktionerna är linjära.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

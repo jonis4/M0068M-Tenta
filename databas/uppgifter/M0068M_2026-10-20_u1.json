@@ -1,0 +1,192 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-10-20_u1",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-10-20",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största och minsta värde på triangel",
+  "kort": "Största/minsta värde på område (triangel)",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\nLåt\n\n$$\nK:\\ 0 \\le x \\le 2,\\ 0 \\le y \\le x.\n$$\n\nBestäm det största och det minsta värde som funktionen\n\n$$\nf(x, y) = x^2(1 - y) + y^2\n$$\n\nantar på området $K$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta-1",
+        "sidor": "1"
+      },
+      {
+        "dokument": "M0055M_okt_26",
+        "sidor": "3–4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Officiell lösning (maskinskriven)",
+    "text_md": "<!-- s. 1 -->\n**Sammanfattning av problem 1:** Vi ska bestämma det största och minsta värde som funktionen\n\n$$\nf(x, y) = x^2(1 - y) + y^2\n$$\n\nantar på det triangelformade området\n\n$$\nK:\\ 0 \\le x \\le 2, \\quad 0 \\le y \\le x.\n$$\n\nEftersom $K$ är slutet och begränsat och $f$ är kontinuerlig, antar $f$ enligt extremvärdessatsen både ett största och ett minsta värde på $K$. Vi undersöker inre kritiska punkter och randen. Singulära punkter saknas, eftersom $f$ är ett polynom.\n\n**Inre kritiska punkter.** Vi beräknar\n\n$$\n\\frac{\\partial f}{\\partial x}(x, y) = 2x(1 - y), \\qquad \\frac{\\partial f}{\\partial y}(x, y) = -x^2 + 2y.\n$$\n\nEn kritisk punkt uppfyller därför\n\n$$\n\\nabla f(x, y) = \\mathbf{0} \\iff \\begin{cases} 2x(1 - y) = 0, \\\\ -x^2 + 2y = 0. \\end{cases}\n$$\n\nDen första ekvationen ger $x = 0$ eller $y = 1$. Om $x = 0$, så ger den andra ekvationen $y = 0$. Punkten $(0, 0)$ ligger på randen och behandlas nedan. Om $y = 1$, så får vi\n\n$$\nx^2 = 2 \\iff x = \\pm\\sqrt{2}.\n$$\n\nPunkten $(-\\sqrt{2}, 1)$ ligger utanför $K$, medan $(\\sqrt{2}, 1)$ ligger i det inre eftersom $0 < 1 < \\sqrt{2} < 2$. Den enda inre kritiska punkten ger alltså kandidatvärdet\n\n$$\nf(\\sqrt{2}, 1) = 2(1 - 1) + 1 = 1.\n$$\n\n<!-- s. 2 -->\n**Randen.** Triangelns hörn är $(0, 0)$, $(2, 0)$ och $(2, 2)$. Vi undersöker de tre linjesegmenten var för sig.\n\nPå sidan $y = 0$, där $0 \\le x \\le 2$, får vi\n\n$$\ng_1(x) = f(x, 0) = x^2.\n$$\n\nFunktionen är växande på intervallet. Minsta och största värde på denna sida antas därför i ändpunkterna:\n\n$$\nf(0, 0) = 0, \\qquad f(2, 0) = 4.\n$$\n\nPå sidan $x = 2$, där $0 \\le y \\le 2$, får vi\n\n$$\ng_2(y) = f(2, y) = 4(1 - y) + y^2 = (y - 2)^2.\n$$\n\nDenna funktion är avtagande på intervallet, så ändpunkterna ger\n\n$$\nf(2, 0) = 4, \\qquad f(2, 2) = 0.\n$$\n\nPå sidan $y = x$, där $0 \\le x \\le 2$, får vi\n\n$$\ng_3(x) = f(x, x) = 2x^2 - x^3, \\qquad g_3'(x) = 4x - 3x^2 = x(4 - 3x).\n$$\n\nDen enda kritiska punkten i intervallets inre är $x = 4/3$. Tillsammans med ändpunkterna ger den\n\n$$\ng_3(0) = 0, \\qquad g_3\\left( \\frac{4}{3} \\right) = \\frac{32}{9} - \\frac{64}{27} = \\frac{32}{27}, \\qquad g_3(2) = 0.\n$$\n\nSamtliga kandidatvärden är alltså $0$, $1$, $32/27$ och $4$. Eftersom\n\n$$\n0 < 1 < \\frac{32}{27} < 4,\n$$\n\när det minsta värdet $0$ och det största värdet $4$.\n\n> **Svar:** $f_{\\min} = f(0, 0) = f(2, 2) = 0$, $\\quad f_{\\max} = f(2, 0) = 4$.",
+    "kallor": [
+      {
+        "dokument": "M0068M_tentamen_2026-10-20_losningsforslag",
+        "sidor": "1–2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_{\\min} = f(0, 0) = f(2, 2) = 0$, $\\quad f_{\\max} = f(2, 0) = 4$.",
+      "korrekt_md": "Största värdet är $f(2, 0) = 4$ och minsta värdet är $f(0, 0) = f(2, 2) = 0$.",
+      "maskinlasbart": "[4, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 2, sista raden (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-10-20_u1.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-10-20_u1.py`.\n\nKandidaterna är $(\\sqrt2, 1) \\mapsto 1$, $(4/3, 4/3) \\mapsto 32/27$ och hörnen.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i tre delar."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "14.2"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "14.2 övn. 6 (s. 783)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Största och minsta värde på en triangel ($0 \\le y \\le x \\le 2$).\n- **Knep:** `bivillkor-forenklar-f`: på sidorna blir $f$ lika med $x^2$, $(y - 2)^2$ och $2x^2 - x^3$.\n- **Konstruktion:** $f = x^2(1 - y) + y^2$ ger den inre kritiska punkten $(\\sqrt2, 1)$ med värdet $1$, som varken är max eller min. Min $0$ antas i två hörn, $(0, 0)$ och $(2, 2)$. Lösningen nämner extremvärdessatsen uttryckligen.\n\n- **Adams:** 14.2 övn. 6 (s. 783), alltså `liknande-ide`. Polynom över en triangel. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "typ": "samma-mall",
+        "not_md": "Extremvärden på kompakt område: Formuleringen \"Bestäm det största och det minsta värde som funktionen … antar på området $K$\". $f$ förenklas på den krökta eller sneda randen. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "typ": "samma-mall",
+        "not_md": "Extremvärden på kompakt område: Formuleringen \"Bestäm det största och det minsta värde som funktionen … antar på området $K$\". $f$ förenklas på den krökta eller sneda randen. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u3",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u2",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u3",
+        "typ": "samma-mall",
+        "not_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\"). (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 33.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 7 av 18 (lättast = 1), kriteriesumma 4/10. Max/min på en triangel: en inre kritisk punkt (där $(-\\sqrt2, 1)$ ska sorteras bort) och tre randsegment. Längs $y = x$ finns en egen kritisk punkt, $x = 4/3$. Fler steg än maj u1 och aug u2, men ingen särskild insikt behövs.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$f_{\\min} = f(0,0) = f(2,2) = 0$, $f_{\\max} = f(2,0) = 4$",
+    "svar_omraknat": "min 0 i (0, 0) och (2, 2), max 4 i (2, 0)",
+    "svarsform": "heltal (med punkter)",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-10-20_u1.md",
+        "sha256": "0fe88d4b6f628b76038cb69e4e946bc6ed88b11ec697b7ffa3ed47ba4f36598b"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta-1.md",
+        "sha256": "c789f9a4dd7cdf5bb76b8b0a3d3b434b2cc8188fa54e74ab7ffb31e25d84f331"
+      },
+      {
+        "fil": "tentor optimerade/M0055M_okt_26.md",
+        "sha256": "a1780d4f8101939b1dc4488093f4a1c4c9aac68d75e996ccbc4b56d25dfe89c2"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tentamen_2026-10-20_losningsforslag.md",
+        "sha256": "88b8cde85d7210a7d6c0688839c30a40d3588b162835e0ee91cc0280f5d76e7c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

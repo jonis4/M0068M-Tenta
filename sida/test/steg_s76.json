@@ -1,0 +1,23 @@
+[
+{"bredd":1100,"hojd":900,"hash":"#/uppgifter/tentan","js":"(() => { localStorage.clear(); localStorage.setItem('m0068m.tentasida.tema','light'); location.reload(); return 1; })()","vanta":1200},
+{"js":"(() => ['Tentan förklaring: '+document.querySelector('.tm-forklaring').textContent])()"},
+{"js":"(() => { Hjalp.visa(); const t=[...document.querySelectorAll('#hjalp li')].find(l=>/^Tentan/.test(l.textContent)).textContent; document.querySelector('[data-hjalp-stang]').click(); return ['Hjälp om Tentan: '+t]; })()"},
+{"hash":"#/uppgifter/kapitel/15.5","vanta":800,"js":"(() => ['Kapitel meta: '+document.querySelector('#kapitel-utfallt .meta').textContent])()"},
+{"hash":"#/uppgift/M0068M_2026-05-29_u4?fran=tillfalle%3AM0068M_2026-05-29","vanta":800,"js":"(() => ['från tillfället: tillbaka \"'+document.querySelector('.uv-bak').innerText+'\" / fakta \"'+document.querySelector('.uv-fakta').innerText.replace(/\\n/g,' ')+'\"'])()"},
+{"hash":"#/uppgift/M0068M_2026-05-29_u4?fran=kapitel%3A15.5","vanta":800,"js":"(() => ['från kapitel: tillbaka \"'+document.querySelector('.uv-bak').innerText+'\" / fakta \"'+document.querySelector('.uv-fakta').innerText.replace(/\\n/g,' ')+'\"'])()"},
+{"hash":"#/uppgift/AI_A_u3?fran=tillfalle%3AAI_A","vanta":800,"js":"(() => ['AI från tillfället: tillbaka \"'+document.querySelector('.uv-bak').innerText+'\" / fakta \"'+document.querySelector('.uv-fakta').innerText.replace(/\\n/g,' ')+'\"'])()"},
+{"hash":"#/uppgifter/kalla","vanta":800,"js":"(() => ['översikten, AI-namn: '+[...document.querySelectorAll('.trad-namn')].map(e=>e.childNodes[0].textContent).filter(n=>/Övningstenta/.test(n)).join(' | '), 'längsta namn: '+Math.max(...[...document.querySelectorAll('.trad-namn')].map(e=>e.childNodes[0].textContent.length))])()","bild":"s76_kalla"},
+{"hash":"#/uppgifter/kalla/M0068M_2026-05-29","vanta":800,"js":"(() => ['Thomas beskrivning: '+!!document.querySelector('.tillfalle-beskrivning')])()"},
+{"hash":"#/uppgifter/kalla/M0055M_2024-01-09","vanta":800,"js":"(() => ['M0055M beskrivning: '+(document.querySelector('.tillfalle-beskrivning')||{textContent:'-'}).textContent])()"},
+{"hash":"#/uppgifter/kalla/AI_A","vanta":800,"js":"(() => ['AI beskrivning: '+(document.querySelector('.tillfalle-beskrivning')||{textContent:'-'}).textContent])()"},
+{"hash":"#/uppgifter/kalla/M0068M_seminarie_PS1","vanta":800,"js":"(() => ['seminarium beskrivning: '+!!document.querySelector('.tillfalle-beskrivning'), 'sidfot: '+document.getElementById('sidfot').innerText.replace(/\\n+/g,' ')])()"},
+{"hash":"#/installningar","vanta":800,"js":"(() => ['Din data: '+[...document.querySelectorAll('.inst-grupp')].find(g=>/Din data/.test(g.textContent)).innerText.split('\\n').slice(-1)[0]])()"},
+{"hash":"#/tentalage/ny/M0068M_2026-08-27","vanta":700},
+{"js":"(() => { document.querySelector('[data-tl=\"starta\"]').click(); return 1; })()","vanta":800},
+{"js":"(() => { document.querySelector('[data-tl=\"lamna\"]').click(); return 1; })()","vanta":300},
+{"js":"(() => { document.querySelector('[data-tl=\"lamna-ok\"]').click(); return 1; })()","vanta":800},
+{"js":"(() => { const t=document.querySelector('.tl-tid'), k=document.querySelector('.tl-kort'), g=document.querySelector('.tl-gor'); const tr=t.getBoundingClientRect(), kr=k.getBoundingClientRect(); return ['resultat: '+document.getElementById('tl-resultat').textContent, 'panel till höger: '+(tr.left>kr.right), 'kort '+Math.round(kr.width)+' px, panel '+Math.round(tr.width)+' px', 'bedömning i panelen: '+!!(g&&g.closest('.tl-panel'))]; })()","bild":"s76_genomgang_1100"},
+{"js":"(() => { const ids=JSON.parse(localStorage.getItem('m0068m.tentasida.tentalage')).uppgifter; const ut=[]; for (let n=1;n<=ids.length;n++){ location.hash='#/tentalage/'+n; } return 1; })()","vanta":500},
+{"bredd":390,"hojd":844,"hash":"#/tentalage/1","vanta":700,"js":"(() => { const t=document.querySelector('.tl-tid'), k=document.querySelector('.tl-kort'), g=document.querySelector('.tl-gor'); return ['390: tiden ovanför uppgiften '+(t.getBoundingClientRect().bottom<=k.getBoundingClientRect().top), 'bedömningen under '+(g.getBoundingClientRect().top>=k.getBoundingClientRect().bottom), 'scrollWidth '+document.documentElement.scrollWidth]; })()","bild":"s76_genomgang_390"},
+{"js":"(() => { localStorage.removeItem('m0068m.tentasida.tentalage'); return 1; })()"}
+]

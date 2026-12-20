@@ -1,0 +1,149 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS1_u4",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS1",
+  "kurs": "M0068M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Tangentplan till en implicit given yta",
+  "kort": "Tangentplan via gradient",
+  "uppgift": {
+    "text_md": "Bestäm en ekvation för tangentplanet till ytan\n\n$$\n(z^2 + xy)^2 = x^2 + z^3\n$$\n\ni punkten $(1, -1, 2)$.\n\n*Tips:* Gradienten till $f(x, y, z) = (z^2 + xy)^2 - x^2 - z^3$ ger en normalvektor.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS1",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Gradienten är\n\n$$\n\\nabla f(x, y, z) = \\begin{pmatrix} 2(z^2 + xy)y - 2x \\\\ 2(z^2 + xy)x \\\\ 4(z^2 + xy)z - 3z^2 \\end{pmatrix}, \\qquad\n\\nabla f(1, -1, 2) = \\begin{pmatrix} -8 \\\\ 6 \\\\ 12 \\end{pmatrix} = 2\\begin{pmatrix} -4 \\\\ 3 \\\\ 6 \\end{pmatrix}.\n$$\n\nNormalvektor $\\mathbf{n} = -4\\,\\mathbf{i} + 3\\,\\mathbf{j} + 6\\,\\mathbf{k}$. Tangentplanets ekvation\n\n$$\n\\mathbf{n} \\cdot \\begin{pmatrix} x - 1 \\\\ y - (-1) \\\\ z - 2 \\end{pmatrix} = 0 \\iff -4x + 3y + 6z = 5.\n$$",
+    "kallor": [
+      {
+        "dokument": "PS1_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$-4x + 3y + 6z = 5$",
+      "korrekt_md": "$-4x + 3y + 6z = 5$",
+      "maskinlasbart": "Eq(-4*x + 3*y + 6*z, 5)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "s. 1, uppgift 4, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS1_u4.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS1_u4.py`.\n\nNormalen $(-8, 6, 12)$ är parallell med $(-4, 3, 6)$, och planet blir detsamma.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "tangentplan-normal-linjar-approximation"
+    ],
+    "kursplanmoment": [
+      4
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten ger normalen till nivåytan och därmed tangentplanet."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Tangentplan till en implicit yta.\n- **Konstruktion:** ett tips anger nivåfunktionen.\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Tangentplan till $(z^2 + xy)^2 = x^2 + z^3$ i $(1, -1, 2)$; tipset ger $f$ och att gradienten är normal. Bara kedjeregeln på kvadraten och insättning ger lite räkning. Klart lättare än ankarna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "-4x + 3y + 6z = 5",
+    "svarsform": "planekvation",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS1_u4.md",
+        "sha256": "1302cdad9dd1143c878761594dff832894596f3bd2072644ea115e28f7544068"
+      },
+      {
+        "fil": "Övningar optimerade/PS1.md",
+        "sha256": "e61197a2a87aa3d44496692acbcf962603017d1304a01b3c15a4744b537eb4b5"
+      },
+      {
+        "fil": "Övningar optimerade/PS1_svar.md",
+        "sha256": "a00847a707275bc9f00757c7f65aa1c47fd83fdd2f14a6d8956a0b6122454b2c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

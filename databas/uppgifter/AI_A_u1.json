@@ -1,0 +1,199 @@
+{
+  "schemaversion": 1,
+  "id": "AI_A_u1",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_A",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största och minsta värde på en halv ellipsskiva",
+  "kort": "Max/min på halv ellipsskiva (kritisk punkt + randen)",
+  "uppgift": {
+    "text_md": "Bestäm det största och det minsta värde som funktionen\n\n$$\nf(x, y) = 4x^2 + y^2 - 6y\n$$\n\nantar på området\n\n$$\nK:\\ 4x^2 + y^2 \\le 16,\\ y \\ge 0.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_A",
+        "sidor": null,
+        "not": "### Uppgift 1 (5p)"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "$$\nK:\\ 4x^2 + y^2 \\le 16, \\quad y \\ge 0 \\qquad f(x, y) = 4x^2 + y^2 - 6y\n$$\n\n$K$ är den övre halvan av ellipsskivan med halvaxlarna $2$ (i $x$-led) och $4$ (i $y$-led).\n\n**1. Inre kritiska punkter**\n\n$$\n\\begin{cases} f_1 = 0 \\\\ f_2 = 0 \\end{cases}\n\\iff\n\\begin{cases} 8x = 0 \\\\ 2y - 6 = 0 \\end{cases}\n\\iff (x, y) = (0, 3)\n$$\n\nDetta är en inre punkt, eftersom $4 \\cdot 0^2 + 3^2 = 9 < 16$ och $3 > 0$.\n\n**2.** Inre singulära punkter saknas.\n\n**3. Randgenomsökning:** $\\partial K = \\gamma_1 \\cup \\gamma_2$, där $\\gamma_1$ är ellipsbågen från $(2, 0)$ via $(0, 4)$ till $(-2, 0)$ och $\\gamma_2$ är sträckan på $x$-axeln.\n\n- Längs $\\gamma_1$ är $4x^2 + y^2 = 16$, $0 \\le y \\le 4$, och därför är\n$$\nf(x, y) = (4x^2 + y^2) - 6y = 16 - 6y.\n$$\nDet största värdet fås för $y = 0$ (och $x = \\pm 2$), det minsta för $y = 4$ (och $x = 0$).\n\n- Längs $\\gamma_2$ är $y = 0$, $-2 \\le x \\le 2$, och\n$$\nf(x, 0) = 4x^2.\n$$\nDet minsta värdet fås för $x = 0$, det största för $x = \\pm 2$.\n\nVi samlar de intressanta punkterna:\n\n| $(x, y)$ | $f(x, y)$ | |\n|---|---|---|\n| $(0, 3)$ | $-9$ | ← minst |\n| $(\\pm 2, 0)$ | $16$ | ← störst |\n| $(0, 4)$ | $-8$ | |\n| $(0, 0)$ | $0$ | |\n\n> **Svar:** Det största värdet är $f(\\pm 2, 0) = 16$, det minsta är $f(0, 3) = -9$.",
+    "kallor": [
+      {
+        "dokument": "losning_A",
+        "sidor": null,
+        "not": "## Uppgift 1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Det största värdet är $f(\\pm 2, 0) = 16$, det minsta är $f(0, 3) = -9$.",
+      "korrekt_md": "Största värdet är $f(\\pm 2, 0) = 16$ och minsta värdet är $f(0, 3) = -9$.",
+      "maskinlasbart": "[16, -9]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "Uppgift 1, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_A.py",
+    "metod_md": "Kontrollskriptet för tenta A parametriserar ellipsbågen i stället för att sätta in bivillkoret, och kontrollerar dessutom med ett numeriskt rutnät. Båda ger max 16 och min −9 (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i två delar."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u1 (halv ellips), aug u2, okt u1"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u1 (halv ellips), aug u2, okt u1"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u1 (halv ellips), aug u2, okt u1"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Max och min av $4x^2 + y^2 - 6y$ på den halva ellipsskivan: en inre kritisk punkt $(0, 3)$, ellipsbågen (där $4x^2 = 16 - y^2$ ger en funktion av $y$) och sträckan $y = 0$. Samma mall och omfång som maj u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-05-29_u1",
+      "M0068M_2026-08-27_u2",
+      "M0068M_2026-10-20_u1"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "maj u1 (halv ellips), aug u2, okt u1",
+    "knep_md": "`bivillkor-forenklar-f`: på bågen blir $f = 16 - 6y$. Inre punkt $(0, 3)$",
+    "motivering_md": null,
+    "andringar": [],
+    "kontrollskript": "verifiering/ai/kontroll_A.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "1",
+        "svar_md": "$f_{\\max} = f(\\pm 2, 0) = 16$, $f_{\\min} = f(0, 3) = -9$",
+        "kalla": "genererade-tentor/losning_A.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "max 16, min −9"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_A.md",
+        "sha256": "7191a883fd5805bc5720a5223579bdf0389a7764b94d1d2dddd2462a6192cfdd"
+      },
+      {
+        "fil": "genererade-tentor/losning_A.md",
+        "sha256": "506aa2c35dfec5a337a1b53a0641077095ce1fda9749ad1e4600df63072c6909"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

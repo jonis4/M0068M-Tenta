@@ -1,0 +1,278 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-01-13_u6",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-01-13",
+  "kurs": "M0055M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Kurvintegral längs en sträcka och runt en romb",
+  "kort": "Kurvintegral: sträcka + sluten romb (Green)",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\n> **[Figur]** Kvadrat vriden 45° (romb) med hörnen $A = (1, 0)$ på positiva $x$-axeln, $B = (0, 1)$ på positiva $y$-axeln, $D = (-1, 0)$ på negativa $x$-axeln och $E = (0, -1)$ på negativa $y$-axeln, förbundna med räta linjer.\n\nLåt\n\n$$\nA = (1, 0),\\ B = (0, 1),\\ D = (-1, 0),\\ E = (0, -1)\n$$\n\nbeteckna fyra punkter i planet. Beräkna kurvintegralen\n\n$$\n\\int_C -y\\, dx + x\\, dy.\n$$\n\n- (a) Om $C$ betecknar den orienterade kurva som går i en rät linje från $A$ till $B$.\n- (b) Om $C$ är den slutna kurva som genomlöper punkterna längs räta linjer i ordningen $A \\to B \\to D \\to E \\to A$ (se figur ovan).",
+    "ingress_md": "<!-- s. 4 -->\n> **[Figur]** Kvadrat vriden 45° (romb) med hörnen $A = (1, 0)$ på positiva $x$-axeln, $B = (0, 1)$ på positiva $y$-axeln, $D = (-1, 0)$ på negativa $x$-axeln och $E = (0, -1)$ på negativa $y$-axeln, förbundna med räta linjer.\n\nLåt\n\n$$\nA = (1, 0),\\ B = (0, 1),\\ D = (-1, 0),\\ E = (0, -1)\n$$\n\nbeteckna fyra punkter i planet. Beräkna kurvintegralen\n\n$$\n\\int_C -y\\, dx + x\\, dy.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Om $C$ betecknar den orienterade kurva som går i en rät linje från $A$ till $B$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Om $C$ är den slutna kurva som genomlöper punkterna längs räta linjer i ordningen $A \\to B \\to D \\to E \\to A$ (se figur ovan).",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0055M_260113",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Kvadrat vriden 45° (romb) med hörnen $A = (1, 0)$ på positiva $x$-axeln, $B = (0, 1)$ på positiva $y$-axeln, $D = (-1, 0)$ på negativa $x$-axeln och $E = (0, -1)$ på negativa $y$-axeln, förbundna med räta linjer.",
+      "beskrivning_md": "Ett koordinatsystem med en ofylld kvadrat vriden $45^\\circ$ (romb) vars hörn ligger på axlarna: $A = (1, 0)$, $B = (0, 1)$, $D = (-1, 0)$ och $E = (0, -1)$, förbundna med räta linjer. Genomloppsriktningen är inte utritad.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen markerade med prickar och bokstäver."
+        },
+        "objekt": [
+          {
+            "slag": "stracka",
+            "beskrivning": "Rombens fyra sidor AB, BD, DE och EA.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta, ingen fyllning",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                -1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen A, B, D och E på axlarna.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                -1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "A",
+            "placering": "under högra hörnet"
+          },
+          {
+            "text": "B",
+            "placering": "till höger om översta hörnet"
+          },
+          {
+            "text": "D",
+            "placering": "under vänstra hörnet"
+          },
+          {
+            "text": "E",
+            "placering": "till höger om nedersta hörnet"
+          },
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "ofylld romb (kvadrat vriden 45°) med hörnen på axlarna",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0055M_260113 s. 4, övre delen av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0055M_260113",
+        "sidor": "4"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "saknas",
+    "form": null,
+    "rubrik": "Ingen officiell lösning",
+    "text_md": null,
+    "kallor": []
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": null,
+      "korrekt_md": "$1$",
+      "maskinlasbart": "1",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": null
+    },
+    {
+      "del": "b",
+      "officiellt_md": null,
+      "korrekt_md": "$4$ (enligt Greens sats $2 \\cdot$ rombens area $= 2 \\cdot 2$)",
+      "maskinlasbart": "4",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-01-13_u6.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-01-13_u6.py`.\n\nDet finns ingen officiell lösning. Direkt parametrisering av sträckorna.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral",
+      "greens-sats"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegral av ett vektorfält längs räta sträckor."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": null
+  },
+  "bok": {
+    "adams_md": "17.3 (s. 948–949): area = ½∮(x dy - y dx)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\int -y\\,dx + x\\,dy$ längs en sträcka och längs en sluten romb.\n- **Konstruktion:** $\\oint -y\\,dx + x\\,dy = 2 \\cdot \\text{area}$ (Greens sats), så rombens area $2$ ger $4$. Längs sträckan $A \\to B$ blir integranden konstant $1$.\n\n- **Adams:** 17.3 (s. 948–949): area = ½∮(x dy - y dx), alltså `liknande-ide`. Samma idé: $\\oint -y\\,dx + x\\,dy = 2 \\cdot$ area. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. $\\int -y\\,dx + x\\,dy$: (a) längs en sträcka med enkel parametrisering ger 1. (b) runt romben går snabbast med Green, som ger två gånger arean, alltså 4 (eller fyra likadana sträckor). Lättare än maj u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "saknas",
+    "svar_omraknat": "(a) 1; (b) 4",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-01-13_u6.md",
+        "sha256": "839d66ebb67b3fd79875beb67d9831e69844d1c9f9231d276d5ad487654a4354"
+      },
+      {
+        "fil": "tentor optimerade/M0055M 260113.md",
+        "sha256": "39546260c105b2b9c5c4d6e8b8a8c1bce0df55601beb470bfc27130babb737ca"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

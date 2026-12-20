@@ -1,0 +1,280 @@
+{
+  "schemaversion": 1,
+  "id": "AI_B_u6",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_B",
+  "kurs": "M0068M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Känn igen ytan, orienterat ytelement och flöde genom en paraboloid",
+  "kort": "Vilken yta? + N̂ dS i r, θ + flöde",
+  "uppgift": {
+    "text_md": "Låt $Y$ vara den parametriserade ytan\n\n$$\nY:\\ \\begin{cases} x = r\\cos\\theta \\\\ y = r\\sin\\theta \\\\ z = 4 - r^2 \\end{cases} \\qquad 0 < r < 2, \\quad 0 < \\theta < 2\\pi\n$$\n\nHär är $r$ och $\\theta$ två av de tre cylindriska koordinaterna. Denna yta är orienterad med snett uppåtriktad normal (så att normalvektorns tredje komponent är positiv).\n\n**a)** Är $Y$ en halvsfär, en cirkulär kon, en cirkulär cylinder eller någon annan sorts yta? Förklara, motivera och rita en bild på ytan. (1p)\n\n**b)** Uttryck det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ i parametrarna $r$ och $\\theta$. (2p)\n\n**c)** Beräkna flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{bmatrix} xz \\\\ y \\\\ 1 \\end{bmatrix}\n$$\n\ngenom $Y$. (2p)",
+    "ingress_md": "Låt $Y$ vara den parametriserade ytan\n\n$$\nY:\\ \\begin{cases} x = r\\cos\\theta \\\\ y = r\\sin\\theta \\\\ z = 4 - r^2 \\end{cases} \\qquad 0 < r < 2, \\quad 0 < \\theta < 2\\pi\n$$\n\nHär är $r$ och $\\theta$ två av de tre cylindriska koordinaterna. Denna yta är orienterad med snett uppåtriktad normal (så att normalvektorns tredje komponent är positiv).\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Är $Y$ en halvsfär, en cirkulär kon, en cirkulär cylinder eller någon annan sorts yta? Förklara, motivera och rita en bild på ytan. (1p)\n",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Uttryck det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ i parametrarna $r$ och $\\theta$. (2p)\n",
+        "poang": 2
+      },
+      {
+        "del": "c",
+        "markor": "**c)** ",
+        "text_md": "Beräkna flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{bmatrix} xz \\\\ y \\\\ 1 \\end{bmatrix}\n$$\n\ngenom $Y$. (2p)",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_B",
+        "sidor": null,
+        "not": "### Uppgift 6"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "**a)** $x^2 + y^2 = r^2$ och $z = 4 - r^2$, så $Y$ ligger på ytan $z = 4 - x^2 - y^2$. $Y$ är alltså ingen av de tre uppräknade ytorna utan en (nedåtöppen) rotationsparaboloid med toppen i $(0, 0, 4)$, och eftersom $0 < r < 2$ är $0 < z < 4$. Ytan är den del av paraboloiden som ligger ovanför $xy$-planet.\n\n**b)**\n\n$$\n\\mathbf{R}(r, \\theta) = \\begin{bmatrix} r\\cos\\theta \\\\ r\\sin\\theta \\\\ 4 - r^2 \\end{bmatrix}, \\qquad\n\\frac{\\partial\\mathbf{R}}{\\partial r} \\times \\frac{\\partial\\mathbf{R}}{\\partial\\theta} = \\begin{bmatrix} \\cos\\theta \\\\ \\sin\\theta \\\\ -2r \\end{bmatrix} \\times \\begin{bmatrix} -r\\sin\\theta \\\\ r\\cos\\theta \\\\ 0 \\end{bmatrix} = \\begin{bmatrix} 2r^2\\cos\\theta \\\\ 2r^2\\sin\\theta \\\\ r \\end{bmatrix}\n$$\n\nTredje komponenten $r > 0$, så orienteringen är den rätta:\n\n$$\n\\hat{\\mathbf{N}}\\, dS = \\begin{bmatrix} 2r^2\\cos\\theta \\\\ 2r^2\\sin\\theta \\\\ r \\end{bmatrix} dr\\, d\\theta.\n$$\n\n**c)** Med $\\mathbf{F} = \\begin{bmatrix} xz \\\\ y \\\\ 1 \\end{bmatrix}$ är, på $Y$,\n\n$$\n\\mathbf{F} = \\begin{bmatrix} r\\cos\\theta\\,(4 - r^2) \\\\ r\\sin\\theta \\\\ 1 \\end{bmatrix}\n$$\n\noch\n\n$$\n\\begin{aligned}\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS &= \\iint_{\\substack{0 \\le r \\le 2 \\\\ 0 \\le \\theta \\le 2\\pi}} \\left( 2r^3(4 - r^2)\\cos^2\\theta + 2r^3\\sin^2\\theta + r \\right) dr\\, d\\theta \\\\\n&= \\int_0^2 2r^3(4 - r^2)\\, dr \\cdot \\int_0^{2\\pi} \\cos^2\\theta\\, d\\theta + \\int_0^2 2r^3\\, dr \\cdot \\int_0^{2\\pi} \\sin^2\\theta\\, d\\theta \\\\\n&\\qquad + \\int_0^2 r\\, dr \\cdot 2\\pi \\\\\n&= \\left[ 2r^4 - \\frac{r^6}{3} \\right]_0^2 \\cdot \\pi + 8 \\cdot \\pi + 2 \\cdot 2\\pi = \\frac{32\\pi}{3} + 8\\pi + 4\\pi = \\frac{68\\pi}{3}\n\\end{aligned}\n$$\n\nför att $\\displaystyle\\int_0^{2\\pi} \\cos^2\\theta\\, d\\theta = \\int_0^{2\\pi} \\sin^2\\theta\\, d\\theta = \\pi$.",
+    "kallor": [
+      {
+        "dokument": "losning_B",
+        "sidor": null,
+        "not": "## Uppgift 6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$Y$ är alltså ingen av de tre uppräknade ytorna utan en (nedåtöppen) rotationsparaboloid med toppen i $(0, 0, 4)$",
+      "korrekt_md": "Ingen av de tre: $Y$ är den del av den nedåtöppna rotationsparaboloiden $z = 4 - x^2 - y^2$ som ligger ovanför $xy$-planet ($0 < z < 4$).",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ord"
+      ],
+      "plats_i_losning": "Uppgift 6 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\hat{\\mathbf{N}}\\, dS = \\begin{bmatrix} 2r^2\\cos\\theta \\\\ 2r^2\\sin\\theta \\\\ r \\end{bmatrix} dr\\, d\\theta$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\, dS = (2r^2\\cos\\theta,\\ 2r^2\\sin\\theta,\\ r)\\, dr\\, d\\theta$",
+      "maskinlasbart": "[2*r**2*cos(theta), 2*r**2*sin(theta), r]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "Uppgift 6 b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\frac{32\\pi}{3} + 8\\pi + 4\\pi = \\frac{68\\pi}{3}$",
+      "korrekt_md": "$\\dfrac{68\\pi}{3}$",
+      "maskinlasbart": "68*pi/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 6 c), sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_B.py",
+    "metod_md": "Kontrollskriptet för tenta B räknar kryssprodukten N dS = (2r² cos θ, 2r² sin θ, r) dr dθ och flödet med Gauss sats (div F = z + 1, botten med F·N̂ = −1) i stället för direkt. Det ger 68π/3. Svaret i (a) är ett resonemang och kontrolleras inte av skriptet (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "parametriserad-yta",
+      "flodesintegral"
+    ],
+    "kursplanmoment": [
+      8,
+      1
+    ],
+    "knep": [
+      "kann-igen-ytan"
+    ],
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [
+          "b",
+          "c"
+        ],
+        "motivering": "Orienterat ytelement och flödesintegral för en parametriserad yta."
+      },
+      {
+        "id": "16.5",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Att känna igen en parametriserad yta."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': aug u6 (samma frågor, samma poäng 1 + 2 + 2)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) känna igen paraboloiden $z = 4 - r^2$ ur parametriseringen, en ovanlig fråga. (b) kryssprodukten $\\mathbf r_r \\times \\mathbf r_\\theta$ med orienteringskontroll. (c) flödet blir en polär integral där vinkeltermerna försvinner. Lättare än helikoiden i aug u6.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3,
+      "c": 3
+    }
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-08-27_u6"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "aug u6 (samma frågor, samma poäng 1 + 2 + 2)",
+    "knep_md": "`kann-igen-ytan` (svaret är \"annan sorts yta\", som i aug); $\\int\\cos^2$ och $\\int\\sin^2$",
+    "motivering_md": null,
+    "andringar": [
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "**2026-12-18, granskning 1:** A3a, A5, B3 och B5 ändrade, B6a fick ett annat svarsalternativ och Adams-hänvisningarna är rättade."
+      },
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "- Räkningarna är längre i A3a, A6, B4, B6c, C1 och C4."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "B6a har fått ett annat alternativ i listan, så att svaret blir \"någon annan sorts yta\". Motiveringens Adams-hänvisningar är rättade (16.4 övn. 10 och 17.5 Ex. 1). Kontrollskripten är omkörda och alla svar stämmer."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- Räkningarna är längre i A3a, A6, B4, B6c, C1 och C4."
+      }
+    ],
+    "kontrollskript": "verifiering/ai/kontroll_B.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    },
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Deluppgift (a) ber om en bild av ytan, men lösningsförslaget har ingen bild."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "6a",
+        "svar_md": "Någon annan sorts yta: en rotationsparaboloid ($z = 4 - x^2 - y^2$, öppen nedåt)",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "6b",
+        "svar_md": "$\\hat{\\mathbf{N}}\\, dS = (2r^2\\cos\\theta,\\ 2r^2\\sin\\theta,\\ r)\\, dr\\, d\\theta$",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "6c",
+        "svar_md": "$\\frac{68\\pi}{3}$",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "paraboloid; $68\\pi/3$"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_B.md",
+        "sha256": "47cadb8b88593ea20965b8334e2789672a56f9b5bb447a94ca388a0ef1047413"
+      },
+      {
+        "fil": "genererade-tentor/losning_B.md",
+        "sha256": "ee1ccd0cfc9288282328c8d9fdfcf0a6a1a5aa9981f59f52aab5a47d841e0b33"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      },
+      {
+        "fil": "PROGRESS.md",
+        "sha256": "d8715bf53fcc9affac2e259ac9d5f0010293b82e2423290d3914e43a416c20a7"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

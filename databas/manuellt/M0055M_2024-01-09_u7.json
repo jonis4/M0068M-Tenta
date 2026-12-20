@@ -1,0 +1,226 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-01-09, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Divergens och flöde genom paraboloid med Gauss sats",
+  "kort": "Divergens + flöde genom paraboloid (Gauss, lock)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$0 + x + 2 = \\underline{x + 2}$",
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = x + 2$",
+      "maskinlasbart": "x + 2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 13, under a), understruket"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$81\\pi - \\left( -\\frac{81\\pi}{4} \\right) = 81 \\cdot \\frac{5\\pi}{4} = \\underline{\\underline{\\frac{405\\pi}{4}}}$",
+      "korrekt_md": "$\\dfrac{405\\pi}{4}$",
+      "maskinlasbart": "405*pi/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 14, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Gauss sats efter att paraboloiden slutits med bottenskivan z = 0."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Divergensen av ett vektorfält."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Flödet genom bottenskivan med nedåtriktad normal räknas direkt."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymintegralen räknas med skivor i z-led (arean π(9 − z) per skiva); x-termen försvinner av symmetri."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Integralen av y² över bottenskivan räknas i polära koordinater."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror.",
+          "vy": "Från sidan, något ovanifrån: z uppåt, x snett nedåt höger."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Paraboloidkupolen Y med vågräta skuggningslinjer.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$z = 9 - x^2 - y^2,\\ z \\ge 0$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Flera normalpilar ut från kupolen.",
+            "exakthet": "ungefarlig",
+            "stil": "blå, kraftiga pilspetsar",
+            "orientering": "utåt från kupolen; de övre pekar uppåt-utåt, de nedre ser ut att peka snett nedåt-utåt"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "Y: z = 9 − x² − y², z ≥ 0",
+            "placering": "till höger, med streck mot kupolen"
+          },
+          {
+            "text": "N̂ (N̂·k̂ > 0)",
+            "placering": "till höger, med streck mot en normal"
+          },
+          {
+            "text": "z",
+            "placering": "överst"
+          },
+          {
+            "text": "x",
+            "placering": "nere till höger"
+          }
+        ],
+        "syns_i_figuren": [
+          "kupol med utåtriktade normalpilar"
+        ],
+        "harlett": [],
+        "osakert": [
+          "De nedre normalpilarna ser ut att peka snett nedåt, fast N̂ enligt texten har positiv z-komponent; troligen en perspektivskiss."
+        ],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 13, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l2",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Kupolens kontur, streckad.",
+            "exakthet": "ungefarlig",
+            "stil": "blå, streckad",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Bottenskivan B, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "ekvation_md": "$z = 0,\\ x^2 + y^2 \\le 9$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Normalen N̂ på B, rakt nedåt.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå pil",
+            "orientering": "nedåt",
+            "koordinater": [
+              0,
+              0,
+              -1
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "B: z = 0, x² + y² ≤ 9",
+            "placering": "till höger, med streck mot skivan"
+          },
+          {
+            "text": "N̂ = (0, 0, −1)",
+            "placering": "under skivan"
+          },
+          {
+            "text": "dS = dxdy",
+            "placering": "under skivan, till höger"
+          }
+        ],
+        "syns_i_figuren": [
+          "streckad kupol över en skrafferad bottenskiva med en nedåtriktad normal"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 13, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 6/10. Flöde genom en paraboloidkupol: uppgiften ger ingen ledning om Gauss sats, så man måste själv sluta ytan med bottenskivan. Divergensen $x + 2$ ger en udda term som försvinner av symmetri; bottenflödet $-\\iint y^2\\,dA$ räknas polärt. Svårare än okt u4, som har ledningen.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 4
+    }
+  }
+}

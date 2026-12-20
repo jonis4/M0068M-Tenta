@@ -1,0 +1,85 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-10-20",
+  "kategori": "stromberg",
+  "typ": "tenta",
+  "namn": "Tenta 20 okt 2026",
+  "kurs": "M0068M",
+  "datum": "2026-10-20",
+  "datum_not": null,
+  "kurskoder_forsattsblad": [
+    "M0068M",
+    "M0055M"
+  ],
+  "jourhavande_ordagrant": "Thomas Strömberg",
+  "antal_uppgifter": 6,
+  "totalpoang": 30,
+  "betygsgranser": [
+    {
+      "betyg": "3",
+      "fran": 14,
+      "till": 19
+    },
+    {
+      "betyg": "4",
+      "fran": 20,
+      "till": 24
+    },
+    {
+      "betyg": "5",
+      "fran": 25,
+      "till": 30
+    }
+  ],
+  "skrivtid_h": 5,
+  "hjalpmedel": "Inget annat än penna, sudda, rithjälpmedel",
+  "uppgifter": [
+    "M0068M_2026-10-20_u1",
+    "M0068M_2026-10-20_u2",
+    "M0068M_2026-10-20_u3",
+    "M0068M_2026-10-20_u4",
+    "M0068M_2026-10-20_u5",
+    "M0068M_2026-10-20_u6"
+  ],
+  "alternativa_uppgifter": [],
+  "fragedokument": [
+    {
+      "dokument": "M0068M_tenta-1",
+      "sidor": "1–2"
+    },
+    {
+      "dokument": "M0055M_okt_26",
+      "sidor": "3–4"
+    }
+  ],
+  "losningsdokument": [
+    {
+      "dokument": "M0068M_tentamen_2026-10-20_losningsforslag",
+      "sidor": "1–12"
+    }
+  ],
+  "losning_typ": "officiell",
+  "forfattare": {
+    "uppgifter": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losningar": {
+      "person": "fabricius",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "ai": null,
+  "beskrivning_md": "Thomas Strömbergs M0068M-tenta. Uppgifterna finns både i klassrummets fil och i LTU-arkivets kopia (identiska).",
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Försättsbladets telefonnummer till jourhavande lärare är utelämnat i databasen (står i källfilen)."
+    }
+  ],
+  "osakert": []
+}

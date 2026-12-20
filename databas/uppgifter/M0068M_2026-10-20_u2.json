@@ -1,0 +1,215 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-10-20_u2",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-10-20",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största riktningsderivata och kritiska punkter",
+  "kort": "Riktningsderivata (max) + bestäm och klassificera kritiska punkter",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\nf(x, y) = (4 - x^2 - y^2)e^{x + y}\n$$\n\n**a)** Vilken enhetsvektor $\\mathbf{u}$ ger det största värdet hos riktningsderivatan $D_{\\mathbf{u}} f(0, 1)$? Ange också detta största värde. (2 p)\n\n**b)** Bestäm och klassificera samtliga kritiska punkter till $f$. (3 p)",
+    "ingress_md": "Låt\n\n$$\nf(x, y) = (4 - x^2 - y^2)e^{x + y}\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Vilken enhetsvektor $\\mathbf{u}$ ger det största värdet hos riktningsderivatan $D_{\\mathbf{u}} f(0, 1)$? Ange också detta största värde. (2 p)\n",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Bestäm och klassificera samtliga kritiska punkter till $f$. (3 p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta-1",
+        "sidor": "1"
+      },
+      {
+        "dokument": "M0055M_okt_26",
+        "sidor": "3–4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Officiell lösning (maskinskriven)",
+    "text_md": "<!-- s. 3 -->\n**Sammanfattning av problem 2:** För funktionen\n\n$$\nf(x, y) = (4 - x^2 - y^2)e^{x + y}\n$$\n\nska vi bestämma den enhetsvektor som ger störst riktningsderivata i $(0, 1)$ och detta största värde. Vi ska också bestämma och klassificera samtliga kritiska punkter.\n\nI båda deluppgifterna behöver vi gradienten. Produktregeln ger\n\n$$\n\\begin{aligned}\n\\frac{\\partial f}{\\partial x}(x, y) &= -2xe^{x+y} + (4 - x^2 - y^2)e^{x+y} = (4 - x^2 - y^2 - 2x)e^{x+y}, \\\\\n\\frac{\\partial f}{\\partial y}(x, y) &= -2ye^{x+y} + (4 - x^2 - y^2)e^{x+y} = (4 - x^2 - y^2 - 2y)e^{x+y}.\n\\end{aligned}\n$$\n\nAlltså är\n\n$$\n\\nabla f(x, y) = e^{x+y}\\begin{pmatrix} 4 - x^2 - y^2 - 2x \\\\ 4 - x^2 - y^2 - 2y \\end{pmatrix}.\n$$\n\n**(a)** För en enhetsvektor $\\mathbf{u}$ ges riktningsderivatan av\n\n$$\nD_{\\mathbf{u}} f(0, 1) = \\nabla f(0, 1) \\cdot \\mathbf{u}.\n$$\n\nDen är störst i gradientens riktning, och det största värdet är gradientens längd. Här får vi\n\n$$\n\\nabla f(0, 1) = e\\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}, \\qquad \\lVert \\nabla f(0, 1) \\rVert = e\\sqrt{3^2 + 1^2} = e\\sqrt{10}.\n$$\n\nVi normerar därför gradienten:\n\n$$\n\\mathbf{u} = \\frac{\\nabla f(0, 1)}{\\lVert \\nabla f(0, 1) \\rVert} = \\frac{1}{\\sqrt{10}}\\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}.\n$$\n\n> **Svar:** $\\mathbf{u} = \\dfrac{1}{\\sqrt{10}}\\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}$, $\\quad \\displaystyle\\max_{\\lVert \\mathbf{u} \\rVert = 1} D_{\\mathbf{u}} f(0, 1) = e\\sqrt{10}$.\n\n**(b)** Funktionen har kontinuerliga partiella derivator av alla ordningar på hela $\\mathbb{R}^2$. De kritiska punkterna fås därför genom att lösa $\\nabla f(x, y) = \\mathbf{0}$. Eftersom $e^{x+y} > 0$ blir systemet\n\n$$\n\\begin{cases} 4 - x^2 - y^2 - 2x = 0, \\\\ 4 - x^2 - y^2 - 2y = 0. \\end{cases}\n$$\n\nSubtraktion av ekvationerna ger $-2x + 2y = 0$, alltså $y = x$. Insättning ger\n\n$$\n4 - 2x^2 - 2x = 0 \\iff x^2 + x - 2 = (x - 1)(x + 2) = 0.\n$$\n\nDe kritiska punkterna är alltså\n\n$$\nP_1 = (1, 1), \\qquad P_2 = (-2, -2).\n$$\n\n<!-- s. 4 -->\nFör klassificeringen beräknar vi andraderivatorna:\n\n$$\n\\begin{aligned}\n\\frac{\\partial^2 f}{\\partial x^2}(x, y) &= (2 - x^2 - y^2 - 4x)e^{x+y}, \\\\\n\\frac{\\partial^2 f}{\\partial x\\, \\partial y}(x, y) &= (4 - x^2 - y^2 - 2x - 2y)e^{x+y}, \\\\\n\\frac{\\partial^2 f}{\\partial y^2}(x, y) &= (2 - x^2 - y^2 - 4y)e^{x+y}.\n\\end{aligned}\n$$\n\nDe blandade derivatorna är lika eftersom de är kontinuerliga.\n\nI punkten $P_1 = (1, 1)$ är Hessianen\n\n$$\nD^2 f(1, 1) = e^2\\begin{pmatrix} -4 & -2 \\\\ -2 & -4 \\end{pmatrix}.\n$$\n\nDen associerade kvadratiska formen kan skrivas\n\n$$\n\\begin{aligned}\nQ_1(h, k) &= e^2\\left( -4h^2 - 4hk - 4k^2 \\right) \\\\\n&= -2e^2\\left( (h + k)^2 + h^2 + k^2 \\right).\n\\end{aligned}\n$$\n\nDetta är negativt för alla $(h, k) \\ne (0, 0)$. Formen är alltså negativ definit, så $(1, 1)$ är en lokal maxpunkt. Funktionsvärdet där är $f(1, 1) = 2e^2$.\n\nI punkten $P_2 = (-2, -2)$ är Hessianen\n\n$$\nD^2 f(-2, -2) = e^{-4}\\begin{pmatrix} 2 & 4 \\\\ 4 & 2 \\end{pmatrix}.\n$$\n\nDen associerade kvadratiska formen är\n\n$$\nQ_2(h, k) = e^{-4}\\left( 2h^2 + 8hk + 2k^2 \\right).\n$$\n\nEftersom\n\n$$\nQ_2(1, 1) = 12e^{-4} > 0, \\qquad Q_2(1, -1) = -4e^{-4} < 0,\n$$\n\när formen indefinit. Därför är $(-2, -2)$ en sadelpunkt.\n\n> **Svar:** $(1, 1)$ är en lokal maxpunkt, $(-2, -2)$ är en sadelpunkt. Inga andra kritiska punkter finns.",
+    "kallor": [
+      {
+        "dokument": "M0068M_tentamen_2026-10-20_losningsforslag",
+        "sidor": "3–4"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{u} = \\dfrac{1}{\\sqrt{10}}\\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}$, $\\quad \\displaystyle\\max_{\\lVert \\mathbf{u} \\rVert = 1} D_{\\mathbf{u}} f(0, 1) = e\\sqrt{10}$.",
+      "korrekt_md": "$\\mathbf{u} = \\tfrac{1}{\\sqrt{10}}(3, 1)$; det största värdet är $e\\sqrt{10}$.",
+      "maskinlasbart": "[[3/sqrt(10), 1/sqrt(10)], E*sqrt(10)]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "enhetsvektor",
+        "uttryck-e",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 3, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$(1, 1)$ är en lokal maxpunkt, $(-2, -2)$ är en sadelpunkt. Inga andra kritiska punkter finns.",
+      "korrekt_md": "$(1, 1)$ är en lokal maximipunkt (med $f(1, 1) = 2e^2$) och $(-2, -2)$ är en sadelpunkt. Andra kritiska punkter finns inte.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 4, sista raden (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-10-20_u2.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-10-20_u2.py`.\n\nHessianens egenvärden är båda negativa i $(1, 1)$ och har olika tecken i $(-2, -2)$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "riktningsderivata-gradient",
+      "kritiska-punkter-klassificering"
+    ],
+    "kursplanmoment": [
+      5,
+      3
+    ],
+    "knep": [
+      "symmetri-ger-y-lika-x"
+    ],
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kritiska punkter klassificeras med andraderivatornas kvadratiska form."
+      },
+      {
+        "id": "13.7",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Största riktningsderivata i gradientens riktning, lika med gradientens längd."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "13.7",
+      "14.1"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "13.7, 14.1: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** (a) största riktningsderivata; (b) kritiska punkter och klassificering.\n- **Knep:** `symmetri-ger-y-lika-x`: $f = (4 - x^2 - y^2)e^{x+y}$ är symmetrisk i $x$ och $y$. Subtraktion av ekvationerna ger $y = x$, och därefter $x^2 + x - 2 = 0$.\n- **Konstruktion:** $\\nabla f(0, 1) = e(3, 1)$, så längden blir $e\\sqrt{10}$. Punkterna $(1, 1)$ (lokalt max) och $(-2, -2)$ (sadel) har heltalskoordinater. Samma mall som maj u2 ((a) riktning för extremal riktningsderivata, (b) klassificering).\n\n- **Adams:** 13.7, 14.1: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "typ": "samma-mall",
+        "not_md": "(a) extremal riktningsderivata + (b) klassificering: Två deluppgifter med 2 + 3 p. Pythagoreiska gradienter, $(3, 4)$ respektive $e(3, 1)$. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 55.6,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 11 av 18 (lättast = 1), kriteriesumma 5/10. (a) är rutin (största riktningsderivatan i gradientens riktning). (b) kräver produktregeln med $e^{x+y}$ i alla andraderivator och att systemet löses genom subtraktion ($y = x$). Klassificeringen av två punkter med exponentialfaktorer är räknetung.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 4
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\mathbf{u} = \\frac{1}{\\sqrt{10}}(3, 1)$, $\\max D_{\\mathbf{u}} f(0,1) = e\\sqrt{10}$; (b) $(1,1)$ lokal max ($f = 2e^2$), $(-2,-2)$ sadelpunkt",
+    "svar_omraknat": "(a) u = (3, 1)/√10, max e√10; (b) (1, 1) lokalt max (f = 2e²), (-2, -2) sadel",
+    "svarsform": "enhetsvektor; uttryck med e",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-10-20_u2.md",
+        "sha256": "9e3482e37713f27b23595587709ed23f428ae90690e884888bc7fade047f3d6b"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta-1.md",
+        "sha256": "c789f9a4dd7cdf5bb76b8b0a3d3b434b2cc8188fa54e74ab7ffb31e25d84f331"
+      },
+      {
+        "fil": "tentor optimerade/M0055M_okt_26.md",
+        "sha256": "a1780d4f8101939b1dc4488093f4a1c4c9aac68d75e996ccbc4b56d25dfe89c2"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tentamen_2026-10-20_losningsforslag.md",
+        "sha256": "88b8cde85d7210a7d6c0688839c30a40d3588b162835e0ee91cc0280f5d76e7c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

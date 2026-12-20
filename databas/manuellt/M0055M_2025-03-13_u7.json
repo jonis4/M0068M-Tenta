@@ -1,0 +1,102 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-03-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Divergens, ytelement och flöde genom ett paraboloidstycke",
+  "kort": "Divergens + N̂ dS för graf + flöde (slut ytan, Gauss)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$0 + 0 + 2 = 2$",
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = 2$",
+      "maskinlasbart": "2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 7, svar 7 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\begin{pmatrix} x \\\\ y \\\\ 1 \\end{pmatrix} dx\\, dy$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\,dS = (x, y, 1)\\,dx\\,dy$",
+      "maskinlasbart": "[x, y, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 7, svar 7 (b), sista ledet"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{3\\pi}{4}$",
+      "korrekt_md": "$\\dfrac{3\\pi}{4}$",
+      "maskinlasbart": "3*pi/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 7, svar 7 (c)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [
+          "b",
+          "c"
+        ],
+        "motivering": "Orienterat ytelement för en graf och flödet genom ytan."
+      },
+      {
+        "id": "17.4",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Flödet räknas genom att sluta ytan och använda Gauss sats."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Divergensen räknas uttryckligen."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Divergens, ytelement för en graf och flöde genom ett paraboloidstycke. Svaret föreslår att sluta ytan och använda Gauss sats, men med (b) går även direkt beräkning snabbt ($\\iint (zx + x^2 + 2z)\\,dx\\,dy$ över enhetsskivan). Tre delsteg, ungefär som okt u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 3
+    }
+  }
+}

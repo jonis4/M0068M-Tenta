@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-01-09, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritiska punkter till $xye^{-x-y}$",
+  "kort": "Bestäm och klassificera kritiska punkter",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$(0, 0)$ sadelpunkt, $(1, 1)$ lok. max.",
+      "korrekt_md": "$(0, 0)$ är en sadelpunkt och $(1, 1)$ är en lokal maximipunkt (med $f(1, 1) = e^{-2}$).",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 10, första raderna (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter klassificeras med Hessianens kvadratiska form."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Kritiska punkter till $xye^{-x-y}$: produktregeln med exponentialfaktor ger två punkter, $(0,0)$ och $(1,1)$. Hessianen i $(0,0)$ har nollor på diagonalen ($Q = 2hk$), vilket kräver att man ser teckenväxlingen. Mindre räkning än okt u2 (b), som har två exponentialklassificeringar och en riktningsderivata.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

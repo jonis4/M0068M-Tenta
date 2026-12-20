@@ -1,0 +1,55 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 2, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Absolut max och min på en ellipsoid (Lagrange i tre variabler)",
+  "kort": "Lagrange i tre variabler",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$27 \\quad (\\text{max.})$\n\n$\\frac{5}{2} \\quad (\\text{min.})$",
+      "korrekt_md": "Största värdet är $f(0, 0, -2) = 27$ och minsta värdet är $f\\left(0, \\pm\\tfrac{\\sqrt7}{2}, \\tfrac32\\right) = \\tfrac52$.",
+      "maskinlasbart": "[27, 5/2]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, uppgift 12, sista formeln"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor med Lagranges metod, tre variabler."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Lagrange i tre variabler, $x^2 + y^2 + 3(z - 1)^2$ på ellipsoiden $\\tfrac{x^2}{4} + y^2 + z^2 = 4$: ekvationerna ger fallen $x = 0$ eller $\\lambda = 4$, och $y = 0$ eller $\\lambda = 1$, vilket ger flera fall att kombinera och kandidater att jämföra. Fallanalysen är fällan. Svårare än okt u1, ungefär som okt u2.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

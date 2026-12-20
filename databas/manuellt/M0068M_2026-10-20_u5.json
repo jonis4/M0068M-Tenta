@@ -1,0 +1,102 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M 2026-10-20, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Två fält: konservativa? Potential och kurvintegral längs linjestycke",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{F}$ är inte konservativt.",
+      "korrekt_md": "Nej. $\\dfrac{\\partial F_1}{\\partial y} = x\\cos y + 1$ och $\\dfrac{\\partial F_2}{\\partial x} = 2x$ är inte lika (till exempel i origo), så $\\mathbf{F}$ är inte konservativt.",
+      "maskinlasbart": "False",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej"
+      ],
+      "plats_i_losning": "s. 9, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\mathbf{G}$ är konservativt med potential $\\varphi(x, y, z) = y^2 + \\sin(xz) + C_0$, $C_0 \\in \\mathbb{R}$.",
+      "korrekt_md": "Ja, $\\mathbf{G}$ är konservativt med potentialen $\\varphi(x, y, z) = y^2 + \\sin(xz)$ (plus en godtycklig konstant).",
+      "maskinlasbart": "y**2 + sin(x*z)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej",
+        "uttryck-trig"
+      ],
+      "plats_i_losning": "s. 10, Svar under (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\displaystyle\\int_\\gamma \\mathbf{G} \\cdot d\\mathbf{r} = 3 - \\sin(3)$",
+      "korrekt_md": "$3 - \\sin 3$",
+      "maskinlasbart": "3 - sin(3)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-trig"
+      ],
+      "plats_i_losning": "s. 10, sista raden (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Villkor för konservativt fält och bestämning av potential."
+      },
+      {
+        "id": "16.4",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Kurvintegral av ett vektorfält, beräknad med potentialen (slutpunkt minus startpunkt)."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 1 av 18 (lättast = 1), kriteriesumma 3/10. Standarduppgift om konservativa fält. (a) prövar villkoret $F_{1,y} = F_{2,x}$, (b) tar fram en potential steg för steg, och (c) ges direkt av potentialen i ändpunkterna, så ingen parametrisering behövs. Inga fällor utöver att välja potentialvägen.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2,
+      "c": 2
+    }
+  }
+}

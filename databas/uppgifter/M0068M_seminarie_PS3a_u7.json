@@ -1,0 +1,241 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3a_u7",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3a",
+  "kurs": "M0068M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Dubbelintegral över en romb med symmetri",
+  "kort": "Dubbelintegral med symmetrier (udda term, spegling i y = x)",
+  "uppgift": {
+    "text_md": "Beräkna integralen\n\n$$\n\\iint_Q (7x^2 + 3xy + 5y^2)\\, dA,\n$$\n\ndär $Q:\\ |x| + |y| \\le 1$ (se figur nedan).\n\n*Tips:* Området är symmetriskt m.a.p. spegling i linjerna: $x = 0$, $y = 0$, $y = x$ och $y = -x$.\n\n> **[Figur: området $Q$]** Skuggad kvadrat vriden 45° (romb) med hörn i $(1, 0)$, $(0, 1)$, $(-1, 0)$ och $(0, -1)$, centrerad i origo.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3a",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: området $Q$]** Skuggad kvadrat vriden 45° (romb) med hörn i $(1, 0)$, $(0, 1)$, $(-1, 0)$ och $(0, -1)$, centrerad i origo.",
+      "beskrivning_md": "Ett koordinatsystem med den blå romben $Q:\\ |x| + |y| \\le 1$ (en kvadrat vriden $45^\\circ$), centrerad i origo, med hörnen $(1, 0)$, $(0, 1)$, $(-1, 0)$ och $(0, -1)$ utskrivna på axlarna.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Hörnens koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Romben Q (en kvadrat vriden 45°), fylld.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "ljusblå fyllning, svarta kanter",
+            "orientering": null,
+            "ekvation_md": "$|x| + |y| \\le 1$",
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                -1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(0, 1)",
+            "placering": "till höger om övre hörnet"
+          },
+          {
+            "text": "(1, 0)",
+            "placering": "under högra hörnet"
+          },
+          {
+            "text": "(−1, 0)",
+            "placering": "under vänstra hörnet"
+          },
+          {
+            "text": "(0, −1)",
+            "placering": "till höger om nedre hörnet"
+          },
+          {
+            "text": "Q",
+            "placering": "i första kvadranten"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå romb centrerad i origo med hörnen på axlarna"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "PS3a.pdf s. 3, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS3a",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Eftersom området är symmetriskt m.a.p. spegling i linjen $x = 0$ så gäller\n\n$$\n\\iint_Q f(x, y)\\, dA = \\iint_Q f(-x, y)\\, dA.\n$$\n\nOm $f$ är udda m.a.p. $x$, d.v.s. $f(-x, y) = -f(x, y)$, får vi\n\n$$\n\\iint_Q f(x, y)\\, dA = -\\iint_Q f(x, y)\\, dA \\implies \\iint_Q f(x, y)\\, dA = 0.\n$$\n\nHärav kan vi säga att integralen av $xy$ blir noll. Eftersom området är symmetriskt m.a.p. spegling i linjen $y = x$ gäller dessutom\n\n$$\n\\iint_Q f(x, y)\\, dA = \\iint_Q f(y, x)\\, dA.\n$$\n\n<!-- s. 4 -->\nDet medför att integralen av $x^2$ *blir samma* som integralen av $y^2$. Vidare ger spegling i linjerna $x = 0$ och $y = 0$ att\n\n$$\n\\iint_Q x^2\\, dA = 4\\iint_T x^2\\, dA,\n$$\n\ndär $T:\\ x + y \\le 1,\\ x \\ge 0,\\ y \\ge 0$. Således\n\n$$\n\\begin{aligned}\n\\iint_Q (7x^2 + 3xy + 5y^2)\\, dA &= 7\\iint_Q x^2\\, dA + 3\\iint_Q xy\\, dA + 5\\iint_Q y^2\\, dA \\\\\n&= 7\\iint_Q x^2\\, dA + 3 \\cdot 0 + 5\\iint_Q x^2\\, dA \\\\\n&= 12\\iint_Q x^2\\, dA = 12 \\cdot 4\\iint_T x^2\\, dA \\\\\n&= 48\\int_0^1 \\left( \\int_0^{1-x} x^2\\, dy \\right) dx = 48\\int_0^1 (x^2 - x^3)\\, dx \\\\\n&= 48\\left[ \\frac{x^3}{3} - \\frac{x^4}{4} \\right]_{x=0}^{1} = 4.\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS3a_svar",
+        "sidor": "3–4"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$48\\left[ \\frac{x^3}{3} - \\frac{x^4}{4} \\right]_{x=0}^{1} = 4$",
+      "korrekt_md": "$4$",
+      "maskinlasbart": "4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 4, uppgift 7, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3a_u7.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3a_u7.py`.\n\nRomben delas i fyra trianglar som parametriseras affint, utan symmetri.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "udda-term-symmetri",
+      "symmetri-spegling-y-lika-x"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Symmetrier: xy-termen ger noll, x² och y² ger samma integral, och romben delas i fyra trianglar."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Integral över romben $|x| + |y| \\le 1$.\n- **Knep:** `udda-term-symmetri` ($3xy$ försvinner) och spegling ($\\iint x^2 = \\iint y^2$). Tipset räknar upp fyra symmetrilinjer.\n\n- **Adams:** 15.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 4/10. $\\iint_Q (7x^2 + 3xy + 5y^2)\\, dA$ över romben $|x| + |y| \\le 1$. Tipset räknar upp symmetrilinjerna, men man måste själv använda dem: $3xy$ är udda och försvinner, och speglingen i $y = x$ ger $\\iint y^2 = \\iint x^2$, så integralen blir $12\\iint_Q x^2 = 48\\int_0^1 (x^2 - x^3)\\, dx = 4$. Symmetriargument av samma slag som i aug u3 (b), men utan ordningsbytet; ungefär som okt u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "4",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3a_u7.md",
+        "sha256": "11ab1e2963d47f2797034e7c2cd111992e708e852da2b8d7eb18fe1616db5c4c"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a.md",
+        "sha256": "d6a72fcf633a0f86ec0eb7c47940aaca4f9e0ac442032bfc0326a1e304e9c5c2"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a_svar.md",
+        "sha256": "2bed46aa8fcd15f4500272f72ccee972a0ad79903d47ccace5f6cf4220320678"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

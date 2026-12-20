@@ -1,0 +1,99 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta A, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral över parallellogram (variabelbyte) och trippelintegral mellan kon och sfär",
+  "kort": "Variabelbyte med jacobian + trippelintegral med symmetri",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{2(1 + \\sin 3 - 4\\cos 3)}{9}$",
+      "korrekt_md": "$\\dfrac{2(1 + \\sin 3 - 4\\cos 3)}{9}$",
+      "maskinlasbart": "2*(1 + sin(3) - 4*cos(3))/9",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-trig"
+      ],
+      "plats_i_losning": "Uppgift 3 a), sista raden"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$2\\pi(16 - 8) = 16\\pi$",
+      "korrekt_md": "$16\\pi$",
+      "maskinlasbart": "16*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 3 b), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.4",
+        "roll": "huvud",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Variabelbyte med jacobian över parallellogrammen."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Trippelintegralen itereras med z innerst; den udda termen ger noll av symmetri."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Efter z-integrationen räknas resten i cylindriska koordinater (0 ≤ r ≤ 2); beslut F2 2026-12-19."
+      }
+    ],
+    "uppgiftstyper": [
+      "variabelbyte-jacobian",
+      "trippelintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      6
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta A räknar (a) dels med Monte Carlo direkt i x och y, dels med sympy via variabelbytet, och (b) numeriskt med den udda termen kvar. Allt stämmer (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 88.9,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 7/10. (a) variabelbytet $u = x + y$, $v = 2x - y$ är givet, men man måste själv lösa ut $x = \\frac{u + v}{3}$ och ta fram jacobianen $\\frac13$. Integralen av $(u + v)\\sin v$ kräver partiell integration. (b) sfäriska koordinater mellan kon och sfär, där $y^3e^{xz}$ försvinner av symmetri. Variabelbyte med jacobian är ovanligt i Thomas tentor. Ungefär som aug u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 4,
+      "b": 3
+    }
+  }
+}

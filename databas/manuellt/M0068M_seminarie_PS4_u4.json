@@ -1,0 +1,60 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 4, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegral av ett konservativt fält längs en krånglig kurva",
+  "kort": "Kurvintegral med potential (start- och slutpunkt)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\int_C \\mathbf{F} \\cdot d\\mathbf{r} = e^2 + 1$",
+      "korrekt_md": "$e^2 + 1$",
+      "maskinlasbart": "E**2 + 1",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "ark 6, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegral av ett vektorfält längs en parametriserad kurva."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Fältet är konservativt (potentialen från problem 1 c), så integralen är potentialens ändring mellan ändpunkterna (−1, 0) och (1, 2)."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Kurvintegral av fältet från u1(c) längs en krånglig rationell parametrisering. Insikten (som tipset ger) är att använda potentialen $xe^{xy}$ och bara räkna start- och slutpunkt, $(-1, 0)$ och $(1, 2)$, vilket ger $e^2 + 1$. Fällan är att börja parametrisera direkt. Lättare än okt u5, där potentialen ska tas fram.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "Kopior, samma objekt och samma mall, ur analys/inbordes-likheter.md.",
+  "poster": [
+    {
+      "id": "L1-1",
+      "uppgifter": [
+        "M0055M_2025-01-14_u3",
+        "M0068M_seminarie_PS2_u4"
+      ],
+      "typ": "kopia",
+      "gemensamt_md": "Ordagrann (likhet 1.00).",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 1 (Identiska uppgifter (kopior))"
+    },
+    {
+      "id": "L1-2",
+      "uppgifter": [
+        "M0055M_2025-03-13_u2",
+        "M0068M_seminarie_PS2_u2"
+      ],
+      "typ": "kopia",
+      "gemensamt_md": "Ordagrann (0.99).",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 1 (Identiska uppgifter (kopior))"
+    },
+    {
+      "id": "L1-3",
+      "uppgifter": [
+        "M0055M_2025-05-28_u6",
+        "M0068M_seminarie_PS4_u5"
+      ],
+      "typ": "kopia",
+      "gemensamt_md": "Ordagrann. Rubriken i PS4 har till och med kvar \"(5 p)\" från tentan.",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 1 (Identiska uppgifter (kopior))"
+    },
+    {
+      "id": "L1-4",
+      "uppgifter": [
+        "M0055M_2025-01-14_u5",
+        "M0068M_seminarie_PS3b_u5"
+      ],
+      "typ": "kopia",
+      "gemensamt_md": "Ordagrann, utom tipsraden.",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 1 (Identiska uppgifter (kopior))"
+    },
+    {
+      "id": "L1-5",
+      "uppgifter": [
+        "M0055M_2026-01-13_u2",
+        "M0068M_seminarie_PS2_u3"
+      ],
+      "typ": "kopia",
+      "gemensamt_md": "Samma funktion. Seminariet har ett tips om Hessianen.",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 1 (Identiska uppgifter (kopior))"
+    },
+    {
+      "id": "L1-6",
+      "uppgifter": [
+        "M0055M_2025-03-13_u4",
+        "M0068M_seminarie_PS3a_u2"
+      ],
+      "typ": "kopia",
+      "gemensamt_md": "Samma område och fråga.",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 1 (Identiska uppgifter (kopior))"
+    },
+    {
+      "id": "L2-1",
+      "uppgifter": [
+        "M0055M_2025-01-14_u3",
+        "M0055M_2025-03-13_u2",
+        "M0068M_seminarie_PS2_u2",
+        "M0068M_seminarie_PS2_u4"
+      ],
+      "typ": "samma-objekt",
+      "gemensamt_md": "$f = \\ln(x + y) + x^2 - y$, punkten $(-1/2, 3/2)$",
+      "andrat_md": "Klassificering mot taylorpolynom. Den kritiska punkten gör att linjära termer saknas i Taylorpolynomet.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter)"
+    },
+    {
+      "id": "L2-2",
+      "uppgifter": [
+        "M0055M_2024-08-29_u3",
+        "M0055M_2025-01-14_u1"
+      ],
+      "typ": "samma-objekt",
+      "gemensamt_md": "Kurvan $4x^2 - 3xy + y^2 = 11$",
+      "andrat_md": "Lagrange mot normal och tangent i $(2, 5)$, som är maxpunkten i 2024-08-29.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter)"
+    },
+    {
+      "id": "L2-3",
+      "uppgifter": [
+        "M0055M_2024-08-29_u5",
+        "M0055M_2024-10-23_u5"
+      ],
+      "typ": "samma-objekt",
+      "gemensamt_md": "Området $x^2 \\le y \\le 1$, $0 \\le z \\le 1 - y$",
+      "andrat_md": "Volym mot gränser i tre ordningar.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter)"
+    },
+    {
+      "id": "L2-4",
+      "uppgifter": [
+        "M0055M_2024-05-28_u5",
+        "M0055M_2024-10-23_u7"
+      ],
+      "typ": "samma-objekt",
+      "gemensamt_md": "Linsen mellan två enhetssfärer med centrum i $(0,0,0)$ och $(0,0,1)$",
+      "andrat_md": "Volym mot Gauss ($\\iiint z$). Samma figur.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter)"
+    },
+    {
+      "id": "L2-5",
+      "uppgifter": [
+        "M0055M_2024-05-28_u6",
+        "M0068M_seminarie_PS5_u2"
+      ],
+      "typ": "samma-objekt",
+      "gemensamt_md": "$\\mathbf F = e^{y+2z}(\\mathbf i + x\\mathbf j + 2x\\mathbf k)$",
+      "andrat_md": "Kurvintegral mot rotation och potential.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter)"
+    },
+    {
+      "id": "L2-6",
+      "uppgifter": [
+        "M0068M_seminarie_PS4_u1",
+        "M0068M_seminarie_PS4_u4"
+      ],
+      "typ": "samma-objekt",
+      "gemensamt_md": "$\\mathbf F = (1 + xy)e^{xy}\\mathbf i + x^2e^{xy}\\mathbf j$",
+      "andrat_md": "Konservativt? mot kurvintegral.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter)"
+    },
+    {
+      "id": "L2-7",
+      "uppgifter": [
+        "M0068M_seminarie_PS4_u1",
+        "M0068M_seminarie_PS5_u1"
+      ],
+      "typ": "samma-objekt",
+      "gemensamt_md": "$\\mathbf F = 2xz\\,\\mathbf i - 3yx\\,\\mathbf j + zy\\,\\mathbf k$",
+      "andrat_md": "Rotation mot divergens.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter)"
+    },
+    {
+      "id": "L2-8",
+      "uppgifter": [
+        "M0068M_seminarie_PS5_u5",
+        "M0068M_seminarie_PS5_u8"
+      ],
+      "typ": "samma-objekt",
+      "gemensamt_md": "Sadelytan $z = xy$ över enhetsskivan",
+      "andrat_md": "Area mot Stokes.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter)"
+    },
+    {
+      "id": "L2-9",
+      "uppgifter": [
+        "M0068M_2026-05-29_u4",
+        "M0068M_seminarie_PS3b_u4"
+      ],
+      "typ": "samma-objekt",
+      "gemensamt_md": "Integranden $z\\sqrt{x^2 + y^2}$",
+      "andrat_md": "Kalott (Strömberg) mot halvklot (Fabricius).",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter)"
+    },
+    {
+      "id": "L2-10",
+      "uppgifter": [
+        "M0068M_2026-05-29_u6",
+        "M0055M_2026-01-13_u7"
+      ],
+      "typ": "samma-objekt",
+      "gemensamt_md": "Konytan $z = \\sqrt{x^2 + y^2}$ med Gauss sats och lock",
+      "andrat_md": "Olika fält och höjder. Olika författare.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter)"
+    },
+    {
+      "id": "L3-1",
+      "uppgifter": [
+        "M0068M_2026-05-29_u1",
+        "M0068M_2026-08-27_u2",
+        "M0068M_2026-10-20_u1"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Extremvärden på kompakt område: Formuleringen \"Bestäm det största och det minsta värde som funktionen … antar på området $K$\". $f$ förenklas på den krökta eller sneda randen.",
+      "andrat_md": "Halvellips, halvcirkel och triangel.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026))"
+    },
+    {
+      "id": "L3-2",
+      "uppgifter": [
+        "M0068M_2026-05-29_u2",
+        "M0068M_2026-10-20_u2"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "(a) extremal riktningsderivata + (b) klassificering: Två deluppgifter med 2 + 3 p. Pythagoreiska gradienter, $(3, 4)$ respektive $e(3, 1)$.",
+      "andrat_md": "Minsta mot största riktningsderivata.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026))"
+    },
+    {
+      "id": "L3-3",
+      "uppgifter": [
+        "M0068M_2026-08-27_u3",
+        "M0068M_2026-10-20_u3"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "(a) dubbelintegral + (b) trippelintegral \"$cz$ + udda term\": (b) har ett rotationssymmetriskt område och en udda term ($z^2\\sin(2xy)$, $\\sin(xy^2)$) som försvinner.",
+      "andrat_md": "Kon mot paraboloid.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026))"
+    },
+    {
+      "id": "L3-4",
+      "uppgifter": [
+        "M0068M_2026-08-27_u5",
+        "M0068M_2026-10-20_u5"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "(a) konservativt? + (b)/(c) kurvintegral: Ett fält som \"nästan\" är konservativt och ett som är det.",
+      "andrat_md": "Green med slutning mot potential.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026))"
+    },
+    {
+      "id": "L3-5",
+      "uppgifter": [
+        "M0068M_2026-05-29_u6",
+        "M0068M_2026-10-20_u4"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Gauss sats med lock eller botten: \"*Ledning:* Gauss sats kan underlätta beräkningen.\" **ordagrant**. Konstant term i $F_3$.",
+      "andrat_md": "Kon mot halvsfär.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026))"
+    },
+    {
+      "id": "L3-6",
+      "uppgifter": [
+        "M0068M_2026-05-29_u5",
+        "M0068M_2026-10-20_u6"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Greens sats: Fula termer försvinner i $Q_x - P_y$. Polära koordinater.",
+      "andrat_md": "Sektor mot optimering av kurvan.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026))"
+    },
+    {
+      "id": "L3-7",
+      "uppgifter": [
+        "M0068M_2026-08-27_u6",
+        "M0068M_2026-10-20_u4"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Orientering \"(så att normalvektorns tredje komponent är positiv)\": Formuleringen ordagrant.",
+      "andrat_md": "Helikoid mot halvsfär.",
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026))"
+    },
+    {
+      "id": "L3-8",
+      "uppgifter": [
+        "M0055M_2024-01-09_u3",
+        "M0055M_2024-03-14_u2",
+        "M0055M_2024-05-28_u3",
+        "M0055M_2024-08-29_u2",
+        "M0055M_2025-01-14_u3",
+        "M0055M_2025-05-28_u2",
+        "M0055M_2025-10-21_u2",
+        "M0055M_2026-01-13_u2"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\"",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-9",
+      "uppgifter": [
+        "M0055M_2024-03-14_u1",
+        "M0055M_2024-08-29_u1",
+        "M0055M_2024-10-23_u1",
+        "M0055M_2025-05-28_u1",
+        "M0055M_2025-08-28_u1",
+        "M0055M_2026-03-12_u1"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan)",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-10",
+      "uppgifter": [
+        "M0055M_2024-08-29_u1",
+        "M0055M_2025-05-28_u1",
+        "M0068M_seminarie_PS1_u5"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Tangentvektor till en snittkurva via $\\mathbf N_1 \\times \\mathbf N_2$",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-11",
+      "uppgifter": [
+        "M0055M_2024-03-14_u1",
+        "M0055M_2025-08-28_u1",
+        "M0068M_seminarie_PS1_u6"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Punkter där tangentplanet är parallellt med ett givet plan",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-12",
+      "uppgifter": [
+        "M0055M_2024-03-14_u4",
+        "M0055M_2025-10-21_u4",
+        "M0055M_2026-03-12_u4",
+        "M0068M_seminarie_PS3a_u4"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Byte av integrationsordning eftersom primitiv saknas",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-13",
+      "uppgifter": [
+        "M0055M_2024-01-09_u4",
+        "M0055M_2024-05-28_u4",
+        "M0055M_2025-01-14_u4",
+        "M0055M_2025-05-28_u4"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Integral över en triangel \"vars hörn ligger i punkterna …\"",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-14",
+      "uppgifter": [
+        "M0055M_2024-05-28_u4",
+        "M0068M_seminarie_PS3a_u8"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Linjär avbildning till standardtriangeln",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-15",
+      "uppgifter": [
+        "M0055M_2024-08-29_u4",
+        "M0055M_2025-08-28_u5"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "$\\min$/$\\max$ av koordinaterna integrerat",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-16",
+      "uppgifter": [
+        "M0055M_2024-01-09_u6",
+        "M0055M_2026-03-12_u6",
+        "M0068M_seminarie_PS4_u4"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Kurvintegral med potential längs en krånglig polynom- eller rationell kurva",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-17",
+      "uppgifter": [
+        "M0055M_2024-01-09_u7",
+        "M0055M_2024-08-29_u7",
+        "M0055M_2025-03-13_u7",
+        "M0055M_2025-05-28_u7",
+        "M0055M_2025-08-28_u7",
+        "M0055M_2026-01-13_u7"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften)",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-18",
+      "uppgifter": [
+        "M0055M_2025-01-14_u7",
+        "M0055M_2026-03-12_u7",
+        "M0055M_2024-03-14_u7",
+        "M0055M_2025-10-21_u7"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026))"
+    },
+    {
+      "id": "L3-19",
+      "uppgifter": [
+        "M0068M_2026-05-29_u1",
+        "M0068M_2026-08-27_u2",
+        "M0068M_2026-10-20_u1",
+        "M0055M_2024-03-14_u3",
+        "M0055M_2025-08-28_u2",
+        "M0055M_2026-03-12_u3"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Kompakt område och randundersökning. Gemensam kursuppgiftstyp. Formuleringarna skiljer sig (\"Bestäm det största och det minsta värde som funktionen … antar på området\" mot \"Bestäm maximi- och minimivärdet av funktionen …\").",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien)"
+    },
+    {
+      "id": "L3-20",
+      "uppgifter": [
+        "M0068M_2026-05-29_u3",
+        "M0055M_2024-01-09_u1",
+        "M0055M_2024-08-29_u1",
+        "M0055M_2025-05-28_u1"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "$\\mathbf n \\times \\mathbf v$. Gemensamt knep.",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien)"
+    },
+    {
+      "id": "L3-21",
+      "uppgifter": [
+        "M0068M_2026-05-29_u6",
+        "M0055M_2026-01-13_u7"
+      ],
+      "typ": "samma-mall",
+      "gemensamt_md": "Samma yta och metod. Gemensam idé. Ingen ordagrann likhet.",
+      "andrat_md": null,
+      "kalla": "analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien)"
+    }
+  ]
+}

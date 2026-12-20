@@ -1,0 +1,60 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 5, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Divergensfritt fält och en vektorpotential",
+  "kort": "Visa div F = 0 + bestäm G med rot G = F",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\nabla \\cdot \\mathbf{F} = 0$, $\\quad \\mathbf{G}(x, y, z) = \\begin{pmatrix} xz \\\\ xy \\\\ 3xz \\end{pmatrix}$ är ett möjligt val.",
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = 0$. Ett möjligt val är $\\mathbf{G} = (xz,\\ xy,\\ 3xz)$; svaret är inte entydigt (man kan till exempel lägga till en gradient $\\nabla\\psi$ med $\\psi_x = 0$).",
+      "maskinlasbart": "[x*z, x*y, 3*x*z]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektorfalt"
+      ],
+      "plats_i_losning": "ark 5, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Vektorpotential: ett divergensfritt fält skrivs som en rotation."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Divergensen och rotationen räknas."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. Visa att $(0,\\ x - 3z,\\ y)$ är divergensfritt och bestäm $\\mathbf G$ med $\\nabla \\times \\mathbf G = \\mathbf F$, givet $G_1 = xz$. Komponentekvationerna ger $\\partial G_3/\\partial x = 3z$ och $\\partial G_2/\\partial x = y$, och insikten är att välja de fria funktionerna som noll och kontrollera den första komponenten. Vektorpotential förekommer inte i ankarna, därav ovanlighet 1. Ungefär som okt u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

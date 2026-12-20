@@ -1,0 +1,117 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 2, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största värdet av $x$ på Descartes blad (Lagrange)",
+  "kort": "Lagrange: största x på en kurvslinga",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Alltså måste $y = 2^{1/3} \\implies x = 2^{2/3}$, vilket även är målfunktionen.",
+      "korrekt_md": "Största värdet är $x = 2^{2/3}$, i punkten $\\left(2^{2/3}, 2^{1/3}\\right)$.",
+      "maskinlasbart": "2**Rational(2, 3)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 5, uppgift 11, näst sista meningen"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärde under bivillkor med Lagranges metod; figuren avgör att punkten är ett maximum."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Slingan av kurvan i första kvadranten, från origo och tillbaka: den övre bågen startar längs y-axeln, den undre längs x-axeln.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$x^3 - 3xy + y^3 = 0$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Lodrät linje som tangerar slingan i dess högraste punkt.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "streckad",
+            "orientering": null,
+            "ekvation_md": "$x = 2^{2/3}$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x³ − 3xy + y³ = 0",
+            "placering": "ovanför slingan, med pil mot kurvan"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "droppformad slinga från origo",
+          "streckad lodrät tangent vid slingans högraste punkt"
+        ],
+        "harlett": [
+          "den streckade linjens läge x = 2^{2/3} (ur lösningen)"
+        ],
+        "osakert": [
+          "Tangeringspunkten är inte markerad med prick."
+        ],
+        "kontrollerad_mot": "PS2.pdf s. 3, sidan som bild (80 och 200 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med den del av kurvan $x^3 - 3xy + y^3 = 0$ som ligger i första kvadranten: en droppformad slinga som startar och slutar i origo, där den övre bågen börjar längs $y$-axeln och den undre längs $x$-axeln. En streckad lodrät linje tangerar slingans högraste punkt, alltså där $x$ är som störst. Kurvans ekvation står utskriven med en pil mot kurvan."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. Största $x$ på slingan $x^3 - 3xy + y^3 = 0$ i första kvadranten: Lagrange ger $x = y^2$ ($3y^2 - 3x = 0$), och insättning ger $y^3 = 2$, alltså $x = \\sqrt[3]{4}$. Ovanligt upplägg: $f = x$ och en implicit kurva där origo är singulärt och måste uteslutas för hand. Svårare än maj u1, ungefär som okt u2.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

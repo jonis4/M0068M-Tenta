@@ -1,0 +1,160 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-08-29_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-08-29",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 4,
+  "titel": "Största och minsta värde på en ellips (Lagrange)",
+  "kort": "Lagrange: linjär funktion på ellips",
+  "uppgift": {
+    "text_md": "Bestäm det största och minsta värde som funktionen\n\n$$\nf(x, y) = x + 4y\n$$\n\nantar under bivillkoret att $(x, y)$ är en punkt på kurvan $4x^2 - 3xy + y^2 = 11$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240829_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$$\n\\begin{cases} f(x, y) = x + 4y & (\\text{målfunktion}) \\\\ 4x^2 - 3xy + y^2 = 11 & (\\text{bivillkor}) \\end{cases}\n$$\n\nLagranges metod: Bilda Lagrangianen\n\n$$\nL(x, y, \\lambda) = x + 4y + \\lambda(4x^2 - 3xy + y^2 - 11)\n$$\n\noch bestäm k.p. till $L$.\n\n$$\n\\begin{aligned}\nL_x &= 1 + \\lambda(8x - 3y) = 0 & (1) \\\\\nL_y &= 4 + \\lambda(-3x + 2y) = 0 & (2) \\\\\nL_\\lambda &= 4x^2 - 3xy + y^2 - 11 = 0 & (3)\n\\end{aligned}\n$$\n\n<!-- s. 7 -->\n$$\n\\begin{aligned}\n&(-3x + 2y) \\cdot (1) - (8x - 3y) \\cdot (2) \\implies \\\\\n&(-3x + 2y) \\cdot 1 - (8x - 3y) \\cdot 4 = 0 \\implies \\\\\n&14y - 35x = 0 \\implies \\boxed{2y = 5x}\n\\end{aligned}\n$$\n\nInsättning i (3) ger\n\n$$\n4x^2 - 3x \\cdot \\frac{5x}{2} + \\left( \\frac{5x}{2} \\right)^2 - 11 = 0 \\iff \\frac{(16 - 30 + 25)x^2}{4} = 11 \\iff x^2 = 4 \\iff \\boxed{x = \\pm 2} \\implies y = \\pm 5\n$$\n\n$L$ har två k.p. $(2, 5, \\lambda = -1)$, $(-2, -5, \\lambda = 1)$.\n\n$$\n\\begin{aligned}\nf(2, 5) &= 2 + 20 = 22 \\quad (\\text{störst}) \\\\\nf(-2, -5) &= -2 - 20 = -22 \\quad (\\text{minst})\n\\end{aligned}\n$$\n\n> **Svar:** Största värdet är $f(2, 5) = 22$. Minsta värdet är $f(-2, -5) = -22$.",
+    "kallor": [
+      {
+        "dokument": "tenta240829_losn",
+        "sidor": "6–7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Största värdet är $f(2, 5) = 22$. Minsta värdet är $f(-2, -5) = -22$.",
+      "korrekt_md": "Största värdet är $f(2, 5) = 22$ och minsta värdet är $f(-2, -5) = -22$.",
+      "maskinlasbart": "[22, -22]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 7, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-08-29_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-08-29_u3.py`.\n\nLagranges system löses direkt med sympy.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "lagrange-bivillkor"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "lagrange-kvot"
+    ],
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under bivillkor med Lagranges metod."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "14.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Lagrange: $x + 4y$ på kurvan $4x^2 - 3xy + y^2 = 11$.\n- **Knep:** `lagrange-kvot`: kombinationen $(-3x + 2y)(1) - (8x - 3y)(2)$ ger $2y = 5x$.\n- **Konstruktion:** samma kurva som M0055M 2025-01-14 u1 (där med punkten $(2, 5)$). Svaren är $\\pm 22$.\n\n- **Adams:** 14.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2025-01-14_u1",
+        "typ": "samma-objekt",
+        "not_md": "Kurvan $4x^2 - 3xy + y^2 = 11$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Lagranges metod för $x + 4y$ på en sned ellips: λ elimineras genom att kombinera ekvationerna ($2y = 5x$), sedan insättning i bivillkoret. Standardmall för extremvärden under bivillkor, med en enda kurva och ingen rand att dela upp.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$f_{\\max} = f(2,5) = 22$, $f_{\\min} = f(-2,-5) = -22$",
+    "svar_omraknat": "max 22 i (2, 5), min -22 i (-2, -5)",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3",
+        "svar_md": "$f_{\\max} = f(2,5) = 22$, $f_{\\min} = f(-2,-5) = -22$",
+        "kalla": "tentor optimerade/tenta240829_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-08-29_u3.md",
+        "sha256": "e49f9b3965811be3f7beeb3fbe6eb38a6f462e838e7735866c534d6999ecccd8"
+      },
+      {
+        "fil": "tentor optimerade/tenta240829_losn.md",
+        "sha256": "d2548abebe51d210147f55112ad6cef75d40ddd0defb56873d676f3459086c6e"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

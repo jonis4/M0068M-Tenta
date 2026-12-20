@@ -1,0 +1,195 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "Längre texter: ur förra analysen (kallmaterial/analys) och skrivna i projektet (databas/manuellt/dokumentation), kopierade oförändrade.",
+  "poster": [
+    {
+      "id": "ai-motivering",
+      "titel": "Motivering till AI-tentorna",
+      "beskrivning": "Principer, mall och belägg per uppgift, täckning, osäkerheter och ändringslogg för övningstentorna A, B och C.",
+      "fil": "databas/dokumentation/ai-motivering.md",
+      "kalla": "genererade-tentor/motivering.md",
+      "kalla_sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644",
+      "galler": [
+        "ai-genererad"
+      ]
+    },
+    {
+      "id": "examinatorprofil",
+      "titel": "Examinatorprofil (Strömberg)",
+      "beskrivning": "Hur Thomas Strömberg konstruerar sina tentor, med förutsägelse efter blindtesten.",
+      "fil": "databas/dokumentation/examinatorprofil.md",
+      "kalla": "analys/profil.md",
+      "kalla_sha256": "37a077431a6e66baedde6c4d9b8c7df900ab84b432e9c6c56552eb95033a00da",
+      "galler": [
+        "stromberg"
+      ]
+    },
+    {
+      "id": "frekvens",
+      "titel": "Frekvens av uppgiftstyper",
+      "beskrivning": "Uppgiftstyp × tenta, för M0068M och övriga kurser.",
+      "fil": "databas/dokumentation/frekvens.md",
+      "kalla": "analys/frekvens.md",
+      "kalla_sha256": "b616f86a919581b37bd23218b4c112232b09372a793f414c1509818948bb08c9",
+      "galler": [
+        "stromberg",
+        "m0055m"
+      ]
+    },
+    {
+      "id": "knepkatalog",
+      "titel": "Knepkatalog",
+      "beskrivning": "Alla 39 knep med beskrivning och var de förekommer.",
+      "fil": "databas/dokumentation/knepkatalog.md",
+      "kalla": "analys/knepkatalog.md",
+      "kalla_sha256": "cde319f487ce6eab954fea9ce8eea3a2a539011b839493eba208cf3ef3ddd39c",
+      "galler": [
+        "stromberg",
+        "m0055m",
+        "problemseminarium"
+      ]
+    },
+    {
+      "id": "forfattare",
+      "titel": "Författarbedömning",
+      "beskrivning": "Vem som skrivit uppgifter och lösningar, med belägg.",
+      "fil": "databas/dokumentation/forfattare.md",
+      "kalla": "analys/forfattare.md",
+      "kalla_sha256": "4188258f00af72a50d5351e48e942ea483ff6453426390fb00405a8ee357e079",
+      "galler": [
+        "stromberg",
+        "m0055m",
+        "problemseminarium"
+      ]
+    },
+    {
+      "id": "bokkopplingar",
+      "titel": "Kopplingar till Adams",
+      "beskrivning": "Jämförelse av varje uppgift med kursboken.",
+      "fil": "databas/dokumentation/bokkopplingar.md",
+      "kalla": "analys/bokkopplingar.md",
+      "kalla_sha256": "4af4a4ed7411b6eb2b01661aec37dedfe06a326210f4ea500606282e29a994db",
+      "galler": [
+        "stromberg",
+        "m0055m",
+        "problemseminarium"
+      ]
+    },
+    {
+      "id": "inbordes-likheter",
+      "titel": "Likheter mellan uppgifter",
+      "beskrivning": "Kopior, samma objekt och samma mall mellan tentor och seminarier.",
+      "fil": "databas/dokumentation/inbordes-likheter.md",
+      "kalla": "analys/inbordes-likheter.md",
+      "kalla_sha256": "a9595f4702cd2a10728fc67fb1fef996d8fd1505d2ac1fd4b2ef1f465f9314db",
+      "galler": [
+        "stromberg",
+        "m0055m",
+        "problemseminarium"
+      ]
+    },
+    {
+      "id": "avvikelser",
+      "titel": "Fel i originalen",
+      "beskrivning": "Alla fel i uppgifter och officiella lösningar (AV-1 – AV-23).",
+      "fil": "databas/dokumentation/avvikelser.md",
+      "kalla": "analys/avvikelser.md",
+      "kalla_sha256": "5bae134c61858a1ca2508f1982dda39ccfa680fc2f4b21098c59caacdb714ddd",
+      "galler": [
+        "stromberg",
+        "m0055m",
+        "problemseminarium"
+      ]
+    },
+    {
+      "id": "konverteringsfel",
+      "titel": "Konverteringsfel",
+      "beskrivning": "Fel som hittades och rättades när pdf:erna konverterades till text (KF-1 – KF-37).",
+      "fil": "databas/dokumentation/konverteringsfel.md",
+      "kalla": "analys/konverteringsfel.md",
+      "kalla_sha256": "50f93b436a03c028d741d401e1152e46658805b6caf2f5fc924496cf9e120fd6",
+      "galler": [
+        "stromberg",
+        "m0055m",
+        "problemseminarium"
+      ]
+    },
+    {
+      "id": "blindtest",
+      "titel": "Blindtest – sammanställning",
+      "beskrivning": "Hur väl profilen förutsade varje Strömberg-tenta när den hölls utanför.",
+      "fil": "databas/dokumentation/blindtest.md",
+      "kalla": "analys/blindtest.md",
+      "kalla_sha256": "cfe7ba0772556cd1538341539dda67662f291e935bb4d82dff19faf23da05fdb",
+      "galler": [
+        "stromberg"
+      ]
+    },
+    {
+      "id": "blindtest-2",
+      "titel": "Blindtest 2 (aug utelämnad)",
+      "beskrivning": "Detaljer för blindtest 2.",
+      "fil": "databas/dokumentation/blindtest-2.md",
+      "kalla": "analys/blindtest_2.md",
+      "kalla_sha256": "e50fe7a8f32306c492542021272e5181aa2c998f223f12d24d088dc7b04eeafd",
+      "galler": [
+        "stromberg"
+      ]
+    },
+    {
+      "id": "blindtest-3",
+      "titel": "Blindtest 3 (okt utelämnad)",
+      "beskrivning": "Detaljer för blindtest 3.",
+      "fil": "databas/dokumentation/blindtest-3.md",
+      "kalla": "analys/blindtest_3.md",
+      "kalla_sha256": "ca9a336a1982f4c5d889cf555d1c4ce1f81e97717c3dcfa32f895bac5244f58b",
+      "galler": [
+        "stromberg"
+      ]
+    },
+    {
+      "id": "profil-utan-maj",
+      "titel": "Profil utan maj 2026",
+      "beskrivning": "Profilen byggd utan maj-tentan (blindtest 1).",
+      "fil": "databas/dokumentation/profil-utan-maj.md",
+      "kalla": "analys/profil_utan_M0068M_2026-05-29.md",
+      "kalla_sha256": "6197d90f1503e23759c4855a58430a6f1ed5a4b18dbfe1bb4854deb49346af96",
+      "galler": [
+        "stromberg"
+      ]
+    },
+    {
+      "id": "profil-utan-aug",
+      "titel": "Profil utan aug 2026",
+      "beskrivning": "Profilen byggd utan aug-tentan (blindtest 2).",
+      "fil": "databas/dokumentation/profil-utan-aug.md",
+      "kalla": "analys/profil_utan_M0068M_2026-08-27.md",
+      "kalla_sha256": "538557adb71a88d8643fc51f066fdf97a4c3fb0b8325ab71d8052645369976e3",
+      "galler": [
+        "stromberg"
+      ]
+    },
+    {
+      "id": "profil-utan-okt",
+      "titel": "Profil utan okt 2026",
+      "beskrivning": "Profilen byggd utan okt-tentan (blindtest 3).",
+      "fil": "databas/dokumentation/profil-utan-okt.md",
+      "kalla": "analys/profil_utan_M0068M_2026-10-20.md",
+      "kalla_sha256": "494f23a5e4e70fde227ffd4439966979e237ec4de39ccdfddead885be02cf02e",
+      "galler": [
+        "stromberg"
+      ]
+    },
+    {
+      "id": "sa-vill-thomas",
+      "titel": "Så vill Thomas ha det",
+      "beskrivning": "Hur Thomas Strömberg ställer upp sina lösningar, per uppgiftstyp, ur lösningsförslagen till maj och aug 2026. Granskad av Jonatan 2026-12-19.",
+      "fil": "databas/dokumentation/sa-vill-thomas.md",
+      "kalla": "databas/manuellt/dokumentation/sa-vill-thomas.md",
+      "kalla_sha256": "946fc2781590a0eacd73e0d3288ed215b612826e03c66f864581fb3e29e18e9b",
+      "galler": [
+        "stromberg"
+      ]
+    }
+  ]
+}

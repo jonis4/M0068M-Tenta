@@ -1,0 +1,419 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-01-14_u4",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-01-14",
+  "kurs": "M0055M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Dubbelintegral över ett drakformat område med symmetri",
+  "kort": "Dubbelintegral med symmetri (udda/jämn i x)",
+  "uppgift": {
+    "text_md": "<!-- s. 2 -->\n> **[Figur]** Det skuggade fyrhörnade området $U$ (en drakform) med hörn $O = (0,0)$, $A = (1,1)$, $B = (0,3)$ och $C = (-1,1)$; $y$-axeln delar det symmetriskt.\n\nLåt $U$ beteckna det fyrhörnade område i $\\mathbb{R}^2$ vars hörn ligger i punkterna $O = (0, 0)$, $A = (1, 1)$, $B = (0, 3)$ och $C = (-1, 1)$ (se figur). Beräkna integralen\n\n$$\n\\iint_U (\\sin^5 x + y)\\, dA.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250114_losn",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Det skuggade fyrhörnade området $U$ (en drakform) med hörn $O = (0,0)$, $A = (1,1)$, $B = (0,3)$ och $C = (-1,1)$; $y$-axeln delar det symmetriskt.",
+      "beskrivning_md": "Det fyrhörnade området $U$, fyllt i ljusblått, med hörnen $O = (0, 0)$ (i origo, utan etikett), $A = (1, 1)$, $B = (0, 3)$ och $C = (-1, 1)$. Området har formen av en drake med spetsen nedåt i origo, och $y$-axeln går mitt igenom det från $O$ till $B$, så att det är symmetriskt kring $y$-axeln.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen är markerade med prickar och bokstäver."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Det fyrhörnade området U (drakform), fyllt.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå fyllning, mörka kanter",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                -1,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Den del av y-axeln som ligger i U, ritad som en linje genom området från O till B.",
+            "exakthet": "ungefarlig",
+            "stil": "mörkare blå",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen A, B och C.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                -1,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "B",
+            "placering": "till höger om översta hörnet"
+          },
+          {
+            "text": "A",
+            "placering": "till höger om högra hörnet"
+          },
+          {
+            "text": "C",
+            "placering": "till vänster om vänstra hörnet"
+          },
+          {
+            "text": "U",
+            "placering": "mitt i området, till höger om y-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "fylld drake med spetsen i origo och toppen i B",
+          "y-axeln delar området mitt itu"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur texten)"
+        ],
+        "osakert": [
+          "O är inte utskriven i figuren; det nedersta hörnet ligger i origo."
+        ],
+        "kontrollerad_mot": "tenta250114_losn.pdf s. 2, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250114_losn",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Området $U$ (skrafferat) delat av $y$-axeln i $U_1$ (höger halva, mellan $y = x$ och $y = 3 - 2x$) och $U_2$ (vänster halva).",
+      "beskrivning_md": "Området $U$ (skrafferat) delat av $y$-axeln i $U_1$ (höger halva, mellan $y = x$ och $y = 3 - 2x$) och $U_2$ (vänster halva).",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen markerade med prickar."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Draken U, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                -1,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Kanten OA.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = x$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Kanten AB.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = 3 - 2x$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "U₁, högra halvan (mellan y = x och y = 3 − 2x).",
+            "exakthet": "ungefarlig",
+            "stil": "pil med etikett",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "U₂, vänstra halvan.",
+            "exakthet": "ungefarlig",
+            "stil": "pil med etikett",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "B",
+            "placering": "vid översta hörnet"
+          },
+          {
+            "text": "A",
+            "placering": "nedanför högra hörnet"
+          },
+          {
+            "text": "C",
+            "placering": "till vänster om vänstra hörnet"
+          },
+          {
+            "text": "O",
+            "placering": "under origo"
+          },
+          {
+            "text": "U₁",
+            "placering": "uppe till höger, pil in i högra halvan"
+          },
+          {
+            "text": "U₂",
+            "placering": "uppe till vänster, pil in mot mitten"
+          },
+          {
+            "text": "y = 3 − 2x",
+            "placering": "uppe till höger, pil mot kanten AB"
+          },
+          {
+            "text": "y = x",
+            "placering": "under x-axeln, pil mot kanten OA"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad drake delad av y-axeln",
+          "etiketterna U₁ och U₂ med pilar",
+          "kanternas ekvationer y = 3 − 2x och y = x"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Vid spetsen av pilen från U₁ finns ett litet kryss; dess betydelse framgår inte."
+        ],
+        "kontrollerad_mot": "tenta250114_losn.pdf s. 8, sidan som bild (90 och 200 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250114_losn",
+        "sidor": "8"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "> **[Handritad figur]** Området $U$ (skrafferat) delat av $y$-axeln i $U_1$ (höger halva, mellan $y = x$ och $y = 3 - 2x$) och $U_2$ (vänster halva).\n\nSymmetri? Området $U$ är symmetriskt m.a.p. spegling i linjen $x = 0$.\n\n$$\nf(-x, y) = -f(x, y) \\implies \\iint_U f(x, y)\\, dA = 0 \\quad (f \\text{ udda})\n$$\n\n$$\nf(-x, y) = f(x, y) \\implies \\iint_U f(x, y)\\, dA = 2\\iint_{U_1} f(x, y)\\, dA \\quad (f \\text{ jämn})\n$$\n\n<!-- s. 9 -->\nSåledes\n\n$$\n\\begin{aligned}\n\\iint_U (\\underbrace{\\sin^5 x}_{\\text{udda}} + \\underbrace{y}_{\\text{jämn}})\\, dA &= 0 + 2\\iint_{U_1} y\\, dA \\\\\n&= 2\\int_0^1\\int_x^{3-2x} y\\, dy\\, dx = 2\\int_0^1 \\left[ \\frac{1}{2}y^2 \\right]_{y=x}^{3-2x} dx \\\\\n&= \\int_0^1 \\left( (3 - 2x)^2 - x^2 \\right) dx = \\int_0^1 (9 - 12x + 3x^2)\\, dx \\\\\n&= \\Big[ 9x - 6x^2 + x^3 \\Big]_{x=0}^{1} = 9 - 6 + 1 = \\underline{4}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250114_losn",
+        "sidor": "8–9"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$9 - 6 + 1 = \\underline{4}$",
+      "korrekt_md": "$4$",
+      "maskinlasbart": "4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 9, översta uträkningen"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-01-14_u4.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-01-14_u4.py`.\n\nNumerisk integration av **hela** integranden, inklusive $\\sin^5 x$, över två trianglar. Resultatet är $4.000$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "udda-term-symmetri"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad dubbelintegral; symmetri i y-axeln gör att den udda delen sin⁵x ger noll."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\iint_U (\\sin^5 x + y)\\,dA$ över ett drakformat område.\n- **Knep:** `udda-term-symmetri`: $\\sin^5 x$ är udda i $x$, och området är symmetriskt kring $x = 0$.\n- **Konstruktion:** en \"ful\" term läggs till avsiktligt. Svaret är $4$.\n\n- **Adams:** 15.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u4",
+        "typ": "samma-mall",
+        "not_md": "Integral över en triangel \"vars hörn ligger i punkterna …\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-05-28_u4",
+        "typ": "samma-mall",
+        "not_md": "Integral över en triangel \"vars hörn ligger i punkterna …\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u4",
+        "typ": "samma-mall",
+        "not_md": "Integral över en triangel \"vars hörn ligger i punkterna …\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Dubbelintegral av $\\sin^5 x + y$ över en drake: $\\sin^5 x$ saknar praktisk primitiv i den här ordningen, så insikten att den är udda och området symmetriskt i $y$-axeln är nödvändig. Resten är en enkel itererad integral över halva draken.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$4$",
+    "svar_omraknat": "4",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "4",
+        "svar_md": "$4$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-01-14_u4.md",
+        "sha256": "a2a4fbb04709e5ef6d4470dae60ceddda9e8204b85623b0da0d934c4a561a669"
+      },
+      {
+        "fil": "tentor optimerade/tenta250114_losn.md",
+        "sha256": "0fbb3c919e2086d6bf104adea6bfd926c720785eed209e388496c244f798296c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

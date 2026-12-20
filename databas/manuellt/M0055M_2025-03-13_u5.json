@@ -1,0 +1,174 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-03-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Area av tvärsnitt och volym genom skivning",
+  "kort": "Tvärsnittsarea (styckvis) + volym genom skivning",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$|D(z)| = \\begin{cases} (z - 1)^2 & (1 \\le z < 2) \\\\ (z - 1)^2 - \\frac{(z - 2)^2}{2} & (2 \\le z \\le 3). \\end{cases}$",
+      "korrekt_md": "$|D(z)| = (z - 1)^2$ för $1 \\le z \\le 2$ och $|D(z)| = (z - 1)^2 - \\tfrac12 (z - 2)^2$ för $2 \\le z \\le 3$ (en kvadrat, respektive en kvadrat minus en triangel)",
+      "maskinlasbart": "Piecewise(((z - 1)**2, z < 2), ((z - 1)**2 - (z - 2)**2/2, True))",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "styckvis"
+      ],
+      "plats_i_losning": "s. 6, svar 5 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{15}{6}$",
+      "korrekt_md": "$\\dfrac{5}{2}$",
+      "maskinlasbart": "5/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 6, svar 5 (b), sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Volymen genom skivning i z-led: integralen av tvärsnittsarean."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": false,
+          "skalstreck": "Inga axlar; linjerna x = 1, x = 3, y = 1, y = 3 är utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "linje",
+            "beskrivning": "Lodräta linjerna x = 1 och x = 3.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svarta, heldragna",
+            "orientering": null,
+            "ekvation_md": "$x = 1,\\ x = 3$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Vågräta linjerna y = 1 och y = 3.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svarta, heldragna",
+            "orientering": null,
+            "ekvation_md": "$y = 1,\\ y = 3$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Lodrät streckad linje mellan x = 1 och x = 3.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "streckad",
+            "orientering": null,
+            "ekvation_md": "$x = z$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Vågrät streckad linje mellan y = 1 och y = 3.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "streckad",
+            "orientering": null,
+            "ekvation_md": "$y = z$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Diagonal streckad linje som skär av tvärsnittets nedre vänstra hörn; den bildar en streckad triangel med de andra två streckade linjerna.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "streckad",
+            "orientering": null,
+            "ekvation_md": "$x + y = z$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Tvärsnittet D(z): kvadraten 1 ≤ x, y ≤ z utan det avskurna hörnet.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå fyllning, kraftig kant",
+            "orientering": null,
+            "ekvation_md": "$1 \\le x \\le z,\\ 1 \\le y \\le z,\\ x + y \\ge z$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "y = 3",
+            "placering": "till höger om linjen"
+          },
+          {
+            "text": "y = 1",
+            "placering": "till höger om linjen"
+          },
+          {
+            "text": "x = 1",
+            "placering": "under linjen"
+          },
+          {
+            "text": "x = 3",
+            "placering": "under linjen"
+          },
+          {
+            "text": "D(z)",
+            "placering": "mitt i tvärsnittet"
+          }
+        ],
+        "syns_i_figuren": [
+          "fyra heldragna linjer som bildar ett rutnät",
+          "tre omärkta streckade linjer (lodrät, vågrät, diagonal)",
+          "blått tvärsnitt med avskuret nedre vänstra hörn"
+        ],
+        "harlett": [
+          "de streckade linjernas ekvationer (ur texten)"
+        ],
+        "osakert": [
+          "Figuren visar ett z mellan 2 och 3 (hörnet är avskuret)."
+        ],
+        "kontrollerad_mot": "tenta250313_svar.pdf s. 3, övre halvan av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Tvärsnittet $D(z)$ i $xy$-planet. Heldragna linjer: $x = 1$, $x = 3$, $y = 1$ och $y = 3$. Tre omärkta streckade linjer: en lodrät ($x = z$), en vågrät ($y = z$) och en diagonal ($x + y = z$), som tillsammans bildar en streckad triangel. Det blå tvärsnittet är kvadraten $1 \\le x \\le z$, $1 \\le y \\le z$ där det nedre vänstra hörnet är avskuret av den diagonala linjen; figuren visar alltså ett $z$ mellan $2$ och $3$."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. Volym genom skivning: tvärsnittet $D(z)$ är en kvadrat för $z \\le 2$ och en kvadrat minus en triangel för $z \\ge 2$, vilket ger en styckvis area. Insikten är fallindelningen (figuren hjälper); integralerna är enkla polynom. Ovanligare upplägg än standardvolymerna, ungefär som maj u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 2
+    }
+  }
+}

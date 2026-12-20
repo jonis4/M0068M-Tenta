@@ -1,0 +1,158 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-10-23_u6",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-10-23",
+  "kurs": "M0055M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Kurvintegral längs en rymdkurva med logaritmer",
+  "kort": "Kurvintegral längs parameterkurva (direkt beräkning)",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\nLåt $C$ beteckna parameterkurvan\n\n$$\nC:\\ \\mathbf{r}(t) = t^2\\,\\mathbf{i} + t^3\\,\\mathbf{j} + t^4\\,\\mathbf{k} \\qquad (1 \\le t \\le 2).\n$$\n\nBeräkna kurvintegralen\n\n$$\n\\int_C (\\ln z - \\ln y)\\, dx + \\frac{\\ln z - \\ln x}{\\sqrt{x}}\\, dy + \\frac{\\ln y - \\ln x}{x}\\, dz.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**6.** En direkt beräkning ger\n\n$$\n\\begin{aligned}\n\\int_C F_1\\, dx + F_2\\, dy + F_3\\, dz &= \\int_{t=1}^{2} \\left( F_1\\frac{dx}{dt} + F_2\\frac{dy}{dt} + F_3\\frac{dy}{dt} \\right) dt \\\\\n&= \\int_1^2 (4\\ln t - 3\\ln t) \\cdot 2t + \\frac{4\\ln t - 2\\ln t}{t} \\cdot 3t^2 + \\frac{3\\ln t - 2\\ln t}{t^2} \\cdot 4t^3\\, dt \\\\\n&= 12\\int_1^2 t\\ln t\\, dt = 12\\left( 2\\ln 2 - \\frac{3}{4} \\right) \\\\\n&= 24\\ln 2 - 9.\n\\end{aligned}\n$$\n\n> **[Anm. vid konvertering]** Skrivfel i originalet: den tredje termen i första raden, \"$F_3\\frac{dy}{dt}$\", ska vara $F_3\\frac{dz}{dt}$. Nästa rad räknar med $dz/dt = 4t^3$. Se `analys/avvikelser.md` AV-7.",
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$24\\ln 2 - 9$",
+      "korrekt_md": "$24\\ln 2 - 9$",
+      "maskinlasbart": "24*log(2) - 9",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "s. 7, svar 6, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-10-23_u6.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-10-23_u6.py`.\n\nsympy ger $-9 + \\ln 16777216 = 24\\ln 2 - 9$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegral av ett vektorfält längs en parametriserad rymdkurva, räknad direkt."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kurvintegral längs $(t^2, t^3, t^4)$ med logaritmer.\n- **Konstruktion:** $\\ln$ av potenser av $t$ blir multipler av $\\ln t$, och integranden förenklas till $12t\\ln t$. Svaret är $24\\ln 2 - 9$.\n\n- **Adams:** 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Direkt kurvintegral längs $\\mathbf r(t) = (t^2, t^3, t^4)$: logaritmerna förenklas till multipler av $\\ln t$, och integranden blir $12t\\ln t$, som kräver partiell integration. Ingen potential att utnyttja, så hela arbetet är räkning.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-7",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-7): där står $\\int_{t=1}^{2}\\left(F_1\\frac{dx}{dt} + F_2\\frac{dy}{dt} + F_3\\frac{dy}{dt}\\right)dt$; bör vara $F_3\\frac{dz}{dt}$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$24\\ln 2 - 9$",
+    "svar_omraknat": "24 ln 2 - 9",
+    "svarsform": "uttryck med ln",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "6",
+        "svar_md": "$24\\ln 2 - 9$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-10-23_u6.md",
+        "sha256": "d4ec401e4ded6376cce7c5f7d340095b43d2be1aad93094aa34d76b25b363afa"
+      },
+      {
+        "fil": "tentor optimerade/tenta241023_svar.md",
+        "sha256": "cca4095aa30e1da876b6abee8b1d7e57e2e8bc8088e442520d16c5f2e346d7dd"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 2, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Taylorpolynom av ordning ett för $\\arctan(y/x)$",
+  "kort": "Taylorpolynom av ordning ett",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\frac{\\pi}{3} + \\frac{y - \\sqrt{3}x}{4}$",
+      "korrekt_md": "$p(x, y) = \\dfrac{\\pi}{3} - \\dfrac{\\sqrt3}{4}(x - 1) + \\dfrac14(y - \\sqrt3) = \\dfrac{\\pi}{3} + \\dfrac{y - \\sqrt3\\,x}{4}$",
+      "maskinlasbart": "pi/3 - sqrt(3)*(x - 1)/4 + (y - sqrt(3))/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 1, uppgift 1, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.9",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Taylorpolynom av ordning ett kring en punkt."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Taylorpolynom av ordning ett till $\\arctan(y/x)$ kring $(1, \\sqrt3)$: två partiella derivator via kedjeregeln, $f(P) = \\pi/3$ och insättning. Mekaniskt; lättare än maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

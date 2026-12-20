@@ -1,0 +1,150 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3a_u6",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3a",
+  "kurs": "M0068M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Dubbelintegral över en halv cirkelring i polära koordinater",
+  "kort": "Dubbelintegral i polära koordinater (halv cirkelring)",
+  "uppgift": {
+    "text_md": "Låt $D:\\ 1 \\le x^2 + y^2 \\le 4,\\ y \\ge 0$. Beräkna integralen\n\n$$\n\\iint_D \\frac{x + y}{(x^2 + y^2)^{3/2}}\\, dA\n$$\n\ngenom att byta till polära koordinater.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3a",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Beskrivning av området i polära koordinater\n\n$$\nD:\\ 1 \\le r \\le 2,\\ 0 \\le \\theta \\le \\pi.\n$$\n\nSålunda\n\n$$\n\\begin{aligned}\n\\iint_D \\frac{x + y}{(x^2 + y^2)^{3/2}}\\, dA &= \\int_0^\\pi \\left( \\int_1^2 \\frac{r\\cos\\theta + r\\sin\\theta}{(r^2)^{3/2}} \\cdot r\\, dr \\right) d\\theta \\\\\n&= \\left( \\int_1^2 \\frac{dr}{r} \\right) \\left( \\int_0^\\pi (\\cos\\theta + \\sin\\theta)\\, d\\theta \\right) \\\\\n&= \\Big[ \\ln r \\Big]_{r=1}^{2} \\Big[ \\sin\\theta - \\cos\\theta \\Big]_{\\theta=0}^{\\pi} \\\\\n&= (\\ln 2) \\cdot 2 = \\ln 4.\n\\end{aligned}\n$$\n\n*Kommentar:* Observera att integralen av $f(x, y) = \\dfrac{x}{(x^2 + y^2)^{3/2}}$ blir noll eftersom $f(-x, y) = -f(x, y)$ och området är symmetriskt m.a.p. spegling i linjen $x = 0$.",
+    "kallor": [
+      {
+        "dokument": "PS3a_svar",
+        "sidor": "3"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$(\\ln 2) \\cdot 2 = \\ln 4$",
+      "korrekt_md": "$\\ln 4 = 2\\ln 2$",
+      "maskinlasbart": "log(4)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "s. 3, uppgift 6, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3a_u6.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3a_u6.py`.\n\nNumerisk integration i kartesiska koordinater ger $1.38624 = \\ln 4$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "15.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Dubbelintegral i polära koordinater; integralen faktoriseras i r och θ."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.2, 15.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Integral över en halv cirkelring i polära koordinater.\n- **Konstruktion:** $(x^2 + y^2)^{3/2}$ tar ut $r^3$.\n\n- **Adams:** 15.2, 15.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. $\\iint \\frac{x + y}{(x^2 + y^2)^{3/2}}\\, dA$ över den övre halva cirkelringen $1 \\le r \\le 2$, i polära koordinater: integranden blir $\\frac{\\cos\\theta + \\sin\\theta}{r}$, alltså $\\int_0^\\pi(\\cos\\theta + \\sin\\theta)\\, d\\theta \\cdot \\ln 2 = \\ln 4$. Lite mer räkning än u5 men samma rutin; klart lättare än ankarna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "ln 4 = 2 ln 2",
+    "svarsform": "ln",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3a_u6.md",
+        "sha256": "720d3b0f250c435e6e01f1da3b1816dbd74f51dc3640078f25b5a8a0f9b58a86"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a.md",
+        "sha256": "d6a72fcf633a0f86ec0eb7c47940aaca4f9e0ac442032bfc0326a1e304e9c5c2"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a_svar.md",
+        "sha256": "2bed46aa8fcd15f4500272f72ccee972a0ad79903d47ccace5f6cf4220320678"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

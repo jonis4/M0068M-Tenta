@@ -1,0 +1,212 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-08-29, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegral längs parabelbåge: dela fältet i konservativ del och rest",
+  "kort": "Kurvintegral: fält = konservativ del + rest (parabelbåge)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$I = I_1 + I_2 = e^{-4} - \\dfrac{7}{3}$",
+      "korrekt_md": "$e^{-4} - \\dfrac{7}{3}$",
+      "maskinlasbart": "exp(-4) - 7/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 9, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegral av ett vektorfält längs en parabelbåge; den icke-konservativa delen räknas direkt."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Den konservativa delen ∇e^{y−x²} ger slutpunkt minus startpunkt."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -0.5,
+              2.5
+            ],
+            "y": [
+              -0.3,
+              1.5
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Parabelbågen C från (0, 0) via toppen (1, 1) till (2, 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå, heldragen",
+            "orientering": "ingen riktning utritad; texten säger från (0, 0) till (2, 0)",
+            "ekvation_md": "$y = 2x - x^2,\\ 0 \\le x \\le 2$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna markerade med svarta prickar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "C",
+            "placering": "under bågen, ljusblå, med pil mot bågens vänstra del"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "parabelbåge med prickar i ändpunkterna på x-axeln",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "ändpunkternas och toppens koordinater (ur ekvationen); mätning i bilden ger samma skala i båda leden"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240829_losn.pdf s. 3, sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Ändpunkternas koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Parabelbågen C.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": "från (0, 0) till (2, 0): pilspetsar på bågen pekar åt höger"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(0,0)",
+            "placering": "vid vänstra ändpunkten"
+          },
+          {
+            "text": "(2,0)",
+            "placering": "vid högra ändpunkten"
+          },
+          {
+            "text": "C",
+            "placering": "ovanför till höger, med streck"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "parabelbåge med riktningspilar från (0, 0) mot (2, 0)"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Hur många pilspetsar som är ritade går inte att avgöra säkert i 75 dpi (minst en, på toppen)."
+        ],
+        "kontrollerad_mot": "tenta240829_losn.pdf s. 8, sidan som bild (75 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 6/10. Fältet är inte konservativt, men det kan delas i en konservativ del ($\\nabla e^{y - x^2}$) och en enkel rest $(y, x^2)$. Resten integreras direkt längs parabelbågen, och den konservativa delen ger potentialskillnaden. Uppdelningen är en ovanlig idé, jämförbar med att sluta kurvan i aug u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

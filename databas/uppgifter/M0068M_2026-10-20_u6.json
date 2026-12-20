@@ -1,0 +1,251 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-10-20_u6",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-10-20",
+  "kurs": "M0068M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Den slutna kurva som maximerar en kurvintegral (Greens sats)",
+  "kort": "Välj sluten kurva som maximerar kurvintegral (Greens sats)",
+  "uppgift": {
+    "text_md": "Betrakta kurvintegralen\n\n$$\n\\int_\\gamma (x^3\\cos x + x^2 y)\\, dx + (4x - xy^2)\\, dy\n$$\n\nför enkla slutna kurvor (öglor) $\\gamma$ som genomlöps moturs, se bilden nedan. Bestäm den kurva $\\gamma$ för vilken kurvintegralen når sitt största värde. Beräkna också detta största värde. *Ledning:* Greens sats.\n\n> **[Figur]** En godtycklig, oregelbunden sluten kurva (ögla) $\\gamma$ i första kvadranten, märkt \"$\\gamma$, moturs orientering\". Figuren är bara en illustration av en enkel sluten kurva – inga koordinater anges.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta-1",
+        "sidor": "2"
+      },
+      {
+        "dokument": "M0055M_okt_26",
+        "sidor": "3–4"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** En godtycklig, oregelbunden sluten kurva (ögla) $\\gamma$ i första kvadranten, märkt \"$\\gamma$, moturs orientering\". Figuren är bara en illustration av en enkel sluten kurva – inga koordinater anges.",
+      "beskrivning_md": "En godtycklig, oregelbunden sluten kurva (ögla) $\\gamma$ i första kvadranten, ritad i blått utan riktningspilar och märkt \"$\\gamma$, moturs orientering\". Figuren illustrerar bara en enkel sluten kurva; inga koordinater anges.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -0.1,
+              4.6
+            ],
+            "y": [
+              -0.2,
+              2.6
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "γ: en oregelbunden, enkel sluten kurva (ögla) helt i första kvadranten, med två grunda inbuktningar upptill och en nertill.",
+            "exakthet": "ungefarlig",
+            "stil": "blå, heldragen",
+            "orientering": "ingen riktning utritad; texten säger moturs"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "γ, moturs orientering",
+            "placering": "till höger om kurvan"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå oregelbunden sluten kurva i första kvadranten",
+          "inga pilar på kurvan",
+          "axlarna sticker ut en bit förbi origo"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Kurvans form är godtycklig och har ingen ekvation; läget är bara ungefärligt."
+        ],
+        "kontrollerad_mot": "M0068M_tenta-1.pdf s. 2, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0068M_tenta-1",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Officiell lösning (maskinskriven)",
+    "text_md": "<!-- s. 11 -->\n**Sammanfattning av problem 6:** Bland enkla, slutna kurvor $\\gamma$ som genomlöps moturs ska vi bestämma den kurva som maximerar\n\n$$\nI(\\gamma) = \\oint_\\gamma (x^3\\cos(x) + x^2 y)\\, dx + (4x - xy^2)\\, dy\n$$\n\noch beräkna integralens största värde. Vi söker bland kurvor i hela planet.[^1]\n\nLåt $D$ vara området som omsluts av $\\gamma$, och sätt\n\n$$\nP(x, y) = x^3\\cos(x) + x^2 y, \\qquad Q(x, y) = 4x - xy^2.\n$$\n\nFältets komponenter har kontinuerliga partiella derivator på hela planet. Eftersom kurvan är moturs orienterad ger Greens sats\n\n$$\nI(\\gamma) = \\iint_D \\left( \\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} \\right) dA.\n$$\n\nDe partiella derivatorna är\n\n$$\n\\frac{\\partial Q}{\\partial x}(x, y) = 4 - y^2, \\qquad \\frac{\\partial P}{\\partial y}(x, y) = x^2.\n$$\n\nDärför får vi\n\n$$\nI(\\gamma) = \\iint_D (4 - x^2 - y^2)\\, dA.\n$$\n\nVilket område ger störst integral? Integranden är positiv när $x^2 + y^2 < 4$, noll när $x^2 + y^2 = 4$ och negativ när $x^2 + y^2 > 4$. För att maximera integralen vill vi därför ta med hela det område där integranden är positiv och inte ta med något område där den är negativ. Detta ger cirkelskivan\n\n$$\nD_0:\\ x^2 + y^2 \\le 4.\n$$\n\n[^1]: Figuren i uppgiften tolkas som en illustration av en enkel, sluten kurva och dess orientering. Uppgiftstexten anger ingen begränsning till första kvadranten.\n\n<!-- s. 12 -->\nMer precist gäller för varje möjligt område $D$ att\n\n$$\n\\begin{aligned}\n\\iint_D (4 - x^2 - y^2)\\, dA &= \\iint_{D \\cap D_0} (4 - x^2 - y^2)\\, dA + \\iint_{D \\setminus D_0} (4 - x^2 - y^2)\\, dA \\\\\n&\\le \\iint_{D \\cap D_0} (4 - x^2 - y^2)\\, dA \\\\\n&\\le \\iint_{D_0} (4 - x^2 - y^2)\\, dA.\n\\end{aligned}\n$$\n\nDen första olikheten följer av att integranden är negativ utanför $D_0$. Den andra följer av att integranden är icke-negativ på $D_0$. Likhet uppnås när $D = D_0$. Den sökta kurvan är alltså cirkeln\n\n$$\n\\gamma_0:\\ x^2 + y^2 = 4,\n$$\n\ngenomlöpt moturs. En parametrisering med denna orientering är\n\n$$\n\\mathbf{r}(t) = \\begin{pmatrix} 2\\cos(t) \\\\ 2\\sin(t) \\end{pmatrix}, \\qquad 0 \\le t \\le 2\\pi.\n$$\n\n**Beräkning av största värdet.** Med polära koordinater $x = r\\cos(\\theta)$, $y = r\\sin(\\theta)$ och $dA = r\\, dr\\, d\\theta$ får vi\n\n$$\n\\begin{aligned}\nI(\\gamma_0) &= \\iint_{D_0} (4 - x^2 - y^2)\\, dA \\\\\n&= \\int_0^{2\\pi}\\int_0^2 (4 - r^2)r\\, dr\\, d\\theta \\\\\n&= 2\\pi\\left[ 2r^2 - \\frac{r^4}{4} \\right]_{r=0}^{2} = 2\\pi(8 - 4) = 8\\pi.\n\\end{aligned}\n$$\n\n> **Svar:** $\\gamma_0:\\ x^2 + y^2 = 4$, moturs orienterad, $\\quad I_{\\max} = I(\\gamma_0) = 8\\pi$.",
+    "kallor": [
+      {
+        "dokument": "M0068M_tentamen_2026-10-20_losningsforslag",
+        "sidor": "11–12"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\gamma_0:\\ x^2 + y^2 = 4$, moturs orienterad, $\\quad I_{\\max} = I(\\gamma_0) = 8\\pi$.",
+      "korrekt_md": "Cirkeln $x^2 + y^2 = 4$, genomlöpt moturs; det största värdet är $8\\pi$.",
+      "maskinlasbart": "8*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 12, sista raden (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-10-20_u6.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-10-20_u6.py`.\n\nFör cirklar med radie $a$ blir $I(a) = \\pi a^2(8 - a^2)/2$, med max vid $a = 2$ och $I(2) = 8\\pi$. Det bekräftar optimaliteten inom cirkelfamiljen. Det allmänna argumentet ($D_0$ maximerar) är ett resonemang.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral",
+      "greens-sats"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "maximera-via-integrandens-tecken",
+      "green-dodar-fula-termer"
+    ],
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Greens sats gör kurvintegralen till ∬(4 − x² − y²) dA, som maximeras av området där integranden är positiv."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Det största värdet räknas som dubbelintegral i polära koordinater över skivan med radie 2."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "17.3"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "16.4, 17.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Välj den slutna kurva som maximerar en kurvintegral.\n- **Knep:**\n  - `maximera-via-integrandens-tecken`: Green ger $\\iint_D (4 - x^2 - y^2)\\,dA$. Integralen maximeras när $D$ är exakt det område där integranden är positiv, alltså cirkeln med radie $2$.\n  - `green-dodar-fula-termer`: $x^3\\cos x$ beror bara på $x$ och försvinner i $P_y$.\n- **Konstruktion:** en ovanlig \"optimeringsuppgift\" på Greens sats. Figuren visar en godtycklig ögla i första kvadranten. Lösningsförslaget kommenterar i en fotnot att det inte finns någon begränsning till första kvadranten. Svaret är $8\\pi$ ($\\int_0^2 (4 - r^2)\\,r\\,dr$ igen).\n\n- **Adams:** 16.4, 17.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "typ": "samma-mall",
+        "not_md": "Greens sats: Fula termer försvinner i $Q_x - P_y$. Polära koordinater. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 77.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 2
+    },
+    "motivering_md": "Ankare 15 av 18 (lättast = 1), kriteriesumma 7/10. Ovanlig formulering: välj den slutna kurva som maximerar kurvintegralen. Efter Green blir integranden $4 - x^2 - y^2$, och insikten är att området ska vara exakt där integranden är positiv. Själva räkningen (polärt över skivan med radie 2) är kort.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$\\gamma_0: x^2 + y^2 = 4$ moturs, $I_{\\max} = 8\\pi$",
+    "svar_omraknat": "γ₀: x² + y² = 4 moturs, I_max = 8π",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-10-20_u6.md",
+        "sha256": "31cff22be2f37b82954330b29f2e32561f0115776c6b01ce3790550bb0ce0467"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta-1.md",
+        "sha256": "c789f9a4dd7cdf5bb76b8b0a3d3b434b2cc8188fa54e74ab7ffb31e25d84f331"
+      },
+      {
+        "fil": "tentor optimerade/M0055M_okt_26.md",
+        "sha256": "a1780d4f8101939b1dc4488093f4a1c4c9aac68d75e996ccbc4b56d25dfe89c2"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tentamen_2026-10-20_losningsforslag.md",
+        "sha256": "88b8cde85d7210a7d6c0688839c30a40d3588b162835e0ee91cc0280f5d76e7c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

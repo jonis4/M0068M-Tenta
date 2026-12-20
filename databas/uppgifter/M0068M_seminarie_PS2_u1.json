@@ -1,0 +1,149 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS2_u1",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS2",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Taylorpolynom av ordning ett för $\\arctan(y/x)$",
+  "kort": "Taylorpolynom av ordning ett",
+  "uppgift": {
+    "text_md": "Bestäm taylorpolynomet av *ordning ett* till\n\n$$\nf(x, y) = \\arctan\\left(\\frac{y}{x}\\right)\n$$\n\nkring punkten $P = (1, \\sqrt{3})$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS2",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "<!-- s. 1 -->\nPartiella derivator av ordning ett\n\n$$\nf_x = -\\frac{y}{x^2 + y^2}, \\qquad f_y = \\frac{x}{x^2 + y^2}.\n$$\n\nSätt $h = x - 1$ och $k = y - \\sqrt{3}$. Då kan taylorpolynomet av ordning ett skrivas\n\n$$\n\\begin{aligned}\np(x, y) &= f(P) + f_x(P)h + f_y(P)k \\\\\n&= \\frac{\\pi}{3} - \\frac{\\sqrt{3}}{4}(x - 1) + \\frac{1}{4}(y - \\sqrt{3}) \\\\\n&= \\frac{\\pi}{3} + \\frac{y - \\sqrt{3}x}{4}.\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS2_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\frac{\\pi}{3} + \\frac{y - \\sqrt{3}x}{4}$",
+      "korrekt_md": "$p(x, y) = \\dfrac{\\pi}{3} - \\dfrac{\\sqrt3}{4}(x - 1) + \\dfrac14(y - \\sqrt3) = \\dfrac{\\pi}{3} + \\dfrac{y - \\sqrt3\\,x}{4}$",
+      "maskinlasbart": "pi/3 - sqrt(3)*(x - 1)/4 + (y - sqrt(3))/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 1, uppgift 1, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS2_u1.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS2_u1.py`.\n\nGradienten i $P$ är $(-\\sqrt3/4, 1/4)$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "taylorutveckling"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.9",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Taylorpolynom av ordning ett kring en punkt."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "13.9: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Taylorpolynom av ordning ett för $\\arctan(y/x)$.\n- **Konstruktion:** $P = (1, \\sqrt3)$ ger vinkeln $\\pi/3$ och $x^2 + y^2 = 4$.\n\n- **Adams:** 13.9: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Taylorpolynom av ordning ett till $\\arctan(y/x)$ kring $(1, \\sqrt3)$: två partiella derivator via kedjeregeln, $f(P) = \\pi/3$ och insättning. Mekaniskt; lättare än maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "π/3 + (y - √3 x)/4",
+    "svarsform": "polynom med π",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS2_u1.md",
+        "sha256": "6fede543071630bd8362c75be625684d2a4c3f559db39046f7c79644abb1079c"
+      },
+      {
+        "fil": "Övningar optimerade/PS2.md",
+        "sha256": "e7d34e0ca912b826d459d852f9e5233e1ec8f90fb5a70e3ee5b5acb3006a5480"
+      },
+      {
+        "fil": "Övningar optimerade/PS2_svar.md",
+        "sha256": "741776d876505e628a057ecb0c0b0f021fb34c7c8990047ae8f9ce5d69fed51a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

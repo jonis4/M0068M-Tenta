@@ -1,0 +1,105 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 5, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Flödet ut ur en sfär med Gauss sats",
+  "kort": "Gauss sats: flöde ut ur sfär (symmetri + sfäriska koordinater)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\iint_{\\partial K} \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{128\\pi}{15}$",
+      "korrekt_md": "$\\dfrac{128\\pi}{15}$",
+      "maskinlasbart": "128*pi/15",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "ark 7, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats: flödet ut ur sfären är volymintegralen av div F = x²."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Volymintegralen räknas med symmetri och sfäriska koordinater."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett från sidan."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Sfären, ritad med ett rutnät av meridianer och breddcirklar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "gulgrön, svarta rutnätslinjer",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 = 4$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Många små normalpilar som pekar utåt från ytan överallt.",
+            "exakthet": "ungefarlig",
+            "stil": "röda pilar",
+            "orientering": "utåt från sfären"
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "gulgrön sfär med rutnät",
+          "röda normalpilar utåt",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "sfärens ekvation (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS5.pdf s. 3, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "En sfär (gulgrön, med ett rutnät av meridianer och breddcirklar) med många små röda pilar som pekar utåt från ytan överallt: den utåtriktade enhetsnormalen. Figuren har inga axlar eller etiketter."
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Gauss för $(x^3,\\ -y^2z,\\ yz^2 - 2x^2z)$ ut ur sfären med radie $2$: divergensen förenklas till $x^2$, och insikten är symmetrin $\\iiint x^2 = \\tfrac13\\iiint \\rho^2$, som ger $\\tfrac{128\\pi}{15}$ med sfäriska koordinater. Ytan är redan sluten, så det som gör okt u4 och maj u6 svårare saknas.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

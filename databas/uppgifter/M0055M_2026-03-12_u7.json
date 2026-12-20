@@ -1,0 +1,309 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-03-12_u7",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-03-12",
+  "kurs": "M0055M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Flöde genom en tältduk (parametriserad yta)",
+  "kort": "Parametriserad yta: orienterat ytelement + flöde (berättelse)",
+  "uppgift": {
+    "text_md": "<!-- s. 5 -->\n> **[Figur]** 3D-rendering av en tältduk: en rotationssymmetrisk yta med spets högst upp och konkav (inåtsvängd) sida ned till en cirkulär bas (streckad cirkel).\n\nEn genomskinlig tältduk (se figur) har formen av en parametriserad yta\n\n$$\nY:\\ \\begin{cases} x = s\\cos t \\\\ y = s\\sin t \\\\ z = 3e^{-s} \\end{cases} \\qquad (0 \\le s \\le 1,\\ 0 \\le t \\le 2\\pi).\n$$\n\n- (a) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ om tältduken är orienterad så att enhetsnormalen har positiv $z$-komponent. (2 p)\n- (b) En vind blåser med hastigheten\n$$\n\\mathbf{F}(x, y, z) = -yz\\,\\mathbf{i} + xz\\,\\mathbf{j} + z\\,\\mathbf{k}\n$$\ngenom tältduken. Bestäm flödet av $\\mathbf{F}$ genom $Y$. (3 p)",
+    "ingress_md": "<!-- s. 5 -->\n> **[Figur]** 3D-rendering av en tältduk: en rotationssymmetrisk yta med spets högst upp och konkav (inåtsvängd) sida ned till en cirkulär bas (streckad cirkel).\n\nEn genomskinlig tältduk (se figur) har formen av en parametriserad yta\n\n$$\nY:\\ \\begin{cases} x = s\\cos t \\\\ y = s\\sin t \\\\ z = 3e^{-s} \\end{cases} \\qquad (0 \\le s \\le 1,\\ 0 \\le t \\le 2\\pi).\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ om tältduken är orienterad så att enhetsnormalen har positiv $z$-komponent. (2 p)",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "En vind blåser med hastigheten\n$$\n\\mathbf{F}(x, y, z) = -yz\\,\\mathbf{i} + xz\\,\\mathbf{j} + z\\,\\mathbf{k}\n$$\ngenom tältduken. Bestäm flödet av $\\mathbf{F}$ genom $Y$. (3 p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** 3D-rendering av en tältduk: en rotationssymmetrisk yta med spets högst upp och konkav (inåtsvängd) sida ned till en cirkulär bas (streckad cirkel).",
+      "beskrivning_md": "3D-rendering av en tältduk: en rotationssymmetrisk yta med spets högst upp och konkav (inåtsvängd) sida ned till en cirkulär bas (streckad cirkel).",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Från sidan, något ovanifrån."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Rotationssymmetrisk yta med spets högst upp (s = 0, z = 3) och inåtsvängda sidor ned till en cirkulär kant (s = 1, z = 3/e).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, skuggad 3D-rendering, ljusare mot den nedre delen",
+            "orientering": null,
+            "ekvation_md": "$x = s\\cos t,\\ y = s\\sin t,\\ z = 3e^{-s}$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Nederkanten, en cirkel sedd i perspektiv.",
+            "exakthet": "ungefarlig",
+            "stil": "svart, streckad",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "blå tältformad yta med spets upptill",
+          "streckad nederkant"
+        ],
+        "harlett": [
+          "spetsens och kantens höjd (ur parametriseringen)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf s. 5, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta260312_losn",
+        "sidor": "5"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad markering]** Tecknet $(\\pm)$ är rödstreckat inringat och ersatt med $(+)$. Tredje komponenten $s$ är inringad med pilen \"$\\geq 0$\".",
+      "beskrivning_md": "Tecknet $(\\pm)$ är rödstreckat inringat och ersatt med $(+)$. Tredje komponenten $s$ är inringad med pilen \"$\\geq 0$\".",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Tecknet (±) inringat med röd streckad ring.",
+            "exakthet": "ungefarlig",
+            "stil": "röd, streckad",
+            "orientering": null
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Tredje komponenten s inringad med röd streckad ring och en pil till texten \"≥ 0\".",
+            "exakthet": "ungefarlig",
+            "stil": "röd, streckad",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "≥ 0",
+            "placering": "under den inringade komponenten s"
+          }
+        ],
+        "syns_i_figuren": [
+          "röda streckade markeringar i uträkningen av N̂ dS"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf, sidan som bild (110 dpi, detaljer 300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta260312_losn",
+        "sidor": "10"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "**(a)** Parametervektor: $\\bar{r}(s, t) = s\\cos t\\,\\hat{\\imath} + s\\sin t\\,\\hat{\\jmath} + 3e^{-s}\\hat{k}$.\n\nTangentvektorer:\n\n$$\n\\frac{\\partial\\bar{r}}{\\partial s} = \\begin{pmatrix} \\cos t \\\\ \\sin t \\\\ -3e^{-s} \\end{pmatrix}, \\qquad \\frac{\\partial\\bar{r}}{\\partial t} = \\begin{pmatrix} -s\\sin t \\\\ s\\cos t \\\\ 0 \\end{pmatrix}\n$$\n\nNormalvektor:\n\n$$\n\\frac{\\partial\\bar{r}}{\\partial s} \\times \\frac{\\partial\\bar{r}}{\\partial t} = \\begin{vmatrix} \\hat{\\imath} & \\hat{\\jmath} & \\hat{k} \\\\ \\cos t & \\sin t & -3e^{-s} \\\\ -s\\sin t & s\\cos t & 0 \\end{vmatrix}\n= \\begin{pmatrix} \\sin t \\cdot 0 - (-3e^{-s}) \\cdot s\\cos t \\\\ (-3e^{-s}) \\cdot (-s\\sin t) - \\cos t \\cdot 0 \\\\ \\cos t \\cdot s\\cos t - \\sin t \\cdot (-s\\sin t) \\end{pmatrix} = \\begin{pmatrix} 3se^{-s}\\cos t \\\\ 3se^{-s}\\sin t \\\\ s \\end{pmatrix}\n$$\n\nOrienterat ytelement:\n\n$$\n\\hat{N}\\, dS = \\pm\\left( \\frac{\\partial\\bar{r}}{\\partial s} \\times \\frac{\\partial\\bar{r}}{\\partial t} \\right) ds\\, dt = (\\pm)\\begin{pmatrix} 3se^{-s}\\cos t \\\\ 3se^{-s}\\sin t \\\\ s \\end{pmatrix} ds\\, dt = \\underline{\\begin{pmatrix} 3se^{-s}\\cos t \\\\ 3se^{-s}\\sin t \\\\ s \\end{pmatrix} ds\\, dt}\n$$\n\n> **[Handritad markering]** Tecknet $(\\pm)$ är rödstreckat inringat och ersatt med $(+)$. Tredje komponenten $s$ är inringad med pilen \"$\\geq 0$\".\n\n**(b)** Eftersom ytans parametrisering är given, är det naturligt att försöka med en direkt beräkning. Flödet ges av\n\n$$\n\\begin{aligned}\n\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS &= \\int_0^{2\\pi}\\int_0^1 \\begin{pmatrix} -(s\\sin t)3e^{-s} \\\\ (s\\cos t) \\cdot 3e^{-s} \\\\ 3e^{-s} \\end{pmatrix} \\cdot \\begin{pmatrix} 3se^{-s}\\cos t \\\\ 3se^{-s}\\sin t \\\\ s \\end{pmatrix} ds\\, dt \\\\\n&= \\int_0^{2\\pi}\\int_0^1 3se^{-s}\\, ds\\, dt = 3\\int_0^{2\\pi} dt\\int_0^1 se^{-s}\\, ds \\\\\n&= 3 \\cdot 2\\pi\\left( \\Big[ s(-e^{-s}) \\Big]_{s=0}^{1} - \\int_0^1 1 \\cdot (-e^{-s})\\, ds \\right) = 6\\pi\\left( -e^{-1} - \\Big[ e^{-s} \\Big]_{s=0}^{1} \\right) \\\\\n&= 6\\pi\\left( -e^{-1} - e^{-1} + 1 \\right) = \\underline{\\underline{6\\pi\\left( 1 - \\frac{2}{e} \\right)}}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "10"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\underline{\\begin{pmatrix} 3se^{-s}\\cos t \\\\ 3se^{-s}\\sin t \\\\ s \\end{pmatrix} ds\\, dt}$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\,dS = \\left(3se^{-s}\\cos t,\\ 3se^{-s}\\sin t,\\ s\\right)\\,ds\\,dt$ (plustecken, eftersom $z$-komponenten $s \\ge 0$).",
+      "maskinlasbart": "[3*s*exp(-s)*cos(t), 3*s*exp(-s)*sin(t), s]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor",
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 10, under (a), understruket"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{\\underline{6\\pi\\left( 1 - \\frac{2}{e} \\right)}}$",
+      "korrekt_md": "$6\\pi\\left(1 - \\dfrac{2}{e}\\right)$",
+      "maskinlasbart": "6*pi*(1 - 2*exp(-1))",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 10, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-03-12_u7.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-03-12_u7.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nsympy ger $\\mathbf r_s \\times \\mathbf r_t = (3se^{-s}\\cos t, 3se^{-s}\\sin t, s)$ och $\\mathbf F \\cdot \\mathbf N = 3se^{-s}$. Flödet blir $6\\pi - 12\\pi/e$. Numerisk dubbelintegral ger $4.980827724$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "parametriserad-yta",
+      "flodesintegral"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "termer-tar-ut-varandra",
+      "berattelseinramning"
+    ],
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Orienterat ytelement N̂ dS och flöde genom en parametriserad yta."
+      },
+      {
+        "id": "16.5",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Ytelementet fås ur kryssprodukten av de partiella derivatorna av parametriseringen."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "16.6 övn. 12 (s. 930)",
+    "koppling": "modifierad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Orienterat ytelement för en rotationsyta och flöde genom direkt beräkning. Typerna är `parametriserad-yta` och `flodesintegral`.\n- **Knep:**\n  - `termer-tar-ut-varandra`: i $\\mathbf F \\cdot \\hat{\\mathbf N}$ tar de två första termerna ut varandra, $\\mp 9s^2e^{-2s}\\sin t\\cos t$. Kvar blir $3se^{-s}$.\n  - `berattelseinramning`: tältduk och vind.\n- **Konstruktion:**\n  - Fältet $(-yz, xz, z)$ är en rotation kring $z$-axeln plus en uppåtkomponent. Rotationsdelen ger inget flöde.\n  - Partiell integration av $se^{-s}$ ger svaret $6\\pi(1 - 2/e)$.\n\n- **Adams:** 16.6 övn. 12 (s. 930), alltså `modifierad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2025-01-14_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-10-21_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Tältduken: kryssprodukt och orientering för en rotationsyta $z = 3e^{-s}$, och flöde där de vridande termerna tar ut varandra och kvar blir $\\int_0^1 3se^{-s}\\,ds$ (partiell integration). Lättare än helikoiden i aug u6.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) N dS = (3s e^{-s} cos t, 3s e^{-s} sin t, s) ds dt; (b) Flöde = 6π(1 - 2/e)",
+    "svar_omraknat": "(a) N dS = (3s e^{-s} cos t, 3s e^{-s} sin t, s) ds dt; (b) 6π(1 - 2/e)",
+    "svarsform": "(a) vektoruttryck; (b) uttryck med π och e",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "7a",
+        "svar_md": "$\\hat{\\mathbf{N}}\\, dS = (3se^{-s}\\cos t,\\ 3se^{-s}\\sin t,\\ s)\\, ds\\, dt$",
+        "kalla": "tentor optimerade/tenta260312_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7b",
+        "svar_md": "Flöde $= 6\\pi\\left(1 - \\frac{2}{e}\\right)$",
+        "kalla": "tentor optimerade/tenta260312_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-03-12_u7.md",
+        "sha256": "5626c645208433453713bd4ad36a8a5a7004c17e1fdde50428474741d66052ce"
+      },
+      {
+        "fil": "tentor optimerade/tenta260312_losn.md",
+        "sha256": "27289b217244ad5dbfe352714cbf47606846b5058cfed87daa2096d88fb71b99"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

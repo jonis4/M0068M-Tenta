@@ -1,0 +1,188 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-01-13_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-01-13",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Kritiska punkter till ett fjärdegradspolynom",
+  "kort": "Kritiska punkter + klassificering",
+  "uppgift": {
+    "text_md": "Bestäm och klassificera samtliga kritiska punkter till\n\n$$\nf(x, y) = 4xy - 2y^2 - x^4.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0055M_260113",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "saknas",
+    "form": null,
+    "rubrik": "Ingen officiell lösning",
+    "text_md": null,
+    "kallor": []
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": null,
+      "korrekt_md": "$(0, 0)$ är en sadelpunkt; $(1, 1)$ och $(-1, -1)$ är lokala maximipunkter.",
+      "maskinlasbart": null,
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-01-13_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-01-13_u2.py`.\n\nDet finns ingen officiell lösning. Egenvärdena i $(\\pm1, \\pm1)$ är båda negativa. I $(0, 0)$ har de olika tecken.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kritiska-punkter-klassificering"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "symmetri-ger-y-lika-x"
+    ],
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter och klassificering med hessianen."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": null
+  },
+  "bok": {
+    "adams_md": "14.1 övn. 4 (s. 777): f = x⁴ + y⁴ - 4xy",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kritiska punkter och klassificering av $f = 4xy - 2y^2 - x^4$.\n- **Knep:** $f_y = 0$ ger direkt $y = x$, och sedan $x = x^3$, så $x \\in \\{0, \\pm 1\\}$.\n- **Konstruktion:** tre kritiska punkter: en sadel och två symmetriska lokala maxima.\n\n- **Adams:** 14.1 övn. 4 (s. 777): f = x⁴ + y⁴ - 4xy, alltså `liknande-ide`. Ett fjärdegradspolynom med $xy$-term. Se `analys/bokkopplingar.md`.",
+  "kopia": {
+    "av": null,
+    "kopierad_till": [
+      "M0068M_seminarie_PS2_u3"
+    ],
+    "grad": "ordagrann-med-tillagg",
+    "not_md": "Uppgiften har kopierats till problemseminarium 2, uppgift 3."
+  },
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-05-28_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-01-14_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-10-21_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Kritiska punkter till $4xy - 2y^2 - x^4$: $x = y$ ger $x^3 = x$, alltså tre punkter, som klassificeras med hessianen (en sadelpunkt och två maxpunkter). Ren mall; lättare än maj u2.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "kopia",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "Den här uppgiften finns också i problemseminarium 2, uppgift 3."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "saknas",
+    "svar_omraknat": "(0, 0) sadel; (±1, ±1) lokala max",
+    "svarsform": "punkter med typ",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-01-13_u2.md",
+        "sha256": "45e81cbb86b495afff574ff6f2d4819460651e9a2dcc74c726e39c2eb2a4feea"
+      },
+      {
+        "fil": "tentor optimerade/M0055M 260113.md",
+        "sha256": "39546260c105b2b9c5c4d6e8b8a8c1bce0df55601beb470bfc27130babb737ca"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

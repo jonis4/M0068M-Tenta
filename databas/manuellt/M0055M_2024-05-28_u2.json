@@ -1,0 +1,131 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-05-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kedjeregeln för $g(x) = f(x, x^2, x^3)$: första- och andraderivata",
+  "kort": "Kedjeregeln: g′ och g″ uttryckta i partiella derivator",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$f_1 + 2x \\cdot f_2 + 3x^2 \\cdot f_3$",
+      "korrekt_md": "$g'(x) = f_1 + 2xf_2 + 3x^2f_3$, där derivatorna beräknas i $(x, x^2, x^3)$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$2f_2 + 6xf_3 + f_{11} + 4xf_{12} + 6x^2 f_{13}$\n\n$+ 4x^2 f_{22} + 12x^3 f_{23} + 9x^4 f_{33}$",
+      "korrekt_md": "$g''(x) = f_{11} + 4xf_{12} + 6x^2f_{13} + 4x^2f_{22} + 12x^3f_{23} + 9x^4f_{33} + 2f_2 + 6xf_3$, där derivatorna beräknas i $(x, x^2, x^3)$ och de blandade derivatorna antas kontinuerliga ($f_{ij} = f_{ji}$).",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, de två sista raderna"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln för g(x) = f(x, u(x), v(x))."
+      },
+      {
+        "id": "13.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Andra ordningens partiella derivator; de blandade slås ihop (f₁₂ = f₂₁)."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Variabelträd: f överst med tre grenar till x, u och v; under u och v en gren var till x.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "Variabelträd",
+            "placering": "ovanför trädet"
+          },
+          {
+            "text": "f",
+            "placering": "överst"
+          },
+          {
+            "text": "x",
+            "placering": "första nivån, vänster"
+          },
+          {
+            "text": "u",
+            "placering": "första nivån, mitten"
+          },
+          {
+            "text": "v",
+            "placering": "första nivån, höger"
+          },
+          {
+            "text": "x",
+            "placering": "under u"
+          },
+          {
+            "text": "x",
+            "placering": "under v"
+          }
+        ],
+        "syns_i_figuren": [
+          "beroendeträd f → (x, u, v), u → x, v → x"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240528_losn.pdf s. 7, sidan som bild (75 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Kedjeregeln för $g(x) = f(x, x^2, x^3)$: (a) är rutin, (b) kräver produktregeln och att derivatoperatorn tillämpas på $f_1, f_2, f_3$, så att nio andraderivator samlas ihop (blandade är lika). Ren kedjeregel utan berättelse; lättare än aug u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

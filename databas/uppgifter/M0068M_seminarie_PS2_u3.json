@@ -1,0 +1,167 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS2_u3",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS2",
+  "kurs": "M0068M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Kritiska punkter till $4xy - 2y^2 - x^4$",
+  "kort": "Kritiska punkter + klassificering (hessian)",
+  "uppgift": {
+    "text_md": "Bestäm och klassificera samtliga kritiska punkter till\n\n$$\nf(x, y) = 4xy - 2y^2 - x^4.\n$$\n\n*Tips:* Använd Hessianen för klassificeringen.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS2",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "<!-- s. 2 -->\nGradient och Hessian\n\n$$\n\\nabla f = \\begin{pmatrix} f_x \\\\ f_y \\end{pmatrix} = \\begin{pmatrix} 4y - 4x^3 \\\\ 4x - 4y \\end{pmatrix}, \\qquad\nD^2 f = \\begin{pmatrix} f_{xx} & f_{xy} \\\\ f_{yx} & f_{yy} \\end{pmatrix} = \\begin{pmatrix} -12x^2 & 4 \\\\ 4 & -4 \\end{pmatrix}.\n$$\n\nKritiska punkter: $(0, 0)$, $(1, 1)$ och $(-1, -1)$.\n\nKlassificiering med Hessian och kvadratisk form:\n\n$$\n\\begin{aligned}\nD^2 f(0, 0) = \\begin{pmatrix} 0 & 4 \\\\ 4 & -4 \\end{pmatrix} &\\implies Q(h, k) = 0 \\cdot h^2 + 8hk - 4k^2 = 4h^2 - 4(h - k)^2 \\\\\n&\\implies (0, 0) \\text{ sadelpunkt!} \\\\\nD^2 f(\\pm 1, \\pm 1) = \\begin{pmatrix} -12 & 4 \\\\ 4 & -4 \\end{pmatrix} &\\implies Q(h, k) = -12h^2 + 8hk - 4k^2 = -8h^2 - 4(h - k)^2 \\\\\n&\\implies (\\pm 1, \\pm 1) \\text{ lok. max.!}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS2_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Kritiska punkter: $(0, 0)$, $(1, 1)$ och $(-1, -1)$.\n\n$(0, 0) \\text{ sadelpunkt!}$\n\n$(\\pm 1, \\pm 1) \\text{ lok. max.!}$",
+      "korrekt_md": "$(0, 0)$ är en sadelpunkt; $(1, 1)$ och $(-1, -1)$ är lokala maximipunkter.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 2, uppgift 3"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS2_u3.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS2_u3.py`.\n\nKlassificeringen görs med egenvärden.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kritiska-punkter-klassificering"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter och klassificering med hessianen (kvadratisk form)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "14.1 övn. 4 (s. 777)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kritiska punkter.\n- **Konstruktion:** **identisk** med M0055M 2026-01-13 u2 ($f = 4xy - 2y^2 - x^4$).\n\n- **Adams:** 14.1 övn. 4 (s. 777), alltså `liknande-ide`. Identisk med M0055M 2026-01-13 u2. Se `analys/bokkopplingar.md`.",
+  "kopia": {
+    "av": "M0055M_2026-01-13_u2",
+    "kopierad_till": [],
+    "grad": "ordagrann-med-tillagg",
+    "not_md": "Samma uppgift som M0055M-tentan 2026-01-13, uppgift 2, tagen ordagrant, med ett litet tillägg till problemseminarium 2."
+  },
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Kopia av M0055M_2026-01-13_u2 med tillägget att tipset nämner hessianen. Kritiska punkter till $4xy - 2y^2 - x^4$: $y = x$ ger $x^3 = x$ och tre punkter, sedan klassificering med hessianen (en sadel, två maxima). Fällan är att tappa $x = 0$ eller teckenfel i determinanten. Ungefär som maj u2, lättare än okt u2 där ekvationerna är svårare. Tipset ändrar inte summan, eftersom hessianen är standardmetoden.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "stavfel",
+      "avvikelse": "AV-13",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-13): där står \"Klassificiering\", \"Änpunkter\"; bör vara klassificering, ändpunkter."
+    },
+    {
+      "typ": "kopia",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "Den här uppgiften är en kopia av M0055M-tentan 2026-01-13, uppgift 2 (ordagrant, med ett litet tillägg)."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "(0, 0) sadel, (±1, ±1) lokala max",
+    "svarsform": "punkter med typ",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS2_u3.md",
+        "sha256": "99527d6d870eefd2d8ee892dad2524673af54d7cf21b6e7640b7e45644f6994d"
+      },
+      {
+        "fil": "Övningar optimerade/PS2.md",
+        "sha256": "e7d34e0ca912b826d459d852f9e5233e1ec8f90fb5a70e3ee5b5acb3006a5480"
+      },
+      {
+        "fil": "Övningar optimerade/PS2_svar.md",
+        "sha256": "741776d876505e628a057ecb0c0b0f021fb34c7c8990047ae8f9ce5d69fed51a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

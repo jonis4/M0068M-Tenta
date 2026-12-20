@@ -1,0 +1,101 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 2-exempel, tas över i fas 4). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Konservativt fält med konstant $a$: potential och kurvintegral",
+  "kort": "Konservativt fält: bestäm konstanten, potential, kurvintegral",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$a = 2$",
+      "korrekt_md": "$a = 2$",
+      "maskinlasbart": "2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "a), sista meningen; även Snabbsvar 5a"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\varphi(x, y, z) = x^2 y + xz^3 + 2yz$",
+      "korrekt_md": "$\\varphi(x, y, z) = x^2 y + xz^3 + 2yz$ (plus en godtycklig konstant)",
+      "maskinlasbart": "x**2*y + x*z**3 + 2*y*z",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "b), sista meningen; även Snabbsvar 5b"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$(4 + 2 + 2) - 0 = 8$",
+      "korrekt_md": "$8$",
+      "maskinlasbart": "8",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "c), sista formeln; även Snabbsvar 5c"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Villkor för konservativt fält och bestämning av potential."
+      },
+      {
+        "id": "16.4",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Kurvintegral av ett vektorfält, beräknad med potentialen (slutpunkt minus startpunkt)."
+      }
+    ],
+    "uppgiftstyper": [
+      "konservativt-falt-potential",
+      "kurvintegral"
+    ],
+    "kursplanmoment": [
+      7
+    ]
+  },
+  "bok": {
+    "adams_md": "16.4 övn. 10 (enligt motivering.md: \"A5a liknar 16.4 övn. 10\")",
+    "koppling": "liknande-ide"
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta A räknar (a) med rotationen, (b) genom att derivera potentialen och (c) direkt längs kurvan, numeriskt. Alla tre stämmer (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. (a) $a = 2$ ur villkoren på blandade derivator. (b) potentialen $x^2y + xz^3 + 2yz$ fås genom integration. (c) ändpunkterna insatta. Kurvan är medvetet krånglig, så insikten är att använda potentialen. Samma idé som okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 2
+    }
+  }
+}

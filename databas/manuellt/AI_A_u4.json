@@ -1,0 +1,83 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta A, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Flödet genom en paraboloid (slut ytan, Gauss sats)",
+  "kort": "Flöde genom paraboloid med Gauss sats",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$24\\pi - (-8\\pi) = 32\\pi$",
+      "korrekt_md": "$32\\pi$",
+      "maskinlasbart": "32*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 4, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats; ytan sluts med bottenskivan."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Volymintegralen itereras med z innerst."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Efter z-integrationen räknas resten i cylindriska koordinater över skivan (0 ≤ r ≤ 2); beslut F2 2026-12-19."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Flödet genom bottenskivan räknas direkt."
+      }
+    ],
+    "uppgiftstyper": [
+      "gauss-sats",
+      "flodesintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      8
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta A räknar flödet direkt som ytintegral över paraboloiden, numeriskt och utan Gauss sats. Det ger 32π (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Flöde genom paraboloiden $z = 4 - x^2 - y^2$ med Gauss sats, med ledning. Man sluter ytan med bottenskivan (flödet $-8\\pi$ med nedåtriktad normal) och integrerar $\\operatorname{div}\\mathbf F = 3x^2 + 3y^2 - 1$ polärt. Samma mall som okt u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

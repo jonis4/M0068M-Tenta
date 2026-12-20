@@ -1,0 +1,412 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-05-29_u3",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-05-29",
+  "kurs": "M0068M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Kurva på paraboloid: normal- och tangentvektorer",
+  "kort": "Kurva på yta: normalvektor, tangentvektor, ortogonal tangentvektor",
+  "uppgift": {
+    "text_md": "Betrakta kurvan\n\n$$\n\\gamma:\\ \\begin{cases} x = 2t\\cos(\\pi t) \\\\ y = t\\sin(\\pi t) \\\\ z = 4t^2 \\end{cases} \\qquad -\\infty < t < \\infty\n$$\n\noch ytan $Y:\\ z = x^2 + 4y^2$.\n\n- (a) Visa att kurvan $\\gamma$ ligger på ytan $Y$ (dvs att varje punkt på $\\gamma$ tillhör ytan $Y$). (1 p)\n- (b) Bestäm i punkten $(2, 0, 4)$ på $\\gamma$ en normalvektor $\\mathbf{n}$ till $Y$ och en tangentvektor $\\mathbf{v}$ till $\\gamma$. (3 p)\n- (c) Bestäm i punkten $(2, 0, 4)$ en tangentvektor $\\mathbf{w}$ till $Y$ som är ortogonal mot $\\mathbf{v}$. (1 p)\n\nIngen av vektorerna $\\mathbf{n}$, $\\mathbf{v}$ och $\\mathbf{w}$ får vara nollvektorn.",
+    "ingress_md": "Betrakta kurvan\n\n$$\n\\gamma:\\ \\begin{cases} x = 2t\\cos(\\pi t) \\\\ y = t\\sin(\\pi t) \\\\ z = 4t^2 \\end{cases} \\qquad -\\infty < t < \\infty\n$$\n\noch ytan $Y:\\ z = x^2 + 4y^2$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Visa att kurvan $\\gamma$ ligger på ytan $Y$ (dvs att varje punkt på $\\gamma$ tillhör ytan $Y$). (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm i punkten $(2, 0, 4)$ på $\\gamma$ en normalvektor $\\mathbf{n}$ till $Y$ och en tangentvektor $\\mathbf{v}$ till $\\gamma$. (3 p)",
+        "poang": 3
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "Bestäm i punkten $(2, 0, 4)$ en tangentvektor $\\mathbf{w}$ till $Y$ som är ortogonal mot $\\mathbf{v}$. (1 p)\n",
+        "poang": 1
+      }
+    ],
+    "avslutning_md": "Ingen av vektorerna $\\mathbf{n}$, $\\mathbf{v}$ och $\\mathbf{w}$ får vara nollvektorn.",
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "1"
+      },
+      {
+        "dokument": "2026-05-29_M0055M",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Den uppåtöppna elliptiska paraboloiden $Y$ med $z$-axeln; punkten $P$ på kurvan $\\gamma$ är markerad, och tre vektorer utgår från $P$: normalen $\\bar{n}$, tangenten $\\bar{v}$ (längs $\\gamma$) och $\\bar{w}$ (tangent till ytan, vinkelrät mot $\\bar{v}$).",
+      "beskrivning_md": "Den uppåtöppna elliptiska paraboloiden $Y$ med $z$-axeln; punkten $P$ på kurvan $\\gamma$ är markerad, och tre vektorer utgår från $P$: normalen $\\bar{n}$, tangenten $\\bar{v}$ (längs $\\gamma$) och $\\bar{w}$ (tangent till ytan, vinkelrät mot $\\bar{v}$).",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Två skalstreck på x-axeln, det andra märkt 2.",
+          "vy": "Snett ovanifrån: z uppåt, y åt höger, x snett nedåt vänster (mot betraktaren)."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Uppåtöppen skål (elliptisk paraboloid) Y med spetsen i origo, avskuren upptill med en ellips.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön, heldragen; några vågräta nivålinjer och en skrafferad fläck till höger",
+            "orientering": null,
+            "ekvation_md": "$z = x^2 + 4y^2$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "P på skålens vänstra sida, markerad med en ring.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ring",
+            "orientering": null,
+            "koordinater": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "n̄ från P snett nedåt vänster.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "mörk, pilspets",
+            "orientering": null,
+            "koordinater": [
+              -4,
+              0,
+              1
+            ]
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "v̄ från P nedåt (något åt höger).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "mörk, pilspets",
+            "orientering": null,
+            "koordinater": [
+              -2,
+              3.14159,
+              -8
+            ]
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "w̄ från P åt vänster.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd, pilspets",
+            "orientering": null,
+            "koordinater": [
+              -3.14159,
+              -34,
+              -12.566
+            ]
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Röda rätvinkelmarkeringar vid P mellan vektorerna.",
+            "exakthet": "ungefarlig",
+            "stil": "röd",
+            "orientering": null
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Två långa linjer som går ut åt höger från skålens högra kant.",
+            "exakthet": "ungefarlig",
+            "stil": "grön",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z",
+            "placering": "z-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "Y",
+            "placering": "till höger om skålen, med pil"
+          },
+          {
+            "text": "γ",
+            "placering": "ovanför P"
+          },
+          {
+            "text": "P",
+            "placering": "till höger om punkten, med pil"
+          },
+          {
+            "text": "n̄",
+            "placering": "vid n-vektorns spets"
+          },
+          {
+            "text": "v̄",
+            "placering": "vid v-vektorns spets"
+          },
+          {
+            "text": "w̄",
+            "placering": "vid w-vektorns spets, rött"
+          },
+          {
+            "text": "2",
+            "placering": "vid x-axeln"
+          },
+          {
+            "text": "c)",
+            "placering": "uppe till vänster"
+          }
+        ],
+        "syns_i_figuren": [
+          "skål med tre vektorer från P, w röd",
+          "rätvinkelmarkeringar"
+        ],
+        "harlett": [
+          "vektorernas koordinater (ur lösningen)",
+          "att skålen är z = x² + 4y²"
+        ],
+        "osakert": [
+          "Kurvan γ syns inte tydligt; etiketten γ står vid P men kurvans förlopp går inte att följa.",
+          "Vad de två långa linjerna till höger och den skrafferade fläcken föreställer framgår inte (kanske tangentplanet)."
+        ],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0068M_maj_26",
+        "sidor": "9"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 7 -->\n**a)** Varje punkt på $\\gamma$ har koordinaterna\n\n$$\n\\begin{cases} x = 2t\\cos(\\pi t) \\\\ y = t\\sin(\\pi t) \\\\ z = 4t^2 \\end{cases} \\quad \\text{för något värde på } t.\n$$\n\nFör denna punkt är\n\n$$\n\\begin{aligned}\nx^2 + 4y^2 &= 4t^2\\cos^2\\pi t + 4t^2\\sin^2\\pi t \\\\\n&= 4t^2\\underbrace{(\\cos^2\\pi t + \\sin^2\\pi t)}_{=1} \\\\\n&= 4t^2 = z,\n\\end{aligned}\n$$\n\nvilket innebär att den också ligger på $Y$.\n\n**b)** Låt $P:\\ (2, 0, 4)$. För att visa att $P$ tillhör $\\gamma$ (och därmed $Y$):\n\n$$\n\\begin{cases}\n2t\\cos\\pi t = 2 & (1) \\\\\nt\\sin\\pi t = 0 & (2) \\\\\n4t^2 = 4 & (3)\n\\end{cases}\n$$\n\n$(3) \\iff t = \\pm 1$.\n\n- $t = 1$ strider mot (1) ty $2 \\cdot 1 \\cdot \\cos(\\pi \\cdot 1) = -2 \\ne 2$.\n- $t = -1$ uppfyller (1) och (2).\n\n*Slutsats:* $P$ motsvarar $t = -1$ (men inget annat värde på $t$).\n\n<!-- s. 8 -->\n$$\nY:\\ \\underbrace{z - x^2 - 4y^2}_{f(x, y, z)} = 0\n$$\n\n$$\n\\nabla f = \\begin{bmatrix} -2x \\\\ -8y \\\\ 1 \\end{bmatrix}, \\qquad\n\\bar{n} = \\nabla f(2, 0, 4) = \\begin{bmatrix} -4 \\\\ 0 \\\\ 1 \\end{bmatrix}\n$$\n\när en normalvektor till $Y$ i punkten $P$.\n\nOm vi sätter\n\n$$\n\\bar{r}(t) = \\begin{bmatrix} 2t\\cos\\pi t \\\\ t\\sin\\pi t \\\\ 4t^2 \\end{bmatrix} \\quad (\\text{parametriseringen av } \\gamma)\n$$\n\noch bildar\n\n$$\n\\bar{r}'(t) = \\begin{bmatrix} 2\\cos\\pi t - 2\\pi t\\sin\\pi t \\\\ \\sin\\pi t + \\pi t\\cos\\pi t \\\\ 8t \\end{bmatrix}\n$$\n\nger\n\n$$\n\\bar{v} = \\bar{r}'(-1) = \\begin{bmatrix} -2 \\\\ \\pi \\\\ -8 \\end{bmatrix}\n$$\n\nen tangentvektor till $\\gamma$ i punkten $P$. ($\\bar{n}$ och $\\bar{v}$ är ortogonala: $\\bar{n} \\cdot \\bar{v} = 0$.)\n\n<!-- s. 9 -->\n**c)**\n\n> **[Handritad figur]** Den uppåtöppna elliptiska paraboloiden $Y$ med $z$-axeln; punkten $P$ på kurvan $\\gamma$ är markerad, och tre vektorer utgår från $P$: normalen $\\bar{n}$, tangenten $\\bar{v}$ (längs $\\gamma$) och $\\bar{w}$ (tangent till ytan, vinkelrät mot $\\bar{v}$).\n\n$$\n\\bar{w} = \\bar{n} \\times \\bar{v} = \\begin{bmatrix} -4 \\\\ 0 \\\\ 1 \\end{bmatrix} \\times \\begin{bmatrix} -2 \\\\ \\pi \\\\ -8 \\end{bmatrix} = \\begin{bmatrix} -\\pi \\\\ -34 \\\\ -4\\pi \\end{bmatrix}\n$$",
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "7–9"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "vilket innebär att den också ligger på $Y$.",
+      "korrekt_md": "Visat: $x^2 + 4y^2 = 4t^2(\\cos^2 \\pi t + \\sin^2 \\pi t) = 4t^2 = z$ för varje $t$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 7, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\bar{n} = \\nabla f(2, 0, 4) = \\begin{bmatrix} -4 \\\\ 0 \\\\ 1 \\end{bmatrix}$\n\n$\\bar{v} = \\bar{r}'(-1) = \\begin{bmatrix} -2 \\\\ \\pi \\\\ -8 \\end{bmatrix}$",
+      "korrekt_md": "$\\mathbf{n} = (-4, 0, 1)$ och $\\mathbf{v} = (-2, \\pi, -8)$, eller nollskilda multipler av dem. Punkten motsvarar $t = -1$ (inte $t = 1$).",
+      "maskinlasbart": "[[-4, 0, 1], [-2, pi, -8]]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 8, under b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\bar{w} = \\bar{n} \\times \\bar{v} = \\begin{bmatrix} -4 \\\\ 0 \\\\ 1 \\end{bmatrix} \\times \\begin{bmatrix} -2 \\\\ \\pi \\\\ -8 \\end{bmatrix} = \\begin{bmatrix} -\\pi \\\\ -34 \\\\ -4\\pi \\end{bmatrix}$",
+      "korrekt_md": "$\\mathbf{w} = \\mathbf{n} \\times \\mathbf{v} = (-\\pi, -34, -4\\pi)$, eller en nollskild multipel av den.",
+      "maskinlasbart": "[-pi, -34, -4*pi]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 9, under c)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-05-29_u3.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-05-29_u3.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nsympy ger $z - (x^2 + 4y^2) \\equiv 0$ längs kurvan och $t = -1$ som enda parametervärde för $P$. Dessutom är $\\mathbf n \\cdot \\mathbf v = 0$, $\\mathbf w \\cdot \\mathbf n = 0$ och $\\mathbf w \\cdot \\mathbf v = 0$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvor-ytor-parametrisering",
+      "tangentplan-normal-linjar-approximation"
+    ],
+    "kursplanmoment": [
+      1,
+      4
+    ],
+    "knep": [
+      "trig-ettan",
+      "fel-parametervarde-falla",
+      "kryssprodukt-ger-ortogonal-vektor"
+    ],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [
+          "b",
+          "c"
+        ],
+        "motivering": "Gradienten är normal till nivåytan z − x² − 4y² = 0; w fås ortogonal mot både n och v."
+      },
+      {
+        "id": "12.1",
+        "roll": "ocksa",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Kurvan som vektorvärd funktion: punkterna på kurvan och tangentvektorn r′(t)."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "13.7",
+      "12.1"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "12.3 Example (s. 663); 13.7 Example (s. 750)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kurva på yta, normalvektor till nivåyta, tangentvektor till parametriserad kurva och en tangentvektor till ytan som är ortogonal mot kurvan. Typerna är `kurvor-ytor-parametrisering` och `tangentplan-normal-linjar-approximation`.\n- **Knep:**\n  - `trig-ettan`: $x^2 + 4y^2 = 4t^2(\\cos^2 + \\sin^2) = 4t^2 = z$. Koefficienterna $2t$ och $t$ är valda så att faktorn $4$ i $4y^2$ tar ut skillnaden.\n  - `fel-parametervarde-falla`: $4t^2 = 4$ ger $t = \\pm1$, men bara $t = -1$ ger $x = 2$ (eftersom $\\cos(-\\pi) = -1$). Lösningen kontrollerar uttryckligen båda värdena.\n  - `kryssprodukt-ger-ortogonal-vektor`: $\\mathbf w = \\mathbf n \\times \\mathbf v$ är både tangent till ytan och ortogonal mot $\\mathbf v$.\n- **Konstruktion:** Punkten $(2, 0, 4)$ ger $\\sin(\\pi t) = 0$ och $\\cos(\\pi t) = -1$, så $\\mathbf v$ innehåller $\\pi$. Lösningen påpekar att $\\mathbf n \\cdot \\mathbf v = 0$.\n- **Formulering:** \"Ingen av vektorerna $\\mathbf n$, $\\mathbf v$ och $\\mathbf w$ får vara nollvektorn.\"\n\n- **Adams:** 12.3 Example (s. 663); 13.7 Example (s. 750), alltså `liknande-ide`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u1",
+        "typ": "samma-mall",
+        "not_md": "$\\mathbf n \\times \\mathbf v$. Gemensamt knep. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u1",
+        "typ": "samma-mall",
+        "not_md": "$\\mathbf n \\times \\mathbf v$. Gemensamt knep. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u1",
+        "typ": "samma-mall",
+        "not_md": "$\\mathbf n \\times \\mathbf v$. Gemensamt knep. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 88.9,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 2,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Ankare 17 av 18 (lättast = 1), kriteriesumma 7/10. (a) är rutin (trigonometriska ettan). (b) innehåller uppgiftens fälla: punkten svarar mot $t = -1$, inte $t = 1$, och $\\mathbf r'(t)$ kräver produktregeln. (c) kräver insikten att $\\mathbf n \\times \\mathbf v$ ger en tangentvektor till ytan som är vinkelrät mot $\\mathbf v$. Kurva på yta är ovanligare än standarduppgifterna.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 4,
+      "c": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) x² + 4y² = 4t² = z; (b) P motsvarar t = -1, n = (-4, 0, 1), v = (-2, π, -8); (c) w = n × v = (-π, -34, -4π)",
+    "svar_omraknat": "(a) z - (x²+4y²) = 0; (b) t = -1, n = (-4, 0, 1), v = (-2, π, -8); (c) w = (-π, -34, -4π)",
+    "svarsform": "vektorer (heltal och π-multiplar)",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3a",
+        "svar_md": "Visat: $x^2 + 4y^2 = 4t^2 = z$",
+        "kalla": "tentor optimerade/M0068M_maj_26.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "3b",
+        "svar_md": "$P$ motsvarar $t = -1$; $\\mathbf{n} = (-4, 0, 1)$, $\\mathbf{v} = (-2, \\pi, -8)$",
+        "kalla": "tentor optimerade/M0068M_maj_26.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "3c",
+        "svar_md": "$\\mathbf{w} = \\mathbf{n} \\times \\mathbf{v} = (-\\pi, -34, -4\\pi)$",
+        "kalla": "tentor optimerade/M0068M_maj_26.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-05-29_u3.md",
+        "sha256": "7dad638130946b77fa1e7c495152f784ade662c07548b5417b7bcdac9e2bd6d8"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_maj_26.md",
+        "sha256": "7d6df4743ffe8ffa5920ddac2c32f4e28e8266ee54d46e7e630ef95f21b3aeac"
+      },
+      {
+        "fil": "tentor optimerade/2026-05-29 M0055M.md",
+        "sha256": "0387acceca4a87f93539655dfb824588e6b0c1fbbfa4b81316025d0f5ebd2433"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

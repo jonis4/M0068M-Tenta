@@ -1,0 +1,384 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-01-09_u7",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-01-09",
+  "kurs": "M0055M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Divergens och flöde genom paraboloid med Gauss sats",
+  "kort": "Divergens + flöde genom paraboloid (Gauss, lock)",
+  "uppgift": {
+    "text_md": "<!-- s. 6 -->\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = zy^3\\,\\mathbf{i} + xy\\,\\mathbf{j} + (y^2 + 2z)\\,\\mathbf{k}.\n$$\n\n- (a) Beräkna divergensen av $\\mathbf{F}$. (1 p)\n- (b) Bestäm flödet av $\\mathbf{F}$ genom ytan\n$$\nY:\\ z = 9 - x^2 - y^2,\\ z \\ge 0,\n$$\norienterad så att enhetsnormalen $\\hat{\\mathbf{N}}$ har positiv $z$-komponent. (4 p)",
+    "ingress_md": "<!-- s. 6 -->\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = zy^3\\,\\mathbf{i} + xy\\,\\mathbf{j} + (y^2 + 2z)\\,\\mathbf{k}.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna divergensen av $\\mathbf{F}$. (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm flödet av $\\mathbf{F}$ genom ytan\n$$\nY:\\ z = 9 - x^2 - y^2,\\ z \\ge 0,\n$$\norienterad så att enhetsnormalen $\\hat{\\mathbf{N}}$ har positiv $z$-komponent. (4 p)",
+        "poang": 4
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "6"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Paraboloidkupolen $Y:\\ z = 9 - x^2 - y^2$, $z \\ge 0$, med utåtpekande normaler $\\hat{N}$ ($\\hat{N} \\cdot \\hat{k} > 0$).",
+      "beskrivning_md": "Paraboloidkupolen $Y:\\ z = 9 - x^2 - y^2$, $z \\ge 0$, med utåtpekande normaler $\\hat{N}$ ($\\hat{N} \\cdot \\hat{k} > 0$).",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror.",
+          "vy": "Från sidan, något ovanifrån: z uppåt, x snett nedåt höger."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Paraboloidkupolen Y med vågräta skuggningslinjer.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$z = 9 - x^2 - y^2,\\ z \\ge 0$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Flera normalpilar ut från kupolen.",
+            "exakthet": "ungefarlig",
+            "stil": "blå, kraftiga pilspetsar",
+            "orientering": "utåt från kupolen; de övre pekar uppåt-utåt, de nedre ser ut att peka snett nedåt-utåt"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "Y: z = 9 − x² − y², z ≥ 0",
+            "placering": "till höger, med streck mot kupolen"
+          },
+          {
+            "text": "N̂ (N̂·k̂ > 0)",
+            "placering": "till höger, med streck mot en normal"
+          },
+          {
+            "text": "z",
+            "placering": "överst"
+          },
+          {
+            "text": "x",
+            "placering": "nere till höger"
+          }
+        ],
+        "syns_i_figuren": [
+          "kupol med utåtriktade normalpilar"
+        ],
+        "harlett": [],
+        "osakert": [
+          "De nedre normalpilarna ser ut att peka snett nedåt, fast N̂ enligt texten har positiv z-komponent; troligen en perspektivskiss."
+        ],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 13, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "13"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Bottenskivan $B:\\ z = 0$, $x^2 + y^2 \\le 9$, med normalen $\\hat{N} = (0, 0, -1)$ nedåt, $dS = dx\\, dy$.",
+      "beskrivning_md": "Bottenskivan $B:\\ z = 0$, $x^2 + y^2 \\le 9$, med normalen $\\hat{N} = (0, 0, -1)$ nedåt, $dS = dx\\, dy$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Kupolens kontur, streckad.",
+            "exakthet": "ungefarlig",
+            "stil": "blå, streckad",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Bottenskivan B, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "ekvation_md": "$z = 0,\\ x^2 + y^2 \\le 9$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Normalen N̂ på B, rakt nedåt.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå pil",
+            "orientering": "nedåt",
+            "koordinater": [
+              0,
+              0,
+              -1
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "B: z = 0, x² + y² ≤ 9",
+            "placering": "till höger, med streck mot skivan"
+          },
+          {
+            "text": "N̂ = (0, 0, −1)",
+            "placering": "under skivan"
+          },
+          {
+            "text": "dS = dxdy",
+            "placering": "under skivan, till höger"
+          }
+        ],
+        "syns_i_figuren": [
+          "streckad kupol över en skrafferad bottenskiva med en nedåtriktad normal"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 13, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "13"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$\\bar{F}(x, y, z) = zy^3\\hat{\\imath} + xy\\hat{\\jmath} + (y^2 + 2z)\\hat{k}$\n\n**a)**\n\n$$\n\\nabla \\cdot \\bar{F} = \\frac{\\partial}{\\partial x}(zy^3) + \\frac{\\partial}{\\partial y}(xy) + \\frac{\\partial}{\\partial z}(y^2 + 2z) = 0 + x + 2 = \\underline{x + 2}\n$$\n\n**b)** $Y$ är en del av en paraboloid\n\n> **[Handritad figur]** Paraboloidkupolen $Y:\\ z = 9 - x^2 - y^2$, $z \\ge 0$, med utåtpekande normaler $\\hat{N}$ ($\\hat{N} \\cdot \\hat{k} > 0$).\n\n$Y$ är inte sluten, men eftersom divergensen av $\\bar{F}$ blev \"enkel\" så använder vi Gauss sats. $Y$ måste då slutas till med ett \"lock\" $B$ i planet $z = 0$.\n\n> **[Handritad figur]** Bottenskivan $B:\\ z = 0$, $x^2 + y^2 \\le 9$, med normalen $\\hat{N} = (0, 0, -1)$ nedåt, $dS = dx\\, dy$.\n\n$Y$ och $B$ omsluter då området\n\n$$\nU:\\ 0 \\le z \\le 9 - x^2 - y^2\n$$\n\nEnligt Gauss sats gäller\n\n$$\n\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS + \\iint_B \\bar{F} \\cdot \\hat{N}\\, dS = \\iiint_U \\nabla \\cdot \\bar{F}\\, dV\n$$\n\n<!-- s. 14 -->\n$$\n\\begin{aligned}\n\\iiint_U \\nabla \\cdot \\bar{F}\\, dV &\\overset{a)}{=} \\iiint_U (x + 2)\\, dV = \\underbrace{\\iiint_U x\\, dV}_{\\text{udda, } U \\text{ symm. m.a.p. } x} + \\iiint_U 2\\, dV \\\\\n&= 0 + 2\\iiint_U dV = 2\\int_0^9 \\left( \\iint_{x^2 + y^2 \\le 9 - z} dx\\, dy \\right) dz \\\\\n&= 2\\int_0^9 \\pi\\left( \\sqrt{9 - z} \\right)^2 dz = 2\\pi\\int_0^9 (9 - z)\\, dz = 2\\pi\\left[ 9z - \\frac{z^2}{2} \\right]_{z=0}^{9} \\\\\n&= 2\\pi\\left( 9^2 - \\frac{9^2}{2} \\right) = \\underline{81\\pi}\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\n\\iint_B \\bar{F} \\cdot \\hat{N}\\, dS &= \\iint_B \\begin{pmatrix} zy^3 \\\\ xy \\\\ y^2 + 2z \\end{pmatrix} \\cdot \\begin{pmatrix} 0 \\\\ 0 \\\\ -1 \\end{pmatrix} dS \\overset{z=0}{=} \\iint_B -y^2\\, dS \\\\\n&= -\\iint_{x^2 + y^2 \\le 9} y^2\\, dx\\, dy \\overset{\\text{pol. koord.}}{=} -\\int_0^{2\\pi}\\int_0^3 (r\\sin\\theta)^2\\, r\\, dr\\, d\\theta \\\\\n&= -\\int_0^{2\\pi} \\underbrace{\\sin^2\\theta}_{\\frac{1}{2}(1 - \\cos 2\\theta)} d\\theta \\int_0^3 r^3\\, dr = -\\frac{1}{2} \\cdot 2\\pi \\cdot \\left[ \\frac{r^4}{4} \\right]_{r=0}^{3} \\\\\n&= -\\frac{\\pi}{4}(3^4 - 0^4) = -\\frac{81\\pi}{4}\n\\end{aligned}\n$$\n\nSåledes\n\n$$\n\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS = \\iiint_U \\nabla \\cdot \\bar{F}\\, dV - \\iint_B \\bar{F} \\cdot \\hat{N}\\, dS = 81\\pi - \\left( -\\frac{81\\pi}{4} \\right) = 81 \\cdot \\frac{5\\pi}{4} = \\underline{\\underline{\\frac{405\\pi}{4}}}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "13–14"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$0 + x + 2 = \\underline{x + 2}$",
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = x + 2$",
+      "maskinlasbart": "x + 2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 13, under a), understruket"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$81\\pi - \\left( -\\frac{81\\pi}{4} \\right) = 81 \\cdot \\frac{5\\pi}{4} = \\underline{\\underline{\\frac{405\\pi}{4}}}$",
+      "korrekt_md": "$\\dfrac{405\\pi}{4}$",
+      "maskinlasbart": "405*pi/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 14, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-01-09_u7.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-01-09_u7.py`.\n\nDirekt flödesberäkning över paraboloiden, utan Gauss sats.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "flodesintegral",
+      "gauss-sats"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "sluta-ytan-gauss",
+      "udda-term-symmetri"
+    ],
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Gauss sats efter att paraboloiden slutits med bottenskivan z = 0."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Divergensen av ett vektorfält."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Flödet genom bottenskivan med nedåtriktad normal räknas direkt."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymintegralen räknas med skivor i z-led (arean π(9 − z) per skiva); x-termen försvinner av symmetri."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Integralen av y² över bottenskivan räknas i polära koordinater."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "16.6, 17.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Divergens och flöde genom paraboloiden $z = 9 - x^2 - y^2$, $z \\ge 0$.\n- **Knep:** `sluta-ytan-gauss` (botten $z = 0$). `udda-term-symmetri`: $\\iiint x\\,dV = 0$.\n- **Konstruktion:** volymen fås med skivning i $z$-led, $\\pi(9 - z)$. Bottenintegralen $-\\iint y^2$ ger $-81\\pi/4$. Svaret är $405\\pi/4$.\n\n- **Adams:** 16.6, 17.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-08-29_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-03-13_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-01-13_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 6/10. Flöde genom en paraboloidkupol: uppgiften ger ingen ledning om Gauss sats, så man måste själv sluta ytan med bottenskivan. Divergensen $x + 2$ ger en udda term som försvinner av symmetri; bottenflödet $-\\iint y^2\\,dA$ räknas polärt. Svårare än okt u4, som har ledningen.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 4
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\nabla \\cdot \\mathbf{F} = x + 2$; (b) Flöde $= \\frac{405\\pi}{4}$",
+    "svar_omraknat": "(a) x + 2; (b) 405π/4",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "7a",
+        "svar_md": "$\\nabla \\cdot \\mathbf{F} = x + 2$",
+        "kalla": "tentor optimerade/tenta240109_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7b",
+        "svar_md": "Flöde $= \\frac{405\\pi}{4}$",
+        "kalla": "tentor optimerade/tenta240109_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-01-09_u7.md",
+        "sha256": "3a4f6ddbc20028a376706a75877d21e47664540b864566afbaca43659735089b"
+      },
+      {
+        "fil": "tentor optimerade/tenta240109_losn.md",
+        "sha256": "d8f7913bd3317d53301d7cc1bba9ec82aad9969d8ba28e1d7228b67f3487bb08"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

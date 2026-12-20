@@ -1,0 +1,208 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS5_u7",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS5",
+  "kurs": "M0068M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Flödet ut ur en sfär med Gauss sats",
+  "kort": "Gauss sats: flöde ut ur sfär (symmetri + sfäriska koordinater)",
+  "uppgift": {
+    "text_md": "Använd Gauss sats för att beräkna flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = x^3\\,\\mathbf{i} - y^2 z\\,\\mathbf{j} + (yz^2 - 2x^2 z)\\,\\mathbf{k}\n$$\n\ngenom sfären $x^2 + y^2 + z^2 = 4$. Sfären antas vara orienterad så att enhetsnormalen $\\hat{\\mathbf{N}}$ pekar bort från origo.\n\n> **[Figur: sfären]** Rutnätsritad sfär med små pilar (normalvektorer) som pekar utåt från ytan överallt.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS5",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: sfären]** Rutnätsritad sfär med små pilar (normalvektorer) som pekar utåt från ytan överallt.",
+      "beskrivning_md": "En sfär (gulgrön, med ett rutnät av meridianer och breddcirklar) med många små röda pilar som pekar utåt från ytan överallt: den utåtriktade enhetsnormalen. Figuren har inga axlar eller etiketter.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett från sidan."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Sfären, ritad med ett rutnät av meridianer och breddcirklar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "gulgrön, svarta rutnätslinjer",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 = 4$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Många små normalpilar som pekar utåt från ytan överallt.",
+            "exakthet": "ungefarlig",
+            "stil": "röda pilar",
+            "orientering": "utåt från sfären"
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "gulgrön sfär med rutnät",
+          "röda normalpilar utåt",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "sfärens ekvation (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS5.pdf s. 3, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS5",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 7:** Vi ska använda Gauss sats för att bestämma flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} x^3 \\\\ -y^2 z \\\\ yz^2 - 2x^2 z \\end{pmatrix}\n$$\n\ngenom sfären\n\n$$\nx^2 + y^2 + z^2 = 4,\n$$\n\norienterad med utåtriktad enhetsnormal.\n\nEnligt Gauss sats gäller\n\n$$\n\\iint_{\\partial K} \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\iiint_K \\nabla \\cdot \\mathbf{F}\\, dV,\n$$\n\ndär $K$ är kroppen som omsluts av sfären.\n\nVi börjar med att beräkna divergensen:\n\n$$\n\\nabla \\cdot \\mathbf{F} = \\frac{\\partial}{\\partial x}\\left( x^3 \\right) + \\frac{\\partial}{\\partial y}\\left( -y^2 z \\right) + \\frac{\\partial}{\\partial z}\\left( yz^2 - 2x^2 z \\right).\n$$\n\nDetta ger\n\n$$\n\\nabla \\cdot \\mathbf{F} = 3x^2 - 2yz + 2yz - 2x^2 = x^2.\n$$\n\nAlltså är flödet lika med\n\n$$\n\\iiint_K x^2\\, dV,\n$$\n\ndär\n\n$$\nK:\\ x^2 + y^2 + z^2 \\le 4.\n$$\n\n<!-- ark 7 H -->\nAv symmetri över kulan gäller\n\n$$\n\\iiint_K x^2\\, dV = \\iiint_K y^2\\, dV = \\iiint_K z^2\\, dV.\n$$\n\nDärför får vi\n\n$$\n3\\iiint_K x^2\\, dV = \\iiint_K \\left( x^2 + y^2 + z^2 \\right) dV.\n$$\n\nMed sfäriska koordinater är $x^2 + y^2 + z^2 = \\rho^2$ och $dV = \\rho^2\\sin(\\varphi)\\, d\\rho\\, d\\varphi\\, d\\theta$. Eftersom kulan har radie 2 blir\n\n$$\n\\iiint_K x^2\\, dV = \\frac{1}{3}\\int_0^{2\\pi}\\int_0^{\\pi}\\int_0^2 \\rho^2\\rho^2\\sin(\\varphi)\\, d\\rho\\, d\\varphi\\, d\\theta.\n$$\n\nVi beräknar integralen:\n\n$$\n\\iiint_K x^2\\, dV = \\frac{1}{3}\\left( \\int_0^2 \\rho^4\\, d\\rho \\right)\\left( \\int_0^\\pi \\sin(\\varphi)\\, d\\varphi \\right)\\left( \\int_0^{2\\pi} d\\theta \\right).\n$$\n\nHär är\n\n$$\n\\int_0^2 \\rho^4\\, d\\rho = \\frac{32}{5}, \\qquad \\int_0^\\pi \\sin(\\varphi)\\, d\\varphi = 2, \\qquad \\int_0^{2\\pi} d\\theta = 2\\pi.\n$$\n\nDärför blir flödet\n\n$$\n\\iint_{\\partial K} \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{1}{3} \\cdot \\frac{32}{5} \\cdot 2 \\cdot 2\\pi = \\frac{128\\pi}{15}.\n$$\n\n> **Svar:** $\\displaystyle\\iint_{\\partial K} \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{128\\pi}{15}$.",
+    "kallor": [
+      {
+        "dokument": "PS5_sammanfattning",
+        "sidor": "ark 7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\iint_{\\partial K} \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{128\\pi}{15}$",
+      "korrekt_md": "$\\dfrac{128\\pi}{15}$",
+      "maskinlasbart": "128*pi/15",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "ark 7, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS5_u7.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS5_u7.py`.\n\nDirekt ytintegral, utan Gauss sats.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "gauss-sats",
+      "flodesintegral"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "udda-term-symmetri"
+    ],
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats: flödet ut ur sfären är volymintegralen av div F = x²."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Volymintegralen räknas med symmetri och sfäriska koordinater."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.6, 17.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Flöde ut ur en sfär med Gauss sats.\n- **Konstruktion:** divergensen $3x^2 - 2x^2 + \\ldots$ förenklas.\n\n- **Adams:** 16.6, 17.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Gauss för $(x^3,\\ -y^2z,\\ yz^2 - 2x^2z)$ ut ur sfären med radie $2$: divergensen förenklas till $x^2$, och insikten är symmetrin $\\iiint x^2 = \\tfrac13\\iiint \\rho^2$, som ger $\\tfrac{128\\pi}{15}$ med sfäriska koordinater. Ytan är redan sluten, så det som gör okt u4 och maj u6 svårare saknas.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "128π/15",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS5_u7.md",
+        "sha256": "3848d43e860a6cb89f16d69cd1a7e735d7a08215f5f0c1218d4ddc515cbf942b"
+      },
+      {
+        "fil": "Övningar optimerade/PS5.md",
+        "sha256": "7645d3f42d8d2734ed7ccc7b85716be9970319d7175ee15005210c0bad31aa9b"
+      },
+      {
+        "fil": "Övningar optimerade/PS5; sammanfattning, uppgifter och svar [2-on-1].md",
+        "sha256": "47bb8da71a400ce4d611e17db187b390fc8a79597adfd8733badf45a27bcdc4c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

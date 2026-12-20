@@ -1,0 +1,205 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS5_u5",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS5",
+  "kurs": "M0068M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Arean av sadelytan $z = xy$ över enhetsskivan",
+  "kort": "Area av yta (dS uttryckt i x och y, polära koordinater)",
+  "uppgift": {
+    "text_md": "Bestäm arean av sadelytan\n\n$$\nY:\\ z = xy \\qquad (x^2 + y^2 \\le 1)\n$$\n\ngenom att beräkna integralen\n\n$$\n|Y| = \\iint_Y dS.\n$$\n\n*Tips:* Använd $x$ och $y$ som parametrar. Uttryck ytelementet $dS$ i $x$ och $y$.\n\n> **[Figur: sadelytan]** 3D-rendering av sadelytan $z = xy$ över enhetsskivan – två motstående kanter böjer uppåt och två nedåt.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS5",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: sadelytan]** 3D-rendering av sadelytan $z = xy$ över enhetsskivan – två motstående kanter böjer uppåt och två nedåt.",
+      "beskrivning_md": "3D-bild av sadelytan $z = xy$ över enhetsskivan $x^2 + y^2 \\le 1$, i blått: två motstående delar av randen böjer uppåt och två nedåt. Figuren har inga axlar eller etiketter.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett ovanifrån."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Sadelytan över enhetsskivan: två motstående delar av randen böjer uppåt och två nedåt.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, skuggad, ljusare i mitten nere till vänster",
+            "orientering": null,
+            "ekvation_md": "$z = xy,\\ x^2 + y^2 \\le 1$"
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "blå sadelyta med böjd rand",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "ytans ekvation och utsnittet (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS5.pdf s. 2, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS5",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 5:** Vi ska bestämma arean av sadelytan\n\n$$\nY:\\ z = xy, \\qquad x^2 + y^2 \\le 1,\n$$\n\ngenom att beräkna ytintegralen $\\iint_Y dS$.\n\nVi använder $x$ och $y$ som parametrar och skriver ytan som\n\n$$\n\\mathbf{r}(x, y) = \\begin{pmatrix} x \\\\ y \\\\ xy \\end{pmatrix}, \\qquad D:\\ x^2 + y^2 \\le 1.\n$$\n\nDå är\n\n$$\n\\mathbf{r}_x(x, y) = \\begin{pmatrix} 1 \\\\ 0 \\\\ y \\end{pmatrix}, \\qquad \\mathbf{r}_y(x, y) = \\begin{pmatrix} 0 \\\\ 1 \\\\ x \\end{pmatrix}.\n$$\n\nEn normalvektor fås av kryssprodukten\n\n$$\n\\mathbf{r}_x(x, y) \\times \\mathbf{r}_y(x, y) = \\begin{pmatrix} -y \\\\ -x \\\\ 1 \\end{pmatrix}.\n$$\n\nDärför är ytelementet\n\n$$\ndS = \\lVert \\mathbf{r}_x(x, y) \\times \\mathbf{r}_y(x, y) \\rVert\\, dA = \\sqrt{1 + x^2 + y^2}\\, dA.\n$$\n\nArean blir alltså\n\n$$\n|Y| = \\iint_Y dS = \\iint_D \\sqrt{1 + x^2 + y^2}\\, dA.\n$$\n\n<!-- ark 6 H -->\nEftersom $D$ är enhetsdisken använder vi polära koordinater:\n\n$$\nx = r\\cos(\\theta), \\qquad y = r\\sin(\\theta), \\qquad dA = r\\, dr\\, d\\theta.\n$$\n\nDå får vi\n\n$$\n\\begin{aligned}\n|Y| &= \\int_0^{2\\pi}\\int_0^1 \\sqrt{1 + r^2}\\, r\\, dr\\, d\\theta\n= \\left[ \\begin{array}{c} u = 1 + r^2 \\\\ du = 2r\\, dr \\\\ r = 0 \\iff u = 1 \\\\ r = 1 \\iff u = 2 \\end{array} \\right]\n= \\frac{1}{2}\\int_0^{2\\pi}\\int_1^2 u^{1/2}\\, du\\, d\\theta \\\\\n&= \\frac{1}{3}\\int_0^{2\\pi} \\left[ u^{3/2} \\right]_1^2 d\\theta = \\frac{1}{3}\\int_0^{2\\pi} \\left( 2\\sqrt{2} - 1 \\right) d\\theta = \\frac{2\\pi}{3}\\left( 2\\sqrt{2} - 1 \\right).\n\\end{aligned}\n$$\n\n> **Svar:** $|Y| = \\dfrac{2\\pi}{3}\\left( 2\\sqrt{2} - 1 \\right)$.",
+    "kallor": [
+      {
+        "dokument": "PS5_sammanfattning",
+        "sidor": "ark 6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$|Y| = \\dfrac{2\\pi}{3}\\left( 2\\sqrt{2} - 1 \\right)$",
+      "korrekt_md": "$\\dfrac{2\\pi}{3}\\left(2\\sqrt2 - 1\\right)$",
+      "maskinlasbart": "2*pi*(2*sqrt(2) - 1)/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "ark 6, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS5_u5.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS5_u5.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "parametriserad-yta",
+      "flodesintegral"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "16.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Ytarea som ytintegral av dS för en graf."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Dubbelintegralen över enhetsskivan räknas i polära koordinater."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.5, 16.6: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Arean av sadelytan $z = xy$ över enhetsskivan.\n- **Konstruktion:** samma yta används i PS5 u8 (Stokes).\n\n- **Adams:** 16.5, 16.6: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_seminarie_PS5_u8",
+        "typ": "samma-objekt",
+        "not_md": "Sadelytan $z = xy$ över enhetsskivan (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Arean av sadelytan $z = xy$ över enhetsskivan. Tipset ger parametrarna $x, y$; sedan $dS = \\sqrt{1 + x^2 + y^2}\\, dA$ och polära koordinater med substitutionen $u = 1 + r^2$, vilket ger $\\tfrac{2\\pi}{3}(2\\sqrt2 - 1)$. Standardkedja; lättare än maj u4 och aug u6.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "2π(2√2 - 1)/3",
+    "svarsform": "π-multipel med rot",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS5_u5.md",
+        "sha256": "43b296fc1935480d88251ea000b7c64e3d7aa8a10d4a9dfd18b105e9071f51a9"
+      },
+      {
+        "fil": "Övningar optimerade/PS5.md",
+        "sha256": "7645d3f42d8d2734ed7ccc7b85716be9970319d7175ee15005210c0bad31aa9b"
+      },
+      {
+        "fil": "Övningar optimerade/PS5; sammanfattning, uppgifter och svar [2-on-1].md",
+        "sha256": "47bb8da71a400ce4d611e17db187b390fc8a79597adfd8733badf45a27bcdc4c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,242 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3a_u1",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3a",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Dubbelintegralen av $x$ mellan en parabel och en linje",
+  "kort": "Dubbelintegral mellan parabel och linje",
+  "uppgift": {
+    "text_md": "Låt $U$ beteckna det ändliga område i $\\mathbb{R}^2$ som begränsas av kurvan $y = x^2$ och linjen $y = x + 2$ (se figur nedan). Beräkna integralen\n\n$$\n\\iint_U x\\, dA.\n$$\n\n*Tips:* Börja med att bestämma skärningspunkterna för kurvan och linjen.\n\n> **[Figur: området $U$]** Skuggat område mellan parabeln $y = x^2$ (underifrån) och den räta linjen $y = x + 2$ (ovanifrån). Skärningspunkterna är markerade med prickar – en till vänster om $y$-axeln (lågt) och en till höger (högt upp). Parabelns botten ligger i origo.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3a",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: området $U$]** Skuggat område mellan parabeln $y = x^2$ (underifrån) och den räta linjen $y = x + 2$ (ovanifrån). Skärningspunkterna är markerade med prickar – en till vänster om $y$-axeln (lågt) och en till höger (högt upp). Parabelns botten ligger i origo.",
+      "beskrivning_md": "Ett koordinatsystem med det blå området $U$ mellan parabeln $y = x^2$ (nedtill, med botten i origo) och linjen $y = x + 2$ (upptill). Skärningspunkterna $(-1, 1)$ (lågt, till vänster om $y$-axeln) och $(2, 4)$ (högt, till höger) är markerade med prickar men inte utskrivna; kurvorna saknar etiketter.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck eller koordinater."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Parabeln y = x², nedre gränsen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$y = x^2$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjen y = x + 2, övre gränsen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$y = x + 2$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Området U mellan kurvorna.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå fyllning",
+            "orientering": null,
+            "ekvation_md": "$-1 \\le x \\le 2,\\ x^2 \\le y \\le x + 2$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Skärningspunkterna, en lågt till vänster om y-axeln och en högt upp till höger.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                1
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "U",
+            "placering": "i området, nära y-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blått område mellan en parabel (nedtill) och en sned linje (upptill)",
+          "två markerade skärningspunkter"
+        ],
+        "harlett": [
+          "vilken kurva som är vilken och skärningspunkterna (ur texten och lösningen)"
+        ],
+        "osakert": [
+          "Kurvorna saknar etiketter i figuren."
+        ],
+        "kontrollerad_mot": "PS3a.pdf s. 1, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS3a",
+        "sidor": "1"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "<!-- s. 1 -->\nSkärningspunkter fås av $x^2 = x + 2$, d.v.s. $x = -1$ eller $x = 2$. En $y$-enkel beskrivning av området ges av\n\n$$\nU:\\ -1 \\le x \\le 2,\\ x^2 \\le y \\le x + 2.\n$$\n\nItererad integral\n\n$$\n\\begin{aligned}\n\\iint_U x\\, dA &= \\int_{-1}^{2} \\left( \\int_{x^2}^{x+2} x\\, dy \\right) dx = \\int_{-1}^{2} \\Big[ xy \\Big]_{y=x^2}^{x+2} dx \\\\\n&= \\int_{-1}^{2} (x^2 + 2x - x^3)\\, dx = \\left[ \\frac{x^3}{3} + x^2 - \\frac{x^4}{4} \\right]_{x=-1}^{2} = \\frac{9}{4}.\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS3a_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\left[ \\frac{x^3}{3} + x^2 - \\frac{x^4}{4} \\right]_{x=-1}^{2} = \\frac{9}{4}$",
+      "korrekt_md": "$\\dfrac94$",
+      "maskinlasbart": "9/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 1, uppgift 1, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3a_u1.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3a_u1.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad dubbelintegral över ett y-enkelt område; skärningspunkterna x = −1 och x = 2."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\iint x\\,dA$ mellan en parabel och en linje.\n- **Konstruktion:** skärningspunkter ger gränserna (enligt tipset).\n\n- **Adams:** 15.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. $\\iint_U x\\, dA$ mellan $y = x^2$ och $y = x + 2$; tipset pekar ut skärningspunkterna $x = -1, 2$, och sedan återstår en $y$-enkel integral av ett polynom. Klart lättare än okt u3 (a) och aug u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "9/4",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3a_u1.md",
+        "sha256": "8d27aead7a6f05fbe9657b7ec575e1fdb225273153b3e00412fc5611b60311d2"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a.md",
+        "sha256": "d6a72fcf633a0f86ec0eb7c47940aaca4f9e0ac442032bfc0326a1e304e9c5c2"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a_svar.md",
+        "sha256": "2bed46aa8fcd15f4500272f72ccee972a0ad79903d47ccace5f6cf4220320678"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

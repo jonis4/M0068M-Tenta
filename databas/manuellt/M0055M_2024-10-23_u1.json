@@ -1,0 +1,66 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-10-23, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Tangentplan och tangentvektor till en nivåyta med logaritmer",
+  "kort": "Tangentplan + en tangentvektor till ytan",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$-x + 4y + z/e = 3$",
+      "korrekt_md": "$-x + 4y + \\dfrac{z}{e} = 3$",
+      "maskinlasbart": "Eq(-x + 4*y + z/E, 3)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "s. 6, svar 1 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "t ex $\\mathbf{v} = \\mathbf{i} + e\\,\\mathbf{k}$ eller $\\mathbf{v} = 4\\mathbf{i} + \\mathbf{j}$",
+      "korrekt_md": "Varje vektor $\\mathbf{v} \\ne \\mathbf{0}$ med $\\mathbf{v} \\cdot \\mathbf{N} = 0$, där $\\mathbf{N} = (-1, 4, e^{-1})$; till exempel $(1, 0, e)$ eller $(4, 1, 0)$.",
+      "maskinlasbart": "[1, 0, E]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, svar 1 b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåytan; tangentvektorer är vinkelräta mot den."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Tangentplan till nivåytan $x\\ln y + y\\ln z = x - y$ i $(2, 1, e)$: gradienten med logaritmderivator, och i (b) valfri vektor vinkelrät mot normalen. Rutin; maj u3 har samma tema med fler steg och en fälla.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 1
+    }
+  }
+}

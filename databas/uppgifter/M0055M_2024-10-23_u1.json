@@ -1,0 +1,207 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-10-23_u1",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-10-23",
+  "kurs": "M0055M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Tangentplan och tangentvektor till en nivåyta med logaritmer",
+  "kort": "Tangentplan + en tangentvektor till ytan",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\n- (a) Bestäm en ekvation för tangentplanet till ytan\n$$\nx\\ln y + y\\ln z = x - y\n$$\ni punkten $P = (2, 1, e)$. (2 p)\n- (b) Bestäm en tangentvektor till ytan i punkten $P$. (1 p)",
+    "ingress_md": "<!-- s. 1 -->",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm en ekvation för tangentplanet till ytan\n$$\nx\\ln y + y\\ln z = x - y\n$$\ni punkten $P = (2, 1, e)$. (2 p)",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm en tangentvektor till ytan i punkten $P$. (1 p)",
+        "poang": 1
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**1.** a) En ekvation för tangentplanet är $-x + 4y + z/e = 3$. En normalvektor till planet är $\\mathbf{N} = -\\mathbf{i} + 4\\mathbf{j} + e^{-1}\\mathbf{k}$.\n\nb) En tangentvektor $\\mathbf{v}$ är en vektor $\\mathbf{v} \\ne \\mathbf{0}$ som uppfyller $\\mathbf{v} \\cdot \\mathbf{N} = 0$, t ex $\\mathbf{v} = \\mathbf{i} + e\\,\\mathbf{k}$ eller $\\mathbf{v} = 4\\mathbf{i} + \\mathbf{j}$ (varje vektor i det linjära höljet av dessa vektorer är också ett korrekt svar).",
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$-x + 4y + z/e = 3$",
+      "korrekt_md": "$-x + 4y + \\dfrac{z}{e} = 3$",
+      "maskinlasbart": "Eq(-x + 4*y + z/E, 3)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "s. 6, svar 1 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "t ex $\\mathbf{v} = \\mathbf{i} + e\\,\\mathbf{k}$ eller $\\mathbf{v} = 4\\mathbf{i} + \\mathbf{j}$",
+      "korrekt_md": "Varje vektor $\\mathbf{v} \\ne \\mathbf{0}$ med $\\mathbf{v} \\cdot \\mathbf{N} = 0$, där $\\mathbf{N} = (-1, 4, e^{-1})$; till exempel $(1, 0, e)$ eller $(4, 1, 0)$.",
+      "maskinlasbart": "[1, 0, E]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, svar 1 b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-10-23_u1.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-10-23_u1.py`.\n\nsympy ger samma resultat, och kontrollerar att båda vektorerna är ortogonala mot normalen.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "tangentplan-normal-linjar-approximation"
+    ],
+    "kursplanmoment": [
+      4
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåytan; tangentvektorer är vinkelräta mot den."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Tangentplan till en implicit yta med logaritmer, och en tangentvektor.\n- **Konstruktion:** $P = (2, 1, e)$ gör att $\\ln 1 = 0$ och $\\ln e = 1$. Normalen är $(-1, 4, 1/e)$. Svaret i (b) är inte entydigt (\"varje vektor i det linjära höljet …\").\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-03-14_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Tangentplan till nivåytan $x\\ln y + y\\ln z = x - y$ i $(2, 1, e)$: gradienten med logaritmderivator, och i (b) valfri vektor vinkelrät mot normalen. Rutin; maj u3 har samma tema med fler steg och en fälla.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 1
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $-x + 4y + z/e = 3$; (b) t ex $\\mathbf{v} = \\mathbf{i} + e\\,\\mathbf{k}$ eller $4\\mathbf{i} + \\mathbf{j}$",
+    "svar_omraknat": "(a) -x + 4y + z/e = 3; (b) t.ex. (1, 0, e) eller (4, 1, 0)",
+    "svarsform": "planekvation; vektor",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "1a",
+        "svar_md": "$-x + 4y + z/e = 3$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "1b",
+        "svar_md": "t ex $\\mathbf{v} = \\mathbf{i} + e\\,\\mathbf{k}$ eller $4\\mathbf{i} + \\mathbf{j}$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-10-23_u1.md",
+        "sha256": "db321d4426d7f59a4ccdd6f39ba2735bc8cce4dfabc178867dfaebf62f16b386"
+      },
+      {
+        "fil": "tentor optimerade/tenta241023_svar.md",
+        "sha256": "cca4095aa30e1da876b6abee8b1d7e57e2e8bc8088e442520d16c5f2e346d7dd"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

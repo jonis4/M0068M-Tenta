@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M0068M Tentaträning (prototyp: sidomeny)</title>
+  <script>
+    try { var t = localStorage.getItem("m0068m.tentasida.tema"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../sida/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../sida/style.css?v=p1">
+  <link rel="stylesheet" href="sidomeny.css?v=p1">
+</head>
+<body>
+  <!-- PROTOTYP vid sidan av sida/. Lånar sida/:s kod och stil; bara det som står i den här mappen är nytt.
+       Status delas med den riktiga sidan (samma localStorage). -->
+  <div class="skal">
+    <nav class="sidomeny" aria-label="Huvudmeny">
+      <a class="sm-namn" href="#/hem">M0068M Tenta</a>
+      <ul class="sm-lista">
+        <li><a href="#/hem" data-meny="hem"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Hem</a></li>
+        <li><a href="#/uppgifter/kapitel" data-meny="kapitel"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="10" height="11" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="15" y="11" width="6" height="10" rx="1"/><rect x="3" y="16" width="10" height="5" rx="1"/></svg>Kapitel</a></li>
+        <li><a href="#/uppgifter/tentan" data-meny="tentan"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg>Tentan</a></li>
+        <li><a href="#/uppgifter/kalla" data-meny="kalla"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Alla uppgifter</a></li>
+        <li><a href="#/schema" data-meny="schema"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Schema</a></li>
+      </ul>
+      <a class="sm-inst" href="#/installningar" data-meny="installningar"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>Inställningar</a>
+    </nav>
+    <div class="innehall">
+      <main id="app" tabindex="-1"></main>
+      <footer id="sidfot" class="sidfot"></footer>
+    </div>
+  </div>
+
+  <dialog id="hjalp" class="hjalp" aria-labelledby="hjalp-rubrik"></dialog>
+  <noscript>Sidan behöver JavaScript.</noscript>
+
+  <script src="../dist/uppgiftsbank.js?v=p1"></script>
+  <script src="../dist/kursdata.js?v=p1"></script>
+  <script src="../dist/strategi.js?v=p1"></script>
+  <script src="../sida/vendor/katex/katex.min.js"></script>
+  <script src="../sida/js/text.js?v=p1"></script>
+  <script src="../sida/js/bank.js?v=p1"></script>
+  <script src="../sida/js/status.js?v=p1"></script>
+  <script src="../sida/js/sparfil.js?v=p1"></script>
+  <script src="../sida/js/delar.js?v=p1"></script>
+  <script src="../sida/js/filter.js?v=p1"></script>
+  <script src="../sida/js/vyer/kalla.js?v=p1"></script>
+  <script src="../sida/js/vyer/kapitel.js?v=p1"></script>
+  <script src="../sida/js/vyer/tentan.js?v=p1"></script>
+  <script src="../sida/js/vyer/uppgift.js?v=p1"></script>
+  <script src="../sida/js/vyer/tentalage.js?v=p1"></script>
+  <script src="../sida/js/vyer/installningar.js?v=p1"></script>
+  <script src="../sida/js/vyer/strategi.js?v=p1"></script>
+  <!-- Nytt i prototypen -->
+  <script src="js/kurs.js?v=p1"></script>
+  <script src="js/uppgifter.js?v=p1"></script>
+  <script src="js/hem.js?v=p1"></script>
+  <script src="js/schema.js?v=p1"></script>
+  <script src="js/router.js?v=p1"></script>
+  <script src="../sida/js/hjalp.js?v=p1"></script>
+</body>
+</html>

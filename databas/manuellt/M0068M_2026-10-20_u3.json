@@ -1,0 +1,103 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M 2026-10-20, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral mellan linje och parabel och trippelintegral under plan",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\displaystyle\\iint_\\Omega (3 + xy^2)\\, dA = \\frac{52}{5}$",
+      "korrekt_md": "$\\dfrac{52}{5}$",
+      "maskinlasbart": "52/5",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 5, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\displaystyle\\iiint_D \\left( 4z + \\sin(xy^2) \\right) dV = \\frac{4\\pi}{3}$",
+      "korrekt_md": "$\\dfrac{4\\pi}{3}$",
+      "maskinlasbart": "4*pi/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 6, sista raden (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Itererad dubbelintegral över området mellan y = x² och y = 2x."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Trippelintegral över kroppen mellan paraboloiden och planet z = 1; den udda termen försvinner av symmetri."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Trippelintegralen räknas i cylindriska koordinater."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 16.7,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 4 av 18 (lättast = 1), kriteriesumma 4/10. (a) är en rak itererad integral av ett polynom mellan $y = x^2$ och $y = 2x$. (b) kräver att man ser att $\\sin(xy^2)$ är udda i $x$ och försvinner, och sedan en enkel integral i cylindriska koordinater. Lättare än aug u3, där (a) kräver byte av integrationsordning.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-10-20_u4",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-10-20",
+  "kurs": "M0068M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Flöde genom halvsfär med Gauss sats",
+  "kort": "Flöde genom halvsfär (Gauss sats)",
+  "uppgift": {
+    "text_md": "Låt $Y$ vara halvsfären $x^2 + y^2 + z^2 = 4$, $z \\ge 0$. Denna yta är orienterad med snett uppåtpekande normal (så att normalvektorns tredje komponent är positiv). Beräkna flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{bmatrix} xz \\\\ yz - y \\\\ z + 1 \\end{bmatrix}\n$$\n\ngenom $Y$. *Ledning:* Gauss sats kan underlätta beräkningen.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta-1",
+        "sidor": "1"
+      },
+      {
+        "dokument": "M0055M_okt_26",
+        "sidor": "3–4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Officiell lösning (maskinskriven)",
+    "text_md": "<!-- s. 7 -->\n**Sammanfattning av problem 4:** Vi ska beräkna flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} xz \\\\ yz - y \\\\ z + 1 \\end{pmatrix}\n$$\n\ngenom halvsfären\n\n$$\nY:\\ x^2 + y^2 + z^2 = 4, \\quad z \\ge 0,\n$$\n\nmed den angivna uppåtriktade orienteringen.\n\nVi använder Gauss sats. Först sluter vi halvsfären med bottenskivan\n\n$$\nB:\\ x^2 + y^2 \\le 4, \\quad z = 0.\n$$\n\nDå är $\\partial K = Y \\cup B$ randen till den övre halvkulan\n\n$$\nK:\\ x^2 + y^2 + z^2 \\le 4, \\quad z \\ge 0.\n$$\n\nPå $Y$ är den utåtriktade enhetsnormalen\n\n$$\n\\hat{\\mathbf{N}}_Y = \\frac{1}{2}\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}.\n$$\n\nDen har positiv tredje komponent när $z > 0$ och överensstämmer alltså med uppgiftens orientering. På randcirkeln $z = 0$ är tredje komponenten noll; detta påverkar inte flödesintegralen.\n\nFältets komponenter är polynom, så Gauss sats kan användas på hela halvkulan. Divergensen är\n\n$$\n\\nabla \\cdot \\mathbf{F} = \\frac{\\partial}{\\partial x}(xz) + \\frac{\\partial}{\\partial y}(yz - y) + \\frac{\\partial}{\\partial z}(z + 1) = z + (z - 1) + 1 = 2z.\n$$\n\nMed utåtriktade normaler på båda ytdelarna ger Gauss sats\n\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}_Y\\, dS + \\iint_B \\mathbf{F} \\cdot \\hat{\\mathbf{N}}_B\\, dS = \\iiint_K 2z\\, dV.\n$$\n\n<!-- s. 8 -->\n**Trippelintegralen.** Vi använder cylindriska koordinater,\n\n$$\nx = r\\cos(\\theta), \\qquad y = r\\sin(\\theta), \\qquad dV = r\\, dz\\, dr\\, d\\theta.\n$$\n\nHalvkulan beskrivs då av\n\n$$\n0 \\le \\theta \\le 2\\pi, \\qquad 0 \\le r \\le 2, \\qquad 0 \\le z \\le \\sqrt{4 - r^2}.\n$$\n\nAlltså blir\n\n$$\n\\begin{aligned}\n\\iiint_K 2z\\, dV &= \\int_0^{2\\pi}\\int_0^2\\int_0^{\\sqrt{4 - r^2}} 2zr\\, dz\\, dr\\, d\\theta \\\\\n&= \\int_0^{2\\pi}\\int_0^2 r\\Big[ z^2 \\Big]_{z=0}^{\\sqrt{4 - r^2}} dr\\, d\\theta \\\\\n&= 2\\pi\\int_0^2 (4r - r^3)\\, dr = 2\\pi\\left[ 2r^2 - \\frac{r^4}{4} \\right]_{r=0}^{2} = 8\\pi.\n\\end{aligned}\n$$\n\n**Flödet genom bottenskivan.** Den utåtriktade normalen till halvkulan pekar nedåt på $B$. Där är alltså\n\n$$\n\\hat{\\mathbf{N}}_B = \\begin{pmatrix} 0 \\\\ 0 \\\\ -1 \\end{pmatrix}, \\qquad \\mathbf{F}(x, y, 0) = \\begin{pmatrix} 0 \\\\ -y \\\\ 1 \\end{pmatrix}.\n$$\n\nDärför är $\\mathbf{F}(x, y, 0) \\cdot \\hat{\\mathbf{N}}_B = -1$. Eftersom bottenskivan har radie 2 får vi\n\n$$\n\\iint_B \\mathbf{F} \\cdot \\hat{\\mathbf{N}}_B\\, dS = \\iint_{x^2 + y^2 \\le 4} (-1)\\, dA = -4\\pi.\n$$\n\nDet sökta flödet genom halvsfären blir därmed\n\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}_Y\\, dS = 8\\pi - (-4\\pi) = 12\\pi.\n$$\n\n> **Svar:** $\\displaystyle\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}_Y\\, dS = 12\\pi$.",
+    "kallor": [
+      {
+        "dokument": "M0068M_tentamen_2026-10-20_losningsforslag",
+        "sidor": "7–8"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}_Y\\, dS = 12\\pi$",
+      "korrekt_md": "$12\\pi$",
+      "maskinlasbart": "12*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 8, sista raden (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-10-20_u4.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-10-20_u4.py`.\n\nDirekt ytintegral över halvsfären i sfäriska koordinater, utan Gauss sats.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "flodesintegral",
+      "gauss-sats"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "sluta-ytan-gauss"
+    ],
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats efter att halvsfären slutits med bottenskivan."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Flödet genom bottenskivan med nedåtriktad normal räknas direkt."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Trippelintegralen av div F = 2z över halvkulan räknas i cylindriska koordinater."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "17.4"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "16.6, 17.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Flöde genom en halvsfär, beräknat med Gauss sats och en bottenskiva.\n- **Knep:** `sluta-ytan-gauss` med bottenskivan $B$. Divergensen blir $z + (z - 1) + 1 = 2z$, så konstanterna tar ut varandra.\n- **Konstruktion:** på $B$ är $F_3 = z + 1 = 1$, vilket ger $-4\\pi$. Svaret blir $8\\pi + 4\\pi = 12\\pi$. Formuleringar: \"orienterad med snett uppåtpekande normal (så att normalvektorns tredje komponent är positiv)\" och \"*Ledning:* Gauss sats kan underlätta beräkningen.\", ordagrant som i maj u6.\n\n- **Adams:** 16.6, 17.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "typ": "samma-mall",
+        "not_md": "Gauss sats med lock eller botten: \"*Ledning:* Gauss sats kan underlätta beräkningen.\" **ordagrant**. Konstant term i $F_3$. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "typ": "samma-mall",
+        "not_md": "Orientering \"(så att normalvektorns tredje komponent är positiv)\": Formuleringen ordagrant. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 38.9,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 8 av 18 (lättast = 1), kriteriesumma 5/10. Flöde genom en halvsfär med Gauss sats: slut med bottenskivan, divergensen $2z$ integreras i cylindriska koordinater, och bottenflödet räknas med nedåtriktad normal. Ledningen talar om att Gauss ska användas, vilket sänker insiktskravet. Bottenintegralen är enkel (konstant integrand).",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "Flöde $= 12\\pi$",
+    "svar_omraknat": "12π",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-10-20_u4.md",
+        "sha256": "581be01d732224f0e8b6b66018a8b38c004629a22f6ced38cdc9cafe8a8b9478"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta-1.md",
+        "sha256": "c789f9a4dd7cdf5bb76b8b0a3d3b434b2cc8188fa54e74ab7ffb31e25d84f331"
+      },
+      {
+        "fil": "tentor optimerade/M0055M_okt_26.md",
+        "sha256": "a1780d4f8101939b1dc4488093f4a1c4c9aac68d75e996ccbc4b56d25dfe89c2"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tentamen_2026-10-20_losningsforslag.md",
+        "sha256": "88b8cde85d7210a7d6c0688839c30a40d3588b162835e0ee91cc0280f5d76e7c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,2 @@
+numeriskt max/min 0.884899967 -0.018518462999999985
+kritiska punkter [{x: 0, y: 0}, {x: 1/3, y: 1/3}]

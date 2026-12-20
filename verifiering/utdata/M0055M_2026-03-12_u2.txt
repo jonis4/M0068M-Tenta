@@ -1,0 +1,4 @@
+w_x = z*Subs(Derivative(f(_xi_1, y*z), _xi_1), _xi_1, x*z)
+w_y = z*Subs(Derivative(f(x*z, _xi_2), _xi_2), _xi_2, y*z)
+w_z = x*Subs(Derivative(f(_xi_1, y*z), _xi_1), _xi_1, x*z) + y*Subs(Derivative(f(x*z, _xi_2), _xi_2), _xi_2, y*z)
+x w_x + y w_y - z w_z = 0

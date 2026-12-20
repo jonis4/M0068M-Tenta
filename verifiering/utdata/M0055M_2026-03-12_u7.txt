@@ -1,0 +1,4 @@
+(a) r_s x r_t = [3*s*exp(-s)*cos(t), 3*s*exp(-s)*sin(t), s]   (z-komponent s >= 0, alltså plustecken)
+    F.N = 3*s*exp(-s)
+(b) flöde = -12*pi*exp(-1) + 6*pi ~ 4.980827724047699   jfr 6pi(1-2/e) = 4.980827724047699
+numeriskt: 4.980827724047698

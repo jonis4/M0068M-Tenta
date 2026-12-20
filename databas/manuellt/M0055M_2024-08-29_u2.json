@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-08-29, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritiska punkter till $2x^3 + y^2 - 6xy$",
+  "kort": "Bestäm och klassificera kritiska punkter",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$(0, 0)$ sadelpunkt, $(3, 9)$ lok. min.",
+      "korrekt_md": "$(0, 0)$ är en sadelpunkt och $(3, 9)$ är en lokal minimipunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 6, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter klassificeras med den kvadratiska formen (kvadratkomplettering)."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Kritiska punkter till ett tredjegradspolynom: två punkter, och i $(0,0)$ är $f_{xx} = 0$, så klassificeringen kräver kvadratkomplettering av $Q = -12hk + 2k^2$. Samma typ och arbetsmängd som maj u2 (b).",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

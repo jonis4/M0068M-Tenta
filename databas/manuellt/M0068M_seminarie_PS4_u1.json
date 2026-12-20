@@ -1,0 +1,112 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 4, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Konservativa fält i två och tre variabler: villkor och potential",
+  "kort": "Konservativt eller inte? Bestäm potential (fem fält)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{F}$ är konservativt och en potential är $\\phi(x, y) = x^2 y - \\dfrac{y^3}{3} + K$.",
+      "korrekt_md": "Ja. $\\phi(x, y) = x^2 y - \\tfrac{y^3}{3} + K$",
+      "maskinlasbart": "x**2*y - y**3/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej",
+        "polynom"
+      ],
+      "plats_i_losning": "ark 3, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\mathbf{F}$ är inte konservativt.",
+      "korrekt_md": "Nej ($\\partial F_1/\\partial y = x \\ne 2x = \\partial F_2/\\partial x$).",
+      "maskinlasbart": "False",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej"
+      ],
+      "plats_i_losning": "ark 3, Svar under (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\mathbf{F}$ är konservativt och en potential är $\\phi(x, y) = xe^{xy} + K$.",
+      "korrekt_md": "Ja. $\\phi(x, y) = xe^{xy} + K$",
+      "maskinlasbart": "x*exp(x*y)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej",
+        "uttryck-e"
+      ],
+      "plats_i_losning": "ark 4, Svar under (c)"
+    },
+    {
+      "del": "d",
+      "officiellt_md": "$\\mathbf{F}$ är konservativt och en potential är $\\phi(x, y, z) = y\\ln(x^2 + e^z) + K$.",
+      "korrekt_md": "Ja. $\\phi(x, y, z) = y\\ln(x^2 + e^z) + K$",
+      "maskinlasbart": "y*log(x**2 + exp(z))",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej",
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "ark 4, Svar under (d)"
+    },
+    {
+      "del": "e",
+      "officiellt_md": "$\\mathbf{F}$ är inte konservativt.",
+      "korrekt_md": "Nej ($\\partial F_1/\\partial y = 0 \\ne -3y = \\partial F_2/\\partial x$).",
+      "maskinlasbart": "False",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej"
+      ],
+      "plats_i_losning": "ark 4, Svar under (e)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Nödvändiga villkor för konservativa fält och bestämning av potential genom integration."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Fem fält: avgör om fältet är konservativt och bestäm i så fall en potential. (a) ger $x^2y - \\tfrac{y^3}{3}$; (b) och (e) faller på villkoret $\\partial F_1/\\partial y \\ne \\partial F_2/\\partial x$ (respektive en rotationskomponent); (c) ger $xe^{xy}$, lättast genom att integrera $F_2$ i $y$; (d) är tredimensionellt och ger $y\\ln(x^2 + e^z)$. Varje del är en kort rutinuppgift; samlat blir det mer räkning, men varje del är lättare än okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1,
+      "c": 2,
+      "d": 2,
+      "e": 1
+    }
+  }
+}

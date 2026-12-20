@@ -1,0 +1,63 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-08-28",
+  "kategori": "m0055m",
+  "typ": "tenta",
+  "namn": "Tenta 28 aug 2025",
+  "kurs": "M0055M",
+  "datum": "2025-08-28",
+  "datum_not": "Klassrummets lista anger 2025-08-20, men filnamnet och lösningens sidhuvud säger 2025-08-28.",
+  "kurskoder_forsattsblad": [],
+  "jourhavande_ordagrant": null,
+  "antal_uppgifter": 7,
+  "totalpoang": 30,
+  "betygsgranser": null,
+  "skrivtid_h": null,
+  "hjalpmedel": null,
+  "uppgifter": [
+    "M0055M_2025-08-28_u1",
+    "M0055M_2025-08-28_u2",
+    "M0055M_2025-08-28_u3",
+    "M0055M_2025-08-28_u4",
+    "M0055M_2025-08-28_u5",
+    "M0055M_2025-08-28_u6",
+    "M0055M_2025-08-28_u7"
+  ],
+  "alternativa_uppgifter": [],
+  "fragedokument": [
+    {
+      "dokument": "tenta250828_losn",
+      "sidor": "1–3"
+    }
+  ],
+  "losningsdokument": [
+    {
+      "dokument": "tenta250828_losn",
+      "sidor": "4–11"
+    }
+  ],
+  "losning_typ": "officiell",
+  "forfattare": {
+    "uppgifter": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losningar": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "ai": null,
+  "beskrivning_md": "Digital tenta i den avvecklade kursen M0055M (inte Strömberg). Sju uppgifter, 30 p.",
+  "anmarkningar": [
+    {
+      "typ": "datum",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Klassrummets lista anger 2025-08-20, men filnamnet och lösningens sidhuvud säger 2025-08-28."
+    }
+  ],
+  "osakert": []
+}

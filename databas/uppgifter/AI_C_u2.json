@@ -1,0 +1,257 @@
+{
+  "schemaversion": 1,
+  "id": "AI_C_u2",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_C",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Höjdfunktion i polära koordinater: kedjeregeln och snabbaste stigning",
+  "kort": "Kedjeregeln i polära koordinater + gradient ur h_r, h_θ",
+  "uppgift": {
+    "text_md": "Teknologen Hypatia vandrar i ett kuperat område. På hennes karta pekar $x$-axeln österut och $y$-axeln norrut, och längdenheten är meter (m). Höjden över havet $h$ (i meter) beror bara på läget och varierar över området. Hypatia konstaterar att $h$ kan behandlas som en funktion av $x$ och $y$ eller som en funktion av de polära koordinaterna $r$ och $\\theta$.\n\n**a)** Uttryck de partiella derivatorna $\\partial h/\\partial r$ och $\\partial h/\\partial\\theta$ i $\\partial h/\\partial x$, $\\partial h/\\partial y$, $x$ och $y$. (2p)\n\nHypatia står i punkten $P:\\ (x, y) = (-3, 4)$. Genom mätningar i och kring $P$ drar hon slutsatsen att följande gäller i $P$:\n\n$$\nh = 120\\ \\mathrm{m}, \\qquad \\frac{\\partial h}{\\partial r} = 0, \\qquad \\frac{\\partial h}{\\partial\\theta} = -1\\ \\mathrm{m}\\ (\\text{per radian}).\n$$\n\n**b)** Räkna ut värdena på $\\partial h/\\partial x$ och $\\partial h/\\partial y$ i punkten $P$. Använd korrekta enheter. (2p)\n\n**c)** I vilken riktning (ange en enhetsvektor) ska Hypatia gå från $P$ för att höjden ska öka så snabbt som möjligt? Hur stor är riktningsderivatan av $h$ i den riktningen? (1p)",
+    "ingress_md": "Teknologen Hypatia vandrar i ett kuperat område. På hennes karta pekar $x$-axeln österut och $y$-axeln norrut, och längdenheten är meter (m). Höjden över havet $h$ (i meter) beror bara på läget och varierar över området. Hypatia konstaterar att $h$ kan behandlas som en funktion av $x$ och $y$ eller som en funktion av de polära koordinaterna $r$ och $\\theta$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Uttryck de partiella derivatorna $\\partial h/\\partial r$ och $\\partial h/\\partial\\theta$ i $\\partial h/\\partial x$, $\\partial h/\\partial y$, $x$ och $y$. (2p)\n\nHypatia står i punkten $P:\\ (x, y) = (-3, 4)$. Genom mätningar i och kring $P$ drar hon slutsatsen att följande gäller i $P$:\n\n$$\nh = 120\\ \\mathrm{m}, \\qquad \\frac{\\partial h}{\\partial r} = 0, \\qquad \\frac{\\partial h}{\\partial\\theta} = -1\\ \\mathrm{m}\\ (\\text{per radian}).\n$$\n",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Räkna ut värdena på $\\partial h/\\partial x$ och $\\partial h/\\partial y$ i punkten $P$. Använd korrekta enheter. (2p)\n",
+        "poang": 2
+      },
+      {
+        "del": "c",
+        "markor": "**c)** ",
+        "text_md": "I vilken riktning (ange en enhetsvektor) ska Hypatia gå från $P$ för att höjden ska öka så snabbt som möjligt? Hur stor är riktningsderivatan av $h$ i den riktningen? (1p)",
+        "poang": 1
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_C",
+        "sidor": null,
+        "not": "### Uppgift 2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "**a)**\n\n$$\nh = f(x, y) = f(r\\cos\\theta, r\\sin\\theta), \\qquad \\begin{cases} x = r\\cos\\theta \\\\ y = r\\sin\\theta \\end{cases}\n$$\n\n$$\n\\begin{aligned}\n(1) \\quad \\frac{\\partial h}{\\partial r} &= \\frac{\\partial h}{\\partial x}\\cos\\theta + \\frac{\\partial h}{\\partial y}\\sin\\theta = \\frac{\\partial h}{\\partial x} \\cdot \\frac{x}{\\sqrt{x^2 + y^2}} + \\frac{\\partial h}{\\partial y} \\cdot \\frac{y}{\\sqrt{x^2 + y^2}} \\\\[2mm]\n(2) \\quad \\frac{\\partial h}{\\partial\\theta} &= \\frac{\\partial h}{\\partial x}(-r\\sin\\theta) + \\frac{\\partial h}{\\partial y}\\, r\\cos\\theta = -\\frac{\\partial h}{\\partial x} \\cdot y + \\frac{\\partial h}{\\partial y} \\cdot x\n\\end{aligned}\n$$\n\n**b)** I $P:\\ (x, y) = (-3, 4)$ är $\\sqrt{x^2 + y^2} = 5$. Enligt (1) och (2):\n\n$$\n\\begin{cases}\n0 = \\dfrac{\\partial h}{\\partial x} \\cdot \\dfrac{-3}{5} + \\dfrac{\\partial h}{\\partial y} \\cdot \\dfrac{4}{5} \\\\[3mm]\n-1 = -\\dfrac{\\partial h}{\\partial x} \\cdot 4 + \\dfrac{\\partial h}{\\partial y} \\cdot (-3)\n\\end{cases}\n\\iff\n\\begin{cases}\n3\\dfrac{\\partial h}{\\partial x} = 4\\dfrac{\\partial h}{\\partial y} \\\\[3mm]\n4\\dfrac{\\partial h}{\\partial x} + 3\\dfrac{\\partial h}{\\partial y} = 1\n\\end{cases}\n$$\n\nInsättning av $\\frac{\\partial h}{\\partial x} = \\frac43 \\frac{\\partial h}{\\partial y}$ i den andra ekvationen ger $\\frac{25}{3}\\frac{\\partial h}{\\partial y} = 1$, alltså\n\n$$\n\\boxed{\\frac{\\partial h}{\\partial y} = \\frac{3}{25}\\ \\mathrm{m/m}}, \\qquad \\boxed{\\frac{\\partial h}{\\partial x} = \\frac{4}{25}\\ \\mathrm{m/m}}\n$$\n\n(m/m: meter höjdökning per meter i sidled. Uppgiften om $h = 120$ m behövs inte.)\n\n**c)** Höjden ökar snabbast i gradientens riktning:\n\n$$\n\\nabla h(P) = \\frac{1}{25}\\begin{bmatrix} 4 \\\\ 3 \\end{bmatrix}, \\qquad \\lVert \\nabla h(P) \\rVert = \\frac{5}{25} = \\frac15, \\qquad \\mathbf{u} = \\frac15\\begin{bmatrix} 4 \\\\ 3 \\end{bmatrix}\n$$\n\nRiktningsderivatan i den riktningen är $\\lVert \\nabla h(P) \\rVert = \\frac15$ m/m, alltså 20 % lutning. (Riktningen är vinkelrät mot ortsvektorn $\\overrightarrow{OP} = (-3, 4)$, vilket stämmer med att $\\partial h/\\partial r = 0$.)",
+    "kallor": [
+      {
+        "dokument": "losning_C",
+        "sidor": null,
+        "not": "## Uppgift 2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{\\partial h}{\\partial x} \\cdot \\frac{x}{\\sqrt{x^2 + y^2}} + \\frac{\\partial h}{\\partial y} \\cdot \\frac{y}{\\sqrt{x^2 + y^2}}$\n\n$-\\frac{\\partial h}{\\partial x} \\cdot y + \\frac{\\partial h}{\\partial y} \\cdot x$",
+      "korrekt_md": "$\\dfrac{\\partial h}{\\partial r} = \\dfrac{x\\,h_x + y\\,h_y}{\\sqrt{x^2 + y^2}}$ och $\\dfrac{\\partial h}{\\partial \\theta} = -y\\,h_x + x\\,h_y$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "Uppgift 2 a), (1) och (2)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\boxed{\\frac{\\partial h}{\\partial y} = \\frac{3}{25}\\ \\mathrm{m/m}}, \\qquad \\boxed{\\frac{\\partial h}{\\partial x} = \\frac{4}{25}\\ \\mathrm{m/m}}$",
+      "korrekt_md": "$\\dfrac{\\partial h}{\\partial x} = \\dfrac{4}{25}$ m/m och $\\dfrac{\\partial h}{\\partial y} = \\dfrac{3}{25}$ m/m",
+      "maskinlasbart": "[4/25, 3/25]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "enhet"
+      ],
+      "plats_i_losning": "Uppgift 2 b), inramat"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\mathbf{u} = \\frac15\\begin{bmatrix} 4 \\\\ 3 \\end{bmatrix}$\n\nRiktningsderivatan i den riktningen är $\\lVert \\nabla h(P) \\rVert = \\frac15$ m/m, alltså 20 % lutning.",
+      "korrekt_md": "$\\mathbf{u} = \\tfrac15(4, 3)$; riktningsderivatan är $\\tfrac15$ m/m (20 % lutning).",
+      "maskinlasbart": "[[4/5, 3/5], 1/5]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "enhetsvektor",
+        "rationellt",
+        "enhet"
+      ],
+      "plats_i_losning": "Uppgift 2 c)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_C.py",
+    "metod_md": "Kontrollskriptet för tenta C bygger ett höjdfält med gradienten (4/25, 3/25) i P och kontrollerar att det ger h_r = 0 och h_θ = −1 där, alltså baklänges jämfört med lösningen, samt att |∇h| = 1/5. Formlerna i (a) kontrolleras därmed indirekt (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kedjeregeln",
+      "riktningsderivata-gradient"
+    ],
+    "kursplanmoment": [
+      3,
+      5
+    ],
+    "knep": [
+      "berattelseinramning",
+      "pythagoreisk-punkt"
+    ],
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Kedjeregeln för h(r cos θ, r sin θ); i (b) löses systemet för h_x och h_y."
+      },
+      {
+        "id": "13.7",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Snabbaste ökningen sker i gradientens riktning."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': aug u4 (Kleopatra). Även här ges ett onödigt värde ($h = 120$ m), som $T = 16$ °C i aug"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 6/10. Berättelse (Hypatia). (a) kedjeregeln för $h_r$ och $h_\\theta$ uttryckta i $x$ och $y$. (b) ett linjärt ekvationssystem baklänges för att få $h_x$ och $h_y$ ur de uppmätta $h_r$ och $h_\\theta$, med enheter. (c) gradientens riktning och belopp. Ovanlig vändning; ungefär som aug u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3,
+      "c": 2
+    }
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-08-27_u4"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "aug u4 (Kleopatra). Även här ges ett onödigt värde ($h = 120$ m), som $T = 16$ °C i aug",
+    "knep_md": "`berattelseinramning`, `pythagoreisk-punkt` $(-3, 4)$",
+    "motivering_md": null,
+    "andringar": [],
+    "kontrollskript": "verifiering/ai/kontroll_C.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "2a",
+        "svar_md": "$h_r = h_x \\frac{x}{\\sqrt{x^2 + y^2}} + h_y \\frac{y}{\\sqrt{x^2 + y^2}}$, $\\; h_\\theta = -y\\, h_x + x\\, h_y$",
+        "kalla": "genererade-tentor/losning_C.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2b",
+        "svar_md": "$\\partial h/\\partial x = \\frac{4}{25}$ m/m, $\\; \\partial h/\\partial y = \\frac{3}{25}$ m/m",
+        "kalla": "genererade-tentor/losning_C.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2c",
+        "svar_md": "$\\mathbf{u} = \\frac15(4, 3)$, riktningsderivatan $\\frac15$ m/m (20 % lutning)",
+        "kalla": "genererade-tentor/losning_C.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "$\\frac{4}{25}, \\frac{3}{25}$ m/m; 20 %"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_C.md",
+        "sha256": "bca8266ceb9ed43c1b9d619a96dcbf43e1fa53aa5ad6c20b0e6908977a4f87fb"
+      },
+      {
+        "fil": "genererade-tentor/losning_C.md",
+        "sha256": "ae956dad22b6a061fc2e0f78964f729b9569aec4acbc3fd6404292d4d70f4b35"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

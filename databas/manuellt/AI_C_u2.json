@@ -1,0 +1,104 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta C, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Höjdfunktion i polära koordinater: kedjeregeln och snabbaste stigning",
+  "kort": "Kedjeregeln i polära koordinater + gradient ur h_r, h_θ",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{\\partial h}{\\partial x} \\cdot \\frac{x}{\\sqrt{x^2 + y^2}} + \\frac{\\partial h}{\\partial y} \\cdot \\frac{y}{\\sqrt{x^2 + y^2}}$\n\n$-\\frac{\\partial h}{\\partial x} \\cdot y + \\frac{\\partial h}{\\partial y} \\cdot x$",
+      "korrekt_md": "$\\dfrac{\\partial h}{\\partial r} = \\dfrac{x\\,h_x + y\\,h_y}{\\sqrt{x^2 + y^2}}$ och $\\dfrac{\\partial h}{\\partial \\theta} = -y\\,h_x + x\\,h_y$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "Uppgift 2 a), (1) och (2)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\boxed{\\frac{\\partial h}{\\partial y} = \\frac{3}{25}\\ \\mathrm{m/m}}, \\qquad \\boxed{\\frac{\\partial h}{\\partial x} = \\frac{4}{25}\\ \\mathrm{m/m}}$",
+      "korrekt_md": "$\\dfrac{\\partial h}{\\partial x} = \\dfrac{4}{25}$ m/m och $\\dfrac{\\partial h}{\\partial y} = \\dfrac{3}{25}$ m/m",
+      "maskinlasbart": "[4/25, 3/25]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "enhet"
+      ],
+      "plats_i_losning": "Uppgift 2 b), inramat"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\mathbf{u} = \\frac15\\begin{bmatrix} 4 \\\\ 3 \\end{bmatrix}$\n\nRiktningsderivatan i den riktningen är $\\lVert \\nabla h(P) \\rVert = \\frac15$ m/m, alltså 20 % lutning.",
+      "korrekt_md": "$\\mathbf{u} = \\tfrac15(4, 3)$; riktningsderivatan är $\\tfrac15$ m/m (20 % lutning).",
+      "maskinlasbart": "[[4/5, 3/5], 1/5]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "enhetsvektor",
+        "rationellt",
+        "enhet"
+      ],
+      "plats_i_losning": "Uppgift 2 c)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Kedjeregeln för h(r cos θ, r sin θ); i (b) löses systemet för h_x och h_y."
+      },
+      {
+        "id": "13.7",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Snabbaste ökningen sker i gradientens riktning."
+      }
+    ],
+    "uppgiftstyper": [
+      "kedjeregeln",
+      "riktningsderivata-gradient"
+    ],
+    "kursplanmoment": [
+      3,
+      5
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta C bygger ett höjdfält med gradienten (4/25, 3/25) i P och kontrollerar att det ger h_r = 0 och h_θ = −1 där, alltså baklänges jämfört med lösningen, samt att |∇h| = 1/5. Formlerna i (a) kontrolleras därmed indirekt (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 6/10. Berättelse (Hypatia). (a) kedjeregeln för $h_r$ och $h_\\theta$ uttryckta i $x$ och $y$. (b) ett linjärt ekvationssystem baklänges för att få $h_x$ och $h_y$ ur de uppmätta $h_r$ och $h_\\theta$, med enheter. (c) gradientens riktning och belopp. Ovanlig vändning; ungefär som aug u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3,
+      "c": 2
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M 2026-10-20, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Den slutna kurva som maximerar en kurvintegral (Greens sats)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\gamma_0:\\ x^2 + y^2 = 4$, moturs orienterad, $\\quad I_{\\max} = I(\\gamma_0) = 8\\pi$.",
+      "korrekt_md": "Cirkeln $x^2 + y^2 = 4$, genomlöpt moturs; det största värdet är $8\\pi$.",
+      "maskinlasbart": "8*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 12, sista raden (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Greens sats gör kurvintegralen till ∬(4 − x² − y²) dA, som maximeras av området där integranden är positiv."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Det största värdet räknas som dubbelintegral i polära koordinater över skivan med radie 2."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -0.1,
+              4.6
+            ],
+            "y": [
+              -0.2,
+              2.6
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "γ: en oregelbunden, enkel sluten kurva (ögla) helt i första kvadranten, med två grunda inbuktningar upptill och en nertill.",
+            "exakthet": "ungefarlig",
+            "stil": "blå, heldragen",
+            "orientering": "ingen riktning utritad; texten säger moturs"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "γ, moturs orientering",
+            "placering": "till höger om kurvan"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå oregelbunden sluten kurva i första kvadranten",
+          "inga pilar på kurvan",
+          "axlarna sticker ut en bit förbi origo"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Kurvans form är godtycklig och har ingen ekvation; läget är bara ungefärligt."
+        ],
+        "kontrollerad_mot": "M0068M_tenta-1.pdf s. 2, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "En godtycklig, oregelbunden sluten kurva (ögla) $\\gamma$ i första kvadranten, ritad i blått utan riktningspilar och märkt \"$\\gamma$, moturs orientering\". Figuren illustrerar bara en enkel sluten kurva; inga koordinater anges."
+    }
+  ],
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 77.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 2
+    },
+    "motivering_md": "Ankare 15 av 18 (lättast = 1), kriteriesumma 7/10. Ovanlig formulering: välj den slutna kurva som maximerar kurvintegralen. Efter Green blir integranden $4 - x^2 - y^2$, och insikten är att området ska vara exakt där integranden är positiv. Själva räkningen (polärt över skivan med radie 2) är kort.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

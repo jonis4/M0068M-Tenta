@@ -1,0 +1,234 @@
+{
+  "schemaversion": 1,
+  "id": "AI_B_u3",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_B",
+  "kurs": "M0068M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största och minsta värde av $xy$ på en sned ellips (Lagrange)",
+  "kort": "Varför antas extremvärden + Lagrange på ellips",
+  "uppgift": {
+    "text_md": "Betrakta funktionen $f(x, y) = xy$ och ellipsen\n\n$$\n\\gamma:\\ x^2 + xy + y^2 = 3.\n$$\n\n**a)** Förklara varför $f$ antar ett största och ett minsta värde på $\\gamma$. *Ledning:* Visa först att $\\gamma$ är en begränsad mängd. (1p)\n\n**b)** Bestäm det största och det minsta värde som funktionen $f$ antar på $\\gamma$, och i vilka punkter dessa värden antas. (4p)",
+    "ingress_md": "Betrakta funktionen $f(x, y) = xy$ och ellipsen\n\n$$\n\\gamma:\\ x^2 + xy + y^2 = 3.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Förklara varför $f$ antar ett största och ett minsta värde på $\\gamma$. *Ledning:* Visa först att $\\gamma$ är en begränsad mängd. (1p)\n",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Bestäm det största och det minsta värde som funktionen $f$ antar på $\\gamma$, och i vilka punkter dessa värden antas. (4p)",
+        "poang": 4
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_B",
+        "sidor": null,
+        "not": "### Uppgift 3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "**a)** Eftersom $xy \\ge -\\frac12(x^2 + y^2)$ gäller för punkter på $\\gamma$ att\n\n$$\n3 = x^2 + xy + y^2 \\ge \\frac12(x^2 + y^2), \\quad \\text{dvs} \\quad x^2 + y^2 \\le 6.\n$$\n\n$\\gamma$ är alltså begränsad. Den är också sluten (en nivåkurva till en kontinuerlig funktion). $f$ är kontinuerlig, så enligt extremvärdessatsen antar $f$ både ett största och ett minsta värde på $\\gamma$.\n\n**b)** Sätt $g(x, y) = x^2 + xy + y^2 - 3$. Eftersom $\\nabla g = \\begin{bmatrix} 2x + y \\\\ x + 2y \\end{bmatrix}$ bara är nollvektorn i origo, som inte ligger på $\\gamma$, antas extremvärdena i punkter där $\\nabla f = \\lambda\\nabla g$:\n\n$$\n\\begin{cases} y = \\lambda(2x + y) & (1) \\\\ x = \\lambda(x + 2y) & (2) \\\\ x^2 + xy + y^2 = 3 & (3) \\end{cases}\n$$\n\n$\\lambda = 0$ ger $x = y = 0$, som strider mot (3). Alltså är $\\lambda \\ne 0$, och vi kan eliminera $\\lambda$ genom att korsmultiplicera (1) och (2):\n\n$$\ny(x + 2y) = x(2x + y) \\iff 2y^2 = 2x^2 \\iff y = \\pm x.\n$$\n\n- $y = x$: (3) ger $3x^2 = 3$, $x = \\pm 1$. *Intressanta punkter:* $(1, 1)$ och $(-1, -1)$.\n- $y = -x$: (3) ger $x^2 = 3$, $x = \\pm\\sqrt3$. *Intressanta punkter:* $(\\sqrt3, -\\sqrt3)$ och $(-\\sqrt3, \\sqrt3)$.\n\n| $(x, y)$ | $f(x, y) = xy$ | |\n|---|---|---|\n| $(1, 1)$, $(-1, -1)$ | $1$ | ← störst |\n| $(\\sqrt3, -\\sqrt3)$, $(-\\sqrt3, \\sqrt3)$ | $-3$ | ← minst |\n\n> **Svar:** Det största värdet är $f(1, 1) = f(-1, -1) = 1$, det minsta är $f(\\sqrt3, -\\sqrt3) = f(-\\sqrt3, \\sqrt3) = -3$.",
+    "kallor": [
+      {
+        "dokument": "losning_B",
+        "sidor": null,
+        "not": "## Uppgift 3"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\gamma$ är alltså begränsad. Den är också sluten (en nivåkurva till en kontinuerlig funktion). $f$ är kontinuerlig, så enligt extremvärdessatsen antar $f$ både ett största och ett minsta värde på $\\gamma$.",
+      "korrekt_md": "På $\\gamma$ gäller $x^2 + y^2 \\le 6$, så $\\gamma$ är begränsad; den är sluten som nivåkurva till en kontinuerlig funktion. En kontinuerlig funktion på en sluten och begränsad mängd antar ett största och ett minsta värde (extremvärdessatsen).",
+      "maskinlasbart": null,
+      "status": "ej-verifierbar",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "Uppgift 3 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "Det största värdet är $f(1, 1) = f(-1, -1) = 1$, det minsta är $f(\\sqrt3, -\\sqrt3) = f(-\\sqrt3, \\sqrt3) = -3$.",
+      "korrekt_md": "Största värdet $1$ antas i $(1, 1)$ och $(-1, -1)$; minsta värdet $-3$ antas i $(\\sqrt3, -\\sqrt3)$ och $(-\\sqrt3, \\sqrt3)$.",
+      "maskinlasbart": "[1, -3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "Uppgift 3, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_B.py",
+    "metod_md": "Kontrollskriptet för tenta B skriver ellipsen i polär form, r(θ)² = 3/(1 + cos θ sin θ), i stället för att använda Lagrange, och söker max och min av xy numeriskt: 1 och −3. Det kontrollerar också att x² + y² ≤ 6 på ellipsen (största värdet är 6). Motiveringen i (a) är ett resonemang och kontrolleras inte av skriptet (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "lagrange-bivillkor"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "lagrange-kvot"
+    ],
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor: existens (a) och Lagranges metod (b)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u3:s plats. Kursplanmoment 5 (\"optimering med bivillkor\"). Finns i PS2 u10–u12 men aldrig hos Strömberg. Bivillkoret går inte att lösa ut enkelt, så Lagrange behövs"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. Lagrange för $xy$ på den sneda ellipsen $x^2 + xy + y^2 = 3$. (a) kräver ett argument för att $\\gamma$ är begränsad och sluten (extremvärdessatsen), vilket är ovanligt. (b) Lagrangesystemet ger $x = \\pm y$ och fyra punkter. Lika omfattande som max/min på område (maj u1, okt u1), men med en teoridel.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-05-29_u3"
+    ],
+    "avvikande": true,
+    "mall_och_belagg_md": "maj u3:s plats. Kursplanmoment 5 (\"optimering med bivillkor\"). Finns i PS2 u10–u12 men aldrig hos Strömberg. Bivillkoret går inte att lösa ut enkelt, så Lagrange behövs",
+    "knep_md": "`lagrange-kvot` (korsmultiplikation ger $y = \\pm x$)",
+    "motivering_md": null,
+    "andringar": [
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "**2026-12-18, granskning 1:** A3a, A5, B3 och B5 ändrade, B6a fick ett annat svarsalternativ och Adams-hänvisningarna är rättade."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- B3: Lagrange på $x^2 + xy + y^2 = 3$, så att bivillkoret inte kan lösas ut direkt."
+      }
+    ],
+    "kontrollskript": "verifiering/ai/kontroll_B.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "3a",
+        "svar_md": "$\\gamma$ är sluten och begränsad ($x^2 + y^2 \\le 6$ på $\\gamma$) och $f$ är kontinuerlig (extremvärdessatsen)",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "3b",
+        "svar_md": "$f_{\\max} = f(1, 1) = f(-1, -1) = 1$, $f_{\\min} = f(\\sqrt3, -\\sqrt3) = f(-\\sqrt3, \\sqrt3) = -3$",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "max 1, min −3"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_B.md",
+        "sha256": "47cadb8b88593ea20965b8334e2789672a56f9b5bb447a94ca388a0ef1047413"
+      },
+      {
+        "fil": "genererade-tentor/losning_B.md",
+        "sha256": "ee1ccd0cfc9288282328c8d9fdfcf0a6a1a5aa9981f59f52aab5a47d841e0b33"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      },
+      {
+        "fil": "PROGRESS.md",
+        "sha256": "d8715bf53fcc9affac2e259ac9d5f0010293b82e2423290d3914e43a416c20a7"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

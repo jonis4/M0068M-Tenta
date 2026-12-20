@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M problemseminarium 1, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Tangentplan till en implicit given yta",
+  "kort": "Tangentplan via gradient",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$-4x + 3y + 6z = 5$",
+      "korrekt_md": "$-4x + 3y + 6z = 5$",
+      "maskinlasbart": "Eq(-4*x + 3*y + 6*z, 5)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "s. 1, uppgift 4, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten ger normalen till nivåytan och därmed tangentplanet."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Tangentplan till $(z^2 + xy)^2 = x^2 + z^3$ i $(1, -1, 2)$; tipset ger $f$ och att gradienten är normal. Bara kedjeregeln på kvadraten och insättning ger lite räkning. Klart lättare än ankarna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Tangentplan till nivåyta och en linje som skär det (Pollux nät)",
+  "kort": "Tangentplan till yta + skär en linje tangentplanet? (berättelse)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\boxed{3x + 7y - 3z = 2}$",
+      "korrekt_md": "$3x + 7y - 3z = 2$",
+      "maskinlasbart": "Eq(3*x + 7*y - 3*z, 2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "under (a), inramat"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "simmar i riktningen $\\boxed{\\bar{v} = \\hat{\\imath} - 2\\hat{\\jmath}}$\n\nkommer fishen att *korsa tangentplanet* och fastna i Pollux' nät!",
+      "korrekt_md": "$\\mathbf{v} = \\mathbf{i} - 2\\mathbf{j} = (1, -2, 0)$. Ja, fisken fastnar: $\\mathbf{N} \\cdot \\mathbf{v} = -11 \\ne 0$, så linjen korsar tangentplanet i $P$.",
+      "maskinlasbart": "[1, -2, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor",
+        "ja-nej"
+      ],
+      "plats_i_losning": "under b), inramat och sista meningen"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten ∇F(P) är normal till nivåytan och ger tangentplanet; i (b) avgör N · v om linjen korsar planet."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. Berättelse (Pollux nät): (a) är ett rutintangentplan till en implicit yta. (b) kräver att linjen parametriseras och att $\\mathbf N \\cdot \\mathbf v \\ne 0$ tolkas som att fisken korsar tangentplanet. Tolkningen är det ovanliga; räkningen är kort. Lättare än maj u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 3
+    }
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Fas 6 (2026-12-19): pdf:en (tenta260312_losn s. 1) har ett foto av sjön Grasmere ovanför uppgiftstexten. Konverteringen har inte med det. Det är en dekorbild som inte behövs för uppgiften."
+    }
+  ]
+}

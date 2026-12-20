@@ -1,0 +1,242 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-01-13_u5",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-01-13",
+  "kurs": "M0055M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Volym genom två integrationsordningar",
+  "kort": "Trippelintegral: volym + nya gränser i annan ordning",
+  "uppgift": {
+    "text_md": "<!-- s. 3 -->\n> **[Figur: området $U$, skivat i $x$-led]** 3D-vy inuti en enhetskub ($0 \\le x, y, z \\le 1$). Området $U$ visas som en stapel av tunna lodräta skivor (vinkelräta mot $x$-axeln). Varje skiva begränsas av $0 \\le y \\le \\sqrt{x}$ och $x \\le z \\le 1$; botten på kroppen följer det lutande planet $z = x$ och sidan följer den paraboliska ytan $y = \\sqrt{x}$. Kroppen smalnar av mot hörnet där $x = z = 1$.\n\nLåt $U$ beteckna det område i $\\mathbb{R}^3$ som definieras av\n\n$$\nU:\\ \\begin{cases} 0 \\le y \\le \\sqrt{x} \\\\ x \\le z \\le 1 \\end{cases}\n$$\n\nFiguren visar en skivning av området i $x$-led.\n\n- (a) Beräkna volymen av området $U$ genom att beräkna integralen (3 p)\n$$\n|U| = \\iiint_U dV.\n$$\n- (b) Bestäm gränserna för variabeln $x$ så att följande olikheter ger en ekvivalent beskrivning av området\n$$\nU:\\ \\begin{cases} 0 \\le z \\le 1 \\\\ 0 \\le y \\le \\sqrt{z} \\\\ * \\le x \\le *. \\end{cases}\n$$\nBeräkna volymen på nytt med de nya integrationsgränserna. (2 p)",
+    "ingress_md": "<!-- s. 3 -->\n> **[Figur: området $U$, skivat i $x$-led]** 3D-vy inuti en enhetskub ($0 \\le x, y, z \\le 1$). Området $U$ visas som en stapel av tunna lodräta skivor (vinkelräta mot $x$-axeln). Varje skiva begränsas av $0 \\le y \\le \\sqrt{x}$ och $x \\le z \\le 1$; botten på kroppen följer det lutande planet $z = x$ och sidan följer den paraboliska ytan $y = \\sqrt{x}$. Kroppen smalnar av mot hörnet där $x = z = 1$.\n\nLåt $U$ beteckna det område i $\\mathbb{R}^3$ som definieras av\n\n$$\nU:\\ \\begin{cases} 0 \\le y \\le \\sqrt{x} \\\\ x \\le z \\le 1 \\end{cases}\n$$\n\nFiguren visar en skivning av området i $x$-led.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna volymen av området $U$ genom att beräkna integralen (3 p)\n$$\n|U| = \\iiint_U dV.\n$$",
+        "poang": 3
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm gränserna för variabeln $x$ så att följande olikheter ger en ekvivalent beskrivning av området\n$$\nU:\\ \\begin{cases} 0 \\le z \\le 1 \\\\ 0 \\le y \\le \\sqrt{z} \\\\ * \\le x \\le *. \\end{cases}\n$$\nBeräkna volymen på nytt med de nya integrationsgränserna. (2 p)",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0055M_260113",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: området $U$, skivat i $x$-led]** 3D-vy inuti en enhetskub ($0 \\le x, y, z \\le 1$). Området $U$ visas som en stapel av tunna lodräta skivor (vinkelräta mot $x$-axeln). Varje skiva begränsas av $0 \\le y \\le \\sqrt{x}$ och $x \\le z \\le 1$; botten på kroppen följer det lutande planet $z = x$ och sidan följer den paraboliska ytan $y = \\sqrt{x}$. Kroppen smalnar av mot hörnet där $x = z = 1$.",
+      "beskrivning_md": "3D-figur inuti enhetskuben ($0 \\le x, y, z \\le 1$, ritad som trådmodell) med axlarna $x$ (åt höger) och $y$ (åt vänster) märkta. Området $U$ visas som en stapel tunna blå skivor vinkelräta mot $x$-axeln; varje skiva är rektangeln $0 \\le y \\le \\sqrt{x}$, $x \\le z \\le 1$. Kroppens botten följer det lutande planet $z = x$, sidan följer den paraboliska ytan $y = \\sqrt{x}$, och kroppen smalnar av mot hörnet där $x = z = 1$.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett ovanifrån; x-axeln åt höger, y-axeln åt vänster."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Enhetskuben som trådmodell.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta linjer",
+            "orientering": null
+          },
+          {
+            "slag": "kropp",
+            "beskrivning": "Området U som en stapel tunna lodräta skivor vinkelräta mot x-axeln; varje skiva är en rektangel 0 ≤ y ≤ √x, x ≤ z ≤ 1.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå skivor med svarta kanter",
+            "orientering": null,
+            "ekvation_md": "$0 \\le y \\le \\sqrt{x},\\ x \\le z \\le 1$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Den paraboliska randen y = √x i kubens översida och nederkanten längs planet z = x.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil, till höger"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil, till vänster"
+          }
+        ],
+        "syns_i_figuren": [
+          "trådmodell av kub",
+          "blå skivor i x-led",
+          "axlarna x och y märkta"
+        ],
+        "harlett": [
+          "ytornas ekvationer (ur texten)"
+        ],
+        "osakert": [
+          "En kort uppåtriktad pil inne i figuren är troligen z-axeln, men den har ingen synlig etikett."
+        ],
+        "kontrollerad_mot": "M0055M_260113 s. 3, övre delen av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0055M_260113",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "saknas",
+    "form": null,
+    "rubrik": "Ingen officiell lösning",
+    "text_md": null,
+    "kallor": []
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": null,
+      "korrekt_md": "$|U| = \\dfrac{4}{15}$",
+      "maskinlasbart": "4/15",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": null
+    },
+    {
+      "del": "b",
+      "officiellt_md": null,
+      "korrekt_md": "$y^2 \\le x \\le z$, och volymen blir på nytt $\\dfrac{4}{15}$.",
+      "maskinlasbart": null,
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "integrationsgranser",
+        "rationellt"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-01-13_u5.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-01-13_u5.py`.\n\nDet finns ingen officiell lösning. Båda ordningarna ger $4/15$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6,
+      1
+    ],
+    "knep": [
+      "byt-integrationsordning"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Trippelintegral för volymen, itererad i två olika ordningar."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": null
+  },
+  "bok": {
+    "adams_md": "15.5, 15.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Volym via trippelintegral. Ange nya gränser i en annan integrationsordning.\n- **Knep:** `byt-integrationsordning`: (b) är en fyll-i-uppgift med $* \\le x \\le *$, där svaret är $y^2 \\le x \\le z$.\n- **Konstruktion:** en figur visar skivningen i $x$-led. Volymen är $\\int_0^1 \\sqrt{x}(1 - x)\\,dx = 4/15$.\n\n- **Adams:** 15.5, 15.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Volymen $\\iiint_U dV$ i given ordning ($\\int_0^1 \\sqrt x(1 - x)\\,dx = \\frac{4}{15}$), och sedan en ny beskrivning med $x$ innerst: $y^2 \\le x \\le z$. Insikten är att läsa av gränserna ur olikheterna (figuren hjälper). Ungefär som okt u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "saknas",
+    "svar_omraknat": "(a) 4/15; (b) y² ≤ x ≤ z, volym 4/15",
+    "svarsform": "rationellt; gränser",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-01-13_u5.md",
+        "sha256": "8a1cae904959f5f6dfed9b3d1b3c971d20c442968303d75b4a5e600817ebe066"
+      },
+      {
+        "fil": "tentor optimerade/M0055M 260113.md",
+        "sha256": "39546260c105b2b9c5c4d6e8b8a8c1bce0df55601beb470bfc27130babb737ca"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,71 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Gränser och volym för en kropp i rummet",
+  "kort": "Trippelintegral: gränser för y + volym",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$-1 \\le y \\le 1$",
+      "korrekt_md": "Största värdet är $y = 1$ och minsta värdet $y = -1$ (alltså $-1 \\le y \\le 1$).",
+      "maskinlasbart": "[1, -1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "intervall"
+      ],
+      "plats_i_losning": "s. 8, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{\\frac{32}{15}} \\text{ v.e.}$",
+      "korrekt_md": "$\\dfrac{32}{15}$ v.e.",
+      "maskinlasbart": "32/15",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 9, första raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Trippelintegral: gränserna i y bestäms ur olikheterna och volymen räknas som itererad integral."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) kräver att $-1 \\le y \\le 1$ härleds ur olikheterna (och att man kontrollerar att den andra olikheten inte begränsar mer). (b) är en itererad trippelintegral med polynom i $y$. Ungefär som okt u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

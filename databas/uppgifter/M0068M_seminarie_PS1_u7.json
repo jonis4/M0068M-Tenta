@@ -1,0 +1,197 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS1_u7",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS1",
+  "kurs": "M0068M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Riktningar för snabbast ökning, minskning och konstant temperatur",
+  "kort": "Gradientens riktning, minus gradienten, ortogonal riktning",
+  "uppgift": {
+    "text_md": "Funktionen\n\n$$\nT(x, y) = 5x^3 - 6xy \\quad [^\\circ\\mathrm{C}]\n$$\n\nbeskriver temperaturen i planet. Temperaturen i punkten $P = (2, 2)$ är $16\\ ^\\circ\\mathrm{C}$.\n\n- (a) I vilken riktning från punkten $P$ ökar temperaturen snabbast?\n- (b) I vilken riktning från punkten $P$ minskar temperaturen snabbast?\n- (c) I vilken riktning från punkten $P$ är temperaturen konstant?\n\n*Obs!* Svara med en riktningsvektor $\\mathbf{v}$.",
+    "ingress_md": "Funktionen\n\n$$\nT(x, y) = 5x^3 - 6xy \\quad [^\\circ\\mathrm{C}]\n$$\n\nbeskriver temperaturen i planet. Temperaturen i punkten $P = (2, 2)$ är $16\\ ^\\circ\\mathrm{C}$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "I vilken riktning från punkten $P$ ökar temperaturen snabbast?",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "I vilken riktning från punkten $P$ minskar temperaturen snabbast?",
+        "poang": null
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "I vilken riktning från punkten $P$ är temperaturen konstant?\n\n*Obs!* Svara med en riktningsvektor $\\mathbf{v}$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS1",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Gradient\n\n$$\n\\nabla T(x, y) = \\begin{pmatrix} 15x^2 - 6y \\\\ -6x \\end{pmatrix}, \\qquad\n\\nabla T(2, 2) = \\begin{pmatrix} 48 \\\\ -12 \\end{pmatrix} = 12\\begin{pmatrix} 4 \\\\ -1 \\end{pmatrix}.\n$$\n\n- (a) $T$ ökar snabbast i gradientens riktning, d v s i riktningen $\\mathbf{v} = 4\\,\\mathbf{i} - \\mathbf{j}$.\n- (b) $T$ avtar snabbast i minus gradientens riktning, d v s i riktningen $\\mathbf{v} = -4\\,\\mathbf{i} + \\mathbf{j}$.\n- (c) $T$ är konstant i en riktning som är ortogonal mot gradienten, t ex $\\mathbf{v} = \\mathbf{i} + 4\\,\\mathbf{j}$ eller $\\mathbf{v} = -\\mathbf{i} - 4\\,\\mathbf{j}$.",
+    "kallor": [
+      {
+        "dokument": "PS1_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{v} = 4\\,\\mathbf{i} - \\mathbf{j}$",
+      "korrekt_md": "$\\mathbf{v} = (4, -1)$",
+      "maskinlasbart": "[4, -1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 2, uppgift 7 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\mathbf{v} = -4\\,\\mathbf{i} + \\mathbf{j}$",
+      "korrekt_md": "$\\mathbf{v} = (-4, 1)$",
+      "maskinlasbart": "[-4, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 2, uppgift 7 (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "t ex $\\mathbf{v} = \\mathbf{i} + 4\\,\\mathbf{j}$ eller $\\mathbf{v} = -\\mathbf{i} - 4\\,\\mathbf{j}$.",
+      "korrekt_md": "$\\mathbf{v} = (1, 4)$ eller $\\mathbf{v} = (-1, -4)$",
+      "maskinlasbart": "[1, 4]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 2, uppgift 7 (c)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS1_u7.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS1_u7.py`.\n\n$\\nabla T(P) = (48, -12)$ och $T(P) = 16$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "riktningsderivata-gradient"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten ger riktningen för snabbast ökning; vinkelrätt mot den är riktningsderivatan noll."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Riktningar för snabbast ökning, snabbast minskning och konstant temperatur.\n- **Konstruktion:** samma struktur som M0055M 2026-01-13 u1 (Pimpinella), men utan berättelse.\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Riktningarna $\\nabla T(2, 2)$, $-\\nabla T(2, 2)$ och en vinkelrät vektor för $T = 5x^3 - 6xy$. En gradient och tre direkta svar; klart lättare än maj u2 (a).",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1,
+      "c": 1
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "(a) (4, -1); (b) (-4, 1); (c) ±(1, 4)",
+    "svarsform": "vektorer",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS1_u7.md",
+        "sha256": "70a6df619b68f3cb77f19e91d1a17dadbac96dc17981b155648e431a853009f2"
+      },
+      {
+        "fil": "Övningar optimerade/PS1.md",
+        "sha256": "e61197a2a87aa3d44496692acbcf962603017d1304a01b3c15a4744b537eb4b5"
+      },
+      {
+        "fil": "Övningar optimerade/PS1_svar.md",
+        "sha256": "a00847a707275bc9f00757c7f65aa1c47fd83fdd2f14a6d8956a0b6122454b2c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

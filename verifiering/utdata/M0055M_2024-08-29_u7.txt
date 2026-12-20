@@ -1,0 +1,2 @@
+(a) div = 1
+(b) summa av fyra sidor = 2/3   (c) sneda sidan = 5/3

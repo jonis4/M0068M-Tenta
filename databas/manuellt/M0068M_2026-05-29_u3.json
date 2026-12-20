@@ -1,0 +1,249 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurva på paraboloid: normal- och tangentvektorer",
+  "uppgift": {
+    "avslutning_fran": "Ingen av vektorerna"
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "vilket innebär att den också ligger på $Y$.",
+      "korrekt_md": "Visat: $x^2 + 4y^2 = 4t^2(\\cos^2 \\pi t + \\sin^2 \\pi t) = 4t^2 = z$ för varje $t$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 7, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\bar{n} = \\nabla f(2, 0, 4) = \\begin{bmatrix} -4 \\\\ 0 \\\\ 1 \\end{bmatrix}$\n\n$\\bar{v} = \\bar{r}'(-1) = \\begin{bmatrix} -2 \\\\ \\pi \\\\ -8 \\end{bmatrix}$",
+      "korrekt_md": "$\\mathbf{n} = (-4, 0, 1)$ och $\\mathbf{v} = (-2, \\pi, -8)$, eller nollskilda multipler av dem. Punkten motsvarar $t = -1$ (inte $t = 1$).",
+      "maskinlasbart": "[[-4, 0, 1], [-2, pi, -8]]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 8, under b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\bar{w} = \\bar{n} \\times \\bar{v} = \\begin{bmatrix} -4 \\\\ 0 \\\\ 1 \\end{bmatrix} \\times \\begin{bmatrix} -2 \\\\ \\pi \\\\ -8 \\end{bmatrix} = \\begin{bmatrix} -\\pi \\\\ -34 \\\\ -4\\pi \\end{bmatrix}$",
+      "korrekt_md": "$\\mathbf{w} = \\mathbf{n} \\times \\mathbf{v} = (-\\pi, -34, -4\\pi)$, eller en nollskild multipel av den.",
+      "maskinlasbart": "[-pi, -34, -4*pi]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 9, under c)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [
+          "b",
+          "c"
+        ],
+        "motivering": "Gradienten är normal till nivåytan z − x² − 4y² = 0; w fås ortogonal mot både n och v."
+      },
+      {
+        "id": "12.1",
+        "roll": "ocksa",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Kurvan som vektorvärd funktion: punkterna på kurvan och tangentvektorn r′(t)."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Två skalstreck på x-axeln, det andra märkt 2.",
+          "vy": "Snett ovanifrån: z uppåt, y åt höger, x snett nedåt vänster (mot betraktaren)."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Uppåtöppen skål (elliptisk paraboloid) Y med spetsen i origo, avskuren upptill med en ellips.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön, heldragen; några vågräta nivålinjer och en skrafferad fläck till höger",
+            "orientering": null,
+            "ekvation_md": "$z = x^2 + 4y^2$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "P på skålens vänstra sida, markerad med en ring.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ring",
+            "orientering": null,
+            "koordinater": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "n̄ från P snett nedåt vänster.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "mörk, pilspets",
+            "orientering": null,
+            "koordinater": [
+              -4,
+              0,
+              1
+            ]
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "v̄ från P nedåt (något åt höger).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "mörk, pilspets",
+            "orientering": null,
+            "koordinater": [
+              -2,
+              3.14159,
+              -8
+            ]
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "w̄ från P åt vänster.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd, pilspets",
+            "orientering": null,
+            "koordinater": [
+              -3.14159,
+              -34,
+              -12.566
+            ]
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Röda rätvinkelmarkeringar vid P mellan vektorerna.",
+            "exakthet": "ungefarlig",
+            "stil": "röd",
+            "orientering": null
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Två långa linjer som går ut åt höger från skålens högra kant.",
+            "exakthet": "ungefarlig",
+            "stil": "grön",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z",
+            "placering": "z-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "Y",
+            "placering": "till höger om skålen, med pil"
+          },
+          {
+            "text": "γ",
+            "placering": "ovanför P"
+          },
+          {
+            "text": "P",
+            "placering": "till höger om punkten, med pil"
+          },
+          {
+            "text": "n̄",
+            "placering": "vid n-vektorns spets"
+          },
+          {
+            "text": "v̄",
+            "placering": "vid v-vektorns spets"
+          },
+          {
+            "text": "w̄",
+            "placering": "vid w-vektorns spets, rött"
+          },
+          {
+            "text": "2",
+            "placering": "vid x-axeln"
+          },
+          {
+            "text": "c)",
+            "placering": "uppe till vänster"
+          }
+        ],
+        "syns_i_figuren": [
+          "skål med tre vektorer från P, w röd",
+          "rätvinkelmarkeringar"
+        ],
+        "harlett": [
+          "vektorernas koordinater (ur lösningen)",
+          "att skålen är z = x² + 4y²"
+        ],
+        "osakert": [
+          "Kurvan γ syns inte tydligt; etiketten γ står vid P men kurvans förlopp går inte att följa.",
+          "Vad de två långa linjerna till höger och den skrafferade fläcken föreställer framgår inte (kanske tangentplanet)."
+        ],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 88.9,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 2,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Ankare 17 av 18 (lättast = 1), kriteriesumma 7/10. (a) är rutin (trigonometriska ettan). (b) innehåller uppgiftens fälla: punkten svarar mot $t = -1$, inte $t = 1$, och $\\mathbf r'(t)$ kräver produktregeln. (c) kräver insikten att $\\mathbf n \\times \\mathbf v$ ger en tangentvektor till ytan som är vinkelrät mot $\\mathbf v$. Kurva på yta är ovanligare än standarduppgifterna.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 4,
+      "c": 3
+    }
+  }
+}

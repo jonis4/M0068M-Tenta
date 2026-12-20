@@ -1,0 +1,395 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-08-28_u7",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-08-28",
+  "kurs": "M0055M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Divergens och flöde ut ur en tetraeder (Gauss sats)",
+  "kort": "Divergens + flöde ut ur tetraeder med Gauss sats",
+  "uppgift": {
+    "text_md": "> **[Figur]** En enhetskub (trådmodell) med den skuggade kroppen $U$ inritad – tetraedern med hörn i $(0,0,0)$, $(0,0,1)$, $(1,0,1)$ och $(0,1,1)$ (följer av olikheterna nedan).\n\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = 2(x + y)e^z\\,\\mathbf{i} + 3(y + z)e^z\\,\\mathbf{j} + 4e^{x+y}\\,\\mathbf{k}.\n$$\n\n- (a) Beräkna divergensen av $\\mathbf{F}$. (1 p)\n- (b) Bestäm flödet av $\\mathbf{F}$ ut ur området (se figur) (4 p)\n$$\nU:\\ x + y \\le z \\le 1,\\ x \\ge 0,\\ y \\ge 0.\n$$",
+    "ingress_md": "> **[Figur]** En enhetskub (trådmodell) med den skuggade kroppen $U$ inritad – tetraedern med hörn i $(0,0,0)$, $(0,0,1)$, $(1,0,1)$ och $(0,1,1)$ (följer av olikheterna nedan).\n\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = 2(x + y)e^z\\,\\mathbf{i} + 3(y + z)e^z\\,\\mathbf{j} + 4e^{x+y}\\,\\mathbf{k}.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna divergensen av $\\mathbf{F}$. (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm flödet av $\\mathbf{F}$ ut ur området (se figur) (4 p)\n$$\nU:\\ x + y \\le z \\le 1,\\ x \\ge 0,\\ y \\ge 0.\n$$",
+        "poang": 4
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250828_losn",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** En enhetskub (trådmodell) med den skuggade kroppen $U$ inritad – tetraedern med hörn i $(0,0,0)$, $(0,0,1)$, $(1,0,1)$ och $(0,1,1)$ (följer av olikheterna nedan).",
+      "beskrivning_md": "En enhetskub ritad som trådmodell (bara kanterna) med den blå tetraedern $U$ inuti: $U$ har hörnen $(0, 0, 0)$, $(0, 0, 1)$, $(1, 0, 1)$ och $(0, 1, 1)$, alltså ett hörn i kubens nedre hörn och tre i kubens översida. De fyra hörnen är markerade med prickar. Figuren har inga axlar eller etiketter; hörnens koordinater följer av olikheterna i texten.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett från sidan och ovanifrån; inga axlar."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Enhetskuben som trådmodell (bara kanterna).",
+            "exakthet": "ungefarlig",
+            "stil": "svarta linjer",
+            "orientering": null
+          },
+          {
+            "slag": "kropp",
+            "beskrivning": "Tetraedern U inne i kuben, med ett hörn i kubens nedre hörn (origo) och tre i kubens översida.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, halvgenomskinlig",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Tetraederns fyra hörn.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta prickar",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "trådmodell av en kub",
+          "blå tetraeder med fyra markerade hörn",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur olikheterna i texten)"
+        ],
+        "osakert": [
+          "Figuren har inga axlar, så vilket hörn som är origo framgår bara av texten."
+        ],
+        "kontrollerad_mot": "tenta250828_losn.pdf s. 3, sidan som bild (100 och 110 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250828_losn",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Tvärsnittet $T(z)$: triangeln i $xy$-planet under linjen $x + y = z$ (jämfört med $x + y = 1$).",
+      "beskrivning_md": "Tvärsnittet $T(z)$: triangeln i $xy$-planet under linjen $x + y = z$ (jämfört med $x + y = 1$).",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Tvärsnittet T(z): triangeln i första kvadranten under linjen x + y = z, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "skraffering",
+            "orientering": null,
+            "ekvation_md": "$x, y \\ge 0,\\ x + y \\le z$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjen x + y = z.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svart",
+            "orientering": null
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjen x + y = 1, längre ut.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "streckad",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "T(z)",
+            "placering": "till vänster, med pil mot triangeln"
+          },
+          {
+            "text": "x + y = 1",
+            "placering": "uppe till höger"
+          },
+          {
+            "text": "x + y = z",
+            "placering": "till höger"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "liten skrafferad triangel innanför en större streckad"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250828_losn.pdf s. 11, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250828_losn",
+        "sidor": "11"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 11 -->\n$\\bar{F}(x, y, z) = 2(x + y)e^z\\hat{\\imath} + 3(y + z)e^z\\hat{\\jmath} + 4e^{x+y}\\hat{\\jmath}$\n\n> **[Anm. vid konvertering]** Skrivfel i originalet: den sista enhetsvektorn är skriven \"$\\hat{\\jmath}$\" men ska vara $\\hat{k}$. Divergensberäkningen nedan deriverar $4e^{x+y}$ med avseende på $z$. Se `analys/avvikelser.md` AV-12.\n\n**(a)**\n\n$$\n\\nabla \\cdot \\bar{F} = \\frac{\\partial}{\\partial x}\\left( 2(x + y)e^z \\right) + \\frac{\\partial}{\\partial y}\\left( 3(y + z)e^z \\right) + \\frac{\\partial}{\\partial z}\\left( 4e^{x+y} \\right) = 2e^z + 3e^z + 0 = 5e^z\n$$\n\n**(b)** $U$ är en tetraeder. \"Flödet ut ur $U$\" betyder flödet av $\\bar{F}$ genom tetraederns fyra väggar orienterade så att enhetsnormalen pekar bort från $U$. Tetraederns väggar utgör randen $\\partial U$ till området $U$. Enligt Gauss sats – den s k \"divergenssatsen\" gäller\n\n$$\n\\text{Sökt flöde} = \\iint_{\\partial U} \\bar{F} \\cdot \\hat{N}\\, dS \\overset{\\text{Gauss}}{=} \\iiint_U \\underbrace{\\nabla \\cdot \\bar{F}}_{\\text{divergensen}}\\, dV\n\\overset{(a)}{=} 5\\iiint_U e^z\\, dV\n\\qquad \\left[ U:\\ \\begin{cases} x, y \\ge 0 \\\\ x + y \\le z \\le 1 \\end{cases} \\iff \\begin{cases} 0 \\le z \\le 1 \\\\ \\underbrace{x, y \\ge 0,\\ x + y \\le z}_{T(z)} \\end{cases} \\right]\n$$\n\n> **[Handritad figur]** Tvärsnittet $T(z)$: triangeln i $xy$-planet under linjen $x + y = z$ (jämfört med $x + y = 1$).\n\n$$\n\\begin{aligned}\n&= 5\\int_0^1 \\left( \\iint_{T(z)} e^z\\, dx\\, dy \\right) dz = 5\\int_0^1 e^z\\underbrace{|T(z)|}_{\\text{area av en triangel}}\\, dz = 5\\int_0^1 e^z \\cdot \\frac{z^2}{2}\\, dz \\\\\n&= \\frac{5}{2}\\int_0^1 z^2 e^z\\, dz = \\frac{5}{2}\\left( \\Big[ z^2 e^z \\Big]_{z=0}^{1} - \\int_0^1 2z \\cdot e^z\\, dz \\right) \\\\\n&= \\frac{5}{2}\\left( e - 2\\left( \\Big[ z \\cdot e^z \\Big]_{z=0}^{1} - \\int_0^1 1 \\cdot e^z\\, dz \\right) \\right) = \\frac{5}{2}\\left( e - 2\\left( e - \\Big[ e^z \\Big]_{z=0}^{1} \\right) \\right) \\\\\n&= \\frac{5}{2}\\left( e - 2e + 2(e - 1) \\right) = \\underline{\\underline{\\frac{5(e - 2)}{2}}}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250828_losn",
+        "sidor": "11"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$2e^z + 3e^z + 0 = 5e^z$",
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = 5e^z$",
+      "maskinlasbart": "5*exp(z)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 11, (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{\\underline{\\frac{5(e - 2)}{2}}}$",
+      "korrekt_md": "$\\dfrac{5(e - 2)}{2}$",
+      "maskinlasbart": "5*(E - 2)/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 11, (b), sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-08-28_u7.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-08-28_u7.py`.\n\n(b) räknas som summan av flödet genom tetraederns **fyra** sidor, utan Gauss sats. Resultatet är $5e/2 - 5$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "gauss-sats",
+      "trippelintegral"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "skivning-tvarsnitt"
+    ],
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Gauss sats: flödet ut ur tetraedern är volymintegralen av 5e^z."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Divergensen räknas uttryckligen."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymintegralen räknas med skivor i z-led (triangulära tvärsnitt med arean z²/2)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "15.5, 17.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Divergens, och flöde ut ur en tetraeder med Gauss sats.\n- **Knep:** `div-dodar-fula-komponenter` ($4e^{x+y}$ försvinner). `skivning-tvarsnitt`: triangeln $T(z)$ har arean $z^2/2$.\n- **Konstruktion:** $\\iiint e^z$ kräver partiell integration två gånger. Svaret är $5(e - 2)/2$.\n\n- **Adams:** 15.5, 17.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-03-13_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-01-13_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Divergensen $5e^z$ och flödet ut ur tetraedern med Gauss sats. Ytan är redan sluten, så ingen bit behöver läggas till eller dras ifrån; volymintegralen räknas med triangulära tvärsnitt ($z^2/2$) och två partiella integrationer. Lättare än okt u4 och maj u6, där ytan måste slutas.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-12",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-12): där står $\\bar F = \\ldots + 4e^{x+y}\\hat{\\jmath}$; bör vara $\\hat{k}$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\nabla \\cdot \\mathbf{F} = 5e^z$; (b) Flöde $= \\frac{5(e-2)}{2}$",
+    "svar_omraknat": "(a) 5eᶻ; (b) 5(e - 2)/2",
+    "svarsform": "uttryck med e",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "7a",
+        "svar_md": "$\\nabla \\cdot \\mathbf{F} = 5e^z$",
+        "kalla": "tentor optimerade/tenta250828_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7b",
+        "svar_md": "Flöde $= \\frac{5(e-2)}{2}$",
+        "kalla": "tentor optimerade/tenta250828_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-08-28_u7.md",
+        "sha256": "3a6d45168d3dcd2c21dba05911a56a5c33935cd4802dfd8c5ae85ca9bf42c173"
+      },
+      {
+        "fil": "tentor optimerade/tenta250828_losn.md",
+        "sha256": "2e8aee85110aa30faaca8c3d144f7dfd0d9870ac9929fce9038ddb1d63e13844"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

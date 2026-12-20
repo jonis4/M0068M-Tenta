@@ -1,0 +1,2 @@
+(a) div = z
+(b) direkt flöde = -4*pi*exp(-2) + 4*pi ~ 10.865697288008628

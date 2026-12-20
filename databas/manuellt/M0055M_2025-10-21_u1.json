@@ -1,0 +1,70 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-10-21, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Gradient och riktningar med riktningsderivata noll",
+  "kort": "Gradient + två riktningar med riktningsderivata noll",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\begin{pmatrix} 0 \\\\ 1 \\\\ -1/2 \\end{pmatrix}$",
+      "korrekt_md": "$\\nabla f(2, 0, 1) = \\left(0, 1, -\\tfrac12\\right)$",
+      "maskinlasbart": "[0, 1, -1/2]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 5, svar 1 (a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\mathbf{v}_1 = \\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}, \\qquad \\mathbf{v}_2 = \\begin{pmatrix} 0 \\\\ 1 \\\\ 2 \\end{pmatrix}.$",
+      "korrekt_md": "Till exempel $\\mathbf{v}_1 = (1, 0, 0)$ och $\\mathbf{v}_2 = (0, 1, 2)$; varje par linjärt oberoende vektorer vinkelräta mot $\\nabla f(P) = \\left(0, 1, -\\tfrac12\\right)$ duger.",
+      "maskinlasbart": "[[1, 0, 0], [0, 1, 2]]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 5, svar 1 (b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradient; riktningsderivatan är noll i riktningar vinkelräta mot gradienten."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Gradienten av $\\frac{e^{xy}}{1 + z^2}$ i $P = (2, 0, 1)$ (kvotregeln), och två linjärt oberoende riktningar vinkelräta mot den. Insikten är att riktningsderivatan är noll precis vinkelrätt mot gradienten; fällan är att de två riktningarna måste vara oberoende. Ungefär som maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2026-01-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Area och integral av y över en triangel",
+  "kort": "Dubbelintegral över triangel (area + ∬y dA)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": null,
+      "korrekt_md": "$2$",
+      "maskinlasbart": "2",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": null
+    },
+    {
+      "del": "b",
+      "officiellt_md": null,
+      "korrekt_md": "$2$",
+      "maskinlasbart": "2",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererade dubbelintegraler över triangeln (i y-led delad vid x = 0, eller i x-led)."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck eller koordinater."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, fylld.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå fyllning, svarta kanter",
+            "orientering": null,
+            "ekvation_md": "$|x| \\le y \\le \\frac{x + 4}{3}$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "T",
+            "placering": "i triangeln, till höger om y-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå triangel med spetsen i origo",
+          "sidorna längs y = −x och y = x, den övre sidan svagt stigande"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur olikheten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0055M_260113 s. 2, övre delen av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med den blå triangeln $T$. Ett hörn ligger i origo, ett uppe till vänster i andra kvadranten och ett längre upp till höger i första kvadranten. Sidorna från origo följer $y = -x$ och $y = x$, och den övre sidan är en svagt stigande linje. Hörnens koordinater är inte utskrivna; ur olikheten följer att de är $(0, 0)$, $(-1, 1)$ och $(2, 2)$."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Triangeln $|x| \\le y \\le \\frac{x + 4}{3}$ med hörnen $(0, 0)$, $(-1, 1)$ och $(2, 2)$: absolutbeloppet kräver uppdelning vid $x = 0$ (eller $x$-integration först). Arean och $\\iint y\\,dA$ är polynomintegraler. Ungefär som okt u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

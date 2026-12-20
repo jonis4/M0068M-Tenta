@@ -1,0 +1,79 @@
+{
+  "_om": "Fas 6: vad som gjorts med varje FYND i verktyg/fas6/visuellt/ och verktyg/fas6/granskning/. Agenternas resultatfiler ändras inte. Nyckel: '<mapp>:<uppgifts-id>'. atgard: rattat (databasen ändrad, i fas 4-skripten), anmarkning (intern anmärkning tillagd, inget annat ändrat), motiverat (ingen ändring, skälet står i text), beslut (en fråga F1–F5 avgjord 2026-12-19; Jonatan: \"gör va du tror passar bäst\", se Beslut i PROGRESS.md). sammanstall.py kräver exakt en rad per FYND.",
+  "visuellt:M0055M_2025-01-14_u7": {
+    "atgard": "anmarkning",
+    "text": "Originalet har \"del del\", konverteringen har rättat det tyst. Intern anmärkning (Fas 6) tillagd. Uppgiftstexten står kvar som i den konverterade källan."
+  },
+  "visuellt:M0055M_2025-03-13_u1": {
+    "atgard": "rattat",
+    "text": "officiellt_md för b har nu hela ledet med (7, −6, 4) · (1/3)(2, −2, 1) = 10. Ändrat i verktyg/fas4/M0055M_2025-03-13.py (00:12, efter agentens rapport)."
+  },
+  "visuellt:M0055M_2026-03-12_u6": {
+    "atgard": "motiverat",
+    "text": "\"(1,8; 1)\" står i den konverterade källan och kopieras ordagrant till text_md, ingress_md och figurankaret. Rätt värde (9/4, 3/4) finns i beskrivning_md och i korrekt_md för a, och felet är dokumenterat i anmärkningen från fas 4."
+  },
+  "visuellt:M0068M_seminarie_PS1_u1": {
+    "atgard": "rattat",
+    "text": "Beslut F1: figuren är beskriven mot pdf-sidan (110 och 250 dpi) och tillagd i figurer[] som u1 med ankare null. Anmärkningen säger att den saknas i konverteringen."
+  },
+  "visuellt:M0068M_seminarie_PS4_u5": {
+    "atgard": "anmarkning",
+    "text": "\"(5 p)\" är kvar från M0055M 2025-05-28 u6. Seminarieuppgifter har ingen poäng, så poang står kvar som null. Intern anmärkning (Fas 6) tillagd."
+  },
+  "granskning:AI_A_u3": {
+    "atgard": "rattat",
+    "text": "Beslut F2: 15.4 gäller nu bara (a) (jacobian); 15.6 tillagt för (b) (z innerst, sedan cylindriska koordinater)."
+  },
+  "granskning:AI_A_u4": {
+    "atgard": "rattat",
+    "text": "Beslut F2: 15.4 ersatt med 15.6."
+  },
+  "granskning:AI_B_u4": {
+    "atgard": "rattat",
+    "text": "Beslut F2: 15.4 ersatt med 15.6."
+  },
+  "granskning:M0055M_2024-01-09_u4": {
+    "atgard": "motiverat",
+    "text": "Beslut F4: ingen 15.4. Variabelbytet antyds bara i en kommentar och genomförs inte, och ett också-kapitel kräver att metoden används i källan."
+  },
+  "granskning:M0055M_2024-10-23_u7": {
+    "atgard": "rattat",
+    "text": "(a) officiellt_md var avklippt vid en sidmarkering; nu tre utdrag: meningen, formeln och \"förutsatt att …\". (b) intern anmärkning (Fas 6) om att delintegralerna står i omvänd ordning (13π/192 och 9π/64, omräknat med sympy). Summan 5π/24 är rätt, så status stammer och inget AV-nummer."
+  },
+  "granskning:M0055M_2025-03-13_u1": {
+    "atgard": "rattat",
+    "text": "Samma som visuellt:M0055M_2025-03-13_u1: officiellt_md för b har nu hela ledet."
+  },
+  "granskning:M0055M_2025-03-13_u7": {
+    "atgard": "motiverat",
+    "text": "Beslut F4: 16.6 står kvar som huvud. Flöde räknas direkt både i (b) och för den tillagda ytan i (c); Gauss sats (17.4) används bara i (c)."
+  },
+  "granskning:M0055M_2025-05-28_u5": {
+    "atgard": "rattat",
+    "text": "15.7 borttaget (ren volym, praxisregeln). Kvar: 15.5 huvud."
+  },
+  "granskning:M0055M_2025-08-28_u3": {
+    "atgard": "rattat",
+    "text": "korrekt_md för b har nu definitionen u = e^x cos y, v = e^x sin y."
+  },
+  "granskning:M0068M_2026-08-27_u1": {
+    "atgard": "rattat",
+    "text": "Beslut F3: huvudkapitlet är metoden: 15.4 huvud, 15.2 också. kapitel_kursverktyget står kvar ordagrant."
+  },
+  "granskning:M0068M_2026-08-27_u3": {
+    "atgard": "rattat",
+    "text": "Kapitelmotiveringen för 15.2 säger nu 1 ≤ x ≤ 4/y."
+  },
+  "granskning:M0068M_2026-08-27_u5": {
+    "atgard": "rattat",
+    "text": "Beslut F3: 17.3 huvud för (b), 16.4 också för (b). kapitel_kursverktyget står kvar ordagrant."
+  },
+  "granskning:M0068M_seminarie_PS1_u2": {
+    "atgard": "rattat",
+    "text": "Beslut F4: 8.2 (Parametric Curves) i stället för 12.3, eftersom kurvan är plan. Figuren är tillagd enligt F1."
+  },
+  "granskning:M0068M_seminarie_PS3a_u7": {
+    "atgard": "motiverat",
+    "text": "Beslut F4: ingen 15.1. Symmetriargument används i många uppgifter och får inget eget kapitel, precis som andra allmänna egenskaper hos integralen."
+  }
+}

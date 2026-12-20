@@ -1,0 +1,199 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "Adams-avsnitt. De med i_kursverktyget=true är kopierade ur kursverktygets kurs.json (id, titel, modul); övriga är avsnitt som uppgifterna hänvisar till, med titel ur Boken.md.",
+  "kalla": "C:/Users/jonat/Desktop/M0068m/Sida/kurs.json (läst 2026-12-18) och kallmaterial/Boken.md",
+  "poster": [
+    {
+      "id": "13.1",
+      "titel": "Functions of Several Variables",
+      "modul": "m1",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "8.2",
+      "titel": "Parametric Curves",
+      "modul": "m1",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "12.1",
+      "titel": "Vector Functions of One Variable",
+      "modul": "m1",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "12.3",
+      "titel": "Curves and Parametrizations",
+      "modul": "m1",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "13.2",
+      "titel": "Limits and Continuity",
+      "modul": "m1",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "13.3",
+      "titel": "Partial Derivatives",
+      "modul": "m1",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "13.4",
+      "titel": "Higher-Order Derivatives",
+      "modul": "m1",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "13.5",
+      "titel": "The Chain Rule",
+      "modul": "m1",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "13.6",
+      "titel": "Linear Approximations, Differentiability, and Differentials",
+      "modul": "m1",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "13.7",
+      "titel": "Gradients and Directional Derivatives",
+      "modul": "m1",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "13.9",
+      "titel": "Taylor's Formula, Taylor Series, and Approximations",
+      "modul": "m2",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "14.1",
+      "titel": "Extreme Values",
+      "modul": "m2",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "14.2",
+      "titel": "Extreme Values of Functions Defined on Restricted Domains",
+      "modul": "m2",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "14.3",
+      "titel": "Lagrange Multipliers",
+      "modul": "m2",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "15.1",
+      "titel": "Double Integrals",
+      "modul": "m3",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "15.2",
+      "titel": "Iteration of Double Integrals in Cartesian Coordinates",
+      "modul": "m3",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "15.3",
+      "titel": "Improper Integrals and a Mean-Value Theorem",
+      "modul": "m3",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "15.4",
+      "titel": "Double Integrals in Polar Coordinates",
+      "modul": "m3",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "15.5",
+      "titel": "Triple Integrals",
+      "modul": "m3",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "15.6",
+      "titel": "Change of Variables in Triple Integrals",
+      "modul": "m3",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "16.1",
+      "titel": "Vector and Scalar Fields",
+      "modul": "m4",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "16.2",
+      "titel": "Conservative Fields",
+      "modul": "m4",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "16.3",
+      "titel": "Line Integrals",
+      "modul": "m4",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "16.4",
+      "titel": "Line Integrals of Vector Fields",
+      "modul": "m4",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "17.3",
+      "titel": "Green's Theorem in the Plane",
+      "modul": "m4",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "16.5",
+      "titel": "Surfaces and Surface Integrals",
+      "modul": "m5",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "16.6",
+      "titel": "Oriented Surfaces and Flux Integrals",
+      "modul": "m5",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "17.1",
+      "titel": "Gradient, Divergence, and Curl",
+      "modul": "m5",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "17.2",
+      "titel": "Some Identities Involving Grad, Div, and Curl",
+      "modul": "m5",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "17.4",
+      "titel": "The Divergence Theorem in 3-Space",
+      "modul": "m5",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "17.5",
+      "titel": "Stokes's Theorem",
+      "modul": "m5",
+      "i_kursverktyget": true
+    },
+    {
+      "id": "15.7",
+      "titel": "Applications of Multiple Integrals",
+      "modul": null,
+      "i_kursverktyget": false
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+start (-1, 0)  slut (1, 2)
+direkt numeriskt = 8.38905609893065  jfr e^2 + 1 = 8.389056098930649

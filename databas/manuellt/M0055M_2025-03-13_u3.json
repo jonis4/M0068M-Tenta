@@ -1,0 +1,55 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-03-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde av $x^2$ på en sned ellips",
+  "kort": "Lagrange: extremvärden på en ellips",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_{\\max} = f(2\\sqrt{2}, -3/\\sqrt{2}) = f(-2\\sqrt{2}, 3/\\sqrt{2}) = 8$\n\n$f_{\\min} = f(0, \\pm 5/\\sqrt{2}) = 0$",
+      "korrekt_md": "Största värdet $8$ antas i $\\left(2\\sqrt2, -\\tfrac{3}{\\sqrt2}\\right)$ och $\\left(-2\\sqrt2, \\tfrac{3}{\\sqrt2}\\right)$; minsta värdet $0$ antas i $\\left(0, \\pm\\tfrac{5}{\\sqrt2}\\right)$.",
+      "maskinlasbart": "[8, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, svar 3"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor med Lagranges metod."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Lagrange med bivillkoret $17x^2 + 12xy + 8y^2 = 100$: systemet kräver att $\\lambda$ elimineras och ger fallet $x = 0$ plus en andragradsekvation, med fyra punkter att jämföra. Mer räkning än randgenomsökningen i maj u1 och okt u1.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

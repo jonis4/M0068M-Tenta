@@ -1,0 +1,473 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "uppgift.schema.json",
+  "title": "Uppgift",
+  "description": "En uppgift (med eventuella deluppgifter) ur en tenta, ett problemseminarium eller en AI-genererad tenta. En fil per uppgift: databas/uppgifter/<id>.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaversion", "id", "kategori", "tillfalle", "kurs", "nummer", "alternativ_till", "poang",
+    "titel", "kort", "uppgift", "figurer", "losning", "svar", "verifiering", "klassificering",
+    "forfattare", "bok", "analys_md", "kopia", "relationer", "svarighet", "ai", "anmarkningar",
+    "osakert", "forra_analysen", "proveniens", "att_gora"
+  ],
+  "properties": {
+    "schemaversion": { "const": 1 },
+    "id": { "$ref": "gemensamt.schema.json#/$defs/uppgifts_id", "x-ursprung": "harledd" },
+    "kategori": { "$ref": "gemensamt.schema.json#/$defs/kategori", "x-ursprung": "harledd" },
+    "tillfalle": { "$ref": "gemensamt.schema.json#/$defs/tillfalle_id", "x-ursprung": "harledd" },
+    "kurs": {
+      "enum": ["M0068M", "M0055M", "M0072M"],
+      "description": "Kursen uppgiften hör till. Seminarierna och AI-tentorna räknas till M0068M.",
+      "x-ursprung": "harledd"
+    },
+    "nummer": { "type": "integer", "minimum": 1, "x-ursprung": "kalla" },
+    "alternativ_till": {
+      "description": "Id för den uppgift som den här ersätter för en viss kurskod (M0072M-alternativet), annars null.",
+      "anyOf": [{ "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" }, { "type": "null" }],
+      "x-ursprung": "kalla"
+    },
+    "poang": {
+      "description": "Uppgiftens totalpoäng enligt originalet. null för seminarieuppgifter (ingen poäng) och när poängen är OSÄKER (se 'osakert').",
+      "anyOf": [{ "type": "integer", "minimum": 1 }, { "type": "null" }],
+      "x-ursprung": "kalla"
+    },
+    "titel": { "anyOf": [{ "type": "string", "minLength": 3 }, { "type": "null" }], "description": "Kort rubrik för listvyer. null tills den är satt (fas 4).", "x-ursprung": "harledd" },
+    "kort": {
+      "anyOf": [{ "type": "string", "minLength": 3 }, { "type": "null" }],
+      "description": "En rad i samma stil som kursverktygets kurs.json, t.ex. 'Flöde genom kon (Gauss sats)'. För Thomas uppgifter ordagrant ur kurs.json.",
+      "x-ursprung": "harledd"
+    },
+
+    "uppgift": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text_md", "ingress_md", "deluppgifter", "avslutning_md", "kallor"],
+      "properties": {
+        "text_md": {
+          "$ref": "gemensamt.schema.json#/$defs/md",
+          "description": "HELA uppgiftstexten ordagrant, inklusive sidmarkörer (<!-- s. N -->), figurrader och [Anm. vid konvertering]. Kanonisk: ingress + deluppgifter + avslutning ska sättas ihop till exakt denna text.",
+          "x-ursprung": "kalla"
+        },
+        "ingress_md": {
+          "$ref": "gemensamt.schema.json#/$defs/md_eller_null",
+          "description": "Text före första deluppgiften. null om uppgiften saknar deluppgifter.",
+          "x-ursprung": "harledd"
+        },
+        "deluppgifter": {
+          "type": "array",
+          "x-ursprung": "harledd",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["del", "markor", "text_md", "poang"],
+            "properties": {
+              "del": { "type": "string", "pattern": "^[a-h]$", "description": "Bokstaven som den ska visas (vid numreringsfel i originalet: den rätta bokstaven, se 'markor' och anmarkningar)." },
+              "markor": { "type": "string", "description": "Markören ordagrant som i text_md, t.ex. '- (a) ' eller '**a)** '." },
+              "text_md": { "$ref": "gemensamt.schema.json#/$defs/md", "description": "Delens text ordagrant, utan markören." },
+              "poang": { "anyOf": [{ "type": "integer", "minimum": 0 }, { "type": "null" }] }
+            }
+          }
+        },
+        "avslutning_md": {
+          "$ref": "gemensamt.schema.json#/$defs/md_eller_null",
+          "description": "Text efter sista deluppgiften som gäller hela uppgiften (t.ex. en *Ledning:*). Oftast null.",
+          "x-ursprung": "harledd"
+        },
+        "kallor": {
+          "type": "array", "minItems": 1,
+          "items": { "$ref": "gemensamt.schema.json#/$defs/kallhanvisning" },
+          "description": "Alla källfiler där uppgiften står. Den första är huvudkällan.",
+          "x-ursprung": "kalla"
+        }
+      }
+    },
+
+    "figurer": {
+      "type": "array",
+      "description": "Varje figur i uppgiften och i lösningen. 'ankare' är figurradens text ordagrant i text_md, så att sidan kan byta ut den. ankare = null betyder att figuren finns i pdf:en men saknas i den konverterade texten (beslut F1 2026-12-19); sidan visar den då efter texten.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "plats", "del", "ankare", "beskrivning_md", "rekonstruktion", "kalla", "kritisk", "status"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^(u|l)\\d+$", "description": "u1, u2 … i uppgiften, l1, l2 … i lösningen." },
+          "plats": { "enum": ["uppgift", "losning"] },
+          "del": { "$ref": "gemensamt.schema.json#/$defs/del" },
+          "ankare": { "type": ["string", "null"], "x-ursprung": "kalla", "description": "Figurraden ordagrant, eller null för en figur som konverteringen saknar (då krävs källsida och färdig beskrivning)." },
+          "beskrivning_md": { "$ref": "gemensamt.schema.json#/$defs/md", "x-ursprung": "harledd" },
+          "rekonstruktion": {
+            "description": "Strukturerad beskrivning för att kunna rita figuren igen (fas 4b). null tills den är gjord.",
+            "anyOf": [{ "$ref": "#/$defs/rekonstruktion" }, { "type": "null" }],
+            "x-ursprung": "harledd"
+          },
+          "kalla": { "$ref": "gemensamt.schema.json#/$defs/kallhanvisning" },
+          "kritisk": { "type": "boolean", "description": "true om figuren avgör svaret (orientering, gränser, skärningar) och därför kontrolleras extra." },
+          "status": { "enum": ["att_gora", "beskriven", "kontrollerad"] }
+        }
+      }
+    },
+
+    "losning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["typ", "form", "text_md", "kallor", "rubrik"],
+      "properties": {
+        "typ": { "enum": ["officiell", "endast-svar", "svar-och-skisser", "ai-genererad", "saknas"], "x-ursprung": "kalla" },
+        "form": { "enum": ["handskriven", "maskinskriven", null], "x-ursprung": "kalla" },
+        "rubrik": { "type": "string", "description": "Hur sidan ska kalla lösningen, t.ex. 'Officiell lösning (handskriven)' eller 'AI-lösningsförslag'." },
+        "text_md": {
+          "$ref": "gemensamt.schema.json#/$defs/md_eller_null",
+          "description": "Lösningen ordagrant, inklusive fel i originalet och [Anm. vid konvertering]. null om lösning saknas.",
+          "x-ursprung": "kalla"
+        },
+        "kallor": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/kallhanvisning" }, "x-ursprung": "kalla" }
+      }
+    },
+
+    "svar": {
+      "type": "array",
+      "minItems": 0,
+      "description": "Ett svar per deluppgift (del = bokstav), eller ett svar för hela uppgiften (del = null).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["del", "officiellt_md", "korrekt_md", "maskinlasbart", "status", "avvikelser", "svarsform", "plats_i_losning"],
+        "properties": {
+          "del": { "$ref": "gemensamt.schema.json#/$defs/del" },
+          "officiellt_md": {
+            "$ref": "gemensamt.schema.json#/$defs/md_eller_null",
+            "description": "Svaret som det står i den officiella lösningen, ordagrant. null om det saknas.",
+            "x-ursprung": "kalla"
+          },
+          "korrekt_md": {
+            "$ref": "gemensamt.schema.json#/$defs/md",
+            "description": "Svaret som sidan visar som facit. = officiellt när status är 'stammer', annars det omräknade (se avvikelser).",
+            "x-ursprung": "harledd"
+          },
+          "maskinlasbart": {
+            "anyOf": [{ "type": "string" }, { "type": "null" }],
+            "description": "sympy-uttryck för automatisk jämförelse, t.ex. '162*pi/5'. null om svaret inte är ett uttryck (ord, punkter med typ …).",
+            "x-ursprung": "harledd"
+          },
+          "status": {
+            "enum": ["stammer", "avviker", "endast-omraknat", "ej-verifierbar"],
+            "description": "stammer: officiellt = omräknat. avviker: officiellt svar är fel (avvikelser anger AV-nr). endast-omraknat: officiellt svar saknas. ej-verifierbar: essä/bevis/rita.",
+            "x-ursprung": "harledd"
+          },
+          "avvikelser": { "type": "array", "items": { "type": "string", "pattern": "^AV-\\d+$" } },
+          "svarsform": { "type": "array", "items": { "type": "string" }, "description": "Id:n i taxonomi/svarsformer.json." },
+          "plats_i_losning": {
+            "anyOf": [{ "type": "string" }, { "type": "null" }],
+            "description": "Var i lösningen svaret står, t.ex. 's. 11, sista raden' eller '> **Svar:** under (b)'.",
+            "x-ursprung": "harledd"
+          }
+        }
+      }
+    },
+
+    "verifiering": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["skript", "metod_md", "utdata", "kord"],
+      "properties": {
+        "skript": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "Sökväg relativt projektroten." },
+        "metod_md": { "$ref": "gemensamt.schema.json#/$defs/md_eller_null", "x-ursprung": "harledd" },
+        "utdata": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "Sparad utdata från senaste körningen (fas 6)." },
+        "kord": { "anyOf": [{ "$ref": "gemensamt.schema.json#/$defs/datum" }, { "type": "null" }] }
+      }
+    },
+
+    "klassificering": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["uppgiftstyper", "kursplanmoment", "knep", "kapitel", "kapitel_kursverktyget"],
+      "properties": {
+        "uppgiftstyper": { "type": "array", "items": { "type": "string" }, "x-ursprung": "bedomning" },
+        "kursplanmoment": { "type": "array", "items": { "type": "integer", "minimum": 1, "maximum": 9 }, "x-ursprung": "bedomning" },
+        "knep": { "type": "array", "items": { "type": "string" }, "x-ursprung": "bedomning" },
+        "kapitel": {
+          "type": "array",
+          "description": "Adams-avsnitt (kapitel) som uppgiften hör till (beslut 9). Exakt ett med roll 'huvud' (utom M0072M-essäfrågan).",
+          "x-ursprung": "bedomning",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "roll", "delar", "motivering"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^\\d{1,2}\\.\\d{1,2}$", "description": "Id i taxonomi/kapitel.json." },
+              "roll": { "enum": ["huvud", "ocksa"] },
+              "delar": { "type": "array", "items": { "type": "string", "pattern": "^[a-h]$" }, "description": "Deluppgifter som kapitlet gäller. Tom = hela uppgiften." },
+              "motivering": { "type": "string", "minLength": 5 }
+            }
+          }
+        },
+        "kapitel_kursverktyget": {
+          "anyOf": [{ "type": "array", "items": { "type": "string" } }, { "type": "null" }],
+          "description": "Bara Thomas tentor: kapitlen som de står i kursverktygets kurs.json (tentor[].uppgifter[].kapitel), ordagrant. null för övriga.",
+          "x-ursprung": "kalla"
+        }
+      }
+    },
+
+    "forfattare": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["uppgift", "losning"],
+      "properties": {
+        "uppgift": { "$ref": "#/$defs/forfattarbedomning" },
+        "losning": { "anyOf": [{ "$ref": "#/$defs/forfattarbedomning" }, { "type": "null" }] }
+      }
+    },
+
+    "bok": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["adams_md", "koppling"],
+      "properties": {
+        "adams_md": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "Hänvisningen till Adams ordagrant ur förra analysen.", "x-ursprung": "bedomning" },
+        "koppling": { "enum": ["identisk", "modifierad", "liknande-ide", "ingen-hittad", null], "x-ursprung": "bedomning" }
+      }
+    },
+
+    "analys_md": {
+      "$ref": "gemensamt.schema.json#/$defs/md_eller_null",
+      "description": "Avsnittet Analys ur förra projektets uppgiftsfil (uppgiftstyp, knep, konstruktion). Bedömningstext, inte källtext.",
+      "x-ursprung": "bedomning"
+    },
+
+    "kopia": {
+      "description": "Satt när uppgiften är en kopia av, eller har kopierats till, en annan uppgift. Nämns synligt på sidan (beslut 6).",
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["av", "kopierad_till", "grad", "not_md"],
+          "properties": {
+            "av": { "anyOf": [{ "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" }, { "type": "null" }] },
+            "kopierad_till": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" } },
+            "grad": { "enum": ["ordagrann", "ordagrann-med-tillagg", "samma-uppgift-omformulerad"] },
+            "not_md": { "$ref": "gemensamt.schema.json#/$defs/md" }
+          }
+        },
+        { "type": "null" }
+      ],
+      "x-ursprung": "harledd"
+    },
+
+    "relationer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["liknar"],
+      "properties": {
+        "liknar": {
+          "type": "array",
+          "description": "Varianter och uppgifter med samma mall (ur analys/inbordes-likheter.md och, för AI, motiveringen).",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "typ", "not_md"],
+            "properties": {
+              "id": { "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" },
+              "typ": { "enum": ["samma-mall", "samma-objekt", "variant", "ai-belagg", "liknande-ide"], "description": "samma-mall/samma-objekt/variant enligt analys/inbordes-likheter.md; ai-belagg = verklig uppgift som en AI-uppgifts motivering hänvisar till." },
+              "not_md": { "$ref": "gemensamt.schema.json#/$defs/md_eller_null" }
+            }
+          }
+        }
+      },
+      "x-ursprung": "bedomning"
+    },
+
+    "svarighet": {
+      "description": "Relativ svårighetsgrad förankrad i Thomas tentauppgifter (fas 5). null tills den är bedömd.",
+      "anyOf": [{ "$ref": "#/$defs/svarighet" }, { "type": "null" }],
+      "x-ursprung": "bedomning"
+    },
+
+    "ai": {
+      "description": "Bara för kategori ai-genererad, annars null.",
+      "anyOf": [{ "$ref": "#/$defs/ai" }, { "type": "null" }]
+    },
+
+    "anmarkningar": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/anmarkning" } },
+    "osakert": { "$ref": "gemensamt.schema.json#/$defs/osakert" },
+
+    "forra_analysen": {
+      "description": "Svarsuppgifter ur förra projektet och ur källornas snabbsvarstabeller, ordagrant, som underlag för fas 4. Ersätts inte av svar[] utan finns kvar för spårbarhet.",
+      "x-ursprung": "kalla",
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["svar_officiellt", "svar_omraknat", "svarsform", "verifiering", "snabbsvar"],
+          "properties": {
+            "svar_officiellt": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+            "svar_omraknat": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+            "svarsform": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+            "verifiering": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+            "snabbsvar": {
+              "type": "array",
+              "items": {
+                "type": "object", "additionalProperties": false, "required": ["etikett", "svar_md", "kalla"],
+                "properties": { "etikett": { "type": "string" }, "svar_md": { "type": "string" }, "kalla": { "type": "string" } }
+              }
+            },
+            "motiveringens_svar_md": { "type": "string", "description": "Bara AI: kolumnen 'Svar' i motivering.md." }
+          }
+        },
+        { "type": "null" }
+      ]
+    },
+
+    "proveniens": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kallfiler", "importerad"],
+      "properties": {
+        "kallfiler": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["fil", "sha256"],
+            "properties": { "fil": { "type": "string", "description": "Sökväg relativt kallmaterial/." }, "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" } }
+          }
+        },
+        "importerad": { "$ref": "gemensamt.schema.json#/$defs/datum" }
+      }
+    },
+
+    "att_gora": {
+      "type": "array",
+      "description": "Fält som ännu inte är ifyllda. Räknas fram av importen (och kontrolleras av valideringen), skrivs aldrig för hand. Måste vara tom innan export.",
+      "items": { "type": "string" }
+    }
+  },
+
+  "$defs": {
+    "forfattarbedomning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["person", "sakerhet", "not"],
+      "properties": {
+        "person": { "type": "string", "description": "Id i personer.json." },
+        "sakerhet": { "$ref": "gemensamt.schema.json#/$defs/sakerhet" },
+        "not": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "T.ex. 'trolig' eller 'sammanställare'." }
+      },
+      "x-ursprung": "bedomning"
+    },
+
+    "rekonstruktion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["typ", "koordinatsystem", "objekt", "etiketter", "syns_i_figuren", "harlett", "osakert"],
+      "properties": {
+        "typ": { "enum": ["2d", "3d", "foto", "nivakurvor", "skiss"] },
+        "koordinatsystem": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "axlar": { "type": "array", "items": { "type": "string" }, "description": "T.ex. ['x', 'y'] eller ['x', 'y', 'z']." },
+                "axlar_syns": { "type": "boolean" },
+                "intervall": { "type": "object", "description": "Ungefärligt synligt område per axel, t.ex. {\"x\": [-1, 4]}." },
+                "skalstreck": { "type": "string", "description": "Vilka skalstreck och siffror som syns, ordagrant." },
+                "vy": { "type": "string", "description": "För 3D: vilken axel som pekar mot betraktaren, perspektiv." }
+              }
+            },
+            { "type": "null" }
+          ]
+        },
+        "objekt": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["slag", "beskrivning"],
+            "properties": {
+              "slag": { "enum": ["kurva", "yta", "omrade", "kropp", "punkt", "vektor", "pil", "linje", "stracka", "text", "ovrigt"] },
+              "beskrivning": { "type": "string" },
+              "ekvation_md": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+              "koordinater": { "description": "Exakta eller ungefärliga koordinater." },
+              "exakthet": { "enum": ["exakt-i-figuren", "exakt-ur-texten", "ungefarlig"] },
+              "stil": { "type": "string", "description": "Heldragen/streckad, skuggad/skrafferad, färg (bara om den finns i originalet), pilspets." },
+              "orientering": { "anyOf": [{ "type": "string" }, { "type": "null" }] }
+            }
+          }
+        },
+        "etiketter": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["text", "placering"],
+            "properties": { "text": { "type": "string", "description": "Ordagrant." }, "placering": { "type": "string" } }
+          }
+        },
+        "syns_i_figuren": { "type": "array", "items": { "type": "string" }, "description": "Påståenden som går att se direkt i figuren." },
+        "harlett": { "type": "array", "items": { "type": "string" }, "description": "Påståenden som bara följer av texten eller räkningen (inte syns)." },
+        "osakert": { "type": "array", "items": { "type": "string" } },
+        "kontrollerad_mot": { "type": "string", "description": "T.ex. 'pdf s. 4, 150 dpi, 2027-01-02'." }
+      }
+    },
+
+    "svarighet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["niva", "percentil_mot_stromberg", "jamfort_med", "kriterier", "motivering_md", "sakerhet", "bedomd", "ej_bedomd_skal"],
+      "properties": {
+        "niva": { "anyOf": [{ "type": "integer", "minimum": 1, "maximum": 5 }, { "type": "null" }], "description": "1–5, 3 = typisk uppgift från Thomas tentor. null om ej bedömbar." },
+        "percentil_mot_stromberg": { "anyOf": [{ "type": "number", "minimum": 0, "maximum": 100 }, { "type": "null" }], "description": "Andel av Thomas 18 uppgifter som är lättare." },
+        "jamfort_med": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["id", "relation"],
+            "properties": { "id": { "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" }, "relation": { "enum": ["lattare", "ungefar-som", "svarare"] } }
+          }
+        },
+        "kriterier": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "steg": { "type": "integer", "minimum": 0, "maximum": 2 },
+            "rakning": { "type": "integer", "minimum": 0, "maximum": 2 },
+            "insikt": { "type": "integer", "minimum": 0, "maximum": 2 },
+            "fallor": { "type": "integer", "minimum": 0, "maximum": 2 },
+            "ovanlighet": { "type": "integer", "minimum": 0, "maximum": 2 }
+          }
+        },
+        "per_del": { "type": "object", "description": "Valfritt: nivå per deluppgift, t.ex. {\"a\": 2, \"b\": 4}." },
+        "motivering_md": { "$ref": "gemensamt.schema.json#/$defs/md" },
+        "sakerhet": { "$ref": "gemensamt.schema.json#/$defs/sakerhet" },
+        "bedomd": { "$ref": "gemensamt.schema.json#/$defs/datum" },
+        "ej_bedomd_skal": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "Satt när niva är null, t.ex. för M0072M-essäfrågan." }
+      }
+    },
+
+    "ai": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["genererad", "modell", "belagg", "avvikande", "mall_och_belagg_md", "knep_md", "motivering_md", "andringar", "kontrollskript", "inte_riktig_tenta"],
+      "properties": {
+        "genererad": { "$ref": "gemensamt.schema.json#/$defs/datum" },
+        "modell": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "Vilken AI som genererade uppgiften, om känt." },
+        "belagg": {
+          "type": "array",
+          "description": "Verkliga uppgifter som motiveringens kolumn 'Mall och belägg' hänvisar till (utlästa ur cellen; vad hänvisningen betyder står i mall_och_belagg_md).",
+          "items": { "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" }
+        },
+        "avvikande": { "type": "boolean", "description": "true = tentans medvetet 'avvikande' uppgift (ett moment Strömberg inte tentat)." },
+        "mall_och_belagg_md": { "$ref": "gemensamt.schema.json#/$defs/md", "description": "Kolumnen 'Mall och belägg' ur motivering.md, ordagrant." },
+        "knep_md": { "$ref": "gemensamt.schema.json#/$defs/md", "description": "Kolumnen 'Knep' ur motivering.md, ordagrant." },
+        "motivering_md": { "$ref": "gemensamt.schema.json#/$defs/md_eller_null", "description": "Övriga stycken i motivering.md som gäller just denna uppgift, ordagrant." },
+        "andringar": {
+          "type": "array",
+          "description": "Ändringar under genereringen som gäller uppgiften, ordagrant ur motiveringens ändringslogg eller förra projektets PROGRESS.md.",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["kalla", "text_md"],
+            "properties": { "kalla": { "type": "string" }, "text_md": { "type": "string" } }
+          }
+        },
+        "kontrollskript": { "type": "string" },
+        "inte_riktig_tenta": { "const": true }
+      }
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS5_u1",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS5",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Divergensen av tre vektorfält",
+  "kort": "Beräkna divergens (tre fält)",
+  "uppgift": {
+    "text_md": "Beräkna divergensen $\\nabla \\cdot \\mathbf{F}$ av vektorfältet.\n\n- (a) $\\mathbf{F}(x, y, z) = 2xz\\,\\mathbf{i} - 3yx\\,\\mathbf{j} + zy\\,\\mathbf{k}$\n- (b) $\\mathbf{F}(x, y, z) = e^x\\cos y\\,\\mathbf{i} - e^x\\sin y\\,\\mathbf{j} + ze^x\\,\\mathbf{k}$\n- (c) $\\mathbf{F}(x, y, z) = ye^z\\,\\mathbf{i} + \\dfrac{ye^z}{x^2 + e^z}\\,\\mathbf{j} - \\ln(x^2 + e^z)\\,\\mathbf{k}$",
+    "ingress_md": "Beräkna divergensen $\\nabla \\cdot \\mathbf{F}$ av vektorfältet.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "$\\mathbf{F}(x, y, z) = 2xz\\,\\mathbf{i} - 3yx\\,\\mathbf{j} + zy\\,\\mathbf{k}$",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "$\\mathbf{F}(x, y, z) = e^x\\cos y\\,\\mathbf{i} - e^x\\sin y\\,\\mathbf{j} + ze^x\\,\\mathbf{k}$",
+        "poang": null
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "$\\mathbf{F}(x, y, z) = ye^z\\,\\mathbf{i} + \\dfrac{ye^z}{x^2 + e^z}\\,\\mathbf{j} - \\ln(x^2 + e^z)\\,\\mathbf{k}$",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS5",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 1:** Vi ska beräkna divergensen $\\nabla \\cdot \\mathbf{F}$ för tre givna vektorfält.\n\nFör vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} F_1(x, y, z) \\\\ F_2(x, y, z) \\\\ F_3(x, y, z) \\end{pmatrix}\n$$\n\när divergensen\n\n$$\n\\nabla \\cdot \\mathbf{F} = \\frac{\\partial F_1}{\\partial x} + \\frac{\\partial F_2}{\\partial y} + \\frac{\\partial F_3}{\\partial z}.\n$$\n\n**(a)** Vi börjar med vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} 2xz \\\\ -3yx \\\\ zy \\end{pmatrix},\n$$\n\nför vilket\n\n$$\n\\begin{aligned}\nF_1(x, y, z) &= 2xz, & F_2(x, y, z) &= -3yx, & F_3(x, y, z) &= zy, \\\\\n\\frac{\\partial F_1}{\\partial x}(x, y, z) &= 2z, & \\frac{\\partial F_2}{\\partial y}(x, y, z) &= -3x, & \\frac{\\partial F_3}{\\partial z}(x, y, z) &= y.\n\\end{aligned}\n$$\n\nAlltså är\n\n$$\n\\nabla \\cdot \\mathbf{F} = 2z - 3x + y.\n$$\n\n> **Svar:** $\\nabla \\cdot \\mathbf{F} = 2z - 3x + y$.\n\n**(b)** Vi betraktar nu vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} e^x\\cos(y) \\\\ -e^x\\sin(y) \\\\ ze^x \\end{pmatrix}.\n$$\n\n<!-- ark 3 H -->\nDe partiella derivatorna som ingår i divergensen är\n\n$$\n\\frac{\\partial F_1}{\\partial x}(x, y, z) = e^x\\cos(y), \\qquad\n\\frac{\\partial F_2}{\\partial y}(x, y, z) = -e^x\\cos(y),\n$$\n\noch\n\n$$\n\\frac{\\partial F_3}{\\partial z}(x, y, z) = e^x.\n$$\n\nAlltså får vi\n\n$$\n\\nabla \\cdot \\mathbf{F} = e^x\\cos(y) - e^x\\cos(y) + e^x = e^x.\n$$\n\n> **Svar:** $\\nabla \\cdot \\mathbf{F} = e^x$.\n\n**(c)** Vi betraktar nu vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} ye^z \\\\ \\frac{ye^z}{x^2 + e^z} \\\\ -\\ln(x^2 + e^z) \\end{pmatrix}.\n$$\n\nDe partiella derivatorna som ingår i divergensen är\n\n$$\n\\frac{\\partial F_1}{\\partial x}(x, y, z) = 0, \\qquad\n\\frac{\\partial F_2}{\\partial y}(x, y, z) = \\frac{e^z}{x^2 + e^z},\n$$\n\noch\n\n$$\n\\frac{\\partial F_3}{\\partial z}(x, y, z) = -\\frac{e^z}{x^2 + e^z}.\n$$\n\nAlltså får vi\n\n$$\n\\nabla \\cdot \\mathbf{F} = 0 + \\frac{e^z}{x^2 + e^z} - \\frac{e^z}{x^2 + e^z} = 0.\n$$\n\n> **Svar:** $\\nabla \\cdot \\mathbf{F} = 0$.",
+    "kallor": [
+      {
+        "dokument": "PS5_sammanfattning",
+        "sidor": "ark 3"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\nabla \\cdot \\mathbf{F} = 2z - 3x + y$",
+      "korrekt_md": "$2z - 3x + y$",
+      "maskinlasbart": "2*z - 3*x + y",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "ark 3, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\nabla \\cdot \\mathbf{F} = e^x$",
+      "korrekt_md": "$e^x$",
+      "maskinlasbart": "exp(x)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "ark 3, Svar under (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\nabla \\cdot \\mathbf{F} = 0$",
+      "korrekt_md": "$0$",
+      "maskinlasbart": "0",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "ark 3, Svar under (c)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS5_u1.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS5_u1.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "annat"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "17.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Divergensen räknas uttryckligen."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "17.1: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** `annat`: divergens av tre fält.\n- **Konstruktion:** (a) är samma fält som PS4 u1e.\n\n- **Adams:** 17.1: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_seminarie_PS4_u1",
+        "typ": "samma-objekt",
+        "not_md": "$\\mathbf F = 2xz\\,\\mathbf i - 3yx\\,\\mathbf j + zy\\,\\mathbf k$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 0/10. Divergensen av tre fält; bara tre partiella derivator per fält ((c) med en kvot och $\\ln$). Ren definitionsövning; klart lättare än alla ankare.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1,
+      "c": 1
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "(a) 2z - 3x + y; (b) eˣ; (c) 0",
+    "svarsform": "uttryck",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS5_u1.md",
+        "sha256": "f135a9f638ed2bec803574df2afea492cca00b847a81ca41dc17eb3e8fab22fc"
+      },
+      {
+        "fil": "Övningar optimerade/PS5.md",
+        "sha256": "7645d3f42d8d2734ed7ccc7b85716be9970319d7175ee15005210c0bad31aa9b"
+      },
+      {
+        "fil": "Övningar optimerade/PS5; sammanfattning, uppgifter och svar [2-on-1].md",
+        "sha256": "47bb8da71a400ce4d611e17db187b390fc8a79597adfd8733badf45a27bcdc4c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,239 @@
+{
+  "schemaversion": 1,
+  "id": "AI_A_u2",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_A",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största riktningsderivata och klassificering av kritiska punkter",
+  "kort": "Största riktningsderivata + kritiska punkter",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\nf(x, y) = x^3 - 3x^2 + 3xy - y^2.\n$$\n\n**a)** Vilken enhetsvektor $\\mathbf{u}$ ger det största värdet hos riktningsderivatan $D_{\\mathbf{u}} f(2, 1)$? Ange också detta största värde. (2p)\n\n**b)** Bestäm och klassificera samtliga kritiska punkter till $f$. (3p)",
+    "ingress_md": "Låt\n\n$$\nf(x, y) = x^3 - 3x^2 + 3xy - y^2.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Vilken enhetsvektor $\\mathbf{u}$ ger det största värdet hos riktningsderivatan $D_{\\mathbf{u}} f(2, 1)$? Ange också detta största värde. (2p)\n",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Bestäm och klassificera samtliga kritiska punkter till $f$. (3p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_A",
+        "sidor": null,
+        "not": "### Uppgift 2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "$$\n\\begin{aligned}\nf_1 &= 3x^2 - 6x + 3y & &\\to\\quad f_{11} = 6x - 6, \\quad f_{12} = 3 \\\\\nf_2 &= 3x - 2y & &\\to\\quad f_{22} = -2\n\\end{aligned}\n$$\n\n**a)**\n\n$$\n\\nabla f(2, 1) = \\begin{bmatrix} 12 - 12 + 3 \\\\ 6 - 2 \\end{bmatrix} = \\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}\n$$\n\nFör enhetsvektorer $\\mathbf{u}$ är $D_{\\mathbf{u}} f(2, 1) = \\nabla f(2, 1) \\cdot \\mathbf{u}$. Det största värdet fås i gradientens riktning:\n\n$$\n\\mathbf{u} = \\frac{1}{\\lVert \\nabla f(2, 1) \\rVert}\\nabla f(2, 1) = \\frac{1}{5}\\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix},\n$$\n\noch detta största värde är $\\lVert \\nabla f(2, 1) \\rVert = 5$.\n\n**b) Kritiska punkter**\n\n$$\n\\nabla f = \\begin{bmatrix} 0 \\\\ 0 \\end{bmatrix}\n\\iff\n\\begin{cases} y = \\tfrac{3}{2}x \\\\ 3x^2 - 6x + \\tfrac{9}{2}x = 0 \\end{cases}\n\\iff\n\\begin{cases} y = \\tfrac{3}{2}x \\\\ 3x\\left( x - \\tfrac12 \\right) = 0 \\end{cases}\n$$\n\nalltså $(x, y) = (0, 0)$ eller $(x, y) = \\left( \\tfrac12, \\tfrac34 \\right)$.\n\n**$(x, y) = (0, 0)$:** $f_{11} = -6$, $f_{12} = 3$, $f_{22} = -2$.\n\n$$\n\\begin{aligned}\nQ(h, k) &= -6h^2 + 6hk - 2k^2 = -6(h^2 - hk) - 2k^2 \\\\\n&= -6\\left( \\left( h - \\tfrac{k}{2} \\right)^2 - \\tfrac{k^2}{4} \\right) - 2k^2 \\\\\n&= \\underbrace{-6\\left( h - \\tfrac{k}{2} \\right)^2}_{-} \\underbrace{- \\tfrac12 k^2}_{-}\n\\end{aligned}\n$$\n\n$Q$ är negativt definit, så $(0, 0)$ är en lokal maxpunkt ($f(0, 0) = 0$).\n\n**$(x, y) = \\left( \\tfrac12, \\tfrac34 \\right)$:** $f_{11} = -3$, $f_{12} = 3$, $f_{22} = -2$.\n\n$$\n\\begin{aligned}\nQ(h, k) &= -3h^2 + 6hk - 2k^2 = -3(h^2 - 2hk) - 2k^2 \\\\\n&= \\underbrace{-3(h - k)^2}_{-} + \\underbrace{k^2}_{+}\n\\end{aligned}\n$$\n\n$Q$ är indefinit ($Q(1, 0) = -3 < 0$ medan $Q(1, 1) = 1 > 0$), så $\\left( \\tfrac12, \\tfrac34 \\right)$ är en sadelpunkt.",
+    "kallor": [
+      {
+        "dokument": "losning_A",
+        "sidor": null,
+        "not": "## Uppgift 2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{u} = \\frac{1}{\\lVert \\nabla f(2, 1) \\rVert}\\nabla f(2, 1) = \\frac{1}{5}\\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}$\n\noch detta största värde är $\\lVert \\nabla f(2, 1) \\rVert = 5$.",
+      "korrekt_md": "$\\mathbf{u} = \\tfrac15(3, 4)$; det största värdet är $5$.",
+      "maskinlasbart": "[[3/5, 4/5], 5]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "enhetsvektor",
+        "heltal"
+      ],
+      "plats_i_losning": "Uppgift 2 a), sista meningen"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$Q$ är negativt definit, så $(0, 0)$ är en lokal maxpunkt ($f(0, 0) = 0$).\n\n$Q$ är indefinit ($Q(1, 0) = -3 < 0$ medan $Q(1, 1) = 1 > 0$), så $\\left( \\tfrac12, \\tfrac34 \\right)$ är en sadelpunkt.",
+      "korrekt_md": "$(0, 0)$ är en lokal maximipunkt och $\\left(\\tfrac12, \\tfrac34\\right)$ är en sadelpunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "Uppgift 2 b), sista meningarna"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_A.py",
+    "metod_md": "Kontrollskriptet för tenta A räknar gradienten och dess längd 5 i (2, 1), och klassificerar de kritiska punkterna med hessianens egenvärden i stället för kvadratkomplettering: (0, 0) lokalt max, (1/2, 3/4) sadelpunkt (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "riktningsderivata-gradient",
+      "kritiska-punkter-klassificering"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "pythagoreisk-gradient",
+      "kvadratkomplettering-Q"
+    ],
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kritiska punkter och klassificering med kvadratisk form."
+      },
+      {
+        "id": "13.7",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Riktningsderivatan är störst i gradientens riktning."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u2, okt u2 (samma mall och poäng 2 + 3)"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u2, okt u2 (samma mall och poäng 2 + 3)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. (a) gradienten $\\nabla f(2, 1) = (3, 4)$ ger riktningen $\\frac15(3, 4)$ och värdet 5. (b) $y = \\frac32 x$ ger två kritiska punkter, som klassificeras med hessianen. Ren mall, som maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-05-29_u2",
+      "M0068M_2026-10-20_u2"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "maj u2, okt u2 (samma mall och poäng 2 + 3)",
+    "knep_md": "`pythagoreisk-gradient` $(3, 4)$, `kvadratkomplettering-Q`",
+    "motivering_md": null,
+    "andringar": [],
+    "kontrollskript": "verifiering/ai/kontroll_A.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "2a",
+        "svar_md": "$\\mathbf{u} = \\frac{1}{5}(3, 4)$, största värdet $5$",
+        "kalla": "genererade-tentor/losning_A.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2b",
+        "svar_md": "$(0, 0)$ lokal maxpunkt, $(\\frac12, \\frac34)$ sadelpunkt",
+        "kalla": "genererade-tentor/losning_A.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "5; max $(0,0)$, sadel $(\\frac12, \\frac34)$"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_A.md",
+        "sha256": "7191a883fd5805bc5720a5223579bdf0389a7764b94d1d2dddd2462a6192cfdd"
+      },
+      {
+        "fil": "genererade-tentor/losning_A.md",
+        "sha256": "506aa2c35dfec5a337a1b53a0641077095ce1fda9749ad1e4600df63072c6909"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

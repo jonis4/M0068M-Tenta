@@ -1,0 +1,64 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta A, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på en halv ellipsskiva",
+  "kort": "Max/min på halv ellipsskiva (kritisk punkt + randen)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Det största värdet är $f(\\pm 2, 0) = 16$, det minsta är $f(0, 3) = -9$.",
+      "korrekt_md": "Största värdet är $f(\\pm 2, 0) = 16$ och minsta värdet är $f(0, 3) = -9$.",
+      "maskinlasbart": "[16, -9]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "Uppgift 1, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i två delar."
+      }
+    ],
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta A parametriserar ellipsbågen i stället för att sätta in bivillkoret, och kontrollerar dessutom med ett numeriskt rutnät. Båda ger max 16 och min −9 (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Max och min av $4x^2 + y^2 - 6y$ på den halva ellipsskivan: en inre kritisk punkt $(0, 3)$, ellipsbågen (där $4x^2 = 16 - y^2$ ger en funktion av $y$) och sträckan $y = 0$. Samma mall och omfång som maj u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

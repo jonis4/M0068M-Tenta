@@ -1,0 +1,189 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-08-29_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-08-29",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 4,
+  "titel": "Kritiska punkter till $2x^3 + y^2 - 6xy$",
+  "kort": "Bestäm och klassificera kritiska punkter",
+  "uppgift": {
+    "text_md": "Bestäm och klassificera samtliga kritiska punkter till\n\n$$\nf(x, y) = 2x^3 + y^2 - 6xy.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240829_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$f(x, y) = 2x^3 + y^2 - 6xy$. Kritiska punkter fås av\n\n$$\n\\begin{cases} f_x = 6x^2 - 6y = 0 \\\\ f_y = 2y - 6x = 0 \\end{cases}\n\\iff\n\\begin{cases} x^2 = y \\\\ \\boxed{y = 3x} \\end{cases}\n\\implies x^2 = 3x \\implies x^2 - 3x = 0 \\implies \\boxed{x = 0} \\text{ eller } \\boxed{x = 3}\n$$\n\n<!-- s. 6 -->\nFunktionen har två k.p. $(0, 0)$ och $(3, 9)$. Andra ordningens derivator ges av\n\n$$\nD^2 f(x, y) = \\begin{pmatrix} f_{xx} & f_{xy} \\\\ f_{yx} & f_{yy} \\end{pmatrix} = \\begin{pmatrix} 12x & -6 \\\\ -6 & 2 \\end{pmatrix}\n$$\n\nKlassificering av $(0, 0)$:\n\n$$\nD^2 f(0, 0) = \\begin{pmatrix} 0 & -6 \\\\ -6 & 2 \\end{pmatrix} \\implies \\text{Kvadratisk form}\n$$\n\n$$\n\\begin{aligned}\nQ(h, k) &= 0 \\cdot h^2 - 12hk + 2k^2 = 2(-6hk + k^2) \\\\\n&= 2\\underbrace{\\left( (3h - k)^2 - 9h^2 \\right)}_{\\text{växlar tecken}} \\implies \\text{sadelpunkt}\n\\end{aligned}\n$$\n\nKlassificering av $(3, 9)$:\n\n$$\n\\begin{aligned}\nD^2 f(3, 9) = \\begin{pmatrix} 36 & -6 \\\\ -6 & 2 \\end{pmatrix} \\implies Q(h, k) &= 36h^2 - 12hk + 2k^2 \\\\\n&= 36h^2 + 2(3h - k)^2 - 18h^2 = \\underbrace{18h^2 + 2(3h - k)^2}_{\\text{positivt definit}}\n\\end{aligned}\n$$\n\n$\\implies$ lok. min.\n\n> **Svar:** $(0, 0)$ sadelpunkt, $(3, 9)$ lok. min.",
+    "kallor": [
+      {
+        "dokument": "tenta240829_losn",
+        "sidor": "5–6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$(0, 0)$ sadelpunkt, $(3, 9)$ lok. min.",
+      "korrekt_md": "$(0, 0)$ är en sadelpunkt och $(3, 9)$ är en lokal minimipunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 6, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-08-29_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-08-29_u2.py`.\n\nKlassificeringen görs med egenvärden.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kritiska-punkter-klassificering"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "kvadratkomplettering-Q"
+    ],
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter klassificeras med den kvadratiska formen (kvadratkomplettering)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "14.1 övn. 3 (s. 777): f = x³ + y³ - 3xy",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kritiska punkter till $2x^3 + y^2 - 6xy$.\n- **Knep:** `kvadratkomplettering-Q`, till exempel $Q = 2((3h - k)^2 - 9h^2)$.\n- **Konstruktion:** $(0, 0)$ är en sadel och $(3, 9)$ ett lokalt min.\n\n- **Adams:** 14.1 övn. 3 (s. 777): f = x³ + y³ - 3xy, alltså `liknande-ide`. Kubiskt polynom med $xy$-term. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-05-28_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-01-14_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-10-21_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-01-13_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Kritiska punkter till ett tredjegradspolynom: två punkter, och i $(0,0)$ är $f_{xx} = 0$, så klassificeringen kräver kvadratkomplettering av $Q = -12hk + 2k^2$. Samma typ och arbetsmängd som maj u2 (b).",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$(0,0)$ sadelpunkt, $(3,9)$ lokalt min",
+    "svar_omraknat": "(0, 0) sadel, (3, 9) lokalt min",
+    "svarsform": "punkter med typ",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2",
+        "svar_md": "$(0,0)$ sadelpunkt, $(3,9)$ lokalt min",
+        "kalla": "tentor optimerade/tenta240829_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-08-29_u2.md",
+        "sha256": "ec549059f81faacbcf0c4b4a00a89f0a262ce840ef9243a8df064d59e1b95d27"
+      },
+      {
+        "fil": "tentor optimerade/tenta240829_losn.md",
+        "sha256": "d2548abebe51d210147f55112ad6cef75d40ddd0defb56873d676f3459086c6e"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

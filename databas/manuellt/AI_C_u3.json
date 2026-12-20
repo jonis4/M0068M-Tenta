@@ -1,0 +1,99 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta C, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral under en hyperbel och trippelintegral mellan två paraboloider",
+  "kort": "Välj integrationsordning + trippelintegral med symmetri",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\left[ \\frac{x^2}{2} \\right]_1^2 = \\frac32$",
+      "korrekt_md": "$\\dfrac32$",
+      "maskinlasbart": "3/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "Uppgift 3 a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$8 \\cdot 2\\pi \\cdot \\left[ 2r^2 - \\frac{r^4}{4} \\right]_0^2 = 64\\pi$",
+      "korrekt_md": "$64\\pi$",
+      "maskinlasbart": "64*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 3 b), sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Itererad dubbelintegral där y ska integreras först."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Trippelintegralen itereras med z innerst; den udda termen ger noll av symmetri."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Efter z-integrationen räknas resten i cylindriska koordinater över projektionen; beslut F2 2026-12-19."
+      }
+    ],
+    "uppgiftstyper": [
+      "dubbelintegral",
+      "trippelintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      6
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta C räknar (a) numeriskt och (b) numeriskt med den udda termen kvar. Båda stämmer (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. (a) $\\iint x^2\\sin(xy)\\,dA$ under hyperbeln $xy = \\frac{\\pi}{2}$: med $y$ innerst går det direkt (resultatet $\\frac32$), men den som väljer fel ordning fastnar. (b) mellan två paraboloider, där $x^3e^{yz}$ försvinner av symmetri och $z$ ger en polär integral. Lättare än aug u3, där ordningen måste bytas.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3
+    }
+  }
+}

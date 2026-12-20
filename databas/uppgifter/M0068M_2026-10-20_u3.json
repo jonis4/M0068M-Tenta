@@ -1,0 +1,233 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-10-20_u3",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-10-20",
+  "kurs": "M0068M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Dubbelintegral mellan linje och parabel och trippelintegral under plan",
+  "kort": "Dubbelintegral + trippelintegral",
+  "uppgift": {
+    "text_md": "Beräkna följande integraler:\n\n**a) dubbelintegralen**\n\n$$\n\\iint_\\Omega (3 + xy^2)\\, dA\n$$\n\ndär $\\Omega$ är området mellan kurvorna $y = 2x$ och $y = x^2$ i $xy$-planet;\n\n**b) trippelintegralen**\n\n$$\n\\iiint_D \\left( 4z + \\sin(xy^2) \\right) dV\n$$\n\ndär\n\n$$\nD:\\ x^2 + y^2 \\le z \\le 1.\n$$",
+    "ingress_md": "Beräkna följande integraler:\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a) ",
+        "text_md": "dubbelintegralen**\n\n$$\n\\iint_\\Omega (3 + xy^2)\\, dA\n$$\n\ndär $\\Omega$ är området mellan kurvorna $y = 2x$ och $y = x^2$ i $xy$-planet;\n",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "**b) ",
+        "text_md": "trippelintegralen**\n\n$$\n\\iiint_D \\left( 4z + \\sin(xy^2) \\right) dV\n$$\n\ndär\n\n$$\nD:\\ x^2 + y^2 \\le z \\le 1.\n$$",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta-1",
+        "sidor": "1"
+      },
+      {
+        "dokument": "M0055M_okt_26",
+        "sidor": "3–4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Officiell lösning (maskinskriven)",
+    "text_md": "<!-- s. 5 -->\n**Sammanfattning av problem 3:** Vi ska beräkna en dubbelintegral över området mellan $y = 2x$ och $y = x^2$ samt en trippelintegral över kroppen $x^2 + y^2 \\le z \\le 1$.\n\n**(a)** Vi ska beräkna\n\n$$\nI_a = \\iint_\\Omega (3 + xy^2)\\, dA.\n$$\n\nSkärningspunkterna mellan kurvorna fås ur\n\n$$\nx^2 = 2x \\iff x(x - 2) = 0,\n$$\n\nalltså $(0, 0)$ och $(2, 4)$. Mellan dessa punkter ligger parabeln $y = x^2$ under linjen $y = 2x$. Området är därför $y$-enkelt och kan skrivas\n\n$$\n\\Omega:\\ 0 \\le x \\le 2, \\quad x^2 \\le y \\le 2x.\n$$\n\nVi integrerar först med avseende på $y$:\n\n$$\n\\begin{aligned}\nI_a &= \\int_0^2 \\int_{x^2}^{2x} (3 + xy^2)\\, dy\\, dx \\\\\n&= \\int_0^2 \\left[ 3y + \\frac{xy^3}{3} \\right]_{y=x^2}^{2x} dx \\\\\n&= \\int_0^2 \\left( 6x - 3x^2 + \\frac{8x^4}{3} - \\frac{x^7}{3} \\right) dx \\\\\n&= \\left[ 3x^2 - x^3 + \\frac{8x^5}{15} - \\frac{x^8}{24} \\right]_{x=0}^{2} \\\\\n&= 4 + \\frac{256}{15} - \\frac{32}{3} = \\frac{52}{5}.\n\\end{aligned}\n$$\n\n> **Svar:** $\\displaystyle\\iint_\\Omega (3 + xy^2)\\, dA = \\frac{52}{5}$.\n\n<!-- s. 6 -->\n**(b)** Vi ska beräkna\n\n$$\nI_b = \\iiint_D \\left( 4z + \\sin(xy^2) \\right) dV, \\qquad D:\\ x^2 + y^2 \\le z \\le 1.\n$$\n\nKroppen $D$ ligger mellan paraboloiden $z = x^2 + y^2$ och planet $z = 1$. Den är symmetrisk med avseende på planet $x = 0$. Vid speglingen $(x, y, z) \\mapsto (-x, y, z)$ gäller\n\n$$\n\\sin\\big( (-x)y^2 \\big) = -\\sin(xy^2).\n$$\n\nTermen $\\sin(xy^2)$ är alltså udda i $x$, så dess bidrag till integralen är noll:\n\n$$\n\\iiint_D \\sin(xy^2)\\, dV = 0.\n$$\n\nDet återstår därför att beräkna\n\n$$\nI_b = \\iiint_D 4z\\, dV.\n$$\n\nVi använder cylindriska koordinater,\n\n$$\nx = r\\cos(\\theta), \\qquad y = r\\sin(\\theta), \\qquad dV = r\\, dz\\, dr\\, d\\theta.\n$$\n\nDå är $x^2 + y^2 = r^2$, så integrationsgränserna blir\n\n$$\n0 \\le \\theta \\le 2\\pi, \\qquad 0 \\le r \\le 1, \\qquad r^2 \\le z \\le 1.\n$$\n\nAlltså får vi\n\n$$\n\\begin{aligned}\nI_b &= \\int_0^{2\\pi}\\int_0^1\\int_{r^2}^1 4zr\\, dz\\, dr\\, d\\theta \\\\\n&= \\int_0^{2\\pi}\\int_0^1 r\\Big[ 2z^2 \\Big]_{z=r^2}^{1} dr\\, d\\theta \\\\\n&= \\int_0^{2\\pi}\\int_0^1 2r(1 - r^4)\\, dr\\, d\\theta \\\\\n&= 4\\pi\\int_0^1 (r - r^5)\\, dr = 4\\pi\\left[ \\frac{r^2}{2} - \\frac{r^6}{6} \\right]_{r=0}^{1} \\\\\n&= 4\\pi\\left( \\frac{1}{2} - \\frac{1}{6} \\right) = \\frac{4\\pi}{3}.\n\\end{aligned}\n$$\n\n> **Svar:** $\\displaystyle\\iiint_D \\left( 4z + \\sin(xy^2) \\right) dV = \\frac{4\\pi}{3}$.",
+    "kallor": [
+      {
+        "dokument": "M0068M_tentamen_2026-10-20_losningsforslag",
+        "sidor": "5–6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\displaystyle\\iint_\\Omega (3 + xy^2)\\, dA = \\frac{52}{5}$",
+      "korrekt_md": "$\\dfrac{52}{5}$",
+      "maskinlasbart": "52/5",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 5, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\displaystyle\\iiint_D \\left( 4z + \\sin(xy^2) \\right) dV = \\frac{4\\pi}{3}$",
+      "korrekt_md": "$\\dfrac{4\\pi}{3}$",
+      "maskinlasbart": "4*pi/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 6, sista raden (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-10-20_u3.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-10-20_u3.py`.\n\n(a) integreras i $x$ först (motsatt ordning). (b) beräknas numeriskt med $\\sin(xy^2)$ inkluderad.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral",
+      "trippelintegral",
+      "cylindriska-koordinater"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "udda-term-symmetri"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Itererad dubbelintegral över området mellan y = x² och y = 2x."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Trippelintegral över kroppen mellan paraboloiden och planet z = 1; den udda termen försvinner av symmetri."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Trippelintegralen räknas i cylindriska koordinater."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "15.2",
+      "15.5"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2, 15.5, 15.6: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** (a) dubbelintegral mellan $y = 2x$ och $y = x^2$; (b) trippelintegral över området mellan en paraboloid och ett plan.\n- **Knep:** (b) `udda-term-symmetri`: $\\sin(xy^2)$ är udda i $x$ och försvinner. Kvar blir $\\iiint 4z\\,dV = 4\\pi/3$.\n- **Konstruktion:** exakt samma mall som aug u3: (a) dubbelintegral och (b) \"$cz +$ ful udda term\" över ett rotationssymmetriskt område. (a) ger det rationella svaret $52/5$.\n\n- **Adams:** 15.2, 15.5, 15.6: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "typ": "samma-mall",
+        "not_md": "(a) dubbelintegral + (b) trippelintegral \"$cz$ + udda term\": (b) har ett rotationssymmetriskt område och en udda term ($z^2\\sin(2xy)$, $\\sin(xy^2)$) som försvinner. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 16.7,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 4 av 18 (lättast = 1), kriteriesumma 4/10. (a) är en rak itererad integral av ett polynom mellan $y = x^2$ och $y = 2x$. (b) kräver att man ser att $\\sin(xy^2)$ är udda i $x$ och försvinner, och sedan en enkel integral i cylindriska koordinater. Lättare än aug u3, där (a) kräver byte av integrationsordning.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\iint_\\Omega (3 + xy^2)\\, dA = \\frac{52}{5}$; (b) $\\iiint_D (4z + \\sin(xy^2))\\, dV = \\frac{4\\pi}{3}$",
+    "svar_omraknat": "(a) 52/5; (b) 4π/3",
+    "svarsform": "rationellt; π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-10-20_u3.md",
+        "sha256": "05bb477e7af71005d110a4e2ec1d0edcec083992b9927fd48445785ae90df456"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta-1.md",
+        "sha256": "c789f9a4dd7cdf5bb76b8b0a3d3b434b2cc8188fa54e74ab7ffb31e25d84f331"
+      },
+      {
+        "fil": "tentor optimerade/M0055M_okt_26.md",
+        "sha256": "a1780d4f8101939b1dc4488093f4a1c4c9aac68d75e996ccbc4b56d25dfe89c2"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tentamen_2026-10-20_losningsforslag.md",
+        "sha256": "88b8cde85d7210a7d6c0688839c30a40d3588b162835e0ee91cc0280f5d76e7c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

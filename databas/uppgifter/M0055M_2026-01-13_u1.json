@@ -1,0 +1,167 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-01-13_u1",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-01-13",
+  "kurs": "M0055M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Riktningar för största ökning och konstant djup i en sjö",
+  "kort": "Gradientens riktning + riktning längs nivåkurvan",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\nDen istäckta sjön Djupträsk är ett område i $xy$-planet vars vattendjup $z$ [m] varierar enligt\n\n$$\nz = f(x, y) = 20 - 3x^2 y^2.\n$$\n\nIsfiskaren Pimpinella Baitmaster har borrat ett hål genom isen i en punkt med koordinaterna $P = (1, -2)$. Vattendjupet i hålet är 8 m. I vilken riktning $\\mathbf{v}$ från punkten $P$ bör Pimpinella borra nästa hål om\n\n- (a) vattendjupet ska öka så mycket som möjligt?\n- (b) vattendjupet ska vara konstant?",
+    "ingress_md": "<!-- s. 1 -->\nDen istäckta sjön Djupträsk är ett område i $xy$-planet vars vattendjup $z$ [m] varierar enligt\n\n$$\nz = f(x, y) = 20 - 3x^2 y^2.\n$$\n\nIsfiskaren Pimpinella Baitmaster har borrat ett hål genom isen i en punkt med koordinaterna $P = (1, -2)$. Vattendjupet i hålet är 8 m. I vilken riktning $\\mathbf{v}$ från punkten $P$ bör Pimpinella borra nästa hål om\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "vattendjupet ska öka så mycket som möjligt?",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "vattendjupet ska vara konstant?",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0055M_260113",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "saknas",
+    "form": null,
+    "rubrik": "Ingen officiell lösning",
+    "text_md": null,
+    "kallor": []
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": null,
+      "korrekt_md": "I gradientens riktning: $\\nabla f(1, -2) = (-24, 12)$, alltså $\\mathbf{v} = (-2, 1)$ (eller varje positiv multipel).",
+      "maskinlasbart": "[-2, 1]",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": null
+    },
+    {
+      "del": "b",
+      "officiellt_md": null,
+      "korrekt_md": "Vinkelrätt mot gradienten: $\\mathbf{v} = (1, 2)$ eller $\\mathbf{v} = (-1, -2)$.",
+      "maskinlasbart": "[1, 2]",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-01-13_u1.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-01-13_u1.py`.\n\nDet finns ingen officiell lösning. $\\nabla f(P) = (-24, 12)$ och $f(P) = 8$, vilket stämmer med uppgiftens kontrollvärde. Resultatet är omräknat, inte jämfört.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "riktningsderivata-gradient"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "berattelseinramning"
+    ],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten ger riktningen för största ökning; riktningsderivatan är noll vinkelrätt mot den."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": null
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Riktning för största ökning ($\\nabla f$) och för oförändrat värde ($\\perp \\nabla f$) av ett vattendjup.\n- **Knep:** `berattelseinramning` (\"Isfiskaren Pimpinella Baitmaster\", sjön Djupträsk). Djupet i hålet ($8$ m) ges som kontroll.\n- **Konstruktion:** $\\nabla f(1, -2) = (-24, 12) \\parallel (-2, 1)$. Svaren är riktningar, alltså vektorer.\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Isfiskeberättelse kring $f = 20 - 3x^2y^2$: (a) går i gradientens riktning $\\nabla f(1, -2) = (-24, 12)$, och (b) vinkelrätt mot den. Insikten är gradientens två egenskaper; räkningen är en derivering. Lättare än (a) i maj u2 och okt u2 tillsammans med kritiska punkter.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "saknas",
+    "svar_omraknat": "(a) v ∥ (-2, 1); (b) v ∥ (1, 2) (eller -(1, 2))",
+    "svarsform": "riktningsvektorer",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-01-13_u1.md",
+        "sha256": "a2bfc9035c3aa872731ba088c2f7be79381e0be3edc4d52909ad3ea63666505f"
+      },
+      {
+        "fil": "tentor optimerade/M0055M 260113.md",
+        "sha256": "39546260c105b2b9c5c4d6e8b8a8c1bce0df55601beb470bfc27130babb737ca"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

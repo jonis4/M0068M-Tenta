@@ -1,0 +1,376 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "Grundformer för svar. Ett svar kan ha flera. 'fran_fritext' mappar förra projektets fritextvärden (per hel uppgift) till grundformer; i databasen anges formen per deluppgift (fas 4).",
+  "poster": [
+    {
+      "id": "heltal",
+      "namn": "Heltal"
+    },
+    {
+      "id": "rationellt",
+      "namn": "Rationellt tal"
+    },
+    {
+      "id": "rotuttryck",
+      "namn": "Uttryck med rötter"
+    },
+    {
+      "id": "pi-multipel",
+      "namn": "Multipel av π"
+    },
+    {
+      "id": "uttryck-e",
+      "namn": "Uttryck med e"
+    },
+    {
+      "id": "uttryck-ln",
+      "namn": "Uttryck med ln"
+    },
+    {
+      "id": "uttryck-trig",
+      "namn": "Uttryck med sin/cos"
+    },
+    {
+      "id": "uttryck",
+      "namn": "Annat uttryck"
+    },
+    {
+      "id": "polynom",
+      "namn": "Polynom"
+    },
+    {
+      "id": "vektor",
+      "namn": "Vektor"
+    },
+    {
+      "id": "enhetsvektor",
+      "namn": "Enhetsvektor"
+    },
+    {
+      "id": "vektorfalt",
+      "namn": "Vektorfält"
+    },
+    {
+      "id": "punkter",
+      "namn": "Punkter"
+    },
+    {
+      "id": "punkter-med-typ",
+      "namn": "Punkter med typ (max/min/sadel)"
+    },
+    {
+      "id": "planekvation",
+      "namn": "Planekvation"
+    },
+    {
+      "id": "linjeekvation",
+      "namn": "Linjeekvation"
+    },
+    {
+      "id": "parametrisering",
+      "namn": "Parametrisering"
+    },
+    {
+      "id": "intervall",
+      "namn": "Intervall"
+    },
+    {
+      "id": "integrationsgranser",
+      "namn": "Integrationsgränser"
+    },
+    {
+      "id": "ja-nej",
+      "namn": "Ja/nej med motivering"
+    },
+    {
+      "id": "ord",
+      "namn": "Ord eller beskrivning"
+    },
+    {
+      "id": "partiella-derivator",
+      "namn": "Uttryck i partiella derivator"
+    },
+    {
+      "id": "visa",
+      "namn": "Visa-uppgift"
+    },
+    {
+      "id": "styckvis",
+      "namn": "Styckvis definierat uttryck"
+    },
+    {
+      "id": "parameter",
+      "namn": "Uttryck med parameter"
+    },
+    {
+      "id": "integral",
+      "namn": "Integral som svar"
+    },
+    {
+      "id": "enhet",
+      "namn": "Med enhet"
+    },
+    {
+      "id": "essa",
+      "namn": "Essäsvar"
+    }
+  ],
+  "fran_fritext": {
+    "(a) intervall; (b) rationellt": [
+      "intervall",
+      "rationellt"
+    ],
+    "(a) ord; (b) vektor; (c) π": [
+      "ord",
+      "vektor",
+      "pi-multipel"
+    ],
+    "(a) rationellt; (b) uttryck med e": [
+      "rationellt",
+      "uttryck-e"
+    ],
+    "(a) uttryck med sin/cos; (b) π-multipel": [
+      "uttryck-trig",
+      "pi-multipel"
+    ],
+    "(a) vektoruttryck; (b) uttryck med π och e": [
+      "vektor",
+      "pi-multipel",
+      "uttryck-e"
+    ],
+    "(a) π-multipel med rotuttryck; (b) π-multipel (rationell)": [
+      "pi-multipel",
+      "rotuttryck"
+    ],
+    "enhetsvektor med rationella komponenter, heltal; punkter med typ": [
+      "enhetsvektor",
+      "heltal",
+      "punkter-med-typ"
+    ],
+    "enhetsvektor; uttryck med e": [
+      "enhetsvektor",
+      "uttryck-e"
+    ],
+    "gränser": [
+      "integrationsgranser"
+    ],
+    "heltal": [
+      "heltal"
+    ],
+    "heltal (med punkter)": [
+      "heltal",
+      "punkter"
+    ],
+    "heltal och rationellt (med punkter)": [
+      "heltal",
+      "rationellt",
+      "punkter"
+    ],
+    "heltal; rotuttryck": [
+      "heltal",
+      "rotuttryck"
+    ],
+    "heltal; uttryck": [
+      "heltal",
+      "uttryck"
+    ],
+    "ja/nej med potentialer": [
+      "ja-nej",
+      "uttryck"
+    ],
+    "linjeekvation; heltal": [
+      "linjeekvation",
+      "heltal"
+    ],
+    "ln": [
+      "uttryck-ln"
+    ],
+    "parametrisering": [
+      "parametrisering"
+    ],
+    "planekvation": [
+      "planekvation"
+    ],
+    "planekvation med heltal; vektor; ja/nej": [
+      "planekvation",
+      "vektor",
+      "ja-nej"
+    ],
+    "planekvation; punkter": [
+      "planekvation",
+      "punkter"
+    ],
+    "planekvation; vektor": [
+      "planekvation",
+      "vektor"
+    ],
+    "polynom": [
+      "polynom"
+    ],
+    "polynom med π": [
+      "polynom",
+      "pi-multipel"
+    ],
+    "punkt med typ": [
+      "punkter-med-typ"
+    ],
+    "punkter": [
+      "punkter"
+    ],
+    "punkter med typ": [
+      "punkter-med-typ"
+    ],
+    "punkter; rationellt; uttryck med ln och e": [
+      "punkter",
+      "rationellt",
+      "uttryck-ln",
+      "uttryck-e"
+    ],
+    "rationella tal med enheter, rotuttryck": [
+      "rationellt",
+      "enhet",
+      "rotuttryck"
+    ],
+    "rationellt": [
+      "rationellt"
+    ],
+    "rationellt; gränser": [
+      "rationellt",
+      "integrationsgranser"
+    ],
+    "rationellt; ln": [
+      "rationellt",
+      "uttryck-ln"
+    ],
+    "rationellt; π-multipel": [
+      "rationellt",
+      "pi-multipel"
+    ],
+    "riktningsvektorer": [
+      "vektor"
+    ],
+    "rotuttryck": [
+      "rotuttryck"
+    ],
+    "rotuttryck med punkter": [
+      "rotuttryck",
+      "punkter"
+    ],
+    "rotuttryck; rationellt": [
+      "rotuttryck",
+      "rationellt"
+    ],
+    "styckvis uttryck; rationellt": [
+      "styckvis",
+      "rationellt"
+    ],
+    "uttryck": [
+      "uttryck"
+    ],
+    "uttryck i partiella derivator": [
+      "partiella-derivator"
+    ],
+    "uttryck i partiella derivator; visa-uppgift": [
+      "partiella-derivator",
+      "visa"
+    ],
+    "uttryck med e": [
+      "uttryck-e"
+    ],
+    "uttryck med ln": [
+      "uttryck-ln"
+    ],
+    "uttryck med parameter": [
+      "parameter"
+    ],
+    "uttryck med sin": [
+      "uttryck-trig"
+    ],
+    "uttryck med π (rationell + π-multipel)": [
+      "rationellt",
+      "pi-multipel"
+    ],
+    "uttryck med π och e": [
+      "pi-multipel",
+      "uttryck-e"
+    ],
+    "uttryck/ord": [
+      "uttryck",
+      "ord"
+    ],
+    "uttryck; vektor; polynom": [
+      "uttryck",
+      "vektor",
+      "polynom"
+    ],
+    "vektor": [
+      "vektor"
+    ],
+    "vektor; heltal": [
+      "vektor",
+      "heltal"
+    ],
+    "vektor; linjeekvation": [
+      "vektor",
+      "linjeekvation"
+    ],
+    "vektor; polynom": [
+      "vektor",
+      "polynom"
+    ],
+    "vektor; rationellt": [
+      "vektor",
+      "rationellt"
+    ],
+    "vektor; rotuttryck": [
+      "vektor",
+      "rotuttryck"
+    ],
+    "vektor; uttryck": [
+      "vektor",
+      "uttryck"
+    ],
+    "vektor; uttryck med e": [
+      "vektor",
+      "uttryck-e"
+    ],
+    "vektorer": [
+      "vektor"
+    ],
+    "vektorer (heltal och π-multiplar)": [
+      "vektor",
+      "heltal",
+      "pi-multipel"
+    ],
+    "vektorfält": [
+      "vektorfalt"
+    ],
+    "vektoruttryck": [
+      "vektor"
+    ],
+    "π": [
+      "pi-multipel"
+    ],
+    "π-multipel": [
+      "pi-multipel"
+    ],
+    "π-multipel (heltal)": [
+      "pi-multipel"
+    ],
+    "π-multipel (rationell)": [
+      "pi-multipel"
+    ],
+    "π-multipel med parameter": [
+      "pi-multipel",
+      "parameter"
+    ],
+    "π-multipel med rot": [
+      "pi-multipel",
+      "rotuttryck"
+    ],
+    "π-multipel; integral": [
+      "pi-multipel",
+      "integral"
+    ]
+  }
+}

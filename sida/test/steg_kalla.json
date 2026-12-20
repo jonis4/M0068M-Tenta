@@ -1,0 +1,21 @@
+[
+ {"bredd":1100,"hojd":900,"hash":"#/uppgifter/kalla","js":"(() => { localStorage.clear(); Status.satt('M0068M_2026-05-29_u1','sjalv'); Status.satt('M0068M_2026-05-29_u2','hjalp'); Status.vaxlaSparad('AI_A_u3'); Status.vaxlaSparad('M0068M_2026-05-29_u4'); Router.rendera(false); return 'ok'; })()"},
+ {"js":"(() => { const rader=[...document.querySelectorAll('.trad')]; const B=Bank.data; const fel=[]; for (const a of rader){ const id=decodeURIComponent(a.getAttribute('href').split('/').pop()); const t=B.tillfallen[id]; const ids=t.uppgifter.concat(t.alternativa_uppgifter||[]); const g=ids.filter(x=>Status.status(x)).length; if(!a.textContent.includes(g+'/'+ids.length+' gjorda')) fel.push(id); } return [rader.length+' tillfällen', 'fel: '+fel.length, rader[0].textContent, document.querySelector('.kallflikar').textContent]; })()","bild":"1_oversikt","helsida":true},
+ {"js":"document.querySelector('[data-kallflik=stromberg]').click(); [document.querySelectorAll('.trad').length, [...document.querySelectorAll('.kallgrupp .etikett')].map(e=>e.textContent).join('|')]"},
+ {"js":"document.querySelector('[data-kallflik=alla]').click(); document.querySelector('details.filter').open=true; document.querySelector('[data-niva=\"4\"]').click(); 1","vanta":300},
+ {"js":"document.querySelector('[data-typ=gauss-sats]').click(); 1","vanta":300},
+ {"js":"(() => { const vantat=Object.values(Bank.data.uppgifter).filter(u=>u.svarighet&&u.svarighet.niva===4&&u.klassificering.uppgiftstyper.includes('gauss-sats')).map(u=>u.id).sort(); const visade=[...document.querySelectorAll('.urad')].map(a=>decodeURIComponent(a.getAttribute('href').split('/').pop().split('?')[0])).sort(); return [JSON.stringify(vantat)===JSON.stringify(visade), visade.length, document.querySelector('.filter-aktivt').textContent, document.querySelector('details.filter summary').textContent]; })()","bild":"2_filter","helsida":true},
+ {"js":"document.querySelector('.urad').click(); 1","vanta":700},
+ {"js":"[location.hash, document.querySelector('.kontext').textContent]"},
+ {"hash":"#/uppgifter/kalla/M0068M_2026-05-29","js":"[document.querySelector('.filter-aktivt') && document.querySelector('.filter-aktivt').textContent, document.querySelectorAll('.urad').length]"},
+ {"js":"document.querySelector('[data-filter-rensa]').click(); 1","vanta":300},
+ {"js":"[document.querySelectorAll('.urad').length, document.querySelector('.framsteg').textContent, document.querySelector('.tillfalle-huvud').textContent, [...document.querySelectorAll('.verktyg a')].map(a=>a.textContent+' '+a.getAttribute('href')).join(' | ')]","bild":"3_tillfalle","helsida":true},
+ {"js":"document.querySelector('.urad').click(); 1","vanta":700},
+ {"js":"(() => { document.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true})); return 1; })()","vanta":700},
+ {"js":"[location.hash, document.querySelector('h1').textContent]"},
+ {"hash":"#/uppgifter/kalla/sparade","js":"[...document.querySelectorAll('.urad')].map(a=>a.textContent).join(' || ')","bild":"4_sparade","helsida":true},
+ {"hash":"#/uppgifter/kalla/M0068M_seminarie_PS3a","js":"document.querySelector('.tillfalle-huvud').textContent + ' | ' + document.querySelectorAll('.urad').length"},
+ {"hash":"#/uppgifter/kalla/finnsinte","js":"document.querySelector('h1').textContent"},
+ {"bredd":320,"hojd":700,"hash":"#/uppgifter/kalla","bild":"5_smal","helsida":true},
+ {"hash":"#/uppgifter/kalla/M0068M_2026-05-29","bild":"6_smal_tillfalle","helsida":true}
+]

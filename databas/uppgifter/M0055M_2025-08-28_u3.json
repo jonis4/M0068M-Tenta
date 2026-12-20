@@ -1,0 +1,189 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-08-28_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-08-28",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Kedjeregeln för $g(x, y) = f(e^x\\cos y, e^x\\sin y)$",
+  "kort": "Kedjeregeln: g_x och g_xx uttryckta i f:s derivator",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\ng(x, y) = f(e^x\\cos y,\\ e^x\\sin y),\n$$\n\ndär $f(u, v)$ har kontinuerliga partiella derivator upp till ordning två. Uttryck följande partiella derivator av $g$ i partiella derivator av $f$.\n\n- (a) $g_x$ (1 p)\n- (b) $g_{xx}$ (2 p)",
+    "ingress_md": "Låt\n\n$$\ng(x, y) = f(e^x\\cos y,\\ e^x\\sin y),\n$$\n\ndär $f(u, v)$ har kontinuerliga partiella derivator upp till ordning två. Uttryck följande partiella derivator av $g$ i partiella derivator av $f$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "$g_x$ (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "$g_{xx}$ (2 p)",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250828_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 7 -->\nLåt $g(x, y) = f(u, v)$, där $\\begin{cases} u(x, y) = e^x\\cos y \\\\ v(x, y) = e^x\\sin y. \\end{cases}$\n\n**(a)** Kedjeregeln ger\n\n$$\n\\begin{aligned}\ng_x &= \\frac{\\partial}{\\partial x}f(u, v) = \\frac{\\partial f}{\\partial u}\\frac{\\partial u}{\\partial x} + \\frac{\\partial f}{\\partial v}\\frac{\\partial v}{\\partial x} \\\\\n&= f_u(e^x\\cos y) + f_v(e^x\\sin y) = \\underline{u f_u + v f_v}\n\\end{aligned}\n$$\n\nUtan funktionsargument kan sambandet skrivas\n\n$$\n\\boxed{\\frac{\\partial}{\\partial x} = u\\frac{\\partial}{\\partial u} + v\\frac{\\partial}{\\partial v}}\n$$\n\n**(b)** Kedjeregeln ånyo ger\n\n$$\n\\begin{aligned}\ng_{xx} &= \\frac{\\partial}{\\partial x}(g_x) = \\frac{\\partial}{\\partial x}(u f_u + v f_v) \\quad (\\text{återbruka (a)}) \\\\\n&= \\frac{\\partial}{\\partial x}(u f_u) + \\frac{\\partial}{\\partial x}(v f_v) \\overset{\\text{produktregeln}}{=} u_x f_u + u\\frac{\\partial}{\\partial x}(f_u) + v_x f_v + v\\frac{\\partial}{\\partial x}(f_v) \\\\\n&\\overset{(a)}{=} \\underbrace{u_x}_{= u} f_u + u\\left( u\\frac{\\partial}{\\partial u} + v\\frac{\\partial}{\\partial v} \\right)f_u + \\underbrace{v_x}_{= v} f_v + v\\left( u\\frac{\\partial}{\\partial u} + v\\frac{\\partial}{\\partial v} \\right)f_v \\\\\n&= u f_u + u(u f_{uu} + v f_{uv}) + v f_v + v(u f_{vu} + v f_{vv}) \\\\\n&= u f_u + v f_v + u^2 f_{uu} + uv\\underbrace{f_{uv} + vu f_{vu}}_{\\text{lika!}} + v^2 f_{vv} \\\\\n&= \\underline{u f_u + v f_v + u^2 f_{uu} + 2uv f_{uv} + v^2 f_{vv}}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250828_losn",
+        "sidor": "7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\underline{u f_u + v f_v}$",
+      "korrekt_md": "$g_x = u f_u + v f_v$ med $u = e^x\\cos y$, $v = e^x\\sin y$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, (a), understruket"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{u f_u + v f_v + u^2 f_{uu} + 2uv f_{uv} + v^2 f_{vv}}$",
+      "korrekt_md": "$g_{xx} = u f_u + v f_v + u^2 f_{uu} + 2uv\\, f_{uv} + v^2 f_{vv}$ med $u = e^x\\cos y$, $v = e^x\\sin y$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, (b), sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-08-28_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-08-28_u3.py`.\n\nFormlerna testas med två konkreta testfunktioner. Skillnaden är $0$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kedjeregeln"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln för en sammansatt funktion av två variabler."
+      },
+      {
+        "id": "13.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Andraderivata; de blandade derivatorna är lika."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "13.5: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $g_x$ och $g_{xx}$ för $g = f(e^x\\cos y, e^x\\sin y)$.\n- **Konstruktion:** $u_x = u$ och $v_x = v$, vilket ger det eleganta svaret $uf_u + vf_v + u^2f_{uu} + 2uvf_{uv} + v^2f_{vv}$.\n\n- **Adams:** 13.5: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Kedjeregeln för $g = f(e^x\\cos y, e^x\\sin y)$: (a) ger $g_x = uf_u + vf_v$, och (b) kräver att operatorn tillämpas igen med produktregeln, så att termerna $uf_u$ och $vf_v$ inte glöms bort. Andraderivatan är den klassiska svårigheten; lättare än aug u4, som har fler steg.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $g_x = u f_u + v f_v$; (b) $g_{xx} = u f_u + v f_v + u^2 f_{uu} + 2uv f_{uv} + v^2 f_{vv}$",
+    "svar_omraknat": "g_x = u f_u + v f_v; g_xx = u f_u + v f_v + u² f_uu + 2uv f_uv + v² f_vv",
+    "svarsform": "uttryck i partiella derivator",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3a",
+        "svar_md": "$g_x = u f_u + v f_v$",
+        "kalla": "tentor optimerade/tenta250828_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "3b",
+        "svar_md": "$g_{xx} = u f_u + v f_v + u^2 f_{uu} + 2uv f_{uv} + v^2 f_{vv}$",
+        "kalla": "tentor optimerade/tenta250828_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-08-28_u3.md",
+        "sha256": "ad1b840baaab17e030514dcf28ba88a56028592656c204e4601baa6f8a55ad5b"
+      },
+      {
+        "fil": "tentor optimerade/tenta250828_losn.md",
+        "sha256": "2e8aee85110aa30faaca8c3d144f7dfd0d9870ac9929fce9038ddb1d63e13844"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,70 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2026-01-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Riktningar för största ökning och konstant djup i en sjö",
+  "kort": "Gradientens riktning + riktning längs nivåkurvan",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": null,
+      "korrekt_md": "I gradientens riktning: $\\nabla f(1, -2) = (-24, 12)$, alltså $\\mathbf{v} = (-2, 1)$ (eller varje positiv multipel).",
+      "maskinlasbart": "[-2, 1]",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": null
+    },
+    {
+      "del": "b",
+      "officiellt_md": null,
+      "korrekt_md": "Vinkelrätt mot gradienten: $\\mathbf{v} = (1, 2)$ eller $\\mathbf{v} = (-1, -2)$.",
+      "maskinlasbart": "[1, 2]",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten ger riktningen för största ökning; riktningsderivatan är noll vinkelrätt mot den."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Isfiskeberättelse kring $f = 20 - 3x^2y^2$: (a) går i gradientens riktning $\\nabla f(1, -2) = (-24, 12)$, och (b) vinkelrätt mot den. Insikten är gradientens två egenskaper; räkningen är en derivering. Lättare än (a) i maj u2 och okt u2 tillsammans med kritiska punkter.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1
+    }
+  }
+}

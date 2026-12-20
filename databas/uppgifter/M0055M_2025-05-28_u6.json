@@ -1,0 +1,286 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-05-28_u6",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-05-28",
+  "kurs": "M0055M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Två kurvintegraler längs en parameterkurva",
+  "kort": "Kurvintegral direkt + med potential",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\n> **[Figur]** Svart kurva i första kvadranten mellan två markerade ändpunkter, en uppe till vänster och en nere till höger. Figuren har inga etiketter, koordinater eller riktningspilar. Från den vänstra ändpunkten sjunker bågen, planar ut och stiger svagt mot den högra. Enligt parametriseringen är den högra ändpunkten $(3, 1)$ ($t = 0$) och den vänstra $(1, 2)$ ($t = 1$).\n\nLåt $C$ beteckna parameterkurvan i första kvadranten som definieras av\n\n$$\nC:\\ \\begin{cases} x = t^2 - 3t + 3 \\\\ y = 2t^2 - t + 1 \\end{cases} \\qquad (0 \\le t \\le 1),\n$$\n\ngenomlöpt från $t = 0$ till $t = 1$.\n\n- (a) Beräkna kurvintegralen $\\displaystyle\\int_C x\\, dy$.\n- (b) Beräkna kurvintegralen $\\displaystyle\\int_C \\frac{2x}{x^2 + y^2}\\, dx + \\frac{2y}{x^2 + y^2}\\, dy$.",
+    "ingress_md": "<!-- s. 4 -->\n> **[Figur]** Svart kurva i första kvadranten mellan två markerade ändpunkter, en uppe till vänster och en nere till höger. Figuren har inga etiketter, koordinater eller riktningspilar. Från den vänstra ändpunkten sjunker bågen, planar ut och stiger svagt mot den högra. Enligt parametriseringen är den högra ändpunkten $(3, 1)$ ($t = 0$) och den vänstra $(1, 2)$ ($t = 1$).\n\nLåt $C$ beteckna parameterkurvan i första kvadranten som definieras av\n\n$$\nC:\\ \\begin{cases} x = t^2 - 3t + 3 \\\\ y = 2t^2 - t + 1 \\end{cases} \\qquad (0 \\le t \\le 1),\n$$\n\ngenomlöpt från $t = 0$ till $t = 1$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna kurvintegralen $\\displaystyle\\int_C x\\, dy$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna kurvintegralen $\\displaystyle\\int_C \\frac{2x}{x^2 + y^2}\\, dx + \\frac{2y}{x^2 + y^2}\\, dy$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Svart kurva i första kvadranten mellan två markerade ändpunkter, en uppe till vänster och en nere till höger. Figuren har inga etiketter, koordinater eller riktningspilar. Från den vänstra ändpunkten sjunker bågen, planar ut och stiger svagt mot den högra. Enligt parametriseringen är den högra ändpunkten $(3, 1)$ ($t = 0$) och den vänstra $(1, 2)$ ($t = 1$).",
+      "beskrivning_md": "Ett koordinatsystem med axlarna $x$ och $y$ och kurvan $C$ i första kvadranten mellan två markerade ändpunkter: $(1, 2)$ uppe till vänster och $(3, 1)$ nere till höger. Från den vänstra ändpunkten sjunker bågen, planar ut och stiger svagt mot den högra. Figuren har inga koordinater eller riktningspilar; enligt parametriseringen går kurvan från $(3, 1)$ ($t = 0$) till $(1, 2)$ ($t = 1$).",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck eller koordinater."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C: från den vänstra ändpunkten sjunker bågen, planar ut och stiger svagt mot den högra.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna: (1, 2) uppe till vänster (t = 1) och (3, 1) nere till höger (t = 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "kurvbåge i första kvadranten mellan två prickar",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "ändpunkterna och genomloppsriktningen (ur parametriseringen)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250528_losn.pdf s. 4, sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250528_losn",
+        "sidor": "4"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$C:\\ \\begin{cases} x = t^2 - 3t + 3 \\\\ y = 2t^2 - t + 1 \\end{cases}$ $\\quad (0 \\le t \\le 1)$\n\n**(a)** Vektorfältet $\\bar{F}(x, y) = \\begin{pmatrix} 0 \\\\ x \\end{pmatrix}$ är inte konservativt, ty $\\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} = 1 - 0 = 1 \\ne 0$. En direkt beräkning ger\n\n$$\n\\begin{aligned}\n\\int_C x\\, dy &= \\int_{t=0}^{1} x(t)\\frac{dy}{dt}\\, dt = \\int_0^1 (t^2 - 3t + 3)(4t - 1)\\, dt \\\\\n&= \\int_0^1 (4t^3 - 13t^2 + 15t - 3)\\, dt = 1 - \\frac{13}{3} + \\frac{15}{2} - 3 = \\underline{\\frac{7}{6}}\n\\end{aligned}\n$$\n\n**(b)** Vektorfältet $\\bar{F}(x, y) = \\frac{1}{x^2 + y^2}\\begin{pmatrix} 2x \\\\ 2y \\end{pmatrix}$ är konservativt med potential $\\phi(x, y) = \\ln(x^2 + y^2) + C$, ty $\\nabla\\phi = \\bar{F}$. Således\n\n$$\n\\begin{aligned}\n\\int_C \\bar{F} \\cdot d\\bar{r} &= \\Big[ \\phi(x(t), y(t)) \\Big]_{t=0}^{1} = \\phi(1, 2) - \\phi(3, 1) \\\\\n&\\overset{\\text{välj } C = 0}{=} \\ln(1^2 + 2^2) - \\ln(3^2 + 1^2) = \\ln 5 - \\ln 10 = \\underline{-\\ln 2}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "10"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\underline{\\frac{7}{6}}$",
+      "korrekt_md": "$\\dfrac76$",
+      "maskinlasbart": "7/6",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 10, (a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{-\\ln 2}$",
+      "korrekt_md": "$-\\ln 2$",
+      "maskinlasbart": "-log(2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "s. 10, (b), sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-05-28_u6.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-05-28_u6.py`.\n\n(b) räknas som en direkt numerisk kurvintegral, utan potential.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral",
+      "konservativt-falt-potential"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "potential-ger-slutpunkt-minus-startpunkt"
+    ],
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegraler av vektorfält längs en parametriserad kurva."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Fältet i (b) är konservativt med potentialen ln(x² + y²)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "16.2, 16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\int x\\,dy$ (direkt), och en kurvintegral av ett konservativt fält.\n- **Knep:** $\\phi = \\ln(x^2 + y^2)$.\n- **Konstruktion:** svaret $-\\ln 2$ är $\\ln 5 - \\ln 10$.\n\n- **Adams:** 16.2, 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": {
+    "av": null,
+    "kopierad_till": [
+      "M0068M_seminarie_PS4_u5"
+    ],
+    "grad": "ordagrann-med-tillagg",
+    "not_md": "Uppgiften har kopierats till problemseminarium 4, uppgift 5."
+  },
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. (a) är en direkt kurvintegral $\\int x\\,dy$ längs en polynomkurva. (b) kräver att man ser potentialen $\\ln(x^2 + y^2)$ och sätter in ändpunkterna $t = 0$ och $t = 1$. Ungefär som okt u5; lättare än aug u5, där kurvan måste slutas.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "kopia",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "Den här uppgiften finns också i problemseminarium 4, uppgift 5."
+    },
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Figurbeskrivningen i den konverterade texten säger att figuren saknar etiketter, men axlarna är märkta $x$ och $y$ (s. 4). Figurposten (`beskrivning_md`) säger detta. Den konverterade texten är inte ändrad."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\frac{7}{6}$; (b) $-\\ln 2$",
+    "svar_omraknat": "(a) 7/6; (b) -ln 2",
+    "svarsform": "rationellt; ln",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "6a",
+        "svar_md": "$\\frac{7}{6}$",
+        "kalla": "tentor optimerade/tenta250528_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "6b",
+        "svar_md": "$-\\ln 2$",
+        "kalla": "tentor optimerade/tenta250528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-05-28_u6.md",
+        "sha256": "44f8cd000647db45176bebeb1c06687529fe0888d43910cdbdbf07c2e6c8a949"
+      },
+      {
+        "fil": "tentor optimerade/tenta250528_losn.md",
+        "sha256": "37787102482f8fe36b86b4780b0f78af2f8ca491b9ae4a91b9fd3d4a4d59580d"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

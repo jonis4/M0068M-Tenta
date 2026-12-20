@@ -1,0 +1,410 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-05-29_u4",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-05-29",
+  "kurs": "M0068M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Sfärisk kalott: volym och massa",
+  "kort": "Volym och massa av sfärisk kalott (trippelintegral)",
+  "uppgift": {
+    "text_md": "<!-- s. 2 -->\nBetrakta området\n\n$$\nD:\\ x^2 + y^2 + z^2 \\le 13,\\ z \\ge 2;\n$$\n\n$D$ kan kallas för en sfärisk kalott.\n\n- (a) Beräkna volymen av $D$. (3 p)\n- (b) Detta område är fyllt av ett material som har massdensiteten $\\varrho(x, y, z) = z\\sqrt{x^2 + y^2}$. Beräkna kalottens massa dvs trippelintegralen (2 p)\n$$\nm = \\iiint_D \\varrho(x, y, z)\\, dV.\n$$",
+    "ingress_md": "<!-- s. 2 -->\nBetrakta området\n\n$$\nD:\\ x^2 + y^2 + z^2 \\le 13,\\ z \\ge 2;\n$$\n\n$D$ kan kallas för en sfärisk kalott.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna volymen av $D$. (3 p)",
+        "poang": 3
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Detta område är fyllt av ett material som har massdensiteten $\\varrho(x, y, z) = z\\sqrt{x^2 + y^2}$. Beräkna kalottens massa dvs trippelintegralen (2 p)\n$$\nm = \\iiint_D \\varrho(x, y, z)\\, dV.\n$$",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "2"
+      },
+      {
+        "dokument": "2026-05-29_M0055M",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Klotet $x^2 + y^2 + z^2 \\le 13$ med den övre kalotten $D$ (ovanför planet $z = 2$) markerad, samt cirkelskivan $E$ (projektionen i $xy$-planet).",
+      "beskrivning_md": "Klotet $x^2 + y^2 + z^2 \\le 13$ med den övre kalotten $D$ (ovanför planet $z = 2$) markerad, samt cirkelskivan $E$ (projektionen i $xy$-planet).",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror.",
+          "vy": "Snett ovanifrån: z uppåt, y åt höger, x snett nedåt vänster."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Klotet (övre delen) med kalotten D överst, ovanför planet z = 2.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön kontur; kalotten rödskrafferad",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 \\le 13,\\ z \\ge 2$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Snittcirkeln vid z = 2.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 = 9,\\ z = 2$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Cirkelskivan E i xy-planet (projektionen), skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 9$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "D",
+            "placering": "uppe till höger, med pil mot kalotten"
+          },
+          {
+            "text": "z=2",
+            "placering": "till höger om snittcirkeln, röd, med pil"
+          },
+          {
+            "text": "E",
+            "placering": "i skivan"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "z",
+            "placering": "z-axeln"
+          },
+          {
+            "text": "4",
+            "placering": "till vänster, uppgiftsnumret"
+          }
+        ],
+        "syns_i_figuren": [
+          "kalotten överst rödskrafferad",
+          "markering z = 2",
+          "skivan E i xy-planet"
+        ],
+        "harlett": [
+          "radien 3 för snittcirkeln (ur lösningen)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0068M_maj_26",
+        "sidor": "9"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Cirkelskivan $E$ i $xy$-planet, skrafferad, \"Radie 3\".",
+      "beskrivning_md": "Cirkelskivan $E$ i $xy$-planet, skrafferad, \"Radie 3\".",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -3.5,
+              3.5
+            ],
+            "y": [
+              -3.5,
+              3.5
+            ]
+          },
+          "skalstreck": "Inga siffror på axlarna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Cirkelskivan E centrerad i origo.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön cirkel, röd skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 3^2$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "E",
+            "placering": "uppe till höger, med vågig pil"
+          },
+          {
+            "text": "Radie 3",
+            "placering": "nere till höger, med streck mot cirkeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad cirkelskiva",
+          "texten \"Radie 3\""
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0068M_maj_26",
+        "sidor": "10"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "> **[Handritad figur]** Klotet $x^2 + y^2 + z^2 \\le 13$ med den övre kalotten $D$ (ovanför planet $z = 2$) markerad, samt cirkelskivan $E$ (projektionen i $xy$-planet).\n\nSkärningen mellan sfären och planet $z = 2$:\n\n$$\n\\begin{cases} x^2 + y^2 + z^2 = 13 \\\\ z = 2 \\end{cases}\n\\iff\n\\begin{cases} x^2 + y^2 + 2^2 = 13 \\\\ z = 2 \\end{cases}\n\\iff\n\\begin{cases} x^2 + y^2 = 3^2 \\\\ z = 2 \\end{cases}\n$$\n\nProjektionen av $D$ på $xy$-planet är därför cirkelskivan\n\n$$\nE:\\ x^2 + y^2 \\le 3^2.\n$$\n\n<!-- s. 10 -->\n**a)**\n\n$$\n\\begin{aligned}\n\\operatorname{vol}(D) &= \\iiint_D dV = \\iint_E \\left( \\int_{z=2}^{z=\\sqrt{13 - x^2 - y^2}} dz \\right) dA \\\\\n&= \\iint_E \\left( \\sqrt{13 - x^2 - y^2} - 2 \\right) dA \\\\\n&= \\iint_{\\tilde{E}} \\left( \\sqrt{13 - r^2} - 2 \\right) r\\, dr\\, d\\theta \\\\\n&= \\left[ -\\frac{1}{3}(13 - r^2)^{3/2} - r^2 \\right]_0^3 \\cdot 2\\pi = \\left( -\\frac{4^{3/2}}{3} - 9 + \\frac{13^{3/2}}{3} \\right) \\cdot 2\\pi\n\\end{aligned}\n$$\n\n> **[Handritad figur]** Cirkelskivan $E$ i $xy$-planet, skrafferad, \"Radie 3\".\n\nför att\n\n$$\n\\int r\\sqrt{13 - r^2}\\, dr = \\left[ \\begin{array}{l} u = 13 - r^2 \\\\ du = -2r\\, dr \\end{array} \\right] = \\int -\\frac{1}{2}\\sqrt{u}\\, du = \\int -\\frac{1}{2}u^{1/2}\\, du = -\\frac{1}{2} \\cdot \\frac{2}{3}u^{3/2} + C\n$$\n\nVidare är $4^{3/2} = 8$ och $13^{3/2} = 13\\sqrt{13}$ så att\n\n$$\n\\operatorname{vol}(D) = \\frac{2\\pi\\left( 13\\sqrt{13} - 35 \\right)}{3} \\text{ v.e.}\n$$\n\n<!-- s. 11 -->\n**b)**\n\n$$\n\\begin{aligned}\nm &= \\iiint_D \\varrho\\, dV = \\iint_E \\left( \\int_{z=2}^{z=\\sqrt{13 - x^2 - y^2}} z\\sqrt{x^2 + y^2}\\, dz \\right) dx\\, dy \\\\\n&= \\iint_E \\frac{(9 - x^2 - y^2)\\sqrt{x^2 + y^2}}{2}\\, dx\\, dy \\\\\n&= \\iint_{\\substack{0 \\le r \\le 3 \\\\ 0 \\le \\theta \\le 2\\pi}} \\frac{(9 - r^2) \\cdot r}{2}\\, r\\, dr\\, d\\theta = \\frac{1}{2}\\int_0^3 (9r^2 - r^4)\\, dr \\cdot 2\\pi \\\\\n&= \\pi\\left[ 3r^3 - \\frac{r^5}{5} \\right]_0^3 = \\pi\\left( 3^4 - \\frac{3^5}{5} \\right) \\\\\n&= \\frac{\\pi \\cdot (405 - 243)}{5} = \\frac{262\\pi}{5} \\text{ m.e.}\n\\end{aligned}\n$$\n\n> **[Anm. vid konvertering]** Räknefel i den handskrivna lösningen: $405 - 243 = 162$, så massan blir $m = \\dfrac{162\\pi}{5}$ m.e. (inte $\\dfrac{262\\pi}{5}$).",
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "9–11"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\operatorname{vol}(D) = \\frac{2\\pi\\left( 13\\sqrt{13} - 35 \\right)}{3} \\text{ v.e.}$",
+      "korrekt_md": "$\\operatorname{vol}(D) = \\dfrac{2\\pi\\left(13\\sqrt{13} - 35\\right)}{3}$ v.e.",
+      "maskinlasbart": "2*pi*(13*sqrt(13) - 35)/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 10, sista formeln under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{\\pi \\cdot (405 - 243)}{5} = \\frac{262\\pi}{5} \\text{ m.e.}$",
+      "korrekt_md": "$m = \\dfrac{162\\pi}{5}$ m.e.",
+      "maskinlasbart": "162*pi/5",
+      "status": "avviker",
+      "avvikelser": [
+        "AV-1"
+      ],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 11, sista raden under b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-05-29_u4.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-05-29_u4.py` (sympy, och scipy/numpy för numerisk kontroll).\n\n**(a)** Skivning i $z$-led ger $\\int_2^{\\sqrt{13}} \\pi(13 - z^2)\\,dz = \\frac{2\\pi(13\\sqrt{13} - 35)}{3}$. Det stämmer.\n\n**(b)** Skivning i $z$-led ger $m = \\frac{162\\pi}{5} \\approx 101.79$. Numerisk trippelintegral (scipy) ger $101.7876$. Den officiella handskrivna lösningen anger $\\frac{262\\pi}{5} \\approx 164.62$.\n\n**Var avvikelsen uppstår:** i sista raden på s. 11 skriver lösningen $\\frac{\\pi(405 - 243)}{5} = \\frac{262\\pi}{5}$. Alla steg fram till $\\pi(3^4 - \\frac{3^5}{5})$ är korrekta. Felet är bara subtraktionen $405 - 243 = 162$.\n\n**Bedömning:** rätt svar är $\\frac{162\\pi}{5}$. Säkerhet: hög. Två oberoende metoder (symbolisk och numerisk) ger samma värde, och felet går att peka ut i originalet. Se `analys/avvikelser.md` AV-1.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "cylindriska-koordinater",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6,
+      9
+    ],
+    "knep": [
+      "pythagoreisk-radie",
+      "densitet-forenklar-integrand"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Volym och massa som trippelintegraler över kalotten, itererade med projektionen E på xy-planet."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Integralerna räknas i cylindriska koordinater (r, θ, z) över cirkelskivan med radie 3."
+      },
+      {
+        "id": "15.7",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Massa ur en given densitet är en tillämpning av multipelintegraler."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "15.5",
+      "15.6"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "15.6 övn. 3 (s. 867); 15.7 (s. 882)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Volym och massa av en sfärisk kalott via projektion på $xy$-planet och polära koordinater. Typerna är `trippelintegral`, `cylindriska-koordinater` och `volym-massa-tillampning`.\n- **Knep:**\n  - `pythagoreisk-radie`: $13 - 2^2 = 3^2$, så snittcirkeln har heltalsradien $3$.\n  - `densitet-forenklar-integrand`: $\\varrho = z\\sqrt{x^2 + y^2}$. Faktorn $z$ integreras till $\\frac12(13 - r^2 - 4) = \\frac12(9 - r^2)$, och $\\sqrt{x^2 + y^2} = r$ ger ett polynom i $r$.\n- **Konstruktion:**\n  - (a) ger ett \"fult\" svar med $13\\sqrt{13}$.\n  - (b) är konstruerad så att rotuttrycket försvinner och svaret blir en $\\pi$-multipel.\n  - Ordet \"sfärisk kalott\" definieras i uppgiften.\n- **Notering:** Den officiella handskrivna lösningen har räknefelet $405 - 243 = 262$ (AV-1). Det ska verifieras i fas 3.\n\n- **Adams:** 15.6 övn. 3 (s. 867); 15.7 (s. 882), alltså `liknande-ide`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_seminarie_PS3b_u4",
+        "typ": "samma-objekt",
+        "not_md": "Integranden $z\\sqrt{x^2 + y^2}$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 10 av 18 (lättast = 1), kriteriesumma 5/10. Volym och massa av en sfärisk kalott. Gränserna följer av skärningen med $z = 2$; integralerna räknas i polära/cylindriska koordinater med substitution och ger otympliga tal ($13\\sqrt{13}$). Räknemängden är stor; själva lösningen har ett räknefel i (b).",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "fel-i-originalet",
+      "avvikelse": "AV-1",
+      "synlig": true,
+      "text_md": "Fel i originalet (AV-1): där står $m = \\frac{\\pi(405-243)}{5} = \\frac{262\\pi}{5}$ m.e.; bör vara $405 - 243 = 162$, så $m = \\frac{162\\pi}{5}$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) vol(D) = 2π(13√13 - 35)/3 v.e.; (b) handskrivet 262π/5 m.e., räknefel, rätt aritmetik ger 162π/5 (AV-1)",
+    "svar_omraknat": "(a) 2π(13√13 - 35)/3 v.e.; (b) 162π/5 m.e.",
+    "svarsform": "(a) π-multipel med rotuttryck; (b) π-multipel (rationell)",
+    "verifiering": "avviker",
+    "snabbsvar": [
+      {
+        "etikett": "4a",
+        "svar_md": "$\\operatorname{vol}(D) = \\frac{2\\pi(13\\sqrt{13} - 35)}{3}$ v.e.",
+        "kalla": "tentor optimerade/M0068M_maj_26.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "4b",
+        "svar_md": "Handskrivet: $\\frac{262\\pi}{5}$ m.e. – räknefel, rätt värde $\\frac{162\\pi}{5}$ (se anm.)",
+        "kalla": "tentor optimerade/M0068M_maj_26.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-05-29_u4.md",
+        "sha256": "d159323ed3171f39e610d92c3064cafc7b159f19b96de51eabf20430fd70b7ac"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_maj_26.md",
+        "sha256": "7d6df4743ffe8ffa5920ddac2c32f4e28e8266ee54d46e7e630ef95f21b3aeac"
+      },
+      {
+        "fil": "tentor optimerade/2026-05-29 M0055M.md",
+        "sha256": "0387acceca4a87f93539655dfb824588e6b0c1fbbfa4b81316025d0f5ebd2433"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

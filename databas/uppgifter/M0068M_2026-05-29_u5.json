@@ -1,0 +1,289 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-05-29_u5",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-05-29",
+  "kurs": "M0068M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Greens sats över cirkelsektor",
+  "kort": "Kurvintegral längs randen till cirkelsektor (Greens sats)",
+  "uppgift": {
+    "text_md": "Beräkna kurvintegralen\n\n$$\n\\int_\\gamma \\mathbf{F} \\cdot d\\mathbf{r} = \\int_\\gamma -y^3\\, dx + (2x^3 + 2x + \\cos y)\\, dy\n$$\n\ndär $\\gamma$ är den moturs orienterade randen till cirkelsektorn $x^2 + y^2 \\le 1$, $0 \\le y \\le x$. I denna kurvintegral är alltså vektorfältet plant och ges av\n\n$$\n\\mathbf{F}(x, y) = \\begin{bmatrix} -y^3 \\\\ 2x^3 + 2x + \\cos y \\end{bmatrix}.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "2"
+      },
+      {
+        "dokument": "2026-05-29_M0055M",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Cirkelsektorn $D$ i första kvadranten mellan $x$-axeln och linjen $y = x$, avgränsad av enhetscirkeln; randen $\\gamma = \\partial D$ är markerad med pilar moturs.",
+      "beskrivning_md": "Cirkelsektorn $D$ i första kvadranten mellan $x$-axeln och linjen $y = x$, avgränsad av enhetscirkeln; randen $\\gamma = \\partial D$ är markerad med pilar moturs.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              1.3
+            ],
+            "y": [
+              0,
+              1.2
+            ]
+          },
+          "skalstreck": "Inga siffror."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Cirkelsektorn D mellan x-axeln och linjen y = x, innanför enhetscirkeln.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 \\le 1,\\ 0 \\le y \\le x$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Randen γ = ∂D: sträckan på x-axeln, cirkelbågen och sträckan längs y = x.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "mörk, heldragen",
+            "orientering": "moturs: pil åt höger på x-axeln, uppåt på bågen och mot origo längs y = x"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Svag förlängning av cirkelbågen från sektorns övre hörn bort till y-axeln.",
+            "exakthet": "ungefarlig",
+            "stil": "ljus, tunn",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 = 1$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "D",
+            "placering": "uppe till höger, med böjd pil in i sektorn"
+          },
+          {
+            "text": "γ = ∂D",
+            "placering": "vid bågen, med pil"
+          },
+          {
+            "text": "γ = ∂D",
+            "placering": "text till höger om figuren"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "sektor mellan x-axeln och diagonalen",
+          "riktningspilar moturs på alla tre randdelarna"
+        ],
+        "harlett": [
+          "att bågen är enhetscirkeln och linjen y = x (ur uppgiften)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0068M_maj_26",
+        "sidor": "11"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "> **[Handritad figur]** Cirkelsektorn $D$ i första kvadranten mellan $x$-axeln och linjen $y = x$, avgränsad av enhetscirkeln; randen $\\gamma = \\partial D$ är markerad med pilar moturs.\n\n$\\gamma = \\partial D$. Med Greens sats:\n\n$$\n\\begin{aligned}\n\\int_{\\gamma = \\partial D} -y^3\\, dx + (2x^3 + 2x + \\cos y)\\, dy\n&= \\iint_D \\left( \\frac{\\partial}{\\partial x}(2x^3 + 2x + \\cos y) - \\frac{\\partial}{\\partial y}(-y^3) \\right) dA \\\\\n&= \\iint_D (6x^2 + 2 + 3y^2)\\, dA = \\iint_{\\substack{0 \\le r \\le 1 \\\\ 0 \\le \\theta \\le \\pi/4}} \\left( 6r^2\\cos^2\\theta + 2 + 3r^2\\sin^2\\theta \\right) r\\, dr\\, d\\theta\n\\end{aligned}\n$$\n\n<!-- s. 12 -->\n$$\n\\begin{aligned}\n&= \\int_{\\theta=0}^{\\pi/4} \\left( \\int_{r=0}^{r=1} \\left( \\frac{r^3(9 + 3\\cos 2\\theta)}{2} + 2r \\right) dr \\right) d\\theta \\\\\n&= \\int_{\\theta=0}^{\\pi/4} \\left[ \\frac{r^4(9 + 3\\cos 2\\theta)}{8} + r^2 \\right]_{r=0}^{r=1} d\\theta \\\\\n&= \\int_0^{\\pi/4} \\frac{17 + 3\\cos 2\\theta}{8}\\, d\\theta = \\left[ \\frac{17\\theta + \\frac{3\\sin 2\\theta}{2}}{8} \\right]_0^{\\pi/4} \\\\\n&= \\frac{\\frac{17\\pi}{4} + \\frac{3}{2}}{8} = \\frac{17\\pi + 6}{32}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "M0068M_maj_26",
+        "sidor": "11–12"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\frac{\\frac{17\\pi}{4} + \\frac{3}{2}}{8} = \\frac{17\\pi + 6}{32}$",
+      "korrekt_md": "$\\dfrac{17\\pi + 6}{32}$",
+      "maskinlasbart": "(17*pi + 6)/32",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 12, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-05-29_u5.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-05-29_u5.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nKurvintegralen beräknas direkt längs de tre delarna (sträckan på $x$-axeln, cirkelbågen och sträckan längs $y = x$), alltså utan Greens sats. Delarna blir $0$, $\\sin\\frac{\\sqrt2}{2} + \\frac34 + \\frac{17\\pi}{32}$ och $-\\sin\\frac{\\sqrt2}{2} - \\frac{9}{16}$. Summan är $\\frac{17\\pi}{32} + \\frac{3}{16} = \\frac{17\\pi + 6}{32}$. Bidragen från $\\cos y$ tar ut varandra.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral",
+      "greens-sats",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "green-dodar-fula-termer"
+    ],
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Greens sats gör kurvintegralen längs randen till en dubbelintegral över sektorn."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Dubbelintegralen över sektorn räknas i polära koordinater (0 ≤ r ≤ 1, 0 ≤ θ ≤ π/4)."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "17.3"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "17.3 Example 3 (s. 949)",
+    "koppling": "modifierad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kurvintegral längs randen till en cirkelsektor, beräknad med Greens sats och polära koordinater. Typerna är `kurvintegral`, `greens-sats` och `polara-koordinater`.\n- **Knep:**\n  - `green-dodar-fula-termer`: termen $\\cos y$ i $Q$ beror bara på $y$ och försvinner i $\\partial Q/\\partial x$.\n  - $-y^3$ och $2x^3 + 2x$ ger $6x^2 + 2 + 3y^2$.\n- **Konstruktion:**\n  - Sektorn $0 \\le y \\le x$, $x^2 + y^2 \\le 1$ ger $0 \\le \\theta \\le \\pi/4$.\n  - Integranden $6r^2\\cos^2\\theta + 3r^2\\sin^2\\theta$ kräver omskrivning med $\\cos 2\\theta$. Det ger det blandade svaret $(17\\pi + 6)/32$.\n  - Uppgiften upprepar fältet i vektorform: \"I denna kurvintegral är alltså vektorfältet plant och ges av …\".\n\n- **Adams:** 17.3 Example 3 (s. 949), alltså `modifierad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "typ": "samma-mall",
+        "not_md": "Greens sats: Fula termer försvinner i $Q_x - P_y$. Polära koordinater. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 44.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 9 av 18 (lättast = 1), kriteriesumma 5/10. Greens sats över en cirkelsektor ($0 \\le \\theta \\le \\pi/4$). Green tar bort $\\cos y$, men den polära integralen av $6x^2 + 2 + 3y^2$ kräver omskrivning med $\\cos 2\\theta$ och ger ett ojämnt svar. Fällan är sektorns gränser.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(17π + 6)/32",
+    "svar_omraknat": "(17π + 6)/32",
+    "svarsform": "uttryck med π (rationell + π-multipel)",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "5",
+        "svar_md": "$\\frac{17\\pi + 6}{32}$",
+        "kalla": "tentor optimerade/M0068M_maj_26.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-05-29_u5.md",
+        "sha256": "20219841a821b10d5897397a46b7fa53ee28ea8026f1f37a19007b766f050bbe"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_maj_26.md",
+        "sha256": "7d6df4743ffe8ffa5920ddac2c32f4e28e8266ee54d46e7e630ef95f21b3aeac"
+      },
+      {
+        "fil": "tentor optimerade/2026-05-29 M0055M.md",
+        "sha256": "0387acceca4a87f93539655dfb824588e6b0c1fbbfa4b81316025d0f5ebd2433"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

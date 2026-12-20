@@ -1,0 +1,2 @@
+(-2, -2) egenvärden [-2.0, -12.0] -> max
+(0, 0) egenvärden [4.0, -6.0] -> sadel

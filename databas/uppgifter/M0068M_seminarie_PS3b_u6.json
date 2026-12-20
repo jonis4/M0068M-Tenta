@@ -1,0 +1,235 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3b_u6",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3b",
+  "kurs": "M0068M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Masscentrum för en skål med elliptiska tvärsnitt",
+  "kort": "Masscentrum (z-koordinat) med variabelbyte",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\nFormen på en vattenfylld skål $S$ (se figur) beskrivs av olikheterna\n\n$$\nS:\\ \\frac{x^2}{16} + \\frac{y^2}{9} \\le 1 + \\frac{z^2}{4},\\ 0 \\le z \\le 1.\n$$\n\nSkålens masscentrum ligger på $z$-axeln och har koordinaterna $(0, 0, z^*)$. Bestäm $z^*$ genom att beräkna\n\n$$\nz^* = \\frac{1}{|S|}\\iiint_S z\\, dV,\n$$\n\ndär $|S|$ betecknar skålens volym.\n\n*Tips:* Utför gärna variabelbytet $x = 4u$, $y = 3v$ och $z = 2w$ och beräkna Jacobianen.\n\n> **[Figur: skålen $S$]** 3D-vy av en skål med elliptiskt tvärsnitt: botten (mindre ellips) i $xy$-planet och en större elliptisk öppning upptill vid $z = 1$. Sidorna buktar svagt inåt (del av en enmantlad hyperboloid).",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3b",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: skålen $S$]** 3D-vy av en skål med elliptiskt tvärsnitt: botten (mindre ellips) i $xy$-planet och en större elliptisk öppning upptill vid $z = 1$. Sidorna buktar svagt inåt (del av en enmantlad hyperboloid).",
+      "beskrivning_md": "3D-figur med axlarna $x$, $y$ och $z$ och den blå skålen $S$: botten är en ellips i $xy$-planet och öppningen upptill en större ellips. Sidoytan (en del av en enmantlad hyperboloid) är smal nedtill och vidgar sig uppåt i en svängd profil. Figuren är troligen inte skalenlig: öppningen ser ut att vara ungefär $1{,}4$ gånger så bred som botten, medan olikheterna ger kvoten $\\sqrt{1{,}25} \\approx 1{,}12$.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan, något ovanifrån; z uppåt."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Skålen S: elliptisk botten i xy-planet och större elliptisk öppning upptill; sidoytan är svängd (smal nedtill, vidgar sig uppåt).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$\\frac{x^2}{16} + \\frac{y^2}{9} \\le 1 + \\frac{z^2}{4},\\ 0 \\le z \\le 1$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Bottenellipsen i xy-planet, där axlarna syns igenom.",
+            "exakthet": "ungefarlig",
+            "stil": "svart, tunn",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå skål med liten elliptisk botten och stor elliptisk öppning",
+          "axlarna x, y, z"
+        ],
+        "harlett": [
+          "skålens ekvation (ur texten)"
+        ],
+        "osakert": [
+          "I figuren är öppningen ungefär 1,4 gånger så bred som botten. Med 0 ≤ z ≤ 1 blir kvoten √(1 + 1/4) ≈ 1,12; kvoten 1,4 ≈ √2 passar i stället z = 2. Figuren är alltså troligen inte skalenlig i höjdled."
+        ],
+        "kontrollerad_mot": "PS3b.pdf s. 4, sidan som bild (80 och 200 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS3b",
+        "sidor": "4"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Variabelbyte och Jacobian\n\n$$\n\\begin{cases} x = 3u \\\\ y = 4v \\\\ z = 2w \\end{cases}\n\\qquad\nJ(u, v, w) = \\begin{vmatrix} x_u & x_v & x_w \\\\ y_u & y_v & y_w \\\\ z_u & z_v & z_w \\end{vmatrix} = \\begin{vmatrix} 3 & 0 & 0 \\\\ 0 & 4 & 0 \\\\ 0 & 0 & 2 \\end{vmatrix} = 24.\n$$\n\n> **[Anm. vid konvertering]** Med $\\frac{x^2}{16} + \\frac{y^2}{9}$ ska bytet vara $x = 4u$, $y = 3v$ (som i uppgiftens tips). Jacobianen blir ändå $24$, så resten av lösningen påverkas inte.\n\nVariabelbytet transformerar $S$ till området\n\n$$\nS':\\ u^2 + v^2 \\le w^2 + 1,\\ 0 \\le w \\le \\frac{1}{2}.\n$$\n\nVolymelement uttryckt i nya koordinater\n\n$$\ndV = J(u, v, w)\\, du\\, dv\\, dw = 24\\, du\\, dv\\, dw.\n$$\n\nSkålens volym beräknas med variabelbytet enligt\n\n$$\n\\begin{aligned}\n|S| &= \\iiint_S dV = \\iiint_{S'} 24\\, du\\, dv\\, dw \\\\\n&= 24\\int_0^{1/2} \\left( \\iint_{u^2 + v^2 \\le w^2 + 1} du\\, dv \\right) dw = 24\\int_0^{1/2} \\pi(w^2 + 1)\\, dw \\\\\n&= 24\\pi\\left[ \\frac{w^3}{3} + w \\right]_{w=0}^{1/2} = 13\\pi \\text{ v.e.}\n\\end{aligned}\n$$\n\n<!-- s. 7 -->\n*Obs!* Dubbelintegralen kan tolkas som arean av en cirkelskiva med radie $r = \\sqrt{w^2 + 1}$. På liknande sätt blir integralen av $z$\n\n$$\n\\begin{aligned}\n\\iiint_S z\\, dV &= \\iiint_{S'} 2w \\cdot 24\\, du\\, dv\\, dw \\\\\n&= 48\\int_0^{1/2} \\left( \\iint_{u^2 + v^2 \\le w^2 + 1} w\\, du\\, dv \\right) dw = 48\\int_0^{1/2} w \\cdot \\pi(w^2 + 1)\\, dw \\\\\n&= 48\\pi\\left[ \\frac{w^4}{4} + \\frac{w^2}{2} \\right]_{w=0}^{1/2} = \\frac{27\\pi}{4} \\text{ l.e.}^4\n\\end{aligned}\n$$\n\nSåledes\n\n$$\nz^* = \\frac{1}{|S|}\\iiint_S z\\, dV = \\frac{1}{13\\pi} \\cdot \\frac{27\\pi}{4} = \\frac{27}{52} \\text{ l.e.}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS3b_svar",
+        "sidor": "6–7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$z^* = \\frac{1}{|S|}\\iiint_S z\\, dV = \\frac{1}{13\\pi} \\cdot \\frac{27\\pi}{4} = \\frac{27}{52}$",
+      "korrekt_md": "$z^* = \\dfrac{27}{52}$ l.e. ($|S| = 13\\pi$ v.e. och $\\iiint_S z\\,dV = \\tfrac{27\\pi}{4}$)",
+      "maskinlasbart": "27/52",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 7, uppgift 6, sista formeln"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3b_u6.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3b_u6.py`.\n\nSkivning i $z$-led med elliptiska tvärsnitt, utan variabelbyte. Felet i variabelbytet (AV-22) påverkar inte svaret.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "variabelbyte-jacobian",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6,
+      9
+    ],
+    "knep": [
+      "ellipsbyte-jacobian"
+    ],
+    "kapitel": [
+      {
+        "id": "15.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Masscentrum: z* är medelvärdet av z över skålen."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Variabelbyte x = 4u, y = 3v, z = 2w med jacobianen 24."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.5, 15.6, 15.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Masscentrum ($z^*$) för en skål, en del av en hyperboloid.\n- **Knep:** `ellipsbyte-jacobian` med $x = 4u$, $y = 3v$, $z = 2w$. Det officiella svaret byter $4u$ och $3v$ (AV-22).\n\n- **Adams:** 15.5, 15.6, 15.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. $z^*$ för skålen $\\frac{x^2}{16} + \\frac{y^2}{9} \\le 1 + \\frac{z^2}{4}$, $0 \\le z \\le 1$. Tipset ger bytet $x = 4u$, $y = 3v$, $z = 2w$ (jacobian $24$). Sedan ska två trippelintegraler, volymen $|S| = 13\\pi$ och momentet $\\iiint z\\, dV = \\tfrac{27\\pi}{4}$, beräknas genom skivning, där tvärsnitten är cirkelskivor med radien $\\sqrt{1 + w^2}$, vilket ger $z^* = \\tfrac{27}{52}$. Fällorna är de nya gränserna $0 \\le w \\le \\tfrac12$ och att $z = 2w$ i integranden. Ungefär som okt u3, lättare än okt u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-22",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-22): där står $x = 3u$, $y = 4v$; bör vara $x = 4u$, $y = 3v$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "z* = 27/52 (|S| = 13π)",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3b_u6.md",
+        "sha256": "dcafcdda1a4fb41a0ed351a302c3bfc3860f2ffd84f63b2f05392d904778f208"
+      },
+      {
+        "fil": "Övningar optimerade/PS3b.md",
+        "sha256": "b17f31de308591092df3372d9a0f538ada63a4e1851c8d414371b50c45e2f1be"
+      },
+      {
+        "fil": "Övningar optimerade/PS3b_svar.md",
+        "sha256": "994f646f6390d8a4b1223b92b6877bd5871028727005a6b97c8cf183138c3599"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

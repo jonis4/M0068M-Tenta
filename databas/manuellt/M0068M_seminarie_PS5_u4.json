@@ -1,0 +1,136 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 5, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Normalvektor, ytelement och orienterat ytelement för en paraboloid",
+  "kort": "N, dS och N̂ dS för parametriserad paraboloid",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{N}(s, t) = \\begin{pmatrix} -2s^2\\cos(t) \\\\ -2s^2\\sin(t) \\\\ s \\end{pmatrix}$",
+      "korrekt_md": "$\\mathbf{N}(s, t) = \\mathbf{r}_s \\times \\mathbf{r}_t = (-2s^2\\cos t,\\ -2s^2\\sin t,\\ s)$ (eller en nollskild multipel)",
+      "maskinlasbart": "[-2*s**2*cos(t), -2*s**2*sin(t), s]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "ark 5, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$dS = s\\sqrt{1 + 4s^2}\\, ds\\, dt$",
+      "korrekt_md": "$dS = s\\sqrt{1 + 4s^2}\\, ds\\, dt$",
+      "maskinlasbart": "s*sqrt(1 + 4*s**2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck"
+      ],
+      "plats_i_losning": "ark 5, Svar under (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\hat{\\mathbf{N}}\\, dS = \\begin{pmatrix} 2s^2\\cos(t) \\\\ 2s^2\\sin(t) \\\\ -s \\end{pmatrix} ds\\, dt$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\, dS = (2s^2\\cos t,\\ 2s^2\\sin t,\\ -s)\\, ds\\, dt$",
+      "maskinlasbart": "[2*s**2*cos(t), 2*s**2*sin(t), -s]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "ark 6, Svar under (c)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Parametriserad yta: normalvektor och ytelement."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Orienterat ytelement med vald orientering."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett från sidan, något ovanifrån; z uppåt."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Den uppåtöppna paraboloiden som trådmodell: ett rutnät av parameterkurvor (cirklar s = konst. och strålar t = konst.).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta tunna linjer, ingen fyllning",
+            "orientering": null,
+            "ekvation_md": "$z = x^2 + y^2$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "En liten ruta i rutnätet, till höger nära botten, är fylld: ett ytelement dS.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "trådmodell av en paraboloid",
+          "en blå ruta på ytan",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "ytans ekvation (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS5.pdf s. 2, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Trådmodell av den uppåtöppna paraboloiden $z = x^2 + y^2$: ett rutnät av parameterkurvor ($s$ = konst. är cirklar, $t$ = konst. är bågar från botten och uppåt). En liten ruta i rutnätet är blå och illustrerar ett ytelement $dS$. Figuren har inga axlar eller etiketter."
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Paraboloiden $\\mathbf r(s, t) = (s\\cos t,\\ s\\sin t,\\ s^2)$: (a) $\\mathbf r_s \\times \\mathbf r_t = (-2s^2\\cos t,\\ -2s^2\\sin t,\\ s)$; (b) $dS = s\\sqrt{1 + 4s^2}\\, ds\\, dt$; (c) orienteringen med negativ $z$-komponent kräver teckenbyte. Fällan är tecknet i (c). Ingen integral ska räknas; lättare än kalotten i maj u4 och helikoiden i aug u6.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 2
+    }
+  }
+}

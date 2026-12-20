@@ -1,0 +1,379 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-08-27_u6",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-08-27",
+  "kurs": "M0068M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Helikoid: känn igen ytan, ytelement och flöde",
+  "kort": "Parametriserad yta: typ av yta, orienterat ytelement, flöde",
+  "uppgift": {
+    "text_md": "<!-- s. 3 -->\nLåt $Y$ vara den parametriserade ytan\n\n$$\nY:\\ \\begin{cases} x = r\\cos\\theta \\\\ y = r\\sin\\theta \\\\ z = \\theta \\end{cases} \\qquad 0 < r < 2, \\quad 0 < \\theta < \\pi\n$$\n\nHär är $r$ och $\\theta$ två av de tre cylindriska koordinaterna. Denna yta är orienterad med snett uppåtriktad normal (så att normalvektorns tredje komponent är positiv).\n\n**a)** Är $Y$ en halvsfär, en cirkulär cylinder, en rotationsparaboloid eller någon annan sorts yta? Förklara, motivera och rita en bild på ytan. (1 p)\n\n**b)** Uttryck det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ i parametrarna $r$ och $\\theta$. (2 p)\n\n**c)** Beräkna flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{bmatrix} z \\\\ x \\\\ xy \\end{bmatrix}\n$$\n\ngenom $Y$. (2 p)",
+    "ingress_md": "<!-- s. 3 -->\nLåt $Y$ vara den parametriserade ytan\n\n$$\nY:\\ \\begin{cases} x = r\\cos\\theta \\\\ y = r\\sin\\theta \\\\ z = \\theta \\end{cases} \\qquad 0 < r < 2, \\quad 0 < \\theta < \\pi\n$$\n\nHär är $r$ och $\\theta$ två av de tre cylindriska koordinaterna. Denna yta är orienterad med snett uppåtriktad normal (så att normalvektorns tredje komponent är positiv).\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Är $Y$ en halvsfär, en cirkulär cylinder, en rotationsparaboloid eller någon annan sorts yta? Förklara, motivera och rita en bild på ytan. (1 p)\n",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Uttryck det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ i parametrarna $r$ och $\\theta$. (2 p)\n",
+        "poang": 2
+      },
+      {
+        "del": "c",
+        "markor": "**c)** ",
+        "text_md": "Beräkna flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{bmatrix} z \\\\ x \\\\ xy \\end{bmatrix}\n$$\n\ngenom $Y$. (2 p)",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta",
+        "sidor": "3"
+      },
+      {
+        "dokument": "M0055M",
+        "sidor": "3–5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** 3D-skiss av ytan: en spiralyta (helikoid) som vrider sig runt $z$-axeln från $z = 0$ till $z = \\pi$, med radie upp till 2.",
+      "beskrivning_md": "3D-skiss av ytan: en spiralyta (helikoid) som vrider sig runt $z$-axeln från $z = 0$ till $z = \\pi$, med radie upp till 2.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "2 på x-axeln, π på z-axeln.",
+          "vy": "Snett ovanifrån: z uppåt, y åt höger, x snett nedåt vänster (mot betraktaren)."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Helikoiden: en spiralyta som börjar längs x-axeln vid z = 0 och vrider sig runt z-axeln uppåt till höjden π.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön och svart, tätt streckad",
+            "orientering": null,
+            "ekvation_md": "$x = r\\cos\\theta,\\ y = r\\sin\\theta,\\ z = \\theta,\\ 0 < r < 2,\\ 0 < \\theta < \\pi$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Ytterkanten (spiral med radie 2) från x-axeln runt mot y-axeln och uppåt.",
+            "exakthet": "ungefarlig",
+            "stil": "grön",
+            "orientering": null
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Vågräta streck vid z-axeln (ytans radiella linjer), bland annat vid π.",
+            "exakthet": "ungefarlig",
+            "stil": "svart",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z",
+            "placering": "z-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "2",
+            "placering": "på x-axeln"
+          },
+          {
+            "text": "π",
+            "placering": "på z-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "streckad spiralyta runt z-axeln mellan z = 0 och z = π",
+          "ytterkanten grön"
+        ],
+        "harlett": [
+          "parametriseringen och gränserna (ur uppgiftstexten)",
+          "att ytan vrider sig moturs sett ovanifrån (θ växer från 0 till π)"
+        ],
+        "osakert": [
+          "Skissen är grov; ytans vridning går inte att följa i detalj, och var ytan slutar vid θ = π (x = −2) syns inte tydligt.",
+          "Ett kort vågrätt streck högst upp till höger om z-axeln har ingen etikett; vad det föreställer framgår inte."
+        ],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "10"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad markering]** Komponenten $r$ är streckat inringad med pilen \"$>0$\".",
+      "beskrivning_md": "Komponenten $r$ är streckat inringad med pilen \"$>0$\".",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Tredje komponenten r i kryssprodukten inringad med en grön streckad ring, med en pil till texten \">0\".",
+            "exakthet": "ungefarlig",
+            "stil": "grön, streckad",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": ">0",
+            "placering": "nedanför till höger om den inringade komponenten"
+          }
+        ],
+        "syns_i_figuren": [
+          "grön streckad markering i uträkningen av kryssprodukten"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "scan_strom_2026-09-16-10-53-54.pdf, sidan som bild (80 dpi, detaljer 200–400 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "10"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 10 -->\n> **[Handritad figur]** 3D-skiss av ytan: en spiralyta (helikoid) som vrider sig runt $z$-axeln från $z = 0$ till $z = \\pi$, med radie upp till 2.\n\n**a)** Ytan är en helikoid.\n\n**b)**\n\n$$\n\\bar{R}(r, \\theta) = \\begin{bmatrix} r\\cos\\theta \\\\ r\\sin\\theta \\\\ \\theta \\end{bmatrix}, \\qquad 0 < r < 2, \\quad 0 < \\theta < \\pi\n$$\n\n$$\n\\hat{N}\\, dS = \\pm\\left( \\frac{\\partial\\bar{R}}{\\partial r} \\times \\frac{\\partial\\bar{R}}{\\partial\\theta} \\right) dr\\, d\\theta \\quad \\text{där}\n$$\n\n$$\n\\frac{\\partial\\bar{R}}{\\partial r} \\times \\frac{\\partial\\bar{R}}{\\partial\\theta} = \\begin{bmatrix} \\cos\\theta \\\\ \\sin\\theta \\\\ 0 \\end{bmatrix} \\times \\begin{bmatrix} -r\\sin\\theta \\\\ r\\cos\\theta \\\\ 1 \\end{bmatrix} = \\begin{bmatrix} \\sin\\theta \\\\ -\\cos\\theta \\\\ r \\end{bmatrix}\n$$\n\n> **[Handritad markering]** Komponenten $r$ är streckat inringad med pilen \"$>0$\".\n\nså\n\n$$\n\\hat{N}\\, dS = \\begin{bmatrix} \\sin\\theta \\\\ -\\cos\\theta \\\\ r \\end{bmatrix} dr\\, d\\theta\n$$\n\nOrienteringen är den rätta för att tredjekomponenten är $> 0$.\n\n<!-- s. 11 -->\n**c)**\n\n$$\n\\begin{aligned}\n\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS &= \\iint_{\\substack{0 \\le r \\le 2 \\\\ 0 \\le \\theta \\le \\pi}} \\begin{bmatrix} \\theta \\\\ r\\cos\\theta \\\\ r^2\\cos\\theta\\sin\\theta \\end{bmatrix} \\cdot \\begin{bmatrix} \\sin\\theta \\\\ -\\cos\\theta \\\\ r \\end{bmatrix} dr\\, d\\theta \\\\\n&= \\int_{\\theta=0}^{\\pi} \\left( \\int_{r=0}^{2} \\left( \\theta\\sin\\theta - r\\cos^2\\theta + r^3\\cos\\theta\\sin\\theta \\right) dr \\right) d\\theta \\\\\n&= \\int_{\\theta=0}^{\\pi} \\left[ r\\theta\\sin\\theta - \\frac{r^2\\cos^2\\theta}{2} + \\frac{r^4\\cos\\theta\\sin\\theta}{4} \\right]_{r=0}^{r=2} d\\theta \\\\\n&= \\int_0^\\pi \\left( 2\\theta\\sin\\theta - 2\\cos^2\\theta + 4\\cos\\theta\\sin\\theta \\right) d\\theta \\\\\n&= 2\\pi - \\pi + 0 = \\pi\n\\end{aligned}\n$$\n\nför att\n\n- $\\displaystyle\\int_0^\\pi 2\\theta\\sin\\theta\\, d\\theta = \\Big[ 2\\theta(-\\cos\\theta) \\Big]_0^\\pi - \\int_0^\\pi 2 \\cdot (-\\cos\\theta)\\, d\\theta = 2\\pi + 2\\Big[ \\sin\\theta \\Big]_0^\\pi = 2\\pi$\n- $\\displaystyle\\int_0^\\pi 2\\cos^2\\theta\\, d\\theta = \\int_0^\\pi (1 + \\cos 2\\theta)\\, d\\theta = \\left[ \\theta + \\frac{\\sin 2\\theta}{2} \\right]_0^\\pi = \\pi$\n- $\\displaystyle\\int_0^\\pi 4\\cos\\theta\\sin\\theta\\, d\\theta = \\Big[ 2\\sin^2\\theta \\Big]_0^\\pi = 0$",
+    "kallor": [
+      {
+        "dokument": "scan_strom_2026-09-16-10-53-54",
+        "sidor": "10–11"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "Ytan är en helikoid.",
+      "korrekt_md": "En helikoid (spiralyta), alltså ingen av de uppräknade ytorna: punkten på avstånd $r < 2$ från $z$-axeln ligger på höjden $z = \\theta$, så en radiell sträcka lyfts likformigt medan den vrids ett halvt varv runt $z$-axeln ($0 < z < \\pi$).",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ord"
+      ],
+      "plats_i_losning": "s. 10, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\hat{N}\\, dS = \\begin{bmatrix} \\sin\\theta \\\\ -\\cos\\theta \\\\ r \\end{bmatrix} dr\\, d\\theta$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\,dS = (\\sin\\theta,\\ -\\cos\\theta,\\ r)\\,dr\\,d\\theta$ (plustecken, eftersom tredje komponenten $r > 0$).",
+      "maskinlasbart": "[sin(theta), -cos(theta), r]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor",
+        "uttryck-trig"
+      ],
+      "plats_i_losning": "s. 10, efter \"så\""
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$2\\pi - \\pi + 0 = \\pi$",
+      "korrekt_md": "$\\pi$",
+      "maskinlasbart": "pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 11, sista raden i uträkningen"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-08-27_u6.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-08-27_u6.py`.\n\n(b) och (c) är verifierade symboliskt. (a), att identifiera ytan, är `ej-verifierbar` med skript, men $z = \\theta$ och $x^2 + y^2 = r^2$ ger en helikoid.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "parametriserad-yta",
+      "flodesintegral",
+      "cylindriska-koordinater"
+    ],
+    "kursplanmoment": [
+      1,
+      8
+    ],
+    "knep": [
+      "kann-igen-ytan"
+    ],
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [
+          "b",
+          "c"
+        ],
+        "motivering": "Orienterat ytelement N̂ dS och flöde genom en parametriserad yta."
+      },
+      {
+        "id": "16.5",
+        "roll": "ocksa",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Ytan känns igen ur parametriseringen, och ytelementet fås ur kryssprodukten av de partiella derivatorna."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "16.5",
+      "16.6"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "stromberg",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "15.6, 16.5, 16.6: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Identifiera ytan (helikoid), orienterat ytelement och flöde.\n- **Knep:** `kann-igen-ytan`: (a) är flervalsliknande (\"Är $Y$ en halvsfär, en cirkulär cylinder, en rotationsparaboloid eller någon annan sorts yta?\") och kräver motivering och en bild.\n- **Konstruktion:** $\\hat N\\,dS = (\\sin\\theta, -\\cos\\theta, r)$. Tredje komponenten $r > 0$ ger orienteringen direkt. Flödet blir $\\int(2\\theta\\sin\\theta - 2\\cos^2\\theta + 4\\cos\\theta\\sin\\theta)\\,d\\theta = \\pi$, med partiell integration och en trigonometrisk identitet. Formuleringen \"(så att normalvektorns tredje komponent är positiv)\" finns också i okt u4.\n\n- **Adams:** 15.6, 16.5, 16.6: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "typ": "samma-mall",
+        "not_md": "Orientering \"(så att normalvektorns tredje komponent är positiv)\": Formuleringen ordagrant. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 94.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 2
+    },
+    "motivering_md": "Ankare 18 av 18 (lättast = 1), kriteriesumma 7/10. Helikoiden är en ovanlig yta, och (a) kräver att man känner igen och ritar den. (b) är en standardkryssprodukt med kontroll av orienteringen. (c) kräver partiell integration ($\\theta\\sin\\theta$) och $\\cos^2\\theta$ över $[0, \\pi]$. Ovanligast av ankarna tillsammans med okt u6.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3,
+      "c": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "stavfel",
+      "avvikelse": "AV-6",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-6): där står \"rotionsparaboloid\"; bör vara \"rotationsparaboloid\"."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $Y$ är en helikoid; (b) $\\hat{\\mathbf{N}}\\, dS = (\\sin\\theta, -\\cos\\theta, r)\\, dr\\, d\\theta$; (c) Flöde $= \\pi$",
+    "svar_omraknat": "(a) helikoid; (b) (sin θ, -cos θ, r) dr dθ; (c) π",
+    "svarsform": "(a) ord; (b) vektor; (c) π",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-08-27_u6.md",
+        "sha256": "3ea5650c798a23e2dcb2ddf55fb286f5065a09bccb3dd9b45b458da178443c29"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta.md",
+        "sha256": "09751c2cb07cab4197c3228a1dad6ccea3233950e1a52e0f5539edcc15edf58a"
+      },
+      {
+        "fil": "tentor optimerade/M0055M.md",
+        "sha256": "06e55c974943e967304eb3838ad32f97c277d0a08641ca9b825eb6110ce4f941"
+      },
+      {
+        "fil": "tentor optimerade/scan_strom_2026-09-16-10-53-54.md",
+        "sha256": "501e2c89c25dc2d7b3c29ac0b03083c808c6ff0eb576a0775a2233e48bd122ac"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

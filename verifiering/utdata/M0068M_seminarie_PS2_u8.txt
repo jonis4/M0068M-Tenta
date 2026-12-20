@@ -1,0 +1,2 @@
+kritiska punkter []  numeriskt max/min 0.22222213887499997 -2.0
+på x=1: f = -3*y**2 + y  max i y = [1/6] -> 1/12

@@ -1,0 +1,286 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-03-14_u7",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-03-14",
+  "kurs": "M0055M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Orienterat ytelement och flöde genom en sadelyta",
+  "kort": "Parametriserad yta: orienterat ytelement + flöde",
+  "uppgift": {
+    "text_md": "<!-- s. 5 -->\n> **[Figur]** 3D-rendering av den sadelformade parameterytan $Y$ (rutnät av $s$- och $t$-kurvor) med koordinataxlarna inritade.\n\nLåt $Y$ beteckna den orienterbara parameterytan som definieras av\n\n$$\nY:\\ \\mathbf{r}(s, t) = (s + t)\\,\\mathbf{i} + st\\,\\mathbf{j} + (s - t)\\,\\mathbf{k} \\qquad (-1 \\le s, t \\le 1).\n$$\n\n- (a) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ för ytan $Y$. Välj orienteringen så att enhetsnormalen $\\hat{\\mathbf{N}}$ har positiv $y$-komponent. (2 p)\n- (b) Bestäm flödet av vektorfältet\n$$\n\\mathbf{F}(x, y, z) = -y\\,\\mathbf{i} + x\\,\\mathbf{j} + z\\,\\mathbf{k}\n$$\ngenom $Y$ (samma orientering som i (a)). (3 p)",
+    "ingress_md": "<!-- s. 5 -->\n> **[Figur]** 3D-rendering av den sadelformade parameterytan $Y$ (rutnät av $s$- och $t$-kurvor) med koordinataxlarna inritade.\n\nLåt $Y$ beteckna den orienterbara parameterytan som definieras av\n\n$$\nY:\\ \\mathbf{r}(s, t) = (s + t)\\,\\mathbf{i} + st\\,\\mathbf{j} + (s - t)\\,\\mathbf{k} \\qquad (-1 \\le s, t \\le 1).\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ för ytan $Y$. Välj orienteringen så att enhetsnormalen $\\hat{\\mathbf{N}}$ har positiv $y$-komponent. (2 p)",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm flödet av vektorfältet\n$$\n\\mathbf{F}(x, y, z) = -y\\,\\mathbf{i} + x\\,\\mathbf{j} + z\\,\\mathbf{k}\n$$\ngenom $Y$ (samma orientering som i (a)). (3 p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240314_svar",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** 3D-rendering av den sadelformade parameterytan $Y$ (rutnät av $s$- och $t$-kurvor) med koordinataxlarna inritade.",
+      "beskrivning_md": "3D-rendering av den sadelformade parameterytan $Y$ (rutnät av $s$- och $t$-kurvor) med koordinataxlarna inritade.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror.",
+          "vy": "z uppåt, y åt vänster, x snett bakåt uppåt vänster (delvis skymd av ytan)."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Den sadelformade ytan Y (hyperbolisk paraboloid) med rutnät av koordinatkurvor, grå skuggning.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grå, ljusare upptill, svart rutnät",
+            "orientering": null,
+            "ekvation_md": "$\\mathbf{r}(s, t) = (s + t,\\ st,\\ s - t),\\ -1 \\le s, t \\le 1$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "En blå rät linje på ytan genom origo.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "En röd rät linje på ytan genom origo.",
+            "exakthet": "ungefarlig",
+            "stil": "röd",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "x-axeln, grå och delvis skymd"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln, till vänster"
+          },
+          {
+            "text": "z",
+            "placering": "z-axelns spets"
+          }
+        ],
+        "syns_i_figuren": [
+          "grå sadelyta med rutnät",
+          "en blå och en röd linje på ytan som korsar varandra i origo"
+        ],
+        "harlett": [
+          "att linjerna är koordinatkurvor genom origo (r(s, 0) = (s, 0, s) och r(0, t) = (t, 0, −t) är räta linjer)"
+        ],
+        "osakert": [
+          "Vilken av den blå och den röda linjen som är s = 0 och vilken som är t = 0 framgår inte."
+        ],
+        "kontrollerad_mot": "tenta240314_svar.pdf s. 5, sidan som bild (110 dpi, detalj 250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240314_svar",
+        "sidor": "5"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "endast-svar",
+    "form": "maskinskriven",
+    "rubrik": "Officiellt svar (endast svar)",
+    "text_md": "7. (a) Det orienterade ytelementet beräknas enligt\n$$\n\\hat{\\mathbf{N}}\\, dS = \\pm\\left( \\frac{\\partial\\mathbf{r}}{\\partial s} \\times \\frac{\\partial\\mathbf{r}}{\\partial t} \\right) ds\\, dt = \\begin{pmatrix} -(s + t) \\\\ 2 \\\\ s - t \\end{pmatrix} ds\\, dt.\n$$\n(b) Flödet av $\\mathbf{F}$ genom $Y$ ges av\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\int_{-1}^{1}\\int_{-1}^{1} \\begin{pmatrix} -st \\\\ s + t \\\\ s - t \\end{pmatrix} \\cdot \\begin{pmatrix} -(s + t) \\\\ 2 \\\\ s - t \\end{pmatrix} ds\\, dt = \\frac{8}{3}.\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta240314_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\begin{pmatrix} -(s + t) \\\\ 2 \\\\ s - t \\end{pmatrix} ds\\, dt$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\,dS = \\left(-(s + t),\\ 2,\\ s - t\\right)\\,ds\\,dt$ (tecknet väljs så att $y$-komponenten $2$ är positiv).",
+      "maskinlasbart": "[-(s + t), 2, s - t]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, svar 7 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{8}{3}$",
+      "korrekt_md": "$\\dfrac{8}{3}$",
+      "maskinlasbart": "8/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 6, svar 7 (b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-03-14_u7.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-03-14_u7.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "parametriserad-yta",
+      "flodesintegral"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Orienterat ytelement N̂ dS och flöde genom en parametriserad yta."
+      },
+      {
+        "id": "16.5",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Ytelementet fås ur kryssprodukten av de partiella derivatorna av parametriseringen."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "16.5, 16.6: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Orienterat ytelement för en sadelformad parameteryta, och flöde (positiv $y$-komponent).\n- **Konstruktion:** $\\mathbf r = (s + t, st, s - t)$, alltså en hyperbolisk paraboloid. Normalen $(-(s+t), 2, s-t)$ har den konstanta $y$-komponenten $2$, så orienteringen blir enkel. Svaret är $8/3$.\n\n- **Adams:** 16.5, 16.6: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2025-01-14_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-10-21_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Parametriserad sadelyta: kryssprodukten $\\mathbf r_s \\times \\mathbf r_t$, tecknet väljs så att $y$-komponenten blir positiv, och flödet blir en polynomintegral över kvadraten $[-1, 1]^2$. Ingen yta att känna igen och ingen partiell integration, till skillnad från aug u6.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\hat{\\mathbf{N}}\\, dS = (-(s+t),\\ 2,\\ s-t)\\, ds\\, dt$; (b) Flöde $= \\frac{8}{3}$",
+    "svar_omraknat": "(a) (-(s+t), 2, s-t) ds dt; (b) 8/3",
+    "svarsform": "vektor; rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "7a",
+        "svar_md": "$\\hat{\\mathbf{N}}\\, dS = (-(s+t),\\ 2,\\ s-t)\\, ds\\, dt$",
+        "kalla": "tentor optimerade/tenta240314_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7b",
+        "svar_md": "Flöde $= \\frac{8}{3}$",
+        "kalla": "tentor optimerade/tenta240314_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-03-14_u7.md",
+        "sha256": "722ee4ed9c9f3477a202cbe609d1737ece195653233e6c6aef20a55a2f7bab2f"
+      },
+      {
+        "fil": "tentor optimerade/tenta240314_svar.md",
+        "sha256": "c26b622a9f23ecc12b95969504719e4c458434abcf0a71c68f11eea98f12e3ed"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

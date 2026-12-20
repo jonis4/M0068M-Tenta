@@ -1,0 +1,229 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-03-12_u1",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-03-12",
+  "kurs": "M0055M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Tangentplan till nivåyta och en linje som skär det (Pollux nät)",
+  "kort": "Tangentplan till yta + skär en linje tangentplanet? (berättelse)",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\n> **[Bild]** Färgfotografi av en sjö omgiven av kullar och skog – sjön Grasmere. Ren illustration, ingen matematisk information.\n\nPollux Fleetwood ror sin båt i planet $z = 0$ på den spegelblanka sjön Grasmere. Han är på väg till en plats på sjön för att vittja ett nät som lagts ut föregående dag. Pollux' nät kan betraktas som en yta vars ekvation ges av\n\n$$\nx + y^3 z = y + xz^2.\n$$\n\nPunkten $P = (1, -1, -2)$ är en punkt på nätet som ligger 2 m under vattenytan.\n\n- (a) Bestäm en ekvation för nätets tangentplan i punkten $P$.\n- (b) En fisk simmar i vattnet längs linjen\n$$\nL:\\ 2x + y = 1,\\ z = -2\n$$\ni riktning mot punkten $P$. I vilken riktning simmar fisken om den börjar sin färd i planet $x = 0$? Svara med en riktningsvektor $\\mathbf{v}$. Kommer fisken att fastna i Pollux nät när den passerar punkten $P$?",
+    "ingress_md": "<!-- s. 1 -->\n> **[Bild]** Färgfotografi av en sjö omgiven av kullar och skog – sjön Grasmere. Ren illustration, ingen matematisk information.\n\nPollux Fleetwood ror sin båt i planet $z = 0$ på den spegelblanka sjön Grasmere. Han är på väg till en plats på sjön för att vittja ett nät som lagts ut föregående dag. Pollux' nät kan betraktas som en yta vars ekvation ges av\n\n$$\nx + y^3 z = y + xz^2.\n$$\n\nPunkten $P = (1, -1, -2)$ är en punkt på nätet som ligger 2 m under vattenytan.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm en ekvation för nätets tangentplan i punkten $P$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "En fisk simmar i vattnet längs linjen\n$$\nL:\\ 2x + y = 1,\\ z = -2\n$$\ni riktning mot punkten $P$. I vilken riktning simmar fisken om den börjar sin färd i planet $x = 0$? Svara med en riktningsvektor $\\mathbf{v}$. Kommer fisken att fastna i Pollux nät när den passerar punkten $P$?",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "**(a)** Sätt $F(x, y, z) = x + y^3 z - y - xz^2$. Då kan ytans ekvation skrivas $F(x, y, z) = 0$. Gradienten\n\n$$\n\\nabla F(x, y, z) = \\begin{pmatrix} 1 - z^2 \\\\ 3y^2 z - 1 \\\\ y^3 - 2xz \\end{pmatrix}\n$$\n\när en normalvektor till ytan i varje punkt. Specifikt i $P = (1, -1, -2)$ är\n\n$$\n\\nabla F(P) = \\begin{pmatrix} 1 - 4 \\\\ -6 - 1 \\\\ -1 + 4 \\end{pmatrix} = \\begin{pmatrix} -3 \\\\ -7 \\\\ 3 \\end{pmatrix} = (-1)\\begin{pmatrix} 3 \\\\ 7 \\\\ -3 \\end{pmatrix} \\implies \\bar{N} = \\underline{\\begin{pmatrix} 3 \\\\ 7 \\\\ -3 \\end{pmatrix}}\n$$\n\nTangentplanets ekv. i $P$ fås av\n\n$$\n\\bar{N} \\cdot \\begin{pmatrix} x - 1 \\\\ y - (-1) \\\\ z - (-2) \\end{pmatrix} = 0 \\iff 3(x - 1) + 7(y + 1) - 3(z + 2) = 0 \\iff \\boxed{3x + 7y - 3z = 2}\n$$\n\n**b)** Vi parametriserar $L$ genom att använda $x = t$ som parameter.\n\n$$\nL:\\ \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} t \\\\ 1 - 2t \\\\ -2 \\end{pmatrix} = \\underbrace{\\begin{pmatrix} 0 \\\\ 1 \\\\ -2 \\end{pmatrix}}_{\\text{startposition}} + t\\underbrace{\\begin{pmatrix} 1 \\\\ -2 \\\\ 0 \\end{pmatrix}}_{\\text{riktningsvektor}}\n$$\n\nFishen börjar sin färd i punkten $(0, 1, -2)$, simmar i riktningen $\\boxed{\\bar{v} = \\hat{\\imath} - 2\\hat{\\jmath}}$ och når $P$ då $t = 1$. Eftersom\n\n$$\n\\bar{N} \\cdot \\bar{v} = \\begin{pmatrix} 3 \\\\ 7 \\\\ -3 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 \\\\ -2 \\\\ 0 \\end{pmatrix} = -11 \\ne 0\n$$\n\nkommer fishen att *korsa tangentplanet* och fastna i Pollux' nät!\n\n> **[Anm. vid konvertering]** \"Fishen\" (två gånger) står så i originalet och avses vara \"fisken\". Se `analys/avvikelser.md` AV-5.",
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\boxed{3x + 7y - 3z = 2}$",
+      "korrekt_md": "$3x + 7y - 3z = 2$",
+      "maskinlasbart": "Eq(3*x + 7*y - 3*z, 2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "under (a), inramat"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "simmar i riktningen $\\boxed{\\bar{v} = \\hat{\\imath} - 2\\hat{\\jmath}}$\n\nkommer fishen att *korsa tangentplanet* och fastna i Pollux' nät!",
+      "korrekt_md": "$\\mathbf{v} = \\mathbf{i} - 2\\mathbf{j} = (1, -2, 0)$. Ja, fisken fastnar: $\\mathbf{N} \\cdot \\mathbf{v} = -11 \\ne 0$, så linjen korsar tangentplanet i $P$.",
+      "maskinlasbart": "[1, -2, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor",
+        "ja-nej"
+      ],
+      "plats_i_losning": "under b), inramat och sista meningen"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-03-12_u1.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-03-12_u1.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nsympy ger normalen $(-3, -7, 3)$ och planet $-3x - 7y + 3z + 2 = 0$, alltså $3x + 7y - 3z = 2$. Linjen startar i $(0, 1, -2)$, och riktningen mot $P$ är $(1, -2, 0)$. Skalärprodukten med normalen är $\ne 0$ (tecknet beror på vald normalriktning).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "tangentplan-normal-linjar-approximation",
+      "kurvor-ytor-parametrisering"
+    ],
+    "kursplanmoment": [
+      4,
+      1
+    ],
+    "knep": [
+      "berattelseinramning"
+    ],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten ∇F(P) är normal till nivåytan och ger tangentplanet; i (b) avgör N · v om linjen korsar planet."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "13.7 Example 6 (s. 749), bara allmän metod",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:**\n  - (a) Tangentplan till en implicit yta, alltså `tangentplan-normal-linjar-approximation`.\n  - (b) Riktningsvektor för en linje och om den skär tangentplanet, alltså `kurvor-ytor-parametrisering`.\n- **Knep:** `berattelseinramning`, med en historia om \"Pollux Fleetwood\" vid sjön Grasmere, och ett fotografi av sjön.\n- **Konstruktion:**\n  - Gradienten i $P = (1, -1, -2)$ ger $(-3, -7, 3)$, alltså heltal.\n  - Linjen $2x + y = 1$, $z = -2$ går genom $P$ vid $x = 1$.\n  - (b) kräver tolkning: fisken \"fastnar\" om $\\mathbf N \\cdot \\mathbf v \\ne 0$.\n- **Notering:** Lösningen skriver \"Fishen\" (AV-5).\n\n- **Adams:** 13.7 Example 6 (s. 749), bara allmän metod, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-03-14_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-10-23_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. Berättelse (Pollux nät): (a) är ett rutintangentplan till en implicit yta. (b) kräver att linjen parametriseras och att $\\mathbf N \\cdot \\mathbf v \\ne 0$ tolkas som att fisken korsar tangentplanet. Tolkningen är det ovanliga; räkningen är kort. Lättare än maj u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "stavfel",
+      "avvikelse": "AV-5",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-5): där står \"Fishen\" (två gånger); bör vara \"Fisken\"."
+    },
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Fas 6 (2026-12-19): pdf:en (tenta260312_losn s. 1) har ett foto av sjön Grasmere ovanför uppgiftstexten. Konverteringen har inte med det. Det är en dekorbild som inte behövs för uppgiften."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) 3x + 7y - 3z = 2; (b) v = i - 2j, ja, fisken fastnar (N · v = -11 ≠ 0)",
+    "svar_omraknat": "(a) 3x + 7y - 3z = 2; (b) v = (1, -2, 0) = i - 2j, N·v = ±11 ≠ 0: fisken fastnar",
+    "svarsform": "planekvation med heltal; vektor; ja/nej",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "1a",
+        "svar_md": "$3x + 7y - 3z = 2$",
+        "kalla": "tentor optimerade/tenta260312_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "1b",
+        "svar_md": "$\\mathbf{v} = \\mathbf{i} - 2\\mathbf{j}$; ja, fisken fastnar ($\\mathbf{N} \\cdot \\mathbf{v} = -11 \\ne 0$)",
+        "kalla": "tentor optimerade/tenta260312_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-03-12_u1.md",
+        "sha256": "bc5155e4e385b1543895a8ed1933f4a69e0c87f3318c5babdea2d2de24ae7c98"
+      },
+      {
+        "fil": "tentor optimerade/tenta260312_losn.md",
+        "sha256": "27289b217244ad5dbfe352714cbf47606846b5058cfed87daa2096d88fb71b99"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

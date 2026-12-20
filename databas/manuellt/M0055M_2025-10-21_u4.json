@@ -1,0 +1,70 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-10-21, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Två itererade integraler, den ena kräver byte av integrationsordning",
+  "kort": "Dubbelintegral: direkt + byt integrationsordning",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$2(e^2 - 3)$",
+      "korrekt_md": "$2(e^2 - 3) = 2e^2 - 6$",
+      "maskinlasbart": "2*(exp(2) - 3)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 5, svar 4 (a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{e^{16} - 1}{4}$",
+      "korrekt_md": "$\\dfrac{e^{16} - 1}{4}$",
+      "maskinlasbart": "(exp(16) - 1)/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 5, svar 4 (b), sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererade integraler; i (b) byts integrationsordningen."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) räknas i given ordning ($\\int e^x(2 - x)\\,dx$, partiell integration). (b) saknar primitiv i given ordning; tipset säger att ordningen ska bytas, och de nya gränserna är $0 \\le x \\le \\sqrt y$. Samma idé som aug u3 (a), men med tips och enklare område.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

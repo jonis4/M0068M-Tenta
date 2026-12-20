@@ -1,0 +1,199 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-10-23_u4",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-10-23",
+  "kurs": "M0055M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Dubbelintegralerna av $x - y$ och $|x - y|$ över enhetsskivan",
+  "kort": "Dubbelintegral med absolutbelopp (symmetri + polära koordinater)",
+  "uppgift": {
+    "text_md": "<!-- s. 3 -->\nLåt $D$ beteckna cirkelskivan $x^2 + y^2 \\le 1$. Beräkna integralerna.\n\n- (a) $\\displaystyle\\iint_D (x - y)\\, dA$ (2 p)\n- (b) $\\displaystyle\\iint_D |x - y|\\, dA$ (3 p)",
+    "ingress_md": "<!-- s. 3 -->\nLåt $D$ beteckna cirkelskivan $x^2 + y^2 \\le 1$. Beräkna integralerna.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "$\\displaystyle\\iint_D (x - y)\\, dA$ (2 p)",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "$\\displaystyle\\iint_D |x - y|\\, dA$ (3 p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**4.** a) Symmetri ger att\n\n$$\n\\iint_D (x - y)\\, dA = \\iint_D x\\, dA - \\iint_D y\\, dA = 0 - 0 = 0.\n$$\n\nb) Funktionen $f(x, y) = |x - y|$ är jämn med avseende på spegling i linjen $x = y$, d v s $f(x, y) = f(y, x)$. Således kan vi integrera på halva området $x \\ge y$ där $f(x, y) = x - y$ och multiplicera med två.\n\n$$\n\\iint_D |x - y|\\, dA = 2\\int_{-3\\pi/4}^{\\pi/4}\\int_0^1 (r\\cos\\theta - r\\sin\\theta)\\, r\\, dr\\, d\\theta = \\frac{4\\sqrt{2}}{3}.\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\iint_D (x - y)\\, dA = \\iint_D x\\, dA - \\iint_D y\\, dA = 0 - 0 = 0$",
+      "korrekt_md": "$0$",
+      "maskinlasbart": "0",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 6, svar 4 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$2\\int_{-3\\pi/4}^{\\pi/4}\\int_0^1 (r\\cos\\theta - r\\sin\\theta)\\, r\\, dr\\, d\\theta = \\frac{4\\sqrt{2}}{3}$",
+      "korrekt_md": "$\\dfrac{4\\sqrt{2}}{3}$",
+      "maskinlasbart": "4*sqrt(2)/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 6, svar 4 b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-10-23_u4.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-10-23_u4.py`.\n\n(b) räknas numeriskt över hela skivan, utan symmetriargument.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "udda-term-symmetri",
+      "symmetri-spegling-y-lika-x"
+    ],
+    "kapitel": [
+      {
+        "id": "15.4",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Halva skivan (x ≥ y) i polära koordinater, −3π/4 ≤ θ ≤ π/4."
+      },
+      {
+        "id": "15.2",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Symmetri: integralerna av x och y över skivan är noll."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2, 15.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\iint (x - y)$ och $\\iint |x - y|$ över enhetsskivan.\n- **Knep:** (a) `udda-term-symmetri`. (b) `symmetri-spegling-y-lika-x`: halva området, med polära gränser $-3\\pi/4 \\le \\theta \\le \\pi/4$.\n- **Konstruktion:** svaren är $0$ och $4\\sqrt2/3$.\n\n- **Adams:** 15.2, 15.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 6/10. (a) är noll av symmetri. (b) $|x - y|$ kräver att man delar skivan längs $y = x$ (eller utnyttjar spegelsymmetrin) och integrerar polärt över $-3\\pi/4 \\le \\theta \\le \\pi/4$. Absolutbeloppet och de förskjutna vinkelgränserna gör (b) svårare än polära integralen i maj u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 4
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $0$; (b) $\\frac{4\\sqrt{2}}{3}$",
+    "svar_omraknat": "(a) 0; (b) 4√2/3",
+    "svarsform": "rotuttryck",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "4a",
+        "svar_md": "$0$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "4b",
+        "svar_md": "$\\frac{4\\sqrt{2}}{3}$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-10-23_u4.md",
+        "sha256": "8cb303924ddde3ac482adfb14aec9ed1d6babbc1406e70ad96f0b733d772f82f"
+      },
+      {
+        "fil": "tentor optimerade/tenta241023_svar.md",
+        "sha256": "cca4095aa30e1da876b6abee8b1d7e57e2e8bc8088e442520d16c5f2e346d7dd"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

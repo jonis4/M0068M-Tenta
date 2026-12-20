@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 2, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Taylorpolynom av ordning två för en funktion med logaritm",
+  "kort": "Taylorpolynom av ordning två",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$-\\frac{5}{4} + \\frac{(x + 1/2)^2}{2} - (x + 1/2)(y - 3/2) - \\frac{(y - 3/2)^2}{2}$",
+      "korrekt_md": "$p(x, y) = -\\tfrac54 + \\tfrac12\\left(h^2 - 2hk - k^2\\right)$ med $h = x + \\tfrac12$, $k = y - \\tfrac32$",
+      "maskinlasbart": "-Rational(5, 4) + ((x + Rational(1, 2))**2 - 2*(x + Rational(1, 2))*(y - Rational(3, 2)) - (y - Rational(3, 2))**2)/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 1, uppgift 2, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.9",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Taylorpolynom av ordning två kring en punkt."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Ordagrann kopia av M0055M_2025-03-13_u2. Taylorpolynom av ordning två till $\\ln(x + y) + x^2 - y$ kring $(-\\tfrac12, \\tfrac32)$: fem partiella derivator i punkten och insättning; $x + y = 1$ gör värdena enkla. Inget knep; lättare än maj u2, som också kräver klassificering.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-05-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Två sfärers skärningscirkel och volymen av linsen mellan dem",
+  "kort": "Visa att skärningskurvan är en cirkel + volym av lins (skivning)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$C$ är en cirkel i planet $z = \\frac{1}{2}$ med radie $\\frac{\\sqrt{3}}{2}$ och sentrum i punkten $\\left( 0, 0, \\frac{1}{2} \\right)$.",
+      "korrekt_md": "Visat: subtraktion av ekvationerna ger $z = \\tfrac12$, och sedan $x^2 + y^2 = \\tfrac34$. Alltså är $C$ en cirkel i planet $z = \\tfrac12$ med radie $\\tfrac{\\sqrt3}{2}$ och centrum $\\left(0, 0, \\tfrac12\\right)$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 10, sista meningen under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$2\\pi \\cdot \\frac{16 - 12 + 1}{24} = \\underline{\\frac{5\\pi}{12}} \\text{ v.e.}$",
+      "korrekt_md": "$\\dfrac{5\\pi}{12}$ v.e.",
+      "maskinlasbart": "5*pi/12",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 10, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymen som trippelintegral, räknad med symmetri och skivor i z-led (cirkelskivor med radie √(1 − z²))."
+      },
+      {
+        "id": "12.3",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Skärningskurvan mellan två ytor bestäms och känns igen som en cirkel."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Från sidan, något ovanifrån; den gemensamma axeln lodrät."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Två grå sfärer med radie 1 ovanför varandra, som överlappar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusgrå, halvgenomskinliga",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 = 1$ och $x^2 + y^2 + (z - 1)^2 = 1$"
+          },
+          {
+            "slag": "kropp",
+            "beskrivning": "Det linsformade överlappet U.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Skärningscirkeln C, sedd snett som en ellips mitt i linsen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd, kraftig",
+            "orientering": null,
+            "ekvation_md": "$z = \\tfrac12,\\ x^2 + y^2 = \\tfrac34$"
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "två överlappande grå klot, blå lins i mitten, röd ellips längs linsens mitt",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "vilken sfär som är vilken och att den röda kurvan är C (ur texten)",
+          "cirkelns läge och radie (ur lösningen)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240528_losn.pdf s. 3, sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Två överlappande grå sfärer med radie 1, den ena ovanför den andra (centrum i origo och i $(0, 0, 1)$). Det linsformade överlappet (området $U$) är blått, och skärningscirkeln $C$ är ritad i rött som en ellips (en cirkel sedd snett) mitt i linsen. Figuren har inga axlar eller etiketter."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) Skärningskurvan mellan två sfärer: subtraktion ger $z = 1/2$ och en cirkel. (b) Linsens volym genom skivning i $z$-led, med symmetri kring $z = 1/2$ (halva linsen gånger två). Integralerna är enkla polynom; mindre räkning än kalotten i maj u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

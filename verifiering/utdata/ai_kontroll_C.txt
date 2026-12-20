@@ -1,0 +1,15 @@
+C1 max (rutnät): beräknat 0.9998874, facit 1 -> stämmer
+C1 min (rutnät): beräknat -2.25, facit -2.25 -> stämmer
+C1 f(1, sqrt 3): beräknat 1, facit 1 -> stämmer
+C1 f(3/2, 0): beräknat -2.25, facit -2.25 -> stämmer
+C2b h_r i P: beräknat 0, facit 0 -> stämmer
+C2b h_theta i P: beräknat -1, facit -1 -> stämmer
+C2c |grad h|: beräknat 0.2, facit 0.2 -> stämmer
+C3a: beräknat 1.5, facit 1.5 -> stämmer
+C3b: beräknat 201.0619298, facit 201.06192982974676 -> stämmer
+C4: beräknat 12.70796327, facit 12.707963267948966 -> stämmer
+C5: beräknat 70.68583471, facit 70.68583470577035 -> stämmer
+C6a rot F = [2, 1, 3]
+C6b (direkt): beräknat 50.26548246, facit 50.26548245743669 -> stämmer
+
+Alla stämmer

@@ -1,0 +1,83 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M problemseminarium 1, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Riktningar för snabbast ökning, minskning och konstant temperatur",
+  "kort": "Gradientens riktning, minus gradienten, ortogonal riktning",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{v} = 4\\,\\mathbf{i} - \\mathbf{j}$",
+      "korrekt_md": "$\\mathbf{v} = (4, -1)$",
+      "maskinlasbart": "[4, -1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 2, uppgift 7 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\mathbf{v} = -4\\,\\mathbf{i} + \\mathbf{j}$",
+      "korrekt_md": "$\\mathbf{v} = (-4, 1)$",
+      "maskinlasbart": "[-4, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 2, uppgift 7 (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "t ex $\\mathbf{v} = \\mathbf{i} + 4\\,\\mathbf{j}$ eller $\\mathbf{v} = -\\mathbf{i} - 4\\,\\mathbf{j}$.",
+      "korrekt_md": "$\\mathbf{v} = (1, 4)$ eller $\\mathbf{v} = (-1, -4)$",
+      "maskinlasbart": "[1, 4]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 2, uppgift 7 (c)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten ger riktningen för snabbast ökning; vinkelrätt mot den är riktningsderivatan noll."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Riktningarna $\\nabla T(2, 2)$, $-\\nabla T(2, 2)$ och en vinkelrät vektor för $T = 5x^3 - 6xy$. En gradient och tre direkta svar; klart lättare än maj u2 (a).",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1,
+      "c": 1
+    }
+  }
+}

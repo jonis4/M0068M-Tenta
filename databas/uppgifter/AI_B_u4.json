@@ -1,0 +1,255 @@
+{
+  "schemaversion": 1,
+  "id": "AI_B_u4",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_B",
+  "kurs": "M0068M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Volym och massa av kroppen mellan en paraboloid och en sfär",
+  "kort": "Volym + massa (trippelintegral, polära koordinater)",
+  "uppgift": {
+    "text_md": "Betrakta den kropp $K$ som ligger innanför sfären $x^2 + y^2 + z^2 = 18$ och ovanför paraboloiden $3z = x^2 + y^2$, alltså\n\n$$\nK:\\ \\frac{x^2 + y^2}{3} \\le z \\le \\sqrt{18 - x^2 - y^2}.\n$$\n\n**a)** Beräkna volymen av $K$. (3p)\n\n**b)** Kroppen är fylld av ett material som har massdensiteten $\\varrho(x, y, z) = z$. Beräkna kroppens massa, dvs trippelintegralen (2p)\n\n$$\nm = \\iiint_K \\varrho(x, y, z)\\, dV.\n$$",
+    "ingress_md": "Betrakta den kropp $K$ som ligger innanför sfären $x^2 + y^2 + z^2 = 18$ och ovanför paraboloiden $3z = x^2 + y^2$, alltså\n\n$$\nK:\\ \\frac{x^2 + y^2}{3} \\le z \\le \\sqrt{18 - x^2 - y^2}.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Beräkna volymen av $K$. (3p)\n",
+        "poang": 3
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Kroppen är fylld av ett material som har massdensiteten $\\varrho(x, y, z) = z$. Beräkna kroppens massa, dvs trippelintegralen (2p)\n\n$$\nm = \\iiint_K \\varrho(x, y, z)\\, dV.\n$$",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_B",
+        "sidor": null,
+        "not": "### Uppgift 4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "Skärningen mellan sfären och paraboloiden: sätt in $z = \\frac{x^2 + y^2}{3}$, alltså $x^2 + y^2 = 3z$, i sfärens ekvation:\n\n$$\n3z + z^2 = 18 \\iff z^2 + 3z - 18 = 0 \\iff (z + 6)(z - 3) = 0.\n$$\n\nEftersom $z \\ge 0$ på paraboloiden är $z = 3$, och då är $x^2 + y^2 = 9 = 3^2$. Projektionen av $K$ på $xy$-planet är alltså cirkelskivan $E:\\ x^2 + y^2 \\le 3^2$.\n\n**a)**\n\n$$\n\\begin{aligned}\n\\operatorname{vol}(K) &= \\iint_E \\left( \\int_{z = (x^2 + y^2)/3}^{z = \\sqrt{18 - x^2 - y^2}} dz \\right) dx\\, dy\n= \\iint_{\\substack{0 \\le r \\le 3 \\\\ 0 \\le \\theta \\le 2\\pi}} \\left( \\sqrt{18 - r^2} - \\frac{r^2}{3} \\right) r\\, dr\\, d\\theta \\\\\n&= 2\\pi \\left[ -\\frac13 (18 - r^2)^{3/2} - \\frac{r^4}{12} \\right]_0^3\n= 2\\pi \\left( -\\frac{27}{3} - \\frac{81}{12} + \\frac{18^{3/2}}{3} \\right)\n\\end{aligned}\n$$\n\nför att\n\n$$\n\\int r\\sqrt{18 - r^2}\\, dr = \\left[ \\begin{array}{l} u = 18 - r^2 \\\\ du = -2r\\, dr \\end{array} \\right] = -\\frac12 \\int u^{1/2}\\, du = -\\frac13 u^{3/2} + C.\n$$\n\nVidare är $9^{3/2} = 27$ och $18^{3/2} = 18 \\cdot 3\\sqrt2 = 54\\sqrt2$, så att\n\n$$\n\\operatorname{vol}(K) = 2\\pi \\left( 18\\sqrt2 - 9 - \\frac{27}{4} \\right) = 2\\pi \\left( 18\\sqrt2 - \\frac{63}{4} \\right) = \\frac{9\\pi(8\\sqrt2 - 7)}{2} \\text{ v.e.}\n$$\n\n**b)**\n\n$$\n\\begin{aligned}\nm &= \\iint_E \\left( \\int_{z = (x^2 + y^2)/3}^{z = \\sqrt{18 - x^2 - y^2}} z\\, dz \\right) dx\\, dy\n= \\iint_E \\frac12 \\left( 18 - x^2 - y^2 - \\frac{(x^2 + y^2)^2}{9} \\right) dx\\, dy \\\\\n&= \\frac12 \\iint_{\\substack{0 \\le r \\le 3 \\\\ 0 \\le \\theta \\le 2\\pi}} \\left( 18 - r^2 - \\frac{r^4}{9} \\right) r\\, dr\\, d\\theta\n= \\pi \\left[ 9r^2 - \\frac{r^4}{4} - \\frac{r^6}{54} \\right]_0^3 \\\\\n&= \\pi\\left( 81 - \\frac{81}{4} - \\frac{27}{2} \\right) = \\frac{189\\pi}{4} \\text{ m.e.}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "losning_B",
+        "sidor": null,
+        "not": "## Uppgift 4"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{9\\pi(8\\sqrt2 - 7)}{2} \\text{ v.e.}$",
+      "korrekt_md": "$\\dfrac{9\\pi(8\\sqrt2 - 7)}{2}$",
+      "maskinlasbart": "9*pi*(8*sqrt(2) - 7)/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "Uppgift 4 a), sista raden"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\pi\\left( 81 - \\frac{81}{4} - \\frac{27}{2} \\right) = \\frac{189\\pi}{4} \\text{ m.e.}$",
+      "korrekt_md": "$\\dfrac{189\\pi}{4}$",
+      "maskinlasbart": "189*pi/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 4 b), sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_B.py",
+    "metod_md": "Kontrollskriptet för tenta B räknar volymen och massan som numeriska trippelintegraler i cylindriska koordinater och kontrollerar att sfären och paraboloiden möts vid r = 3 (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "polara-koordinater",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6,
+      9
+    ],
+    "knep": [
+      "pythagoreisk-radie"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Trippelintegraler med z innerst mellan paraboloiden och sfären."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Efter z-integrationen räknas resten i cylindriska koordinater över projektionen (skivan med radie 3); beslut F2 2026-12-19."
+      },
+      {
+        "id": "15.7",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Massa med given densitet."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u4 (fult volymsvar med rotuttryck, rent massvar)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Kroppen mellan paraboloiden $3z = x^2 + y^2$ och sfären: skärningen vid $z = 3$, $r = 3$ måste hittas. Volymen polärt med $\\sqrt{18 - r^2}$, och massan $\\iiint z\\,dV$ ger en till polär integral. Mycket räkning med rotuttryck; ungefär som maj u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3
+    }
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-05-29_u4"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "maj u4 (fult volymsvar med rotuttryck, rent massvar)",
+    "knep_md": "`pythagoreisk-radie` (skärning vid $r = 3$), substitution $u = 18 - r^2$",
+    "motivering_md": "   - **ett avsiktligt fult svar per tenta**, som hos honom ($2\\pi(13\\sqrt{13} - 35)/3$ i maj, $-6\\cos 8 + \\sin 8 - \\sin 2$ i aug, $3 - \\sin 3$ i okt). Här: A3a, B4a och C4.",
+    "andringar": [
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "- Ett avsiktligt fult svar per tenta: A3a ($\\sin 3$, $\\cos 3$, partiell integration), B4a ($\\sqrt2$) och C4 ($5\\pi - 3$)."
+      },
+      {
+        "kalla": "genererade-tentor/motivering.md, Ändringslogg",
+        "text_md": "- Räkningarna är längre i A3a, A6, B4, B6c, C1 och C4."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- Ett avsiktligt fult svar per tenta, som hos Strömberg: A3a, B4a och C4."
+      },
+      {
+        "kalla": "PROGRESS.md (förra projektet), Efter fas 7",
+        "text_md": "- Räkningarna är längre i A3a, A6, B4, B6c, C1 och C4."
+      }
+    ],
+    "kontrollskript": "verifiering/ai/kontroll_B.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "4a",
+        "svar_md": "$\\frac{9\\pi(8\\sqrt2 - 7)}{2}$ v.e.",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "4b",
+        "svar_md": "$\\frac{189\\pi}{4}$ m.e.",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "$\\frac{9\\pi(8\\sqrt2 - 7)}{2}$; $\\frac{189\\pi}{4}$"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_B.md",
+        "sha256": "47cadb8b88593ea20965b8334e2789672a56f9b5bb447a94ca388a0ef1047413"
+      },
+      {
+        "fil": "genererade-tentor/losning_B.md",
+        "sha256": "ee1ccd0cfc9288282328c8d9fdfcf0a6a1a5aa9981f59f52aab5a47d841e0b33"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      },
+      {
+        "fil": "PROGRESS.md",
+        "sha256": "d8715bf53fcc9affac2e259ac9d5f0010293b82e2423290d3914e43a416c20a7"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

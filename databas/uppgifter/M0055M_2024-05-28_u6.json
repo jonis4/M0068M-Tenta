@@ -1,0 +1,208 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-05-28_u6",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-05-28",
+  "kurs": "M0055M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 4,
+  "titel": "Virvelfritt fält: rotation, potential och kurvintegral längs sträcka",
+  "kort": "Rotation + potential + kurvintegral (slutpunkt minus startpunkt)",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = e^{y + 2z}(\\mathbf{i} + x\\,\\mathbf{j} + 2x\\,\\mathbf{k}).\n$$\n\n- (a) Beräkna rotationen $\\nabla \\times \\mathbf{F}$.\n- (b) Beräkna kurvintegralen\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r}\n$$\ndär kurvan $C$ genomlöps i en rät linje från punkten $(1, 0, 0)$ till punkten $(1, 1, 1)$.",
+    "ingress_md": "<!-- s. 4 -->\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = e^{y + 2z}(\\mathbf{i} + x\\,\\mathbf{j} + 2x\\,\\mathbf{k}).\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna rotationen $\\nabla \\times \\mathbf{F}$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna kurvintegralen\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r}\n$$\ndär kurvan $C$ genomlöps i en rät linje från punkten $(1, 0, 0)$ till punkten $(1, 1, 1)$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240528_losn",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 11 -->\n$\\bar{F}(x, y, z) = e^{y + 2z}\\begin{pmatrix} 1 \\\\ x \\\\ 2x \\end{pmatrix}$\n\n**a)**\n\n$$\n\\nabla \\times \\bar{F} = \\left( \\frac{\\partial F_3}{\\partial y} - \\frac{\\partial F_2}{\\partial z} \\right)\\hat{\\imath} + \\left( \\frac{\\partial F_1}{\\partial z} - \\frac{\\partial F_3}{\\partial x} \\right)\\hat{\\jmath} + \\left( \\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} \\right)\\hat{k}\n$$\n\n$$\n\\begin{aligned}\n\\frac{\\partial F_3}{\\partial y} - \\frac{\\partial F_2}{\\partial z} &= \\frac{\\partial}{\\partial y}(2xe^{y+2z}) - \\frac{\\partial}{\\partial z}(xe^{y+2z}) = 2xe^{y+2z} - xe^{y+2z} \\cdot 2 = 0 \\\\\n\\frac{\\partial F_1}{\\partial z} - \\frac{\\partial F_3}{\\partial x} &= \\frac{\\partial}{\\partial z}(e^{y+2z}) - \\frac{\\partial}{\\partial x}(2xe^{y+2z}) = e^{y+2z} \\cdot 2 - 2e^{y+2z} = 0 \\\\\n\\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} &= \\frac{\\partial}{\\partial x}(xe^{y+2z}) - \\frac{\\partial}{\\partial y}(e^{y+2z}) = 1 \\cdot e^{y+2z} - e^{y+2z} = 0\n\\end{aligned}\n$$\n\n> **Svar:** $\\nabla \\times \\bar{F} = 0\\hat{\\imath} + 0\\hat{\\jmath} + 0\\hat{k} = \\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix}$, dvs fältet är virvelfritt.\n\n**b)** Eftersom $\\nabla \\times \\bar{F} = \\bar{0}$, misstänker vi att $\\bar{F}$ är konservativt. Stämmer det?\n\n$$\n\\begin{cases} \\phi_x = e^{y+2z} & (1) \\\\ \\phi_y = xe^{y+2z} & (2) \\\\ \\phi_z = 2xe^{y+2z} & (3) \\end{cases}\n\\overset{(1)}{\\implies} \\phi = \\int e^{y+2z}\\, dx = xe^{y+2z} + C(y, z)\n$$\n\nInsättning i (2) $\\implies \\frac{\\partial C}{\\partial y} = 0$. Insättning i (3) ger $\\frac{\\partial C}{\\partial z} = 0$. Alltså är $C$ en konstant! $\\phi(x, y, z) = xe^{y+2z} + C$ är en potential till $\\bar{F}$, dvs $\\bar{F} = \\nabla\\phi$ och därmed är $\\bar{F}$ konservativt.\n\n<!-- s. 12 -->\nEftersom $\\bar{F}$ är konservativt är kurvintegralen oberoende av väg. $C$ börjar i punkten $(1, 0, 0)$ och slutar i $(1, 1, 1)$. Således\n\n$$\n\\begin{aligned}\n\\int_C \\bar{F} \\cdot d\\bar{r} &= \\underbrace{\\phi(1, 1, 1)}_{\\text{slutpunkt}} - \\underbrace{\\phi(1, 0, 0)}_{\\text{startpunkt}} \\quad (\\text{välj } C = 0,\\ \\text{spelar ingen roll!}) \\\\\n&= 1 \\cdot e^{1 + 2 \\cdot 1} - 1 \\cdot e^{0 + 0} = \\underline{e^3 - 1}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta240528_losn",
+        "sidor": "11–12"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\nabla \\times \\bar{F} = 0\\hat{\\imath} + 0\\hat{\\jmath} + 0\\hat{k} = \\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix}$, dvs fältet är virvelfritt.",
+      "korrekt_md": "$\\nabla \\times \\mathbf{F} = \\mathbf{0}$",
+      "maskinlasbart": "[0, 0, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 11, Svar under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$1 \\cdot e^{1 + 2 \\cdot 1} - 1 \\cdot e^{0 + 0} = \\underline{e^3 - 1}$",
+      "korrekt_md": "$e^3 - 1$ (med potentialen $\\phi = xe^{y + 2z}$)",
+      "maskinlasbart": "exp(3) - 1",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 12, sista raden under b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-05-28_u6.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-05-28_u6.py`.\n\nDirekt kurvintegral längs sträckan, utan potential.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "konservativt-falt-potential",
+      "kurvintegral"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "potential-ger-slutpunkt-minus-startpunkt"
+    ],
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kurvintegral av ett vektorfält, beräknad med potentialen (slutpunkt minus startpunkt)."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Potentialen xe^{y+2z} bestäms, så fältet är konservativt."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Rotationen ∇ × F räknas komponentvis."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "16.2, 16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Rotation $\\nabla \\times \\mathbf F = \\mathbf 0$, potential och kurvintegral.\n- **Knep:** `potential-ger-slutpunkt-minus-startpunkt` med $\\phi = xe^{y+2z}$.\n- **Konstruktion:** fältet $e^{y+2z}(1, x, 2x)$ är faktoriserat. Svaret är $e^3 - 1$.\n\n- **Adams:** 16.2, 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_seminarie_PS5_u2",
+        "typ": "samma-objekt",
+        "not_md": "$\\mathbf F = e^{y+2z}(\\mathbf i + x\\mathbf j + 2x\\mathbf k)$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Samma mall som okt u5: rotationen räknas (blir noll), en potential $\\phi = xe^{y+2z}$ tas fram och kurvintegralen blir potentialskillnaden mellan ändpunkterna. Exponentialfaktorn kräver lite noggrannhet men ingen ny idé.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\nabla \\times \\mathbf{F} = \\mathbf{0}$; (b) $e^3 - 1$ (potential $\\phi = xe^{y+2z}$)",
+    "svar_omraknat": "(a) 0; (b) e³ - 1",
+    "svarsform": "uttryck med e",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "6a",
+        "svar_md": "$\\nabla \\times \\mathbf{F} = \\mathbf{0}$",
+        "kalla": "tentor optimerade/tenta240528_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "6b",
+        "svar_md": "$e^3 - 1$ (potential $\\phi = xe^{y+2z}$)",
+        "kalla": "tentor optimerade/tenta240528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-05-28_u6.md",
+        "sha256": "708fcd174d3dbba716f864f2250aa7eccda4df2396e8d0700b8c04e37bc02133"
+      },
+      {
+        "fil": "tentor optimerade/tenta240528_losn.md",
+        "sha256": "27c16b1c1d88663cabd1d8e0feabd465a384fd31be875f70f2c052f16725f5d6"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

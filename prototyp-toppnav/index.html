@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M0068M Tentaträning (prototyp: rad överst)</title>
+  <script>
+    try { var t = localStorage.getItem("m0068m.tentasida.tema"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../sida/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../sida/style.css?v=p2">
+  <link rel="stylesheet" href="../prototyp-sidomeny/sidomeny.css?v=p2">
+</head>
+<body>
+  <!-- PROTOTYP, variant 2: samma sidor som prototyp-sidomeny/, men navigeringen är en rad överst (S7-plan.md, beslut 1).
+       All kod lånas från ../prototyp-sidomeny/ och ../sida/. Inställningar nås från sidfoten, som i sida/. -->
+  <header class="topp">
+    <nav class="huvudnav" aria-label="Huvudnavigering">
+      <a href="#/hem" data-meny="hem">Hem</a>
+      <a href="#/uppgifter/kapitel" data-meny="kapitel">Kapitel</a>
+      <a href="#/uppgifter/tentan" data-meny="tentan">Tentan</a>
+      <a href="#/uppgifter/kalla" data-meny="kalla">Uppgifter</a>
+      <a href="#/schema" data-meny="schema">Schema</a>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+  <footer id="sidfot" class="sidfot"></footer>
+
+  <dialog id="hjalp" class="hjalp" aria-labelledby="hjalp-rubrik"></dialog>
+  <noscript>Sidan behöver JavaScript.</noscript>
+
+  <script src="../dist/uppgiftsbank.js?v=p2"></script>
+  <script src="../dist/kursdata.js?v=p2"></script>
+  <script src="../dist/strategi.js?v=p2"></script>
+  <script src="../sida/vendor/katex/katex.min.js"></script>
+  <script src="../sida/js/text.js?v=p2"></script>
+  <script src="../sida/js/bank.js?v=p2"></script>
+  <script src="../sida/js/status.js?v=p2"></script>
+  <script src="../sida/js/sparfil.js?v=p2"></script>
+  <script src="../sida/js/delar.js?v=p2"></script>
+  <script src="../sida/js/filter.js?v=p2"></script>
+  <script src="../sida/js/vyer/kalla.js?v=p2"></script>
+  <script src="../sida/js/vyer/kapitel.js?v=p2"></script>
+  <script src="../sida/js/vyer/tentan.js?v=p2"></script>
+  <script src="../sida/js/vyer/uppgift.js?v=p2"></script>
+  <script src="../sida/js/vyer/tentalage.js?v=p2"></script>
+  <script src="../sida/js/vyer/installningar.js?v=p2"></script>
+  <script src="../sida/js/vyer/strategi.js?v=p2"></script>
+  <script src="../prototyp-sidomeny/js/kurs.js?v=p2"></script>
+  <script src="../prototyp-sidomeny/js/uppgifter.js?v=p2"></script>
+  <script src="../prototyp-sidomeny/js/hem.js?v=p2"></script>
+  <script src="../prototyp-sidomeny/js/schema.js?v=p2"></script>
+  <script src="../prototyp-sidomeny/js/router.js?v=p2"></script>
+  <script src="../sida/js/hjalp.js?v=p2"></script>
+</body>
+</html>

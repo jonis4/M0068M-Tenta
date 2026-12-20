@@ -1,0 +1,5 @@
+(a) N = [2*x, 4*y, 1]
+    F.N = 4
+    projektion: x^2 <= Z  <=> -2*x**2 - 2*y**2 + 2 >= 0
+(b) flöde = 4*pi
+(c) area (numeriskt) = 7.312261020974397  integrand sqrt(4x^2 + 16y^2 + 1)

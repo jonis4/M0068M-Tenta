@@ -1,0 +1,351 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-01-09_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-01-09",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Tangentlinje till ellips och extremvärden på ellipsen (Lagrange)",
+  "kort": "Tangentlinje till nivåkurva + Lagrange på ellips",
+  "uppgift": {
+    "text_md": "<!-- s. 2 -->\n> **[Figur]** En snedställd ellips $E$ centrerad i origo, med storaxeln längs en linje som lutar ungefär 30° uppåt åt höger.\n\nLåt $E$ beteckna ellipsen som definieras av ekvationen\n\n$$\nE:\\ x^2 - 2xy + 2y^2 = 5.\n$$\n\n- (a) Bestäm en ekvation för tangentlinjen till $E$ i punkten $(3, 1)$. (2 p)\n- (b) Bestäm det största och minsta värde som funktionen $f(x, y) = 2x - y$ kan anta under bivillkoret att $(x, y)$ är en punkt på $E$. (3 p)",
+    "ingress_md": "<!-- s. 2 -->\n> **[Figur]** En snedställd ellips $E$ centrerad i origo, med storaxeln längs en linje som lutar ungefär 30° uppåt åt höger.\n\nLåt $E$ beteckna ellipsen som definieras av ekvationen\n\n$$\nE:\\ x^2 - 2xy + 2y^2 = 5.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm en ekvation för tangentlinjen till $E$ i punkten $(3, 1)$. (2 p)",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm det största och minsta värde som funktionen $f(x, y) = 2x - y$ kan anta under bivillkoret att $(x, y)$ är en punkt på $E$. (3 p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** En snedställd ellips $E$ centrerad i origo, med storaxeln längs en linje som lutar ungefär 30° uppåt åt höger.",
+      "beskrivning_md": "En snedställd ellips $E$ centrerad i origo, med storaxeln uppåt åt höger (lutning ungefär $32^\\circ$ enligt ekvationen). Inga koordinater är utskrivna.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -3,
+              3.2
+            ],
+            "y": [
+              -2.2,
+              2.2
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Ellipsen E, snedställd med storaxeln uppåt åt höger, centrerad i origo.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå, heldragen",
+            "orientering": null,
+            "ekvation_md": "$x^2 - 2xy + 2y^2 = 5$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "E",
+            "placering": "inne i ellipsen till höger om y-axeln, ljusblå, med pil mot ellipsens övre högra del"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "snedställd ellips runt origo, axlarna genom mitten"
+        ],
+        "harlett": [
+          "storaxelns lutning, ungefär 32° (ur ekvationen: riktningen (1, (√5 − 1)/2))",
+          "skärningarna med axlarna, x = ±√5 och y = ±√(5/2)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 2, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Ellipsen $E$ med punkten $(3, 1)$ markerad och tangentlinjen genom den.",
+      "beskrivning_md": "Ellipsen $E$ med punkten $(3, 1)$ markerad och tangentlinjen genom den.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror utöver punkten."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Ellipsen E.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$x^2 - 2xy + 2y^2 = 5$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Punkten (3, 1) på ellipsen, markerad med prick.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prick",
+            "orientering": null,
+            "koordinater": [
+              3,
+              1
+            ]
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Tangentlinjen genom (3, 1), lutande uppåt åt höger.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$2x - y = 5$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "E",
+            "placering": "uppe till höger, med streck mot ellipsen"
+          },
+          {
+            "text": "tangentlinje",
+            "placering": "uppe till höger"
+          },
+          {
+            "text": "(3,1)",
+            "placering": "vid punkten"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "ellips med en markerad punkt och en tangentlinje genom den"
+        ],
+        "harlett": [
+          "tangentlinjens ekvation (ur lösningen)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 8, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240109_losn",
+        "sidor": "8"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 8 -->\n> **[Handritad figur]** Ellipsen $E$ med punkten $(3, 1)$ markerad och tangentlinjen genom den.\n\n**a)** Eftersom $E$ är en nivåkurva till $f(x, y) = x^2 - 2xy + 2y^2$ så är $\\nabla f(x, y) = \\begin{pmatrix} 2x - 2y \\\\ -2x + 4y \\end{pmatrix}$ en normalvektor till $E$ i varje punkt.\n\n$$\n\\nabla f(3, 1) = \\begin{pmatrix} 4 \\\\ -2 \\end{pmatrix} = 2\\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix} \\implies \\text{välj } \\bar{n} = \\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix}\n$$\n\nTangentlinjens ekv. ges av\n\n$$\n\\bar{n} \\cdot \\begin{pmatrix} x - 3 \\\\ y - 1 \\end{pmatrix} = 0 \\iff 2(x - 3) - (y - 1) = 0 \\iff \\boxed{2x - y = 5}\n$$\n\n**b)** Vi bildar Lagrangianen och söker kritiska punkter\n\n$$\nL(x, y, \\lambda) = \\underbrace{2x - y}_{\\text{målfunktion}} + \\lambda\\underbrace{(x^2 - 2xy + 2y^2 - 5)}_{\\text{bivillkor}}\n$$\n\n$$\n\\begin{cases}\nL_x = 2 + \\lambda(2x - 2y) = 0 & (1) \\\\\nL_y = -1 + \\lambda(-2x + 4y) = 0 & (2) \\\\\nL_\\lambda = x^2 - 2xy + 2y^2 - 5 = 0 & (3)\n\\end{cases}\n$$\n\n$(1) \\implies \\lambda = -\\dfrac{1}{x - y}$, $\\quad (2) \\implies \\lambda = \\dfrac{1}{4y - 2x}$. Således\n\n$$\n\\frac{1}{y - x} = \\frac{1}{4y - 2x} \\implies 4y - 2x = y - x \\implies \\boxed{3y = x}\n$$\n\nInsättning i (3) ger $(3y)^2 - 2 \\cdot 3y \\cdot y + 2y^2 - 5 = 0 \\implies 5y^2 = 5 \\implies y^2 = 1 \\implies \\boxed{y = \\pm 1} \\implies \\boxed{x = \\pm 3}$.\n\n$L$ har två k.p. $(\\pm 3, \\pm 1)$.\n\n<!-- s. 9 -->\n$$\n\\begin{aligned}\nf(3, 1) &= 2 \\cdot 3 - 1 = 5 \\quad (\\text{störst}) \\\\\nf(-3, -1) &= 2 \\cdot (-3) - (-1) = -5 \\quad (\\text{minst})\n\\end{aligned}\n$$\n\n> **Svar:** Största värdet är $f(3, 1) = 5$. Minsta värdet är $f(-3, -1) = -5$.",
+    "kallor": [
+      {
+        "dokument": "tenta240109_losn",
+        "sidor": "8–9"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$2x - y = 5$",
+      "korrekt_md": "$2x - y = 5$",
+      "maskinlasbart": "Eq(2*x - y, 5)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "linjeekvation"
+      ],
+      "plats_i_losning": "s. 8, inramat under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "Största värdet är $f(3, 1) = 5$. Minsta värdet är $f(-3, -1) = -5$.",
+      "korrekt_md": "Största värdet är $f(3, 1) = 5$ och minsta värdet är $f(-3, -1) = -5$.",
+      "maskinlasbart": "[5, -5]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 9, sista raden (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-01-09_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-01-09_u2.py`.\n\nLagranges system löses direkt med sympy.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "tangentplan-normal-linjar-approximation",
+      "lagrange-bivillkor"
+    ],
+    "kursplanmoment": [
+      4,
+      5
+    ],
+    "knep": [
+      "lagrange-kvot"
+    ],
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Extremvärden av 2x − y under bivillkoret att punkten ligger på ellipsen, med Lagranges metod."
+      },
+      {
+        "id": "13.7",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Gradienten är normal till nivåkurvan och ger tangentlinjen."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "13.7, 14.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Tangentlinje till en ellips, och extremvärden av en linjär funktion på ellipsen (Lagrange).\n- **Knep:** `lagrange-kvot`: $\\lambda$ elimineras genom att två uttryck för $\\lambda$ sätts lika, vilket ger $3y = x$.\n- **Konstruktion:** (a) ger tangentlinjen $2x - y = 5$, som är målfunktionen i (b) med värdet $5$. Punkten $(3, 1)$ är alltså själv maxpunkten.\n\n- **Adams:** 13.7, 14.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. (a) Tangentlinje till ellipsen via gradienten (rutin). (b) Lagranges metod för en linjär funktion på en sned ellips: λ elimineras genom kvoten av två ekvationer, sedan insättning i bivillkoret. Två delar men ingen ovanlig idé; ungefär som maj u1/aug u2 i arbetsmängd.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $2x - y = 5$; (b) $f_{\\max} = f(3,1) = 5$, $f_{\\min} = f(-3,-1) = -5$",
+    "svar_omraknat": "(a) 2x - y = 5; (b) max 5 i (3, 1), min -5 i (-3, -1)",
+    "svarsform": "linjeekvation; heltal",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2a",
+        "svar_md": "$2x - y = 5$",
+        "kalla": "tentor optimerade/tenta240109_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2b",
+        "svar_md": "$f_{\\max} = f(3,1) = 5$, $f_{\\min} = f(-3,-1) = -5$",
+        "kalla": "tentor optimerade/tenta240109_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-01-09_u2.md",
+        "sha256": "b4d3de25b3fcd7af41726aafd56c162ec50451d1c3e52acfa63769913ea95a29"
+      },
+      {
+        "fil": "tentor optimerade/tenta240109_losn.md",
+        "sha256": "d8f7913bd3317d53301d7cc1bba9ec82aad9969d8ba28e1d7228b67f3487bb08"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

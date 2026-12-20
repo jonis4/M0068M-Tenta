@@ -1,0 +1,2 @@
+(-4*sqrt(5)/5, -sqrt(5)/5) f = -sqrt(5)
+(4*sqrt(5)/5, sqrt(5)/5) f = sqrt(5)

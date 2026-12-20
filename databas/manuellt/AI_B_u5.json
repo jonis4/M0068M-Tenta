@@ -1,0 +1,95 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta B, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Inte konservativt fält: kurvintegral längs en halvcirkel (slut kurvan, Green)",
+  "kort": "Konservativt? + kurvintegral via sluten kurva och Green",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "vilket *inte* är konstant $= 0$. Därför är $\\mathbf{F}$ *inte* konservativt.",
+      "korrekt_md": "Nej: $Q_x - P_y = 3x^2 + 3y^2 + 2 \\ne 0$.",
+      "maskinlasbart": "False",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej"
+      ],
+      "plats_i_losning": "Uppgift 5 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\int_\\gamma P\\, dx + Q\\, dy = \\frac{279\\pi}{4}$",
+      "korrekt_md": "$\\dfrac{279\\pi}{4}$",
+      "maskinlasbart": "279*pi/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 5 b), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kurvan sluts med en sträcka på x-axeln och Greens sats används."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Villkoret för konservativt fält."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Dubbelintegralen över halvskivan räknas i polära koordinater."
+      }
+    ],
+    "uppgiftstyper": [
+      "greens-sats",
+      "kurvintegral",
+      "konservativt-falt-potential"
+    ],
+    "kursplanmoment": [
+      7
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta B räknar Q_x − P_y = 3x² + 3y² + 2 (inte noll, alltså inte konservativt) och kurvintegralen direkt längs halvcirkeln, numeriskt och utan Greens sats. Det ger 279π/4 (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 6/10. Fältet är inte konservativt ($Q_x - P_y = 3x^2 + 3y^2 + 2$). Kurvintegralen längs halvcirkeln kräver att man själv sluter kurvan med diametern, använder Green polärt och drar ifrån sträckans bidrag. Samma mall som aug u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 4
+    }
+  }
+}

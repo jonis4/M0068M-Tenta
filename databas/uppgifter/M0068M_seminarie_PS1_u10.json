@@ -1,0 +1,150 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS1_u10",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS1",
+  "kurs": "M0068M",
+  "nummer": 10,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Kedjeregeln i polära koordinater",
+  "kort": "Kedjeregeln: z_θ och z_r",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\nz = f(x, y), \\qquad \\begin{cases} x = r\\cos\\theta \\\\ y = r\\sin\\theta. \\end{cases}\n$$\n\nUttryck $\\dfrac{\\partial z}{\\partial \\theta}$ och $\\dfrac{\\partial z}{\\partial r}$ i partiella derivator av $f$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS1",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Kedjeregeln ger\n\n$$\n\\begin{aligned}\n\\frac{\\partial z}{\\partial \\theta} &= \\frac{\\partial f}{\\partial x}\\frac{\\partial x}{\\partial \\theta} + \\frac{\\partial f}{\\partial y}\\frac{\\partial y}{\\partial \\theta} = f_x(-r\\sin\\theta) + f_y\\, r\\cos\\theta = -y f_x + x f_y \\\\\n\\frac{\\partial z}{\\partial r} &= \\frac{\\partial f}{\\partial x}\\frac{\\partial x}{\\partial r} + \\frac{\\partial f}{\\partial y}\\frac{\\partial y}{\\partial r} = f_x\\cos\\theta + f_y\\sin\\theta = \\frac{x f_x + y f_y}{\\sqrt{x^2 + y^2}}.\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS1_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_x(-r\\sin\\theta) + f_y\\, r\\cos\\theta = -y f_x + x f_y$\n\n$f_x\\cos\\theta + f_y\\sin\\theta = \\frac{x f_x + y f_y}{\\sqrt{x^2 + y^2}}$",
+      "korrekt_md": "$\\dfrac{\\partial z}{\\partial \\theta} = -r\\sin\\theta\\, f_x + r\\cos\\theta\\, f_y = -y f_x + x f_y$ och $\\dfrac{\\partial z}{\\partial r} = \\cos\\theta\\, f_x + \\sin\\theta\\, f_y = \\dfrac{x f_x + y f_y}{\\sqrt{x^2 + y^2}}$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 2, uppgift 10"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS1_u10.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS1_u10.py`.\n\nFormlerna testas med två konkreta testfunktioner.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kedjeregeln",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln vid byte till polära koordinater."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "13.5 (s. 728): ∂z/∂θ = -r sin θ ∂z/∂x + r cos θ ∂z/∂y",
+    "koppling": "identisk"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kedjeregeln i polära koordinater.\n- **Konstruktion:** samma kärna som M0068M 2026-08-27 u4a (Kleopatra).\n\n- **Adams:** 13.5 (s. 728): ∂z/∂θ = -r sin θ ∂z/∂x + r cos θ ∂z/∂y, alltså `identisk`. Samma härledning, där kedjeregeln ger polära derivator. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Kedjeregeln för $z = f(r\\cos\\theta, r\\sin\\theta)$: uttryck $z_\\theta$ och $z_r$ i $f_x$ och $f_y$. Två korta tillämpningar utan tal att räkna; lättare än aug u4, som bygger vidare på samma uttryck i flera deluppgifter.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "z_θ = -r sin θ f₁ + r cos θ f₂; z_r = cos θ f₁ + sin θ f₂",
+    "svarsform": "uttryck",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS1_u10.md",
+        "sha256": "64ccd1da0dd99e16efee69e61e257a01de0ab55ffda70216611fc7105a1b7de8"
+      },
+      {
+        "fil": "Övningar optimerade/PS1.md",
+        "sha256": "e61197a2a87aa3d44496692acbcf962603017d1304a01b3c15a4744b537eb4b5"
+      },
+      {
+        "fil": "Övningar optimerade/PS1_svar.md",
+        "sha256": "a00847a707275bc9f00757c7f65aa1c47fd83fdd2f14a6d8956a0b6122454b2c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

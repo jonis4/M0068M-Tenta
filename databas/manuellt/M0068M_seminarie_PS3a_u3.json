@@ -1,0 +1,150 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3a, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral över en triangel given i en figur",
+  "kort": "Dubbelintegral över triangel (x-enkel beskrivning)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$5 + 3 \\cdot \\frac{2}{3} = 7$",
+      "korrekt_md": "$7$",
+      "maskinlasbart": "7",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 2, uppgift 3, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad dubbelintegral över triangeln, beskriven som x-enkel; konstanttermen ger 5 gånger arean."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen (−1, 0) och (1, 2) utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, fylld.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "ljusblå fyllning, svarta kanter",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(1, 2)",
+            "placering": "ovanför övre hörnet"
+          },
+          {
+            "text": "(−1, 0)",
+            "placering": "under vänstra hörnet"
+          },
+          {
+            "text": "T",
+            "placering": "till vänster om triangeln, med pil in i den"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå triangel med en sida längs x-axeln från (−1, 0) till origo och spetsen i (1, 2)"
+        ],
+        "harlett": [
+          "att sidorna ligger på y = 0, y = 2x och y = x + 1 (ur tipset och lösningen)"
+        ],
+        "osakert": [
+          "Origo är inte utskrivet men hörnet ligger där."
+        ],
+        "kontrollerad_mot": "PS3a.pdf s. 2, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med den blå triangeln $T$ med hörnen $(-1, 0)$, origo och $(1, 2)$; hörnen $(-1, 0)$ och $(1, 2)$ är utskrivna. Sidorna ligger på $y = 0$ (från $(-1, 0)$ till origo), $y = 2x$ (från origo till $(1, 2)$) och $y = x + 1$ (från $(-1, 0)$ till $(1, 2)$). Etiketten $T$ står till vänster med en pil in i triangeln."
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. $\\iint_T (5 + 3y)\\, dA$ över triangeln med hörn $(-1, 0)$, $(0, 0)$ och $(1, 2)$. Insikten är att den tredje sidan är $y = x + 1$ och att en $x$-enkel beskrivning ($y - 1 \\le x \\le \\frac y2$) undviker uppdelning; konstanttermen blir $5|T|$. Kort räkning; lättare än okt u3.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

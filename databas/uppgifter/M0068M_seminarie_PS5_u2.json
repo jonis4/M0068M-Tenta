@@ -1,0 +1,194 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS5_u2",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS5",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Rotationen av två vektorfält; är något konservativt?",
+  "kort": "Beräkna rotation + avgör om fältet är konservativt",
+  "uppgift": {
+    "text_md": "Beräkna rotationen $\\nabla \\times \\mathbf{F}$ av vektorfältet. Är något av fälten konservativt?\n\n- (a) $\\mathbf{F}(x, y, z) = (y - 2z)\\,\\mathbf{i} + (2x - 3z)\\,\\mathbf{j} + (4y + 3x)\\,\\mathbf{k}$\n- (b) $\\mathbf{F}(x, y, z) = e^{y + 2z}\\,(\\mathbf{i} + x\\,\\mathbf{j} + 2x\\,\\mathbf{k})$",
+    "ingress_md": "Beräkna rotationen $\\nabla \\times \\mathbf{F}$ av vektorfältet. Är något av fälten konservativt?\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "$\\mathbf{F}(x, y, z) = (y - 2z)\\,\\mathbf{i} + (2x - 3z)\\,\\mathbf{j} + (4y + 3x)\\,\\mathbf{k}$",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "$\\mathbf{F}(x, y, z) = e^{y + 2z}\\,(\\mathbf{i} + x\\,\\mathbf{j} + 2x\\,\\mathbf{k})$",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS5",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 2:** Vi ska beräkna rotationen $\\nabla \\times \\mathbf{F}$ för två givna vektorfält och avgöra om något av fälten är konservativt.\n\nFör ett vektorfält\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} F_1(x, y, z) \\\\ F_2(x, y, z) \\\\ F_3(x, y, z) \\end{pmatrix}\n$$\n\nges rotationen av\n\n$$\n\\nabla \\times \\mathbf{F} = \\begin{pmatrix} \\frac{\\partial F_3}{\\partial y} - \\frac{\\partial F_2}{\\partial z} \\\\[1mm] \\frac{\\partial F_1}{\\partial z} - \\frac{\\partial F_3}{\\partial x} \\\\[1mm] \\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} \\end{pmatrix}.\n$$\n\n<!-- ark 4 V -->\n**(a)** Vi börjar med vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} y - 2z \\\\ 2x - 3z \\\\ 4y + 3x \\end{pmatrix}.\n$$\n\nRotationens komponenter blir\n\n$$\n\\frac{\\partial F_3}{\\partial y} - \\frac{\\partial F_2}{\\partial z} = 4 - (-3) = 7, \\qquad\n\\frac{\\partial F_1}{\\partial z} - \\frac{\\partial F_3}{\\partial x} = -2 - 3 = -5,\n$$\n\noch\n\n$$\n\\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} = 2 - 1 = 1.\n$$\n\nAlltså är\n\n$$\n\\nabla \\times \\mathbf{F} = \\begin{pmatrix} 7 \\\\ -5 \\\\ 1 \\end{pmatrix}.\n$$\n\nEftersom rotationen inte är nollvektorn är fältet inte konservativt.\n\n> **Svar:** $\\nabla \\times \\mathbf{F} = \\begin{pmatrix} 7 \\\\ -5 \\\\ 1 \\end{pmatrix}$, $\\mathbf{F}$ är inte konservativt.\n\n**(b)** Vi betraktar nu vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = e^{y + 2z}\\begin{pmatrix} 1 \\\\ x \\\\ 2x \\end{pmatrix} = \\begin{pmatrix} e^{y + 2z} \\\\ xe^{y + 2z} \\\\ 2xe^{y + 2z} \\end{pmatrix}.\n$$\n\nRotationens komponenter blir\n\n$$\n\\begin{aligned}\n\\frac{\\partial F_3}{\\partial y} - \\frac{\\partial F_2}{\\partial z} &= 2xe^{y + 2z} - 2xe^{y + 2z} = 0, \\\\\n\\frac{\\partial F_1}{\\partial z} - \\frac{\\partial F_3}{\\partial x} &= 2e^{y + 2z} - 2e^{y + 2z} = 0,\n\\end{aligned}\n$$\n\noch\n\n$$\n\\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} = e^{y + 2z} - e^{y + 2z} = 0.\n$$\n\nAlltså är\n\n$$\n\\nabla \\times \\mathbf{F} = \\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix}.\n$$\n\n<!-- ark 4 H -->\nDetta är ett nödvändigt villkor för att fältet ska vara konservativt. I detta fall är villkoret också tillräckligt, eftersom vektorfältet är glatt och definierat på hela $\\mathbb{R}^3$, som är enkelt sammanhängande.[^1] Vi kan dessutom bestämma en potential explicit. Om\n\n$$\n\\phi(x, y, z) = xe^{y + 2z},\n$$\n\nså är\n\n$$\n\\nabla\\phi(x, y, z) = \\begin{pmatrix} e^{y + 2z} \\\\ xe^{y + 2z} \\\\ 2xe^{y + 2z} \\end{pmatrix} = \\mathbf{F}(x, y, z).\n$$\n\nDärför är fältet konservativt, med potential $\\phi(x, y, z) = xe^{y + 2z}$.\n\n> **Svar:** $\\nabla \\times \\mathbf{F} = \\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix}$, $\\mathbf{F}$ är konservativt, $\\phi(x, y, z) = xe^{y + 2z}$.\n\n[^1]: I kursboken påpekas i avsnitt 16.4, s. 911, att $\\nabla \\times \\mathbf{F} = \\mathbf{0}$ är ekvivalent med konservativitet på enkelt sammanhängande områden, med hänvisning till sats 4 i avsnitt 17.2. Sats 4 i avsnitt 17.2, s. 943, säger att ett glatt irrotationellt vektorfält på ett enkelt sammanhängande område har en potential och alltså är konservativt. Se [AE22, avsnitt 16.4, s. 911; avsnitt 17.2, sats 4, s. 943].",
+    "kallor": [
+      {
+        "dokument": "PS5_sammanfattning",
+        "sidor": "ark 3–4"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\nabla \\times \\mathbf{F} = \\begin{pmatrix} 7 \\\\ -5 \\\\ 1 \\end{pmatrix}$, $\\mathbf{F}$ är inte konservativt.",
+      "korrekt_md": "$\\nabla \\times \\mathbf{F} = (7, -5, 1)$; fältet är inte konservativt.",
+      "maskinlasbart": "[7, -5, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor",
+        "ja-nej"
+      ],
+      "plats_i_losning": "ark 4, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\nabla \\times \\mathbf{F} = \\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix}$, $\\mathbf{F}$ är konservativt, $\\phi(x, y, z) = xe^{y + 2z}$.",
+      "korrekt_md": "$\\nabla \\times \\mathbf{F} = \\mathbf{0}$; fältet är konservativt med potentialen $\\phi(x, y, z) = xe^{y + 2z}$ (plus en konstant).",
+      "maskinlasbart": "[0, 0, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor",
+        "ja-nej",
+        "uttryck-e"
+      ],
+      "plats_i_losning": "ark 4, Svar under (b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS5_u2.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS5_u2.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "konservativt-falt-potential",
+      "annat"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "17.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Rotationen räknas uttryckligen."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Om fälten är konservativa; i (b) anges en potential."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.2, 17.1: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Rotation och konservativitet.\n- **Konstruktion:** (b) är samma fält som M0055M 2024-05-28 u6.\n\n- **Adams:** 16.2, 17.1: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-05-28_u6",
+        "typ": "samma-objekt",
+        "not_md": "$\\mathbf F = e^{y+2z}(\\mathbf i + x\\mathbf j + 2x\\mathbf k)$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Rotationen av två fält och om de är konservativa: (a) ger $(7, -5, 1) \\ne \\mathbf 0$, alltså inte konservativt; (b) $e^{y + 2z}(1, x, 2x)$ ger $\\mathbf 0$ och är konservativt på $\\mathbb R^3$ (potential $xe^{y + 2z}$). Rutin; klart lättare än okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "(a) (7, -5, 1), ej konservativt; (b) 0, konservativt, φ = x e^{y+2z}",
+    "svarsform": "vektor; uttryck",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS5_u2.md",
+        "sha256": "ad8c2036df57c9f5fed858ba09a622b7bb76e83c74dcb73db4fe48a1bf75c774"
+      },
+      {
+        "fil": "Övningar optimerade/PS5.md",
+        "sha256": "7645d3f42d8d2734ed7ccc7b85716be9970319d7175ee15005210c0bad31aa9b"
+      },
+      {
+        "fil": "Övningar optimerade/PS5; sammanfattning, uppgifter och svar [2-on-1].md",
+        "sha256": "47bb8da71a400ce4d611e17db187b390fc8a79597adfd8733badf45a27bcdc4c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

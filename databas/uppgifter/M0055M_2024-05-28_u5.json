@@ -1,0 +1,264 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-05-28_u5",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-05-28",
+  "kurs": "M0055M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Två sfärers skärningscirkel och volymen av linsen mellan dem",
+  "kort": "Visa att skärningskurvan är en cirkel + volym av lins (skivning)",
+  "uppgift": {
+    "text_md": "<!-- s. 3 -->\n> **[Figur]** Två sfärer med radie 1 som överlappar: en centrerad i origo och en i $(0, 0, 1)$. Sfärerna är grå, det linsformade överlappet (området $U$) är blått och skärningscirkeln $C$ är markerad i rött som en ellips (cirkel sedd snett) på mitten.\n\nSfärerna $x^2 + y^2 + (z - 1)^2 = 1$ och $x^2 + y^2 + z^2 = 1$ skär varandra längs kurvan $C$ och omsluter ett begränsat område $U$.\n\n- (a) Visa att skärningskurvan\n$$\nC:\\ \\begin{cases} x^2 + y^2 + (z - 1)^2 = 1 \\\\ x^2 + y^2 + z^2 = 1 \\end{cases}\n$$\när en cirkel. (2 p)\n- (b) Beräkna volymen av området $U$ i $\\mathbb{R}^3$ som definieras av\n$$\nU:\\ \\begin{cases} x^2 + y^2 + (z - 1)^2 \\le 1 \\\\ x^2 + y^2 + z^2 \\le 1. \\end{cases}\n$$\n(3 p)",
+    "ingress_md": "<!-- s. 3 -->\n> **[Figur]** Två sfärer med radie 1 som överlappar: en centrerad i origo och en i $(0, 0, 1)$. Sfärerna är grå, det linsformade överlappet (området $U$) är blått och skärningscirkeln $C$ är markerad i rött som en ellips (cirkel sedd snett) på mitten.\n\nSfärerna $x^2 + y^2 + (z - 1)^2 = 1$ och $x^2 + y^2 + z^2 = 1$ skär varandra längs kurvan $C$ och omsluter ett begränsat område $U$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Visa att skärningskurvan\n$$\nC:\\ \\begin{cases} x^2 + y^2 + (z - 1)^2 = 1 \\\\ x^2 + y^2 + z^2 = 1 \\end{cases}\n$$\när en cirkel. (2 p)",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna volymen av området $U$ i $\\mathbb{R}^3$ som definieras av\n$$\nU:\\ \\begin{cases} x^2 + y^2 + (z - 1)^2 \\le 1 \\\\ x^2 + y^2 + z^2 \\le 1. \\end{cases}\n$$\n(3 p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240528_losn",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Två sfärer med radie 1 som överlappar: en centrerad i origo och en i $(0, 0, 1)$. Sfärerna är grå, det linsformade överlappet (området $U$) är blått och skärningscirkeln $C$ är markerad i rött som en ellips (cirkel sedd snett) på mitten.",
+      "beskrivning_md": "Två överlappande grå sfärer med radie 1, den ena ovanför den andra (centrum i origo och i $(0, 0, 1)$). Det linsformade överlappet (området $U$) är blått, och skärningscirkeln $C$ är ritad i rött som en ellips (en cirkel sedd snett) mitt i linsen. Figuren har inga axlar eller etiketter.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Från sidan, något ovanifrån; den gemensamma axeln lodrät."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Två grå sfärer med radie 1 ovanför varandra, som överlappar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusgrå, halvgenomskinliga",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 = 1$ och $x^2 + y^2 + (z - 1)^2 = 1$"
+          },
+          {
+            "slag": "kropp",
+            "beskrivning": "Det linsformade överlappet U.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Skärningscirkeln C, sedd snett som en ellips mitt i linsen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd, kraftig",
+            "orientering": null,
+            "ekvation_md": "$z = \\tfrac12,\\ x^2 + y^2 = \\tfrac34$"
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "två överlappande grå klot, blå lins i mitten, röd ellips längs linsens mitt",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "vilken sfär som är vilken och att den röda kurvan är C (ur texten)",
+          "cirkelns läge och radie (ur lösningen)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240528_losn.pdf s. 3, sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240528_losn",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 10 -->\n**a)**\n\n$$\nC:\\ \\begin{cases} x^2 + y^2 + (z - 1)^2 = 1 & (1) \\\\ x^2 + y^2 + z^2 = 1 & (2) \\end{cases}\n\\implies (z - 1)^2 = z^2\n\\implies z^2 - 2z + 1 = z^2 \\implies \\boxed{z = \\tfrac{1}{2}}\n$$\n\nInsättning i (2) $\\implies x^2 + y^2 = 1 - \\left( \\frac{1}{2} \\right)^2 = \\frac{3}{4}$. Således\n\n$$\nC:\\ \\begin{cases} z = \\frac{1}{2} \\\\ x^2 + y^2 = \\frac{3}{4} \\end{cases}\n$$\n\nvilket visar att $C$ är en cirkel i planet $z = \\frac{1}{2}$ med radie $\\frac{\\sqrt{3}}{2}$ och sentrum i punkten $\\left( 0, 0, \\frac{1}{2} \\right)$.\n\n**b)** Området är symmetriskt m.a.p. spegling i planet $z = \\frac{1}{2}$, så vi kan räkna ut volymen för halva området, t ex $z \\ge \\frac{1}{2}$, och multiplicera med två:\n\n$$\n\\begin{aligned}\n\\operatorname{Volym}(U) &= 2\\iiint_{U \\cap \\{z \\ge \\frac{1}{2}\\}} dV = 2\\int_{1/2}^{1} \\Big( \\underbrace{\\iint_{x^2 + y^2 \\le 1 - z^2} dx\\, dy}_{\\text{cirkelskiva med radie } R(z) = \\sqrt{1 - z^2}} \\Big) dz \\\\\n&= 2\\int_{1/2}^{1} \\pi\\left( \\sqrt{1 - z^2} \\right)^2 dz \\\\\n&= 2\\pi\\int_{1/2}^{1} (1 - z^2)\\, dz = 2\\pi\\left[ z - \\frac{z^3}{3} \\right]_{z=1/2}^{1} = 2\\pi\\left( 1 - \\frac{1}{3} - \\left( \\frac{1}{2} - \\frac{1}{24} \\right) \\right) \\\\\n&= 2\\pi\\left( \\frac{2}{3} - \\frac{1}{2} + \\frac{1}{24} \\right) = 2\\pi \\cdot \\frac{16 - 12 + 1}{24} = \\underline{\\frac{5\\pi}{12}} \\text{ v.e.}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta240528_losn",
+        "sidor": "10"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$C$ är en cirkel i planet $z = \\frac{1}{2}$ med radie $\\frac{\\sqrt{3}}{2}$ och sentrum i punkten $\\left( 0, 0, \\frac{1}{2} \\right)$.",
+      "korrekt_md": "Visat: subtraktion av ekvationerna ger $z = \\tfrac12$, och sedan $x^2 + y^2 = \\tfrac34$. Alltså är $C$ en cirkel i planet $z = \\tfrac12$ med radie $\\tfrac{\\sqrt3}{2}$ och centrum $\\left(0, 0, \\tfrac12\\right)$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 10, sista meningen under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$2\\pi \\cdot \\frac{16 - 12 + 1}{24} = \\underline{\\frac{5\\pi}{12}} \\text{ v.e.}$",
+      "korrekt_md": "$\\dfrac{5\\pi}{12}$ v.e.",
+      "maskinlasbart": "5*pi/12",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 10, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-05-28_u5.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-05-28_u5.py`.\n\nVolymen räknas i cylindriska koordinater, utan skivning i $z$-led.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "volym-massa-tillampning",
+      "kurvor-ytor-parametrisering"
+    ],
+    "kursplanmoment": [
+      6,
+      1
+    ],
+    "knep": [
+      "symmetri-halvera"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymen som trippelintegral, räknad med symmetri och skivor i z-led (cirkelskivor med radie √(1 − z²))."
+      },
+      {
+        "id": "12.3",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Skärningskurvan mellan två ytor bestäms och känns igen som en cirkel."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "12.3, 15.5, 15.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Visa att två sfärers skärning är en cirkel, och beräkna volymen av linsen.\n- **Knep:** `symmetri-halvera`: spegling i $z = 1/2$ ger $2\\times$ halva området. Skivning i $z$-led.\n- **Konstruktion:** radien $\\sqrt3/2$. Svaret är $5\\pi/12$.\n\n- **Adams:** 12.3, 15.5, 15.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-10-23_u7",
+        "typ": "samma-objekt",
+        "not_md": "Linsen mellan två enhetssfärer med centrum i $(0,0,0)$ och $(0,0,1)$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) Skärningskurvan mellan två sfärer: subtraktion ger $z = 1/2$ och en cirkel. (b) Linsens volym genom skivning i $z$-led, med symmetri kring $z = 1/2$ (halva linsen gånger två). Integralerna är enkla polynom; mindre räkning än kalotten i maj u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) Cirkel i planet $z = 1/2$, radie $\\sqrt3/2$, centrum $(0,0,1/2)$; (b) Volym $= \\frac{5\\pi}{12}$",
+    "svar_omraknat": "(a) cirkel z = 1/2, radie √3/2; (b) 5π/12",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "5a",
+        "svar_md": "Cirkel i planet $z = 1/2$, radie $\\sqrt3/2$, centrum $(0,0,1/2)$",
+        "kalla": "tentor optimerade/tenta240528_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "5b",
+        "svar_md": "Volym $= \\frac{5\\pi}{12}$",
+        "kalla": "tentor optimerade/tenta240528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-05-28_u5.md",
+        "sha256": "7826ff3e1a1fad1e73d763d0263fc2366739d8a8e774d9e8e4de4f25544c6539"
+      },
+      {
+        "fil": "tentor optimerade/tenta240528_losn.md",
+        "sha256": "27c16b1c1d88663cabd1d8e0feabd465a384fd31be875f70f2c052f16725f5d6"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

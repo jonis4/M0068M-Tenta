@@ -1,0 +1,241 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3b_u2",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3b",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Trippelintegral över en tetraeder med symmetri",
+  "kort": "Trippelintegral med symmetri (udda term + spegling)",
+  "uppgift": {
+    "text_md": "Låt $T$ beteckna det tetraederformade området i $\\mathbb{R}^3$ vars hörn ligger i punkterna $A = (1, 0, 0)$, $B = (0, 1, 0)$, $C = (0, -1, 0)$ och $D = (0, 0, 1)$ (se figur nedan). Punkterna $A$, $B$ och $D$ ligger i planet $x + y + z = 1$. Punkterna $A$, $C$ och $D$ ligger i planet $x - y + z = 1$. Beräkna integralen\n\n$$\n\\iiint_T (x + y + z)\\, dV.\n$$\n\n<!-- s. 2 -->\n> **[Figur: tetraedern $T$]** 3D-vy av en skuggad tetraeder med hörn på $x$-axeln $(1,0,0)$, $z$-axeln $(0,0,1)$ och på $y$-axeln i $(0, \\pm 1, 0)$. Basen ligger i $xy$-planet; tetraedern är symmetrisk kring planet $y = 0$.\n\n*Tips:* Integralen av $y$ blir noll p.g.a. symmetri: spegling i planet $y = 0$. Det går även att utnyttja symmetri för att komma undan med en beräkning på halva området: $y \\ge 0$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3b",
+        "sidor": "1–2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: tetraedern $T$]** 3D-vy av en skuggad tetraeder med hörn på $x$-axeln $(1,0,0)$, $z$-axeln $(0,0,1)$ och på $y$-axeln i $(0, \\pm 1, 0)$. Basen ligger i $xy$-planet; tetraedern är symmetrisk kring planet $y = 0$.",
+      "beskrivning_md": "3D-figur med axlarna $x$, $y$ och $z$ och den blå tetraedern $T$: basen ligger i $xy$-planet med hörnen $(1, 0, 0)$ på $x$-axeln och $(0, \\pm 1, 0)$ på $y$-axeln, och toppen $(0, 0, 1)$ ligger på $z$-axeln. Tetraedern är symmetrisk kring planet $y = 0$. Hörnen är markerade med prickar men inte namngivna.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan; z uppåt, y åt höger, x snett nedåt mot betraktaren."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Tetraedern T med basen i xy-planet och toppen på z-axeln.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, kanter svarta",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta prickar",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå tetraeder med hörn på x-, y- och z-axlarna",
+          "inga koordinater eller hörnnamn utskrivna"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur texten)"
+        ],
+        "osakert": [
+          "Hörnnamnen A, B, C och D från texten står inte i figuren."
+        ],
+        "kontrollerad_mot": "PS3b.pdf s. 2, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS3b",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "<!-- s. 2 -->\nEftersom området är symmetriskt m.a.p. spegling i planet $y = 0$ kan vi direkt säga att en funktion som är udda m.a.p. på $y$ har integral noll. Med andra ord\n\n$$\nf(x, -y, z) = -f(x, y, z) \\implies \\iiint_T f(x, y, z)\\, dV = 0.\n$$\n\nI synnerhet blir integralen av $y$ noll. Området är även symmetriskt m.a.p. spegling i planet $z = x$, vilket medför att\n\n$$\n\\iiint_T f(x, y, z)\\, dV = \\iiint_T f(z, y, x)\\, dV.\n$$\n\nI synnerhet måste integralen av $x$ bli samma som integralen av $z$. Således\n\n$$\n\\begin{aligned}\nI &= \\iiint_T (x + y + z)\\, dV = \\iiint_T x\\, dV + \\iiint_T y\\, dV + \\iiint_T z\\, dV \\\\\n&= \\iiint_T x\\, dV + 0 + \\iiint_T x\\, dV = 2\\iiint_T x\\, dV.\n\\end{aligned}\n$$\n\nFör en funktion som är jämn m.a.p. $y$ kan vi integrera på halva området och multiplicera med två, d.v.s.\n\n$$\nf(x, -y, z) = f(x, y, z) \\implies \\iiint_T f(x, y, z)\\, dV = 2\\iiint_{T'} f(x, y, z)\\, dV,\n$$\n\ndär $T':\\ x + y + z \\le 1,\\ x \\ge 0,\\ y \\ge 0,\\ z \\ge 0$. Således\n\n$$\n\\begin{aligned}\nI &= 2\\iiint_T x\\, dV = 2 \\cdot 2\\iiint_{T'} x\\, dV \\\\\n&= 4\\int_0^1 \\left( \\int_0^{1-x} \\left( \\int_0^{1-x-y} x\\, dz \\right) dy \\right) dx = 4\\int_0^1 x \\left( \\int_0^{1-x} (1 - x - y)\\, dy \\right) dx \\\\\n&= 4\\int_0^1 x \\left[ y - xy - \\frac{y^2}{2} \\right]_{y=0}^{1-x} dx \\\\\n&= 2\\int_0^1 (x - 2x^2 + x^3)\\, dx = 2\\left[ \\frac{x^2}{2} - \\frac{2x^3}{3} + \\frac{x^4}{4} \\right]_{x=0}^{1} = \\frac{1}{6}.\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS3b_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$2\\left[ \\frac{x^2}{2} - \\frac{2x^3}{3} + \\frac{x^4}{4} \\right]_{x=0}^{1} = \\frac{1}{6}$",
+      "korrekt_md": "$\\dfrac16$",
+      "maskinlasbart": "1/6",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 2, uppgift 2, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3b_u2.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3b_u2.py`.\n\nAffin parametrisering av tetraedern, utan symmetri.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "udda-term-symmetri",
+      "symmetri-halvera"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad trippelintegral; symmetri ger att y-termen blir noll och att x- och z-termerna är lika."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.5: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\iiint_T (x + y + z)$ över en tetraeder som är symmetrisk kring $y = 0$.\n- **Knep:** `udda-term-symmetri` för $y$ och `symmetri-halvera` (båda i tipset).\n\n- **Adams:** 15.5: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. $\\iiint_T (x + y + z)\\, dV$ över tetraedern $ABCD$, utan tips. Insikten är dubbel: speglingen $y \\mapsto -y$ tar bort $y$-termen, och speglingen i planet $z = x$ (som byter $A$ och $D$) ger $\\iiint z = \\iiint x$, så att det räcker med $2\\iiint_T x\\, dV$ över en tetraeder som delas i två standardtetraedrar. Utan symmetrierna blir gränserna besvärliga (två plan). Svårare än okt u3, lättare än aug u3, där symmetrin kombineras med ett ordningsbyte.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "1/6",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3b_u2.md",
+        "sha256": "22168bf180228ab7062b31bc97ac1952558bf3bd58ddf6feabafdcf130a8ab6f"
+      },
+      {
+        "fil": "Övningar optimerade/PS3b.md",
+        "sha256": "b17f31de308591092df3372d9a0f538ada63a4e1851c8d414371b50c45e2f1be"
+      },
+      {
+        "fil": "Övningar optimerade/PS3b_svar.md",
+        "sha256": "994f646f6390d8a4b1223b92b6877bd5871028727005a6b97c8cf183138c3599"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

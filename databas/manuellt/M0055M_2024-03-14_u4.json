@@ -1,0 +1,83 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-03-14, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Byte av integrationsordning under hyperbeln y = 1/x",
+  "kort": "Skissa område + byt integrationsordning + beräkna",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": null,
+      "korrekt_md": "Området $\\tfrac12 \\le x \\le 1$, $1 \\le y \\le 1/x$: begränsat av linjerna $x = \\tfrac12$ och $y = 1$ och hyperbeln $y = 1/x$, med hörn i $\\left(\\tfrac12, 1\\right)$, $(1, 1)$ och $\\left(\\tfrac12, 2\\right)$.",
+      "maskinlasbart": null,
+      "status": "ej-verifierbar",
+      "avvikelser": [],
+      "svarsform": [
+        "ord"
+      ],
+      "plats_i_losning": "saknas (svaret har ingen skiss)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\int_1^2 \\int_{1/2}^{1/y} ye^{xy}\\, dx\\, dy$",
+      "korrekt_md": "$I = \\displaystyle\\int_1^2 \\int_{1/2}^{1/y} ye^{xy}\\,dx\\,dy$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "integrationsgranser"
+      ],
+      "plats_i_losning": "s. 6, svar 4"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$2e^{1/2} - e$",
+      "korrekt_md": "$I = 2e^{1/2} - e = 2\\sqrt{e} - e$",
+      "maskinlasbart": "2*exp(1/2) - E",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 6, svar 4"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererade dubbelintegraler: området skissas och integrationsordningen byts så att x integreras först."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. (a) Skissa området mellan $y = 1$ och $y = 1/x$, (b) byt integrationsordning, (c) räkna. Integranden $ye^{xy}$ är enkel att integrera i $x$ men inte i $y$, så bytet är nödvändigt, men uppgiften säger det själv. Lättare än aug u3 (a), där man måste komma på bytet själv.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 3
+    }
+  }
+}

@@ -1,0 +1,1 @@
+direkt flöde = 12*pi

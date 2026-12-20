@@ -1,0 +1,505 @@
+{
+ "fro": 20261218,
+ "ovriga": 116,
+ "slumpade": 24,
+ "uppgifter": [
+  {
+   "id": "AI_A_u1",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_A_u2",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_A_u3",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_A_u4",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_A_u5",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_A_u6",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_B_u1",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_B_u2",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_B_u3",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_B_u4",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_B_u5",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_B_u6",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_C_u1",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_C_u2",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_C_u3",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_C_u4",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_C_u5",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "AI_C_u6",
+   "skal": [
+    "ai-genererad"
+   ]
+  },
+  {
+   "id": "M0055M_2024-01-09_u2",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2024-01-09_u3",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2024-01-09_u5",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2024-01-09_u6",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0055M_2024-01-09_u7",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0055M_2024-03-14_u6",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0055M_2024-05-28_u6",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2024-05-28_u7",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0055M_2024-08-29_u3",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2024-08-29_u6",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0055M_2024-08-29_u7",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0055M_2024-10-23_u4",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2025-01-14_u1",
+   "skal": [
+    "figur-med-orientering",
+    "handskriven-med-anm"
+   ]
+  },
+  {
+   "id": "M0055M_2025-01-14_u3",
+   "skal": [
+    "handskriven-med-anm"
+   ]
+  },
+  {
+   "id": "M0055M_2025-01-14_u5",
+   "skal": [
+    "handskriven-med-anm"
+   ]
+  },
+  {
+   "id": "M0055M_2025-01-14_u7",
+   "skal": [
+    "figur-med-orientering",
+    "handskriven-med-anm"
+   ]
+  },
+  {
+   "id": "M0055M_2025-03-13_u1",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2025-03-13_u3",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2025-03-13_u4",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2025-03-13_u5",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2025-08-28_u2",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0055M_2025-08-28_u5",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2025-08-28_u7",
+   "skal": [
+    "handskriven-med-anm"
+   ]
+  },
+  {
+   "id": "M0055M_2025-10-21_u2",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2025-10-21_u6",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0055M_2026-01-13_u1",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2026-01-13_u3",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2026-01-13_u6",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0055M_2026-01-13_u7",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0055M_2026-03-12_u1",
+   "skal": [
+    "handskriven-med-anm"
+   ]
+  },
+  {
+   "id": "M0055M_2026-03-12_u6",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0068M_2026-05-29_u1",
+   "skal": [
+    "stromberg",
+    "figur-med-orientering",
+    "handskriven-med-anm"
+   ]
+  },
+  {
+   "id": "M0068M_2026-05-29_u2",
+   "skal": [
+    "stromberg",
+    "handskriven-med-anm"
+   ]
+  },
+  {
+   "id": "M0068M_2026-05-29_u3",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-05-29_u4",
+   "skal": [
+    "stromberg",
+    "avvikelse",
+    "handskriven-med-anm"
+   ]
+  },
+  {
+   "id": "M0068M_2026-05-29_u5",
+   "skal": [
+    "stromberg",
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0068M_2026-05-29_u6",
+   "skal": [
+    "stromberg",
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0072M_2026-05-29_u6",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-08-27_u1",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-08-27_u2",
+   "skal": [
+    "stromberg",
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0068M_2026-08-27_u3",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-08-27_u4",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-08-27_u5",
+   "skal": [
+    "stromberg",
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0068M_2026-08-27_u6",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-10-20_u1",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-10-20_u2",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-10-20_u3",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-10-20_u4",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-10-20_u5",
+   "skal": [
+    "stromberg"
+   ]
+  },
+  {
+   "id": "M0068M_2026-10-20_u6",
+   "skal": [
+    "stromberg",
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u1",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u4",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS1_u12",
+   "skal": [
+    "avvikelse"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS2_u4",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS2_u8",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS2_u10",
+   "skal": [
+    "avvikelse"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS3a_u8",
+   "skal": [
+    "avvikelse"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS3b_u1",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS3b_u4",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS4_u5",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS4_u6",
+   "skal": [
+    "slumpurval"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS5_u7",
+   "skal": [
+    "figur-med-orientering"
+   ]
+  },
+  {
+   "id": "M0068M_seminarie_PS5_u8",
+   "skal": [
+    "slumpurval"
+   ]
+  }
+ ]
+}

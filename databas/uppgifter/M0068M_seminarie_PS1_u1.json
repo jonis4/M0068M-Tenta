@@ -1,0 +1,259 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS1_u1",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS1",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Tangentvektor till en parametriserad kurva i planet",
+  "kort": "Tangentvektor r′(t) i en given punkt",
+  "uppgift": {
+    "text_md": "Låt $C$ beteckna den parametriserade kurva i $\\mathbb{R}^2$ som definieras av\n\n$$\nC:\\ \\begin{cases} x = t^3 - 4t \\\\ y = t^2 \\end{cases} \\qquad (-\\infty < t < \\infty).\n$$\n\nBestäm en tangentvektor $\\mathbf{v}$ till kurvan $C$ i punkten $(x, y) = (3, 1)$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS1",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "intervall": {
+            "x": [
+              -5.8,
+              5.8
+            ],
+            "y": [
+              0,
+              6.3
+            ]
+          },
+          "skalstreck": "Inga axlar, skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C, ritad för ungefär −2,5 ≤ t ≤ 2,5, med en prick i varje ände.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "Heldragen, blå.",
+            "orientering": "Pilarna visar växande t: in uppifrån vänster, ned genom korsningen, öglan medurs (nedåt till höger, åt vänster längst ned, uppåt till vänster), upp genom korsningen och ut uppåt höger.",
+            "ekvation_md": "$x = t^3 - 4t,\\ y = t^2$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Korsningspunkten, där kurvan skär sig själv ovanför öglan.",
+            "exakthet": "ungefarlig",
+            "stil": "Svart prick.",
+            "orientering": null,
+            "koordinater": [
+              0,
+              4
+            ]
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Tangentvektorer r′(t) i t = −2,5, −2, −1,5, −1, −0,5, 0, 0,5, 1, 1,5 och 2, var och en från en prick på kurvan. Längden är ungefär 0,22·|r′(t)| (uppmätt).",
+            "exakthet": "ungefarlig",
+            "stil": "Svarta pilar med öppna pilspetsar; prick vid foten.",
+            "orientering": "Längs växande t."
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Punkten P på öglans högra sida.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "Svart prick med etikett.",
+            "orientering": null,
+            "koordinater": [
+              3,
+              1
+            ]
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Kort svart streck vid den övre högra ändpunkten, snett uppåt höger.",
+            "exakthet": "ungefarlig",
+            "stil": "Svart, ingen synlig pilspets.",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "$P = (3, 1)$",
+            "placering": "till höger om punkten på öglans högra sida"
+          }
+        ],
+        "syns_i_figuren": [
+          "Kurvan korsar sig själv en gång, ovanför öglan.",
+          "Från korsningspunkten går två pilar: en snett nedåt höger och en snett uppåt höger.",
+          "Pilarna på öglan pekar nedåt på högra sidan, åt vänster längst ned och uppåt på vänstra sidan.",
+          "Pilen vid ändpunkten uppe till vänster pekar snett nedåt höger, längs kurvan.",
+          "P = (3, 1) är markerad med prick och etikett.",
+          "Inga koordinataxlar."
+        ],
+        "harlett": [
+          "Korsningen är (0, 4), där t = −2 och t = 2.",
+          "P = (3, 1) svarar mot t = −1, och r′(−1) = (−1, −2), alltså nedåt och lite åt vänster, som pilen vid P.",
+          "Prickarnas lägen stämmer med t = −2,5, −2, …, 2 i steg om 0,5 (uppmätt mot P och korsningen; t.ex. pilen vid t = 0 är 49 px lång, 0,22·4 enheter ger 50 px).",
+          "Öglan genomlöps för −2 ≤ t ≤ 2 och går genom origo vid t = 0.",
+          "Ändpunkterna ligger vid ungefär t = ±2,5, alltså (±5,8; 6,3)."
+        ],
+        "osakert": [
+          "Det korta strecket vid den övre högra ändpunkten har ingen synlig pilspets; troligen är det tangentvektorn i t = 2,5, avklippt vid figurens kant."
+        ],
+        "kontrollerad_mot": "PS1.pdf s. 1, sidan som bild (110 dpi) och figuren i 250 dpi, 2026-12-19"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Kurvan $C$ (blå) utan koordinataxlar, ritad för ungefär $-2{,}5 \\le t \\le 2{,}5$. Den kommer in uppifrån vänster, korsar sig själv i $(0, 4)$ och bildar under korsningen en ögla som går genom $P = (3, 1)$ på högra sidan och genom origo längst ned, och går sedan ut uppåt höger. Svarta pilar från prickar på kurvan är tangentvektorer $\\mathbf{r}'(t)$ (förkortade); de visar riktningen för växande $t$, så att öglan genomlöps medurs. Från korsningen går två pilar, en snett nedåt höger ($t = -2$) och en snett uppåt höger ($t = 2$).",
+      "plats": "uppgift",
+      "ankare": null,
+      "kalla": {
+        "dokument": "PS1",
+        "sidor": "1"
+      }
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "<!-- s. 1 -->\nPunkten $P = (3, 1)$ motsvarar $t = -1$. En tangentvektor fås av\n\n$$\n\\mathbf{r}'(t) = (3t^2 - 4)\\,\\mathbf{i} + 2t\\,\\mathbf{j} \\implies \\mathbf{v} = \\mathbf{r}'(-1) = -\\mathbf{i} - 2\\mathbf{j}.\n$$",
+    "kallor": [
+      {
+        "dokument": "PS1_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\mathbf{r}'(t) = (3t^2 - 4)\\,\\mathbf{i} + 2t\\,\\mathbf{j} \\implies \\mathbf{v} = \\mathbf{r}'(-1) = -\\mathbf{i} - 2\\mathbf{j}$",
+      "korrekt_md": "Punkten svarar mot $t = -1$, så $\\mathbf{v} = \\mathbf{r}'(-1) = (-1, -2)$ (eller varje nollskild multipel).",
+      "maskinlasbart": "[-1, -2]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 1, uppgift 1"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS1_u1.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS1_u1.py`.\n\n$t = -1$ är det enda parametervärdet.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvor-ytor-parametrisering"
+    ],
+    "kursplanmoment": [
+      1
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "12.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvan som vektorvärd funktion; tangentvektorn är r′(t) i rätt parametervärde."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "12.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Tangentvektor till en parameterkurva i en given punkt.\n- **Konstruktion:** punkten $(3, 1)$ ger $t = \\pm1$, men bara $t = -1$ ger $x = 3$ (`fel-parametervarde-falla`, samma idé som M0068M maj u3).\n\n- **Adams:** 12.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Tangentvektor $\\mathbf r'(t)$ till $x = t^3 - 4t$, $y = t^2$ i $(3, 1)$. Enda fällan är att $y = 1$ ger $t = \\pm 1$ och att bara $t = -1$ ger $x = 3$. Ett enda derivatasteg; klart lättare än kurvdelen i maj u3 och än potentialen i okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Fas 6 (2026-12-19): pdf:en (PS1 s. 1) har en figur som konverteringen saknar. Den är beskriven i figurer[] (u1, utan figurrad i texten). Figuren behövs inte för att lösa uppgiften."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "v = (-1, -2)",
+    "svarsform": "vektor",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS1_u1.md",
+        "sha256": "7f1d69840e8ae8294bcd3b51dac0a845dd69bdadb55b6bbaef7126536cf9a545"
+      },
+      {
+        "fil": "Övningar optimerade/PS1.md",
+        "sha256": "e61197a2a87aa3d44496692acbcf962603017d1304a01b3c15a4744b537eb4b5"
+      },
+      {
+        "fil": "Övningar optimerade/PS1_svar.md",
+        "sha256": "a00847a707275bc9f00757c7f65aa1c47fd83fdd2f14a6d8956a0b6122454b2c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

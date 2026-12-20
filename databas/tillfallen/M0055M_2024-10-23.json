@@ -1,0 +1,56 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-10-23",
+  "kategori": "m0055m",
+  "typ": "tenta",
+  "namn": "Tenta 23 okt 2024",
+  "kurs": "M0055M",
+  "datum": "2024-10-23",
+  "datum_not": null,
+  "kurskoder_forsattsblad": [],
+  "jourhavande_ordagrant": null,
+  "antal_uppgifter": 7,
+  "totalpoang": 30,
+  "betygsgranser": null,
+  "skrivtid_h": null,
+  "hjalpmedel": null,
+  "uppgifter": [
+    "M0055M_2024-10-23_u1",
+    "M0055M_2024-10-23_u2",
+    "M0055M_2024-10-23_u3",
+    "M0055M_2024-10-23_u4",
+    "M0055M_2024-10-23_u5",
+    "M0055M_2024-10-23_u6",
+    "M0055M_2024-10-23_u7"
+  ],
+  "alternativa_uppgifter": [],
+  "fragedokument": [
+    {
+      "dokument": "tenta241023_svar",
+      "sidor": "1–5"
+    }
+  ],
+  "losningsdokument": [
+    {
+      "dokument": "tenta241023_svar",
+      "sidor": "6–8"
+    }
+  ],
+  "losning_typ": "svar-och-skisser",
+  "forfattare": {
+    "uppgifter": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losningar": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "ai": null,
+  "beskrivning_md": "Digital tenta i den avvecklade kursen M0055M (inte Strömberg). Sju uppgifter, 30 p.",
+  "anmarkningar": [],
+  "osakert": []
+}

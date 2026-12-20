@@ -1,0 +1,78 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-05-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Tangentplan till ellipsoid och tangentvektor till en skärningskurva",
+  "kort": "Tangentplan + tangentvektor via kryssprodukt",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$2x + 3y - 3z = 10$",
+      "korrekt_md": "$2x + 3y - 3z = 10$",
+      "maskinlasbart": "Eq(2*x + 3*y - 3*z, 10)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "s. 6, (a), inramat"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\begin{pmatrix} 18 \\\\ -11 \\\\ 1 \\end{pmatrix}$",
+      "korrekt_md": "$\\mathbf{v} = \\mathbf{N}_1 \\times \\mathbf{N}_2 = (18, -11, 1)$ (eller varje nollskild multipel)",
+      "maskinlasbart": "[18, -11, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, (b), understruket"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåytan: tangentplan och normalvektorer."
+      },
+      {
+        "id": "12.3",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Tangentvektor till skärningskurvan mellan två ytor, vinkelrät mot båda normalerna."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Tangentplan till ellipsoiden via gradienten, och tangentvektor till skärningskurvan som $\\mathbf N_1 \\times \\mathbf N_2$. Insikten är kryssprodukten av de två normalerna; räkningen är kort. Klart lättare än kurva-på-yta i maj u3.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  }
+}

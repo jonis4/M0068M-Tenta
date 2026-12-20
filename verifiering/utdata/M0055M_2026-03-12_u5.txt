@@ -1,0 +1,4 @@
+(a) 1 - y^2 >= 0 ger (-1 <= y) & (y <= 1)
+    min av 2 - y - (1 - y^2) på [-1,1] = 3/4 (>= 0, alltså ingen ytterligare begränsning)
+(b) volym = 32/15
+Monte Carlo: 2.1345195   jfr 2.1333333333333333

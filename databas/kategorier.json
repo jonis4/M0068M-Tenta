@@ -1,0 +1,38 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "De fyra kategorierna uppgifterna delas in i efter ursprung.",
+  "poster": [
+    {
+      "id": "stromberg",
+      "namn": "Thomas Strömbergs tentor (M0068M)",
+      "kortnamn": "Strömberg",
+      "ordning": 1,
+      "riktig_tenta": true,
+      "beskrivning_md": "De tre M0068M-tentorna 2026-05-29, 2026-08-27 och 2026-10-20. Examinator Thomas Strömberg, som också skriver tentan 2027-01-13. Sex uppgifter à 5 p. Väger tyngst."
+    },
+    {
+      "id": "m0055m",
+      "namn": "M0055M-tentor (den avvecklade kursen)",
+      "kortnamn": "M0055M",
+      "ordning": 2,
+      "riktig_tenta": true,
+      "beskrivning_md": "Tolv tentor 2024-01-09 – 2026-03-12 i den avvecklade kursen M0055M Flervariabelanalys. Okänd författare (inte Strömberg). Sju uppgifter, 3–6 p, totalt 30 p."
+    },
+    {
+      "id": "problemseminarium",
+      "namn": "Problemseminarier (John Fabricius, V26)",
+      "kortnamn": "Seminarium",
+      "ordning": 3,
+      "riktig_tenta": false,
+      "beskrivning_md": "Problemseminarium 1–5 (PS1, PS2, PS3a, PS3b, PS4, PS5) med lösningsförslag av John Fabricius. Ingen poäng. Sex uppgifter är kopior av M0055M-tentauppgifter."
+    },
+    {
+      "id": "ai-genererad",
+      "namn": "AI-genererade övningstentor",
+      "kortnamn": "AI",
+      "ordning": 4,
+      "riktig_tenta": false,
+      "beskrivning_md": "Tre övningstentor (A, B, C) genererade 2026-12-18 i Strömbergs stil utifrån analysen av hans tentor. **Inte riktiga tentauppgifter.** Varje uppgift har en motivering med belägg och ett kontrollskript."
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-01-14, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Volymen mellan två paraboloider",
+  "kort": "Skärningskurvans projektion (ellips) + volym med variabelbyte",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{x^2}{4} + \\frac{y^2}{2} = 1$",
+      "korrekt_md": "Projektionen är $\\dfrac{x^2}{4} + \\dfrac{y^2}{2} = 1$, en ellips med halvaxlarna $2$ och $\\sqrt{2}$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 9, a), inramat"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$16\\sqrt{2} \\cdot \\frac{\\pi}{2} = \\underline{8\\sqrt{2}\\pi}$",
+      "korrekt_md": "$V = 8\\sqrt{2}\\,\\pi$",
+      "maskinlasbart": "8*sqrt(2)*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 10, b), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymen som trippelintegral mellan två ytor över ellipsskivan."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Variabelbyte x = 2u, y = √2 v (jacobian) och sedan polära koordinater."
+      },
+      {
+        "id": "12.3",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Skärningskurvans projektion i xy-planet identifieras som en ellips."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Från sidan, något ovanifrån; z-axeln lodrät."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Kroppen mellan paraboloiderna: avlång, spetsig nedtill och rundad upptill.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, skuggad 3D-rendering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + 3y^2 \\le z \\le 8 - x^2 - y^2$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Skärningskurvan C, en sluten kurva som böljar runt kroppen (lutande, sadelliknande).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd, streckad",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "blå avlång kropp",
+          "röd streckad sluten kurva runt kroppen",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "ytornas ekvationer (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250114_losn.pdf s. 3, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "3D-rendering (blå, utan axlar och etiketter) av kroppen mellan paraboloiderna $z = x^2 + 3y^2$ (nedtill, uppåtöppen) och $z = 8 - x^2 - y^2$ (upptill, nedåtöppen). Kroppen är avlång och lodrät, och skärningskurvan $C$ är ritad som en röd streckad sluten kurva som böljar runt kroppen."
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "z",
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Skiss 2: punkterna (2, 0) och (0, √2) utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Skiss 1 (snitt i xz-planet): uppåtöppen parabel, heldragen.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$z = x^2 + 3x^2$ (så står det)"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Skiss 1: nedåtöppen parabel, streckad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå, streckad",
+            "orientering": null,
+            "ekvation_md": "$z = 8 - x^2 - y^2$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Skiss 1: parablernas två skärningspunkter, med C utpekad.",
+            "exakthet": "ungefarlig",
+            "stil": "prickar",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Skiss 2: ellipsen i xy-planet.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$x^2 + 2y^2 = 4$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Skiss 2: punkterna (2, 0) och (0, √2) på ellipsen.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                1.4142
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "x",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "C",
+            "placering": "skiss 1, med pil mot skärningspunkten"
+          },
+          {
+            "text": "z = x² + 3x²",
+            "placering": "skiss 1, till höger"
+          },
+          {
+            "text": "z = 8 − x² − y²",
+            "placering": "skiss 1, till höger"
+          },
+          {
+            "text": "y",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "x",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "(0,√2)",
+            "placering": "skiss 2, överst"
+          },
+          {
+            "text": "(2,0)",
+            "placering": "skiss 2, till höger"
+          },
+          {
+            "text": "C",
+            "placering": "skiss 2, uppe till höger"
+          },
+          {
+            "text": "x² + 2y² = 4",
+            "placering": "skiss 2, nederst till höger"
+          }
+        ],
+        "syns_i_figuren": [
+          "skiss 1: två parabler som skär varandra",
+          "skiss 2: ellipsen med halvaxlarna utmärkta"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Etiketten z = x² + 3x² är originalets skrivfel (AV-9); den uppåtöppna parabeln är z = x² + 3y²."
+        ],
+        "kontrollerad_mot": "tenta250114_losn.pdf s. 9, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 6/10. (a) Skärningskurvans projektion är en ellips. (b) Volymen mellan två paraboloider över ellipsskivan: variabelbytet $x = 2u$, $y = \\sqrt2 v$ med jacobian, och sedan polära koordinater. Som aug u1 men med ellips i stället för cirkel, vilket kräver ett eget variabelbyte. Kopierad till PS3b u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 4
+    }
+  }
+}

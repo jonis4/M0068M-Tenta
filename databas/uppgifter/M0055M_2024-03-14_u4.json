@@ -1,0 +1,217 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-03-14_u4",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-03-14",
+  "kurs": "M0055M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Byte av integrationsordning under hyperbeln y = 1/x",
+  "kort": "Skissa område + byt integrationsordning + beräkna",
+  "uppgift": {
+    "text_md": "<!-- s. 2 -->\nBetrakta integralen\n\n$$\nI = \\int_{1/2}^{1} \\left( \\int_1^{1/x} ye^{xy}\\, dy \\right) dx.\n$$\n\n- (a) Rita en skiss i $xy$-planet av integrationsområdet som definieras av integralen $I$. (1 p)\n- (b) Ändra integrationsordningen så att $I$ beräknas enligt\n$$\nI = \\int \\left( \\int ye^{xy}\\, dx \\right) dy\n$$\nmed angivna och med området överensstämmande integrationsgränser. (1 p)\n- (c) Beräkna integralen $I$. (3 p)",
+    "ingress_md": "<!-- s. 2 -->\nBetrakta integralen\n\n$$\nI = \\int_{1/2}^{1} \\left( \\int_1^{1/x} ye^{xy}\\, dy \\right) dx.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Rita en skiss i $xy$-planet av integrationsområdet som definieras av integralen $I$. (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Ändra integrationsordningen så att $I$ beräknas enligt\n$$\nI = \\int \\left( \\int ye^{xy}\\, dx \\right) dy\n$$\nmed angivna och med området överensstämmande integrationsgränser. (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "Beräkna integralen $I$. (3 p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240314_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "endast-svar",
+    "form": "maskinskriven",
+    "rubrik": "Officiellt svar (endast svar)",
+    "text_md": "4.\n$$\nI = \\int_1^2 \\int_{1/2}^{1/y} ye^{xy}\\, dx\\, dy = 2e^{1/2} - e.\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta240314_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": null,
+      "korrekt_md": "Området $\\tfrac12 \\le x \\le 1$, $1 \\le y \\le 1/x$: begränsat av linjerna $x = \\tfrac12$ och $y = 1$ och hyperbeln $y = 1/x$, med hörn i $\\left(\\tfrac12, 1\\right)$, $(1, 1)$ och $\\left(\\tfrac12, 2\\right)$.",
+      "maskinlasbart": null,
+      "status": "ej-verifierbar",
+      "avvikelser": [],
+      "svarsform": [
+        "ord"
+      ],
+      "plats_i_losning": "saknas (svaret har ingen skiss)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\int_1^2 \\int_{1/2}^{1/y} ye^{xy}\\, dx\\, dy$",
+      "korrekt_md": "$I = \\displaystyle\\int_1^2 \\int_{1/2}^{1/y} ye^{xy}\\,dx\\,dy$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "integrationsgranser"
+      ],
+      "plats_i_losning": "s. 6, svar 4"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$2e^{1/2} - e$",
+      "korrekt_md": "$I = 2e^{1/2} - e = 2\\sqrt{e} - e$",
+      "maskinlasbart": "2*exp(1/2) - E",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 6, svar 4"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-03-14_u4.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-03-14_u4.py`.\n\nIntegralen räknas i den **givna** ordningen ($y$ inre) med sympy, alltså utan byte av ordning. Den ger samma värde.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "byt-integrationsordning"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererade dubbelintegraler: området skissas och integrationsordningen byts så att x integreras först."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Skissa ett område, byt integrationsordning och beräkna.\n- **Knep:** `byt-integrationsordning`: $\\int ye^{xy}\\,dy$ kräver partiell integration, men $\\int ye^{xy}\\,dx = e^{xy}$ är enkel.\n- **Konstruktion:** gränsen $y = 1/x$ ger $e^{xy}$ lika med $e$ på randen. Svaret är $2e^{1/2} - e$.\n\n- **Adams:** 15.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2025-10-21_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS3a_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. (a) Skissa området mellan $y = 1$ och $y = 1/x$, (b) byt integrationsordning, (c) räkna. Integranden $ye^{xy}$ är enkel att integrera i $x$ men inte i $y$, så bytet är nödvändigt, men uppgiften säger det själv. Lättare än aug u3 (a), där man måste komma på bytet själv.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$I = \\int_1^2\\int_{1/2}^{1/y} ye^{xy}\\, dx\\, dy = 2e^{1/2} - e$",
+    "svar_omraknat": "2e^{1/2} - e",
+    "svarsform": "uttryck med e",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "4",
+        "svar_md": "$I = \\int_1^2\\int_{1/2}^{1/y} ye^{xy}\\, dx\\, dy = 2e^{1/2} - e$",
+        "kalla": "tentor optimerade/tenta240314_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-03-14_u4.md",
+        "sha256": "f9dd91ffd4ffcbe5b5a4fb85013fed8751bebbd0779c4e04ab6d5cd586709344"
+      },
+      {
+        "fil": "tentor optimerade/tenta240314_svar.md",
+        "sha256": "c26b622a9f23ecc12b95969504719e4c458434abcf0a71c68f11eea98f12e3ed"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

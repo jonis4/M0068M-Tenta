@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 4, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegral längs en sträcka (direkt parametrisering)",
+  "kort": "Kurvintegral längs rät linje, direkt",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\int_C y^2\\, dx + (xy + y)\\, dy = 12$",
+      "korrekt_md": "$12$",
+      "maskinlasbart": "12",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "ark 6, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegral av ett icke-konservativt fält, räknad genom att parametrisera sträckan."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. $\\int_C y^2\\, dx + (xy + y)\\, dy$ längs sträckan från $(-1, 0)$ till $(1, 3)$. Tipset säger att fältet inte är konservativt och att $C$ ska parametriseras; $\\mathbf r(t) = (2t - 1, 3t)$ ger integranden $36t^2$ och svaret $12$. Ren rutin; klart lättare än ankarna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

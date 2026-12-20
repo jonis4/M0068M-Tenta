@@ -1,0 +1,284 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-10-21_u6",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-10-21",
+  "kurs": "M0055M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Tangentvektor och kurvintegral längs en parabelbåge",
+  "kort": "Tangentvektor + kurvintegral med potential",
+  "uppgift": {
+    "text_md": "<!-- s. 3 -->\n> **[Figur]** Den orienterade kurvan $C$ (en parabelbåge som öppnar sig åt höger) med riktningspilar: den startar i en markerad punkt nere strax till höger om $y$-axeln, går upp och åt vänster, vänder till vänster om $y$-axeln och fortsätter upp åt höger till en markerad slutpunkt. Figuren har inga koordinater. Enligt parametriseringen är startpunkten $(1, -3)$ ($t = -2$), vändpunkten $x = -3$ och slutpunkten $(6, 7)$ ($t = 3$).\n\nLåt $C$ beteckna den orienterade kurva i $\\mathbb{R}^2$ vars parameterframställning ges av\n\n$$\nC:\\ \\begin{cases} x = t^2 - 3 \\\\ y = 2t + 1 \\end{cases} \\qquad (-2 \\le t \\le 3).\n$$\n\nKurvan genomlöps i en riktning så att $t$ växer (se figur).\n\n- (a) Bestäm en tangentvektor $\\mathbf{v}$ till $C$ i den punkt på kurvan där $y = 3$.\n- (b) Beräkna kurvintegralen\n$$\n\\int_C (2x - y)e^{x^2 - xy}\\, dx - xe^{x^2 - xy}\\, dy\n$$",
+    "ingress_md": "<!-- s. 3 -->\n> **[Figur]** Den orienterade kurvan $C$ (en parabelbåge som öppnar sig åt höger) med riktningspilar: den startar i en markerad punkt nere strax till höger om $y$-axeln, går upp och åt vänster, vänder till vänster om $y$-axeln och fortsätter upp åt höger till en markerad slutpunkt. Figuren har inga koordinater. Enligt parametriseringen är startpunkten $(1, -3)$ ($t = -2$), vändpunkten $x = -3$ och slutpunkten $(6, 7)$ ($t = 3$).\n\nLåt $C$ beteckna den orienterade kurva i $\\mathbb{R}^2$ vars parameterframställning ges av\n\n$$\nC:\\ \\begin{cases} x = t^2 - 3 \\\\ y = 2t + 1 \\end{cases} \\qquad (-2 \\le t \\le 3).\n$$\n\nKurvan genomlöps i en riktning så att $t$ växer (se figur).\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm en tangentvektor $\\mathbf{v}$ till $C$ i den punkt på kurvan där $y = 3$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna kurvintegralen\n$$\n\\int_C (2x - y)e^{x^2 - xy}\\, dx - xe^{x^2 - xy}\\, dy\n$$",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Den orienterade kurvan $C$ (en parabelbåge som öppnar sig åt höger) med riktningspilar: den startar i en markerad punkt nere strax till höger om $y$-axeln, går upp och åt vänster, vänder till vänster om $y$-axeln och fortsätter upp åt höger till en markerad slutpunkt. Figuren har inga koordinater. Enligt parametriseringen är startpunkten $(1, -3)$ ($t = -2$), vändpunkten $x = -3$ och slutpunkten $(6, 7)$ ($t = 3$).",
+      "beskrivning_md": "Ett koordinatsystem med den orienterade kurvan $C$, en blå parabelbåge som öppnar sig åt höger. Den startar i en markerad punkt nere strax till höger om $y$-axeln, $(1, -3)$, går upp och åt vänster, vänder vid $x = -3$ strax ovanför $x$-axeln och fortsätter upp åt höger till den markerade slutpunkten $(6, 7)$. Svarta tangentpilar längs kurvan visar riktningen. Figuren har inga koordinater; punkterna följer av parametriseringen.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck eller koordinater."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Parabelbågen C, som öppnar sig åt höger.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": "från startpunkten nere strax till höger om y-axeln, upp och åt vänster runt vändpunkten till vänster om y-axeln, sedan upp åt höger till slutpunkten",
+            "ekvation_md": "$x = t^2 - 3,\\ y = 2t + 1\\ (-2 \\le t \\le 3)$"
+          },
+          {
+            "slag": "pil",
+            "beskrivning": "Sex svarta tangentpilar längs kurvan som visar genomloppsriktningen; den sista pekar ut förbi slutpunkten.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta pilar",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Startpunkten (1, −3) och slutpunkten (6, 7).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                -3
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå parabelbåge med svarta riktningspilar",
+          "markerad start- och slutpunkt"
+        ],
+        "harlett": [
+          "punkternas koordinater (ur parametriseringen)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta251021_svar.pdf s. 3, övre delen av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta251021_svar",
+        "sidor": "3"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**6.** Låt\n\n$$\n\\mathbf{r}(t) = \\begin{pmatrix} t^2 - 3 \\\\ 2t + 1 \\end{pmatrix}.\n$$\n\n(a) En tangentvektor till kurvan i punkten är en skalär multipel av vektorn $\\mathbf{v} = \\mathbf{i} + \\mathbf{j}$, ty $y = 2t + 1 = 3$ ger $t = 1$ och\n\n$$\n\\mathbf{r}'(t) = \\frac{d}{dt}\\begin{pmatrix} t^2 - 3 \\\\ 2t + 1 \\end{pmatrix} = \\begin{pmatrix} 2t \\\\ 2 \\end{pmatrix} \\implies \\mathbf{r}'(1) = \\begin{pmatrix} 2 \\\\ 2 \\end{pmatrix} = 2\\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}\n$$\n\n(b) Vektorfältet är konservativt, ty\n\n$$\n\\phi(x, y) = e^{x^2 - xy} + C \\implies \\begin{cases} \\phi_x = (2x - y)e^{x^2 - xy} = F_1 \\\\ \\phi_y = -xe^{x^2 - xy} = F_2, \\end{cases}\n$$\n\ndär $C$ är en godtycklig konstant. Således\n\n$$\n\\int_C F_1\\, dx + F_2\\, dy = \\Big[ \\phi(x(t), y(t)) \\Big]_{t=-2}^{3} = \\phi(6, 7) - \\phi(1, -3) = e^{-6} - e^4.\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{v} = \\mathbf{i} + \\mathbf{j}$",
+      "korrekt_md": "$\\mathbf{v} = (1, 1)$ (eller varje nollskild multipel, t.ex. $\\mathbf{r}'(1) = (2, 2)$)",
+      "maskinlasbart": "[1, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, svar 6 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$e^{-6} - e^4$",
+      "korrekt_md": "$e^{-6} - e^4$",
+      "maskinlasbart": "exp(-6) - exp(4)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 6, svar 6 (b), sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-10-21_u6.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-10-21_u6.py`.\n\n(b) räknas som en direkt numerisk kurvintegral, utan potential.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvor-ytor-parametrisering",
+      "kurvintegral",
+      "konservativt-falt-potential"
+    ],
+    "kursplanmoment": [
+      1,
+      7
+    ],
+    "knep": [
+      "potential-ger-slutpunkt-minus-startpunkt"
+    ],
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Orienterad kurva och kurvintegral av ett vektorfält."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Fältet är konservativt med potentialen e^(x² − xy)."
+      },
+      {
+        "id": "12.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Tangentvektorn r′(t) till den parametriserade kurvan."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "12.3, 16.2, 16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Tangentvektor till en parameterkurva, och kurvintegral av ett konservativt fält.\n- **Knep:** $\\phi = e^{x^2 - xy}$.\n- **Konstruktion:** figuren har riktningspilar. Svaret är $e^{-6} - e^4$.\n\n- **Adams:** 12.3, 16.2, 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. (a) ger $t = 1$ ur $y = 3$ och tangenten $\\mathbf r'(1)$. (b) kräver att man ser potentialen $e^{x^2 - xy}$ och sätter in ändpunkterna ($t = -2$ och $t = 3$). Ungefär som okt u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\mathbf{v} = \\mathbf{i} + \\mathbf{j}$ (i punkten $(-2, 3)$, $t = 1$); (b) $e^{-6} - e^4$",
+    "svar_omraknat": "(a) v ∥ (1, 1); (b) e⁻⁶ - e⁴",
+    "svarsform": "vektor; uttryck med e",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "6a",
+        "svar_md": "$\\mathbf{v} = \\mathbf{i} + \\mathbf{j}$ (i punkten $(-2, 3)$, $t = 1$)",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "6b",
+        "svar_md": "$e^{-6} - e^4$",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-10-21_u6.md",
+        "sha256": "bfa32b6386591c9795de8f409c57b00f671f4f854cd2889b10a6fbfb5c473c81"
+      },
+      {
+        "fil": "tentor optimerade/tenta251021_svar.md",
+        "sha256": "5c4db9be44276b9dbdfbcf6ebf70b0aa37f0f6f2affac87b507d0ccab7bed0eb"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

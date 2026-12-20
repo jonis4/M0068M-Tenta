@@ -1,0 +1,158 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-01-14, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Normalvektor, tangentvektor och tangentlinje till en nivåkurva",
+  "kort": "Normal + tangentvektor + tangentlinje till kurva",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\begin{pmatrix} 1 \\\\ 4 \\end{pmatrix}$",
+      "korrekt_md": "$\\mathbf{n} = \\nabla f(2, 5) = (1, 4)$ (eller varje nollskild multipel)",
+      "maskinlasbart": "[1, 4]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, a), understruket"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\begin{pmatrix} -4 \\\\ 1 \\end{pmatrix}$",
+      "korrekt_md": "$\\mathbf{v} = (-4, 1)$ (eller varje nollskild multipel)",
+      "maskinlasbart": "[-4, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, b), understruket"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$x + 4y = 22$",
+      "korrekt_md": "$x + 4y = 22$",
+      "maskinlasbart": "Eq(x + 4*y, 22)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "linjeekvation"
+      ],
+      "plats_i_losning": "s. 6, c), inramat"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåkurvan; tangentvektor och tangentlinje följer av den."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C, en båge som går nedåt från vänster till höger.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Punkten P på kurvan.",
+            "exakthet": "ungefarlig",
+            "stil": "ring",
+            "orientering": null
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Normalen n̄ från P, snett uppåt höger.",
+            "exakthet": "ungefarlig",
+            "stil": "blå pil",
+            "orientering": "bort från kurvan"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Tangenten v̄ från P, snett uppåt vänster längs kurvan.",
+            "exakthet": "ungefarlig",
+            "stil": "blå pil",
+            "orientering": "åt vänster längs tangenten"
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Rätvinkelmarkering mellan n̄ och v̄.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "n̄",
+            "placering": "vid normalens spets"
+          },
+          {
+            "text": "v̄",
+            "placering": "till vänster under tangentpilen"
+          },
+          {
+            "text": "P",
+            "placering": "under punkten"
+          },
+          {
+            "text": "C",
+            "placering": "vid kurvans högra ände"
+          }
+        ],
+        "syns_i_figuren": [
+          "kurva genom P med två vinkelräta pilar (normal och tangent)"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Etiketten vid tangentpilen är handskriven och liknar en liggande triangel; den tolkas som v̄."
+        ],
+        "kontrollerad_mot": "tenta250114_losn.pdf s. 6, sidan som bild (90 och 200 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Normalvektor (gradienten), tangentvektor (vinkelrät mot normalen) och tangentlinje till en nivåkurva i planet. Tre rutinsteg à 1 p utan fällor; lättare än alla ankarna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1,
+      "c": 1
+    }
+  }
+}

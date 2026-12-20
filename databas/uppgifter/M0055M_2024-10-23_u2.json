@@ -1,0 +1,222 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-10-23_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-10-23",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Gradient, snabbast växande och taylorpolynom av ordning ett",
+  "kort": "Gradient + riktning för snabbast växande + linjärt taylorpolynom",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\nf(x, y) = \\sqrt{2x + 3y}, \\qquad P = (-1, 2).\n$$\n\n- (a) Bestäm gradienten till $f$. (1 p)\n- (b) I vilken riktning från punkten $P$ växer $f$ snabbast? (1 p)\n- (c) Bestäm taylorpolynomet av ordning ett till $f$ kring punkten $P$. (1 p)",
+    "ingress_md": "Låt\n\n$$\nf(x, y) = \\sqrt{2x + 3y}, \\qquad P = (-1, 2).\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm gradienten till $f$. (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "I vilken riktning från punkten $P$ växer $f$ snabbast? (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "Bestäm taylorpolynomet av ordning ett till $f$ kring punkten $P$. (1 p)",
+        "poang": 1
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**2.** a)\n\n$$\n\\nabla f(x, y) = \\frac{1}{2\\sqrt{2x + 3y}}\\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}, \\qquad \\nabla f(-1, 2) = \\frac{1}{4}\\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}.\n$$\n\nb) $f$ växer snabbast i riktningen $\\nabla f(P)$ d v s i riktningen $\\mathbf{v} = 2\\mathbf{i} + 3\\mathbf{j}$.\n\nc) Taylorpolynomet av ordning ett kring $P$ är\n\n$$\np(x, y) = 2 + \\frac{1}{2}(x + 1) + \\frac{3}{4}(y - 2) = 1 + \\frac{1}{2}x + \\frac{3}{4}y.\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta241023_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\nabla f(x, y) = \\frac{1}{2\\sqrt{2x + 3y}}\\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}$",
+      "korrekt_md": "$\\nabla f(x, y) = \\dfrac{1}{2\\sqrt{2x + 3y}}(2, 3)$; i $P$ är $\\nabla f(-1, 2) = \\tfrac14(2, 3)$.",
+      "maskinlasbart": "[1/sqrt(2*x + 3*y), 3/(2*sqrt(2*x + 3*y))]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektorfalt"
+      ],
+      "plats_i_losning": "s. 6, svar 2 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$f$ växer snabbast i riktningen $\\nabla f(P)$ d v s i riktningen $\\mathbf{v} = 2\\mathbf{i} + 3\\mathbf{j}$.",
+      "korrekt_md": "I riktningen $\\nabla f(P)$, alltså längs $(2, 3)$.",
+      "maskinlasbart": "[2, 3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, svar 2 b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$p(x, y) = 2 + \\frac{1}{2}(x + 1) + \\frac{3}{4}(y - 2) = 1 + \\frac{1}{2}x + \\frac{3}{4}y$",
+      "korrekt_md": "$p(x, y) = 1 + \\tfrac12 x + \\tfrac34 y$",
+      "maskinlasbart": "1 + x/2 + 3*y/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 6, svar 2 c)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-10-23_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-10-23_u2.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "riktningsderivata-gradient",
+      "taylorutveckling"
+    ],
+    "kursplanmoment": [
+      3,
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Gradienten och riktningen för snabbast växande."
+      },
+      {
+        "id": "13.9",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Taylorpolynomet av ordning ett kring P."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "13.7, 13.9: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Gradient av $\\sqrt{2x + 3y}$, riktning för snabbast växande och taylorpolynom av ordning ett.\n- **Konstruktion:** $2x + 3y = 4$ i $P$ ger roten $2$. Riktningen är $(2, 3)$.\n\n- **Adams:** 13.7, 13.9: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Tre rutinsteg à 1 p för $\\sqrt{2x + 3y}$: gradient, riktningen för snabbast växande ($\\nabla f(P)$) och taylorpolynom av ordning ett. Ingen fälla; lättare än alla ankarna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1,
+      "c": 1
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\nabla f = \\frac{1}{2\\sqrt{2x+3y}}(2, 3)$, $\\nabla f(-1,2) = \\frac14(2,3)$; (b) Riktningen $\\mathbf{v} = 2\\mathbf{i} + 3\\mathbf{j}$; (c) $p(x,y) = 1 + \\frac{1}{2}x + \\frac{3}{4}y$",
+    "svar_omraknat": "(a) (1/2, 3/4) i P; (b) (2, 3); (c) 1 + x/2 + 3y/4",
+    "svarsform": "vektor; polynom",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2a",
+        "svar_md": "$\\nabla f = \\frac{1}{2\\sqrt{2x+3y}}(2, 3)$, $\\nabla f(-1,2) = \\frac14(2,3)$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2b",
+        "svar_md": "Riktningen $\\mathbf{v} = 2\\mathbf{i} + 3\\mathbf{j}$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2c",
+        "svar_md": "$p(x,y) = 1 + \\frac{1}{2}x + \\frac{3}{4}y$",
+        "kalla": "tentor optimerade/tenta241023_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-10-23_u2.md",
+        "sha256": "0db230d407c5b90a4908f9aab8d1e8c2105ca7902370953d754c8cc7b44eee76"
+      },
+      {
+        "fil": "tentor optimerade/tenta241023_svar.md",
+        "sha256": "cca4095aa30e1da876b6abee8b1d7e57e2e8bc8088e442520d16c5f2e346d7dd"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

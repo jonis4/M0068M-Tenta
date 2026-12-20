@@ -1,0 +1,2 @@
+(a) r_s x r_t = [sin(s)**2*cos(t), sin(s)**2*sin(t), sin(2*s)/2]
+(b) flöde = 3*pi*c/4

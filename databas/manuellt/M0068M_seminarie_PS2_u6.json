@@ -1,0 +1,61 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 2, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Högsta och lägsta temperatur på en cirkel",
+  "kort": "Extremvärden på cirkel (parametrisering)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$T_{\\max} = 30\\ [^\\circ\\mathrm{C}]$, $T_{\\min} = 10\\ [^\\circ\\mathrm{C}]$",
+      "korrekt_md": "Högsta temperaturen är $30\\,{}^\\circ\\mathrm{C}$ (i $\\pm(\\sqrt2, \\sqrt2)$) och lägsta $10\\,{}^\\circ\\mathrm{C}$ (i $\\pm(\\sqrt2, -\\sqrt2)$).",
+      "maskinlasbart": "[30, 10]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "enhet"
+      ],
+      "plats_i_losning": "s. 2, uppgift 6, sista meningen"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor (cirkeln)."
+      },
+      {
+        "id": "14.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Lösningen parametriserar cirkeln och söker extremvärden i en variabel, i stället för Lagranges metod."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. $T = 5xy + 20$ på cirkeln $x^2 + y^2 = 4$; tipset säger att man ska parametrisera, och $xy = 2\\sin 2t$ ger svaret direkt. Bara randen och ingen inre analys; klart lättare än aug u2 och maj u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

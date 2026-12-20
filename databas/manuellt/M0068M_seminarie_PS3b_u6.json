@@ -1,0 +1,123 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3b, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Masscentrum för en skål med elliptiska tvärsnitt",
+  "kort": "Masscentrum (z-koordinat) med variabelbyte",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$z^* = \\frac{1}{|S|}\\iiint_S z\\, dV = \\frac{1}{13\\pi} \\cdot \\frac{27\\pi}{4} = \\frac{27}{52}$",
+      "korrekt_md": "$z^* = \\dfrac{27}{52}$ l.e. ($|S| = 13\\pi$ v.e. och $\\iiint_S z\\,dV = \\tfrac{27\\pi}{4}$)",
+      "maskinlasbart": "27/52",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 7, uppgift 6, sista formeln"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Masscentrum: z* är medelvärdet av z över skålen."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Variabelbyte x = 4u, y = 3v, z = 2w med jacobianen 24."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan, något ovanifrån; z uppåt."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Skålen S: elliptisk botten i xy-planet och större elliptisk öppning upptill; sidoytan är svängd (smal nedtill, vidgar sig uppåt).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$\\frac{x^2}{16} + \\frac{y^2}{9} \\le 1 + \\frac{z^2}{4},\\ 0 \\le z \\le 1$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Bottenellipsen i xy-planet, där axlarna syns igenom.",
+            "exakthet": "ungefarlig",
+            "stil": "svart, tunn",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå skål med liten elliptisk botten och stor elliptisk öppning",
+          "axlarna x, y, z"
+        ],
+        "harlett": [
+          "skålens ekvation (ur texten)"
+        ],
+        "osakert": [
+          "I figuren är öppningen ungefär 1,4 gånger så bred som botten. Med 0 ≤ z ≤ 1 blir kvoten √(1 + 1/4) ≈ 1,12; kvoten 1,4 ≈ √2 passar i stället z = 2. Figuren är alltså troligen inte skalenlig i höjdled."
+        ],
+        "kontrollerad_mot": "PS3b.pdf s. 4, sidan som bild (80 och 200 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "3D-figur med axlarna $x$, $y$ och $z$ och den blå skålen $S$: botten är en ellips i $xy$-planet och öppningen upptill en större ellips. Sidoytan (en del av en enmantlad hyperboloid) är smal nedtill och vidgar sig uppåt i en svängd profil. Figuren är troligen inte skalenlig: öppningen ser ut att vara ungefär $1{,}4$ gånger så bred som botten, medan olikheterna ger kvoten $\\sqrt{1{,}25} \\approx 1{,}12$."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. $z^*$ för skålen $\\frac{x^2}{16} + \\frac{y^2}{9} \\le 1 + \\frac{z^2}{4}$, $0 \\le z \\le 1$. Tipset ger bytet $x = 4u$, $y = 3v$, $z = 2w$ (jacobian $24$). Sedan ska två trippelintegraler, volymen $|S| = 13\\pi$ och momentet $\\iiint z\\, dV = \\tfrac{27\\pi}{4}$, beräknas genom skivning, där tvärsnitten är cirkelskivor med radien $\\sqrt{1 + w^2}$, vilket ger $z^* = \\tfrac{27}{52}$. Fällorna är de nya gränserna $0 \\le w \\le \\tfrac12$ och att $z = 2w$ i integranden. Ungefär som okt u3, lättare än okt u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

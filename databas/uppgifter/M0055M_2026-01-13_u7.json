@@ -1,0 +1,264 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-01-13_u7",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-01-13",
+  "kurs": "M0055M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Divergens och flöde genom en konyta",
+  "kort": "Divergens + flöde genom kon (slut ytan, Gauss)",
+  "uppgift": {
+    "text_md": "<!-- s. 5 -->\n> **[Figur: konytan $Y$]** 3D-rendering av en uppochnedvänd kon (spetsen nedåt i origo, öppningen uppåt) med $z$-axeln som symmetriaxel. Öppningen är en cirkel högst upp.\n\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = xe^{-z}\\,\\mathbf{i} + yz\\,\\mathbf{j} + e^{-z}\\,\\mathbf{k}.\n$$\n\n- (a) Bestäm divergensen av $\\mathbf{F}$. (1 p)\n- (b) Bestäm flödet av $\\mathbf{F}$ genom den koniska ytan $Y$ (se figur) som definieras av\n$$\nY:\\ z = \\sqrt{x^2 + y^2},\\ 0 \\le z \\le 2,\n$$\norienterad så att enhetsnormalen $\\hat{\\mathbf{N}}$ pekar bort från konens symmetriaxel – d v s har negativ $z$-komponent. (4 p)",
+    "ingress_md": "<!-- s. 5 -->\n> **[Figur: konytan $Y$]** 3D-rendering av en uppochnedvänd kon (spetsen nedåt i origo, öppningen uppåt) med $z$-axeln som symmetriaxel. Öppningen är en cirkel högst upp.\n\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = xe^{-z}\\,\\mathbf{i} + yz\\,\\mathbf{j} + e^{-z}\\,\\mathbf{k}.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm divergensen av $\\mathbf{F}$. (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm flödet av $\\mathbf{F}$ genom den koniska ytan $Y$ (se figur) som definieras av\n$$\nY:\\ z = \\sqrt{x^2 + y^2},\\ 0 \\le z \\le 2,\n$$\norienterad så att enhetsnormalen $\\hat{\\mathbf{N}}$ pekar bort från konens symmetriaxel – d v s har negativ $z$-komponent. (4 p)",
+        "poang": 4
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0055M_260113",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: konytan $Y$]** 3D-rendering av en uppochnedvänd kon (spetsen nedåt i origo, öppningen uppåt) med $z$-axeln som symmetriaxel. Öppningen är en cirkel högst upp.",
+      "beskrivning_md": "3D-rendering av konytan $Y$ i blått: en uppochnedvänd kon med spetsen nedåt i origo och den cirkulära öppningen högst upp ($z = 2$). $z$-axeln är utritad som en pil från spetsen uppåt genom öppningen; andra axlar saknas.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Från sidan, något ovanifrån."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Konytan Y med spetsen nedåt i origo och öppningen, en cirkel, upptill.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, skuggad; insidan ljusare",
+            "orientering": null,
+            "ekvation_md": "$z = \\sqrt{x^2 + y^2},\\ 0 \\le z \\le 2$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "z-axeln från spetsen upp genom öppningen.",
+            "exakthet": "ungefarlig",
+            "stil": "svart pil",
+            "orientering": "uppåt"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z",
+            "placering": "vid z-axeln, inne i konen"
+          }
+        ],
+        "syns_i_figuren": [
+          "uppochnedvänd blå kon med öppen ovansida",
+          "bara z-axeln utritad"
+        ],
+        "harlett": [
+          "ytans ekvation (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0055M_260113 s. 5, övre delen av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "M0055M_260113",
+        "sidor": "5"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "saknas",
+    "form": null,
+    "rubrik": "Ingen officiell lösning",
+    "text_md": null,
+    "kallor": []
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": null,
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = z$",
+      "maskinlasbart": "z",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": null
+    },
+    {
+      "del": "b",
+      "officiellt_md": null,
+      "korrekt_md": "$4\\pi\\left(1 - e^{-2}\\right)$",
+      "maskinlasbart": "4*pi*(1 - exp(-2))",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-01-13_u7.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-01-13_u7.py`.\n\nDet finns ingen officiell lösning. Direkt ytintegral över konen med normalen $(r\\cos\\theta, r\\sin\\theta, -r)$ ger $4\\pi - 4\\pi e^{-2} \\approx 10.866$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "flodesintegral",
+      "gauss-sats"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "sluta-ytan-gauss",
+      "div-dodar-fula-komponenter"
+    ],
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Flödet genom den orienterade konytan."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Divergensen räknas uttryckligen."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": null
+  },
+  "bok": {
+    "adams_md": "17.4 Example (s. 954), övn. 11 (s. 956): kon och divergenssatsen",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Divergens och flöde genom en konyta ($z = \\sqrt{x^2 + y^2}$, $0 \\le z \\le 2$).\n- **Knep:** `div-dodar-fula-komponenter`: $xe^{-z}$ och $e^{-z}$ ger $e^{-z} - e^{-z} = 0$, så divergensen blir $z$. `sluta-ytan-gauss`: konen sluts med locket $z = 2$.\n- **Konstruktion:** normalen \"pekar bort från konens symmetriaxel – d v s har negativ $z$-komponent\". Den uttryckliga orienteringen saknas i M0068M maj u6 (\"utåtriktad\").\n\n- **Adams:** 17.4 Example (s. 954), övn. 11 (s. 956): kon och divergenssatsen, alltså `liknande-ide`. Samma idé som M0068M 2026-05-29 u6. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "typ": "samma-objekt",
+        "not_md": "Konytan $z = \\sqrt{x^2 + y^2}$ med Gauss sats och lock (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      },
+      {
+        "id": "M0055M_2024-01-09_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-03-13_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 88.9,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 2,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 7/10. Divergensen $z$ och flöde genom konen $z = \\sqrt{x^2 + y^2}$, $0 \\le z \\le 2$, utan ledning om Gauss. Man måste själv sluta ytan med locket $z = 2$ (flödet blir $4\\pi e^{-2}$) och integrera $z$ över konkroppen ($4\\pi$). Orienteringen bort från axeln med negativ $z$-komponent är utåtriktad för konkroppen, men lätt att missförstå. Svårare än maj u6, som har ledning.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 4
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "saknas",
+    "svar_omraknat": "(a) div F = z; (b) 4π(1 - e⁻²)",
+    "svarsform": "uttryck med π och e",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-01-13_u7.md",
+        "sha256": "e017eed6760924a54237b31cacd07ca5801f164b5342d2ea17a38dab8d08b987"
+      },
+      {
+        "fil": "tentor optimerade/M0055M 260113.md",
+        "sha256": "39546260c105b2b9c5c4d6e8b8a8c1bce0df55601beb470bfc27130babb737ca"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

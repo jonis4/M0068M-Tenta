@@ -1,0 +1,148 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-03-14, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Orienterat ytelement och flöde genom en sadelyta",
+  "kort": "Parametriserad yta: orienterat ytelement + flöde",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\begin{pmatrix} -(s + t) \\\\ 2 \\\\ s - t \\end{pmatrix} ds\\, dt$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\,dS = \\left(-(s + t),\\ 2,\\ s - t\\right)\\,ds\\,dt$ (tecknet väljs så att $y$-komponenten $2$ är positiv).",
+      "maskinlasbart": "[-(s + t), 2, s - t]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, svar 7 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{8}{3}$",
+      "korrekt_md": "$\\dfrac{8}{3}$",
+      "maskinlasbart": "8/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 6, svar 7 (b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Orienterat ytelement N̂ dS och flöde genom en parametriserad yta."
+      },
+      {
+        "id": "16.5",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Ytelementet fås ur kryssprodukten av de partiella derivatorna av parametriseringen."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror.",
+          "vy": "z uppåt, y åt vänster, x snett bakåt uppåt vänster (delvis skymd av ytan)."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Den sadelformade ytan Y (hyperbolisk paraboloid) med rutnät av koordinatkurvor, grå skuggning.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grå, ljusare upptill, svart rutnät",
+            "orientering": null,
+            "ekvation_md": "$\\mathbf{r}(s, t) = (s + t,\\ st,\\ s - t),\\ -1 \\le s, t \\le 1$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "En blå rät linje på ytan genom origo.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "En röd rät linje på ytan genom origo.",
+            "exakthet": "ungefarlig",
+            "stil": "röd",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "x-axeln, grå och delvis skymd"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln, till vänster"
+          },
+          {
+            "text": "z",
+            "placering": "z-axelns spets"
+          }
+        ],
+        "syns_i_figuren": [
+          "grå sadelyta med rutnät",
+          "en blå och en röd linje på ytan som korsar varandra i origo"
+        ],
+        "harlett": [
+          "att linjerna är koordinatkurvor genom origo (r(s, 0) = (s, 0, s) och r(0, t) = (t, 0, −t) är räta linjer)"
+        ],
+        "osakert": [
+          "Vilken av den blå och den röda linjen som är s = 0 och vilken som är t = 0 framgår inte."
+        ],
+        "kontrollerad_mot": "tenta240314_svar.pdf s. 5, sidan som bild (110 dpi, detalj 250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Parametriserad sadelyta: kryssprodukten $\\mathbf r_s \\times \\mathbf r_t$, tecknet väljs så att $y$-komponenten blir positiv, och flödet blir en polynomintegral över kvadraten $[-1, 1]^2$. Ingen yta att känna igen och ingen partiell integration, till skillnad från aug u6.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3
+    }
+  }
+}

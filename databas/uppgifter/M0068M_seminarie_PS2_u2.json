@@ -1,0 +1,177 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS2_u2",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS2",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Taylorpolynom av ordning två för en funktion med logaritm",
+  "kort": "Taylorpolynom av ordning två",
+  "uppgift": {
+    "text_md": "Bestäm taylorpolynomet av *ordning två* till\n\n$$\nf(x, y) = \\ln(x + y) + x^2 - y\n$$\n\nkring punkten $P = (-1/2,\\, 3/2)$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS2",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Partiella derivator av ordning ett (gradient) och två (Hessian)\n\n$$\n\\begin{pmatrix} f_x \\\\ f_y \\end{pmatrix} = \\begin{pmatrix} 2x + \\frac{1}{x+y} \\\\ \\frac{1}{x+y} - 1 \\end{pmatrix}, \\qquad\n\\begin{pmatrix} f_{xx} & f_{xy} \\\\ f_{yx} & f_{yy} \\end{pmatrix} = \\begin{pmatrix} 2 - \\frac{1}{(x+y)^2} & -\\frac{1}{(x+y)^2} \\\\ -\\frac{1}{(x+y)^2} & -\\frac{1}{(x+y)^2} \\end{pmatrix}.\n$$\n\nKonstant term\n\n$$\nf(P) = -5/4.\n$$\n\nSätt $h = x - (-1/2) = x + 1/2$ och $k = y - 3/2$. Linjär term\n\n$$\nL(h, k) = f_x(P)h + f_y(P)k = 0 \\cdot h + 0 \\cdot k = 0.\n$$\n\nKvadratisk term (associerad till Hessianen)\n\n$$\n\\begin{aligned}\nQ(h, k) &= f_{xx}(P)h^2 + 2f_{xy}(P)hk + f_{yy}(P)k^2 \\\\\n&= h^2 - 2hk - k^2.\n\\end{aligned}\n$$\n\nTaylorpolynom av ordning två\n\n$$\n\\begin{aligned}\np(x, y) &= f(P) + L(h, k) + \\tfrac{1}{2}Q(h, k) \\\\\n&= -\\frac{5}{4} + \\frac{(x + 1/2)^2}{2} - (x + 1/2)(y - 3/2) - \\frac{(y - 3/2)^2}{2}.\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS2_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$-\\frac{5}{4} + \\frac{(x + 1/2)^2}{2} - (x + 1/2)(y - 3/2) - \\frac{(y - 3/2)^2}{2}$",
+      "korrekt_md": "$p(x, y) = -\\tfrac54 + \\tfrac12\\left(h^2 - 2hk - k^2\\right)$ med $h = x + \\tfrac12$, $k = y - \\tfrac32$",
+      "maskinlasbart": "-Rational(5, 4) + ((x + Rational(1, 2))**2 - 2*(x + Rational(1, 2))*(y - Rational(3, 2)) - (y - Rational(3, 2))**2)/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 1, uppgift 2, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS2_u2.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS2_u2.py`.\n\nTaylorserien räknas med sympy.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "taylorutveckling"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.9",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Taylorpolynom av ordning två kring en punkt."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "13.9: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Taylorpolynom av ordning två.\n- **Konstruktion:** **identisk** med M0055M 2025-03-13 u2 (samma funktion och samma punkt). Funktionen förekommer också i 2025-01-14 u3 och i PS2 u4.\n\n- **Adams:** 13.9: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": {
+    "av": "M0055M_2025-03-13_u2",
+    "kopierad_till": [],
+    "grad": "ordagrann",
+    "not_md": "Samma uppgift som M0055M-tentan 2025-03-13, uppgift 2, tagen ordagrant till problemseminarium 2."
+  },
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2025-01-14_u3",
+        "typ": "samma-objekt",
+        "not_md": "$f = \\ln(x + y) + x^2 - y$, punkten $(-1/2, 3/2)$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      },
+      {
+        "id": "M0055M_2025-03-13_u2",
+        "typ": "samma-objekt",
+        "not_md": "$f = \\ln(x + y) + x^2 - y$, punkten $(-1/2, 3/2)$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS2_u4",
+        "typ": "samma-objekt",
+        "not_md": "$f = \\ln(x + y) + x^2 - y$, punkten $(-1/2, 3/2)$ (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Ordagrann kopia av M0055M_2025-03-13_u2. Taylorpolynom av ordning två till $\\ln(x + y) + x^2 - y$ kring $(-\\tfrac12, \\tfrac32)$: fem partiella derivator i punkten och insättning; $x + y = 1$ gör värdena enkla. Inget knep; lättare än maj u2, som också kräver klassificering.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "kopia",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "Den här uppgiften är en kopia av M0055M-tentan 2025-03-13, uppgift 2 (ordagrant)."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "-5/4 + (h² - 2hk - k²)/2",
+    "svarsform": "polynom",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS2_u2.md",
+        "sha256": "c41bc89b43f2eb694fb73f8364ea885626ac4af64926f1dad0740fb2ee75cd2f"
+      },
+      {
+        "fil": "Övningar optimerade/PS2.md",
+        "sha256": "e7d34e0ca912b826d459d852f9e5233e1ec8f90fb5a70e3ee5b5acb3006a5480"
+      },
+      {
+        "fil": "Övningar optimerade/PS2_svar.md",
+        "sha256": "741776d876505e628a057ecb0c0b0f021fb34c7c8990047ae8f9ce5d69fed51a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,225 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS1_u2",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS1",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Parametrisering av en ellips",
+  "kort": "Parametrisera ellips",
+  "uppgift": {
+    "text_md": "Bestäm en parametrisering av ellipsen\n\n$$\n(2x - 1)^2 + 6y^2 = 3.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS1",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -0.8,
+              1.6
+            ],
+            "y": [
+              -1.0,
+              1.3
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Ellipsen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "Heldragen, blå.",
+            "orientering": null,
+            "ekvation_md": "$(2x - 1)^2 + 6y^2 = 3$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "$x$",
+            "placering": "under x-axelns pilspets, till höger"
+          },
+          {
+            "text": "$y$",
+            "placering": "till vänster om y-axelns pilspets, upptill"
+          }
+        ],
+        "syns_i_figuren": [
+          "Ellipsen är bredare än hög.",
+          "Medelpunkten ligger på x-axeln, till höger om y-axeln.",
+          "y-axeln skär ellipsen nära dess vänstra kant.",
+          "Axlarna har pilspetsar; inga skalstreck."
+        ],
+        "harlett": [
+          "Medelpunkt (1/2, 0), halvaxlar √3/2 ≈ 0,87 och 1/√2 ≈ 0,71 (ur ekvationen; stämmer med bilden, 186 px per enhet).",
+          "Skärning med x-axeln i x = (1 ± √3)/2 ≈ −0,37 och 1,37, med y-axeln i y = ±1/√3 ≈ ±0,58."
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS1.pdf s. 1, sidan som bild (110 dpi) och figuren i 250 dpi, 2026-12-19"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ellipsen $(2x - 1)^2 + 6y^2 = 3$ (blå) i ett $xy$-koordinatsystem med pilspetsar på axlarna och utan skalstreck. Medelpunkten är $\\left(\\tfrac12, 0\\right)$ på $x$-axeln, halvaxlarna är $\\tfrac{\\sqrt3}{2}$ i $x$-led och $\\tfrac{1}{\\sqrt2}$ i $y$-led, så ellipsen är bredare än hög. $y$-axeln skär den nära dess vänstra kant, i $y = \\pm\\tfrac{1}{\\sqrt3}$.",
+      "plats": "uppgift",
+      "ankare": null,
+      "kalla": {
+        "dokument": "PS1",
+        "sidor": "1"
+      }
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Ellipsens ekvation på standardform är\n\n$$\n\\frac{(2x - 1)^2}{3} + 2y^2 = 1 \\iff\n\\begin{cases}\nx = \\dfrac{1 + \\sqrt{3}\\cos t}{2} \\\\[2mm]\ny = \\dfrac{1}{\\sqrt{2}} \\sin t\n\\end{cases}\n\\qquad (0 \\le t < 2\\pi).\n$$",
+    "kallor": [
+      {
+        "dokument": "PS1_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$x = \\dfrac{1 + \\sqrt{3}\\cos t}{2}$\n\n$y = \\dfrac{1}{\\sqrt{2}} \\sin t$",
+      "korrekt_md": "Till exempel $x = \\dfrac{1 + \\sqrt3\\cos t}{2}$, $y = \\dfrac{\\sin t}{\\sqrt2}$, $0 \\le t < 2\\pi$ (andra parametriseringar av samma ellips duger).",
+      "maskinlasbart": "[(1 + sqrt(3)*cos(t))/2, sin(t)/sqrt(2)]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "parametrisering"
+      ],
+      "plats_i_losning": "s. 1, uppgift 2"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS1_u2.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS1_u2.py`.\n\nInsättning i ellipsens ekvation ger $0$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvor-ytor-parametrisering"
+    ],
+    "kursplanmoment": [
+      1
+    ],
+    "knep": [
+      "parametrisera-randen"
+    ],
+    "kapitel": [
+      {
+        "id": "8.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Parametrisering av en plan kurva (ellipsen skriven på standardform); beslut F4 2026-12-19: 8.2, inte 12.3, eftersom kurvan ligger i planet."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "12.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Parametrisera en förskjuten ellips.\n- **Konstruktion:** $(2x - 1)^2 + 6y^2 = 3$ normaliseras till $x = \\frac12 + \\frac{\\sqrt3}{2}\\cos t$.\n\n- **Adams:** 12.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Parametrisera $(2x - 1)^2 + 6y^2 = 3$: man ska se att $2x - 1 = \\sqrt3\\cos t$ och $\\sqrt6\\, y = \\sqrt3\\sin t$. Lite omskrivning men ingen räkning; klart lättare än alla ankare.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Fas 6 (2026-12-19): pdf:en (PS1 s. 1) har en figur som konverteringen saknar. Den är beskriven i figurer[] (u1, utan figurrad i texten). Figuren behövs inte för att lösa uppgiften."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "x = (1 + √3 cos t)/2, y = sin t/√2",
+    "svarsform": "parametrisering",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS1_u2.md",
+        "sha256": "3824a78c93229b4fa025b4d4fc3597fb39b2b13c4459e70af4b7610290d3ba15"
+      },
+      {
+        "fil": "Övningar optimerade/PS1.md",
+        "sha256": "e61197a2a87aa3d44496692acbcf962603017d1304a01b3c15a4744b537eb4b5"
+      },
+      {
+        "fil": "Övningar optimerade/PS1_svar.md",
+        "sha256": "a00847a707275bc9f00757c7f65aa1c47fd83fdd2f14a6d8956a0b6122454b2c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

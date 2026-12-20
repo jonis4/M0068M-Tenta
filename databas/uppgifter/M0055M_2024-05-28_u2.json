@@ -1,0 +1,252 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-05-28_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-05-28",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Kedjeregeln för $g(x) = f(x, x^2, x^3)$: första- och andraderivata",
+  "kort": "Kedjeregeln: g′ och g″ uttryckta i partiella derivator",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\ng(x) = f(x, x^2, x^3).\n$$\n\n- (a) Uttryck $g'(x)$ i partiella derivator av $f$.\n- (b) Uttryck $g''(x)$ i partiella derivator av $f$.",
+    "ingress_md": "Låt\n\n$$\ng(x) = f(x, x^2, x^3).\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Uttryck $g'(x)$ i partiella derivator av $f$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Uttryck $g''(x)$ i partiella derivator av $f$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240528_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Variabelträd: $f$ beror av $x$, $u$, $v$; $u$ och $v$ beror av $x$.",
+      "beskrivning_md": "Variabelträd: $f$ beror av $x$, $u$, $v$; $u$ och $v$ beror av $x$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Variabelträd: f överst med tre grenar till x, u och v; under u och v en gren var till x.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "Variabelträd",
+            "placering": "ovanför trädet"
+          },
+          {
+            "text": "f",
+            "placering": "överst"
+          },
+          {
+            "text": "x",
+            "placering": "första nivån, vänster"
+          },
+          {
+            "text": "u",
+            "placering": "första nivån, mitten"
+          },
+          {
+            "text": "v",
+            "placering": "första nivån, höger"
+          },
+          {
+            "text": "x",
+            "placering": "under u"
+          },
+          {
+            "text": "x",
+            "placering": "under v"
+          }
+        ],
+        "syns_i_figuren": [
+          "beroendeträd f → (x, u, v), u → x, v → x"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240528_losn.pdf s. 7, sidan som bild (75 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240528_losn",
+        "sidor": "7"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 7 -->\n$g(x) = f(x, x^2, x^3)$. Sätt $u(x) = x^2$, $v(x) = x^3$.\n\n> **[Handritad figur]** Variabelträd: $f$ beror av $x$, $u$, $v$; $u$ och $v$ beror av $x$.\n\n**a)**\n\n$$\n\\begin{aligned}\ng'(x) &= \\frac{d}{dx} f(x, u, v) = \\frac{\\partial f}{\\partial x} + \\frac{\\partial f}{\\partial u}\\frac{du}{dx} + \\frac{\\partial f}{\\partial v}\\frac{dv}{dx} \\\\\n&= f_1 + 2x \\cdot f_2 + 3x^2 \\cdot f_3\n\\end{aligned}\n$$\n\nUtan funktion:\n\n$$\n\\frac{d}{dx} = \\frac{\\partial}{\\partial x} + 2x\\frac{\\partial}{\\partial u} + 3x^2\\frac{\\partial}{\\partial v} = D_1 + 2xD_2 + 3x^2 D_3\n$$\n\n**b)**\n\n$$\n\\begin{aligned}\ng''(x) &= \\frac{d}{dx}g'(x) = \\frac{d}{dx}\\left( f_1 + 2x \\cdot f_2 + 3x^2 \\cdot f_3 \\right) \\\\\n&\\overset{\\text{prod.regeln}}{=} \\frac{d}{dx}(f_1) + 2 \\cdot f_2 + 2x \\cdot \\frac{d}{dx}(f_2) + 6x \\cdot f_3 + 3x^2 \\cdot \\frac{d}{dx}(f_3) \\\\\n&= 2f_2 + 6xf_3 + (D_1 + 2xD_2 + 3x^2 D_3)f_1 \\\\\n&\\quad + 2x \\cdot (D_1 + 2xD_2 + 3x^2 D_3)f_2 + 3x^2 \\cdot (D_1 + 2xD_2 + 3x^2 D_3)f_3 \\\\\n&= 2f_2 + 6xf_3 + f_{11} + 2xf_{12} + 3x^2 f_{13} \\\\\n&\\quad + 2x(f_{21} + 2xf_{22} + 3x^2 f_{23}) + 3x^2(f_{31} + 2xf_{32} + 3x^2 f_{33}) \\\\\n&= 2f_2 + 6xf_3 + f_{11} + 4xf_{12} + 6x^2 f_{13} \\\\\n&\\quad + 4x^2 f_{22} + 12x^3 f_{23} + 9x^4 f_{33}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta240528_losn",
+        "sidor": "7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$f_1 + 2x \\cdot f_2 + 3x^2 \\cdot f_3$",
+      "korrekt_md": "$g'(x) = f_1 + 2xf_2 + 3x^2f_3$, där derivatorna beräknas i $(x, x^2, x^3)$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$2f_2 + 6xf_3 + f_{11} + 4xf_{12} + 6x^2 f_{13}$\n\n$+ 4x^2 f_{22} + 12x^3 f_{23} + 9x^4 f_{33}$",
+      "korrekt_md": "$g''(x) = f_{11} + 4xf_{12} + 6x^2f_{13} + 4x^2f_{22} + 12x^3f_{23} + 9x^4f_{33} + 2f_2 + 6xf_3$, där derivatorna beräknas i $(x, x^2, x^3)$ och de blandade derivatorna antas kontinuerliga ($f_{ij} = f_{ji}$).",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, de två sista raderna"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-05-28_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-05-28_u2.py`.\n\nFormlerna testas mot direkt derivering för två konkreta testfunktioner $f$. Skillnaden är $0$ i båda fallen.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kedjeregeln"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln för g(x) = f(x, u(x), v(x))."
+      },
+      {
+        "id": "13.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Andra ordningens partiella derivator; de blandade slås ihop (f₁₂ = f₂₁)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "13.5: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kedjeregeln för $g(x) = f(x, x^2, x^3)$: förstaderivatan och andraderivatan.\n- **Konstruktion:** operatornotationen $D_1 + 2xD_2 + 3x^2D_3$, där andraderivatan kräver produktregeln (termerna $2f_2 + 6xf_3$).\n\n- **Adams:** 13.5: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Kedjeregeln för $g(x) = f(x, x^2, x^3)$: (a) är rutin, (b) kräver produktregeln och att derivatoperatorn tillämpas på $f_1, f_2, f_3$, så att nio andraderivator samlas ihop (blandade är lika). Ren kedjeregel utan berättelse; lättare än aug u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $g' = f_1 + 2xf_2 + 3x^2 f_3$; (b) $g'' = 2f_2 + 6xf_3 + f_{11} + 4xf_{12} + 6x^2f_{13} + 4x^2f_{22} + 12x^3f_{23} + 9x^4f_{33}$",
+    "svar_omraknat": "g' = f₁ + 2x f₂ + 3x² f₃; g'' enligt lösningen",
+    "svarsform": "uttryck i partiella derivator",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2a",
+        "svar_md": "$g' = f_1 + 2xf_2 + 3x^2 f_3$",
+        "kalla": "tentor optimerade/tenta240528_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "2b",
+        "svar_md": "$g'' = 2f_2 + 6xf_3 + f_{11} + 4xf_{12} + 6x^2f_{13} + 4x^2f_{22} + 12x^3f_{23} + 9x^4f_{33}$",
+        "kalla": "tentor optimerade/tenta240528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-05-28_u2.md",
+        "sha256": "9910eabf960ee39c39a0706392526734bb0024ed661be94869c5b7c9f60c2336"
+      },
+      {
+        "fil": "tentor optimerade/tenta240528_losn.md",
+        "sha256": "27c16b1c1d88663cabd1d8e0feabd465a384fd31be875f70f2c052f16725f5d6"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

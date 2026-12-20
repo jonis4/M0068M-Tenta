@@ -1,0 +1,13 @@
+[
+ {"bredd":1280,"hojd":900,"hash":"#/","vanta":800,"js":"[document.querySelector('[aria-current=page]').dataset.meny, document.querySelectorAll('.hem-tm .tm-ruta').length, document.documentElement.scrollWidth]","bild":"hem-1280","helsida":true},
+ {"hash":"#/uppgifter/kalla","vanta":700,"js":"[document.querySelector('[aria-current=page]').dataset.meny, document.querySelector('h1').textContent, document.title]","bild":"uppgifter-1280"},
+ {"hash":"#/uppgifter/kapitel","vanta":700,"js":"[document.querySelector('[aria-current=page]').dataset.meny, document.querySelector('h1').textContent]","bild":"kapitel-1280"},
+ {"hash":"#/uppgifter/tentan","vanta":700,"js":"[document.querySelector('[aria-current=page]').dataset.meny, document.querySelector('h1').textContent]"},
+ {"hash":"#/schema","vanta":700,"js":"document.querySelector('[aria-current=page]').dataset.meny"},
+ {"hash":"#/uppgift/M0068M_2026-05-29_u4?fran=kapitel%3A15.5","vanta":900,"js":"scrollTo(0,1500); const r=document.querySelector('.topp').getBoundingClientRect(); [document.querySelector('[aria-current=page]').dataset.meny, Math.round(r.bottom)]"},
+ {"hash":"#/installningar","vanta":700,"js":"[!!document.querySelector('[aria-current=page]'), document.querySelector('h1').textContent]"},
+ {"bredd":390,"hojd":844,"hash":"#/schema","vanta":300},
+ {"hash":"#/hem","vanta":800,"js":"[document.documentElement.scrollWidth, innerWidth, Math.round(document.querySelector('.huvudnav').getBoundingClientRect().height)]","bild":"hem-390","helsida":true},
+ {"js":"localStorage.setItem('m0068m.tentasida.tema','light'); location.reload(); 1","vanta":1200},
+ {"bredd":1280,"hojd":900,"hash":"#/hem","vanta":800,"bild":"hem-1280-ljus"}
+]

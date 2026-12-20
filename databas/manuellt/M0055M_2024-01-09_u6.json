@@ -1,0 +1,226 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-01-09, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Konservativt fält och kurvintegral längs en krånglig parameterkurva",
+  "kort": "Konservativt fält: potential + kurvintegral (bara ändpunkterna)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\phi(x, y) = xy^2 + x^3 + D$",
+      "korrekt_md": "Ja, $\\mathbf{F}$ är konservativt med potentialen $\\phi(x, y) = x^3 + xy^2$ (plus en godtycklig konstant).",
+      "maskinlasbart": "x**3 + x*y**2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej",
+        "polynom"
+      ],
+      "plats_i_losning": "s. 12, inramat under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$30 - 5 = \\underline{25}$",
+      "korrekt_md": "$25$",
+      "maskinlasbart": "25",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 13, sista raden under b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Villkor för konservativt fält och bestämning av potential."
+      },
+      {
+        "id": "16.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Kurvintegralen fås som potentialens slutvärde minus startvärde."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              3.6
+            ],
+            "y": [
+              0,
+              2.6
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå, heldragen",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$x = 3t(2t - 1) + (t - 1)^2,\\ y = t(2t - 1) + 2(t - 1)^2,\\ 0 \\le t \\le 1$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna markerade med prickar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Kurvans vänstra vändpunkt nära y-axeln, ungefär (0,11; 0,98) (t = 5/14).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "C",
+            "placering": "inne i kurvans båge, ljusblå, med pil mot kurvans nedre del"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå kurva från en prick uppe till vänster ned mot y-axeln och sedan svagt stigande åt höger till en prick",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "ändpunkternas koordinater (1, 2) och (3, 1) och vändpunkten (ur parametriseringen); mätning i bilden ger samma skala i båda leden"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 5, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Ändpunkternas koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C från (1, 2) ned åt vänster, runt och åt höger till (3, 1).",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": "från (1, 2) till (3, 1): en pil nedåt vänster nära startpunkten och en pil åt höger på den nedre delen"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(1,2)",
+            "placering": "vid startpunkten"
+          },
+          {
+            "text": "(3,1)",
+            "placering": "vid slutpunkten"
+          },
+          {
+            "text": "C",
+            "placering": "ovanför kurvan, med streck"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "kurva från (1, 2) till (3, 1) med två riktningspilar"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 13, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Samma mall som okt u5: villkoret för konservativt fält, potential steg för steg, och kurvintegralen som potentialskillnad mellan ändpunkterna (parametriseringen behövs bara för start- och slutpunkt). Figuren saknar riktningspilar, men riktningen följer av parametriseringen.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2
+    }
+  }
+}

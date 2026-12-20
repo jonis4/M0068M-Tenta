@@ -1,0 +1,238 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3b_u1",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3b",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Volymen av området $0 \\le x \\le y \\le z \\le 1$",
+  "kort": "Volym som trippelintegral (tetraeder)",
+  "uppgift": {
+    "text_md": "Bestäm volymen av området $U$ i $\\mathbb{R}^3$ som definieras av olikheterna\n\n$$\nU:\\ 0 \\le x \\le y \\le z \\le 1\n$$\n\ngenom att beräkna\n\n$$\n|U| = \\iiint_U dV.\n$$\n\nKan du rita en tredimensionell figur av området?\n\n*Tips:* För att komma fram till integrationsgränser kan du t ex utnyttja att\n\n$$\nU:\\ 0 \\le x \\le y \\le z \\le 1 \\iff \\begin{cases} 0 \\le x \\le 1 \\\\ x \\le y \\le 1 \\\\ y \\le z \\le 1. \\end{cases}\n$$\n\nDå måste $y$ integreras före $x$ och $z$ måste integreras före $y$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3b",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Figur av området]** 3D-vy av en tetraeder med hörn i $(0,0,0)$, $(0,0,1)$, $(0,1,1)$ och $(1,1,1)$.",
+      "beskrivning_md": "3D-figur med axlarna $x$, $y$ och $z$ och den blå tetraedern $U$ med hörnen $(0, 0, 0)$, $(0, 0, 1)$, $(0, 1, 1)$ och $(1, 1, 1)$. En kant ligger längs $z$-axeln från origo till $(0, 0, 1)$. Koordinaterna är inte utskrivna i figuren.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan; z uppåt, y åt höger, x snett mot betraktaren."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Tetraedern U.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, med en inre kant synlig",
+            "orientering": null,
+            "ekvation_md": "$0 \\le x \\le y \\le z \\le 1$",
+            "koordinater": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Tre av hörnen markerade.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta prickar",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå tetraeder med en kant längs z-axeln från origo till (0, 0, 1)",
+          "inga koordinater utskrivna"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur olikheterna)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS3b_svar.pdf s. 1, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS3b_svar",
+        "sidor": "1"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "<!-- s. 1 -->\nMed givna integrationsgränser\n\n$$\nU:\\ \\begin{cases} 0 \\le x \\le 1 \\\\ x \\le y \\le 1 \\\\ y \\le z \\le 1 \\end{cases}\n$$\n\nkan volymen beräknas enligt\n\n$$\n\\begin{aligned}\n|U| &= \\iiint_U dV = \\int_0^1 \\left( \\int_x^1 \\left( \\int_y^1 dz \\right) dy \\right) dx \\\\\n&= \\int_0^1 \\left( \\int_x^1 (1 - y)\\, dy \\right) dx = \\int_0^1 \\left[ y - \\frac{y^2}{2} \\right]_{y=x}^{1} dx \\\\\n&= \\int_0^1 \\left( \\frac{1}{2} - x + \\frac{x^2}{2} \\right) dx = \\left[ \\frac{x}{2} - \\frac{x^2}{2} + \\frac{x^3}{6} \\right]_{x=0}^{1} = \\frac{1}{6} \\text{ v.e.}\n\\end{aligned}\n$$\n\n> **[Figur av området]** 3D-vy av en tetraeder med hörn i $(0,0,0)$, $(0,0,1)$, $(0,1,1)$ och $(1,1,1)$.\n\nEn ekvivalent beskrivning av området ger samma volym, t ex\n\n$$\nU:\\ \\begin{cases} 0 \\le y \\le 1 \\\\ 0 \\le x \\le y \\\\ y \\le z \\le 1 \\end{cases}\n\\implies |U| = \\int_0^1 \\left( \\int_0^y \\left( \\int_y^1 dz \\right) dx \\right) dy = \\int_0^1 y(1 - y)\\, dy = \\frac{1}{6}.\n$$",
+    "kallor": [
+      {
+        "dokument": "PS3b_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\left[ \\frac{x}{2} - \\frac{x^2}{2} + \\frac{x^3}{6} \\right]_{x=0}^{1} = \\frac{1}{6}$",
+      "korrekt_md": "$|U| = \\dfrac16$ v.e.",
+      "maskinlasbart": "1/6",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 1, uppgift 1, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3b_u1.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3b_u1.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad trippelintegral med gränser ur olikhetskedjan."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.5, 15.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Volymen av $0 \\le x \\le y \\le z \\le 1$.\n- **Konstruktion:** svaret är $1/6$. Tipset anger gränserna. En figur finns i det officiella svaret.\n\n- **Adams:** 15.5, 15.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Volymen av $0 \\le x \\le y \\le z \\le 1$ som trippelintegral. Tipset skriver ut gränserna ($0 \\le x \\le 1$, $x \\le y \\le 1$, $y \\le z \\le 1$), så det som återstår är tre enkla integrationer till $\\tfrac16$. Klart lättare än okt u3 (b) och aug u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "1/6",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3b_u1.md",
+        "sha256": "1720232797032440605a97586bdadc35af1fde8213d3adc53ac619dcd821071e"
+      },
+      {
+        "fil": "Övningar optimerade/PS3b.md",
+        "sha256": "b17f31de308591092df3372d9a0f538ada63a4e1851c8d414371b50c45e2f1be"
+      },
+      {
+        "fil": "Övningar optimerade/PS3b_svar.md",
+        "sha256": "994f646f6390d8a4b1223b92b6877bd5871028727005a6b97c8cf183138c3599"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

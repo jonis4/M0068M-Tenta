@@ -1,0 +1,153 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 4, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegraler längs en parameterkurva: $\\int_C x\\,dy$ och ett konservativt fält",
+  "kort": "Kurvintegral direkt och med potential",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\displaystyle\\int_C x\\, dy = \\frac{7}{6}$",
+      "korrekt_md": "$\\dfrac{7}{6}$",
+      "maskinlasbart": "7/6",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "> **Svar:** under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\displaystyle\\int_C \\frac{2x}{x^2 + y^2}\\, dx + \\frac{2y}{x^2 + y^2}\\, dy = -\\ln(2)$",
+      "korrekt_md": "$-\\ln 2$",
+      "maskinlasbart": "-log(2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "> **Svar:** under (b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegraler av vektorfält längs en parametriserad kurva."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Fältet i (b) är gradienten av ln(x² + y²), så det är konservativt och integralen ges av potentialen."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck eller koordinater."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C: från den vänstra ändpunkten sjunker bågen, planar ut och stiger svagt mot den högra.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna: (1, 2) uppe till vänster (t = 1) och (3, 1) nere till höger (t = 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "kurvbåge i första kvadranten mellan två prickar",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "ändpunkterna och genomloppsriktningen (ur parametriseringen)"
+        ],
+        "osakert": [
+          "Figuren ser ut att vara samma som i M0055M 2025-05-28 u6."
+        ],
+        "kontrollerad_mot": "PS4.pdf s. 2, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med axlarna $x$ och $y$ och kurvan $C$ i första kvadranten mellan två markerade ändpunkter: $(1, 2)$ uppe till vänster och $(3, 1)$ nere till höger. Från den vänstra ändpunkten sjunker bågen, planar ut och stiger svagt mot den högra. Figuren har inga koordinater eller riktningspilar; enligt parametriseringen går kurvan från $(3, 1)$ ($t = 0$) till $(1, 2)$ ($t = 1$)."
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Kopia av M0055M_2025-05-28_u6; tillägget är bara hänvisningen ”(se figur nedan)”, så tillägget påverkar inte bedömningen. (a): $\\int_C x\\, dy$ direkt med den givna parametriseringen, ett polynom av grad tre. (b): man ska känna igen $\\frac{2x\\, dx + 2y\\, dy}{x^2 + y^2}$ som $d\\ln(x^2 + y^2)$ och få $\\ln 5 - \\ln 10 = -\\ln 2$ ur ändpunkterna. Det är den insikten som bär (b). Ungefär som okt u5, lättare än aug u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Fas 6 (2026-12-19): pdf:en (PS4 s. 2) har ”(5 p)” efter (b), kvar från tentan M0055M 2025-05-28 u6. Konverteringen har inte med det, och seminarieuppgifterna har ingen poäng, så `poang` är `null`."
+    }
+  ]
+}

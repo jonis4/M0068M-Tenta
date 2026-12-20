@@ -1,0 +1,93 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, AI-tenta B, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Volym och massa av kroppen mellan en paraboloid och en sfär",
+  "kort": "Volym + massa (trippelintegral, polära koordinater)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{9\\pi(8\\sqrt2 - 7)}{2} \\text{ v.e.}$",
+      "korrekt_md": "$\\dfrac{9\\pi(8\\sqrt2 - 7)}{2}$",
+      "maskinlasbart": "9*pi*(8*sqrt(2) - 7)/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "rotuttryck"
+      ],
+      "plats_i_losning": "Uppgift 4 a), sista raden"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\pi\\left( 81 - \\frac{81}{4} - \\frac{27}{2} \\right) = \\frac{189\\pi}{4} \\text{ m.e.}$",
+      "korrekt_md": "$\\dfrac{189\\pi}{4}$",
+      "maskinlasbart": "189*pi/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 4 b), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Trippelintegraler med z innerst mellan paraboloiden och sfären."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Efter z-integrationen räknas resten i cylindriska koordinater över projektionen (skivan med radie 3); beslut F2 2026-12-19."
+      },
+      {
+        "id": "15.7",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Massa med given densitet."
+      }
+    ],
+    "uppgiftstyper": [
+      "trippelintegral",
+      "polara-koordinater",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6,
+      9
+    ]
+  },
+  "verifiering": {
+    "metod_md": "Kontrollskriptet för tenta B räknar volymen och massan som numeriska trippelintegraler i cylindriska koordinater och kontrollerar att sfären och paraboloiden möts vid r = 3 (körning 2026-12-18)."
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Kroppen mellan paraboloiden $3z = x^2 + y^2$ och sfären: skärningen vid $z = 3$, $r = 3$ måste hittas. Volymen polärt med $\\sqrt{18 - r^2}$, och massan $\\iiint z\\,dV$ ger en till polär integral. Mycket räkning med rotuttryck; ungefär som maj u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3
+    }
+  }
+}

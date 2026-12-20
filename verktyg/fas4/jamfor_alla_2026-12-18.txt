@@ -1,0 +1,27 @@
+AI_A: 9 löv hittade i skriptens utskrift, 2 saknas, 2 kontrolleras för hand.
+AI_B: 13 löv hittade i skriptens utskrift, 2 saknas, 4 kontrolleras för hand.
+AI_C: 11 löv hittade i skriptens utskrift, 4 saknas, 1 kontrolleras för hand.
+M0055M_2024-01-09: 10 löv hittade i skriptens utskrift, 3 saknas, 5 kontrolleras för hand.
+M0055M_2024-03-14: 14 löv hittade i skriptens utskrift, 0 saknas, 4 kontrolleras för hand.
+M0055M_2024-05-28: 14 löv hittade i skriptens utskrift, 2 saknas, 5 kontrolleras för hand.
+M0055M_2024-08-29: 10 löv hittade i skriptens utskrift, 2 saknas, 1 kontrolleras för hand.
+M0055M_2024-10-23: 12 löv hittade i skriptens utskrift, 1 saknas, 7 kontrolleras för hand.
+M0055M_2025-01-14: 15 löv hittade i skriptens utskrift, 0 saknas, 5 kontrolleras för hand.
+M0055M_2025-03-13: 13 löv hittade i skriptens utskrift, 0 saknas, 4 kontrolleras för hand.
+M0055M_2025-05-28: 14 löv hittade i skriptens utskrift, 0 saknas, 2 kontrolleras för hand.
+M0055M_2025-08-28: 16 löv hittade i skriptens utskrift, 0 saknas, 2 kontrolleras för hand.
+M0055M_2025-10-21: 21 löv hittade i skriptens utskrift, 0 saknas, 1 kontrolleras för hand.
+M0055M_2026-01-13: 12 löv hittade i skriptens utskrift, 1 saknas, 2 kontrolleras för hand.
+M0055M_2026-03-12: 21 löv hittade i skriptens utskrift, 0 saknas, 2 kontrolleras för hand.
+M0068M_2026-05-29: 18 löv hittade i skriptens utskrift, 0 saknas, 2 kontrolleras för hand.
+M0068M_2026-08-27: 13 löv hittade i skriptens utskrift, 0 saknas, 3 kontrolleras för hand.
+M0068M_2026-10-20: 10 löv hittade i skriptens utskrift, 0 saknas, 3 kontrolleras för hand.
+M0068M_seminarie_PS1: 9 löv hittade i skriptens utskrift, 10 saknas, 6 kontrolleras för hand.
+M0068M_seminarie_PS2: 13 löv hittade i skriptens utskrift, 0 saknas, 5 kontrolleras för hand.
+M0068M_seminarie_PS3a: 6 löv hittade i skriptens utskrift, 1 saknas, 1 kontrolleras för hand.
+M0068M_seminarie_PS3b: 6 löv hittade i skriptens utskrift, 0 saknas, 1 kontrolleras för hand.
+M0068M_seminarie_PS4: 8 löv hittade i skriptens utskrift, 0 saknas, 5 kontrolleras för hand.
+M0068M_seminarie_PS5: 15 löv hittade i skriptens utskrift, 0 saknas, 8 kontrolleras för hand.
+M0072M_2026-05-29: 
+
+[exited with code 0]

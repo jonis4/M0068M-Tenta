@@ -1,0 +1,149 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-10-21_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-10-21",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Taylorpolynom av ordning två med cosinus och sinus",
+  "kort": "Taylorpolynom av ordning två kring origo",
+  "uppgift": {
+    "text_md": "Bestäm taylorpolynomet av ordning två till\n\n$$\nf(x, y) = \\cos(2x + y) + \\sin(xy)\n$$\n\nkring punkten $(0, 0)$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**3.** Taylorpolynomet av ordning två kring $(0, 0)$ är\n\n$$\np(x, y) = 1 - 2x^2 - xy - \\frac{y^2}{2}.\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$p(x, y) = 1 - 2x^2 - xy - \\frac{y^2}{2}$",
+      "korrekt_md": "$p(x, y) = 1 - 2x^2 - xy - \\tfrac12 y^2$",
+      "maskinlasbart": "1 - 2*x**2 - x*y - y**2/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 5, svar 3"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-10-21_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-10-21_u3.py`.\n\nTaylorserien räknas med sympy.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "taylorutveckling"
+    ],
+    "kursplanmoment": [
+      3
+    ],
+    "knep": [
+      "kanda-serier"
+    ],
+    "kapitel": [
+      {
+        "id": "13.9",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Taylorpolynom av ordning två (kan fås ur kända envariabelserier)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "13.9: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Taylorpolynom av ordning två för $\\cos(2x + y) + \\sin(xy)$.\n- **Knep:** `kanda-serier`: insättning i de kända serierna för $\\cos$ och $\\sin$.\n\n- **Adams:** 13.9: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Taylorpolynom av ordning två kring origo för $\\cos(2x + y) + \\sin(xy)$. Det går snabbast med kända serier ($\\cos t \\approx 1 - t^2/2$, $\\sin t \\approx t$), annars med sex derivator. Kort uppgift; lättare än maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$p(x,y) = 1 - 2x^2 - xy - \\frac{y^2}{2}$",
+    "svar_omraknat": "1 - 2x² - xy - y²/2",
+    "svarsform": "polynom",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3",
+        "svar_md": "$p(x,y) = 1 - 2x^2 - xy - \\frac{y^2}{2}$",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-10-21_u3.md",
+        "sha256": "b845237d89062dab271017eb41af206327d321e528d1d4d2c09e0f5bdeb34c21"
+      },
+      {
+        "fil": "tentor optimerade/tenta251021_svar.md",
+        "sha256": "5c4db9be44276b9dbdfbcf6ebf70b0aa37f0f6f2affac87b507d0ccab7bed0eb"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

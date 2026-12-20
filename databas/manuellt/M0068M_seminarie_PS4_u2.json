@@ -1,0 +1,55 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 4, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Välj konstanter så att fältet blir konservativt, och bestäm en potential",
+  "kort": "Bestäm konstanter för konservativt fält + potential",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$A = 2$, $B = -3$, $\\phi(x, y, z) = x^2 y - xz^3 + K$.",
+      "korrekt_md": "$A = 2$, $B = -3$ och $\\phi(x, y, z) = x^2 y - xz^3 + K$",
+      "maskinlasbart": "[2, -3, x**2*y - x*z**3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "polynom"
+      ],
+      "plats_i_losning": "ark 5, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Villkoren för konservativt fält bestämmer konstanterna; potentialen fås genom integration."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Välj $A$ och $B$ så att $(Axy - z^3,\\ x^2,\\ Bxz^2)$ blir konservativt: korsderivatorna ger $A = 2$ och $B = -3$, och sedan potentialen $x^2y - xz^3$. Insikten är att villkoren bestämmer konstanterna; räkningen är kort. Lättare än okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

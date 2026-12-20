@@ -1,0 +1,288 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kurvintegraler längs en parameterkurva, direkt och med potential",
+  "kort": "Kurvintegral: orientering, direkt beräkning, potential",
+  "uppgift": {
+    "avslutning_fran": "> **[Anm. vid konvertering]** Originalet har två"
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "Kurvan genomlöps från $(2, 2)$, startpunkt, till $(4, 0)$ slutpunkt.",
+      "korrekt_md": "Startpunkt $(2, 2)$ ($t = -1$), slutpunkt $(4, 0)$ ($t = 1$). Kurvan går från $(2, 2)$ ned genom självskärningen i $\\left(\\tfrac94, \\tfrac34\\right)$, genom origo, upp runt öglan i andra kvadranten och sedan ut till $(4, 0)$.",
+      "maskinlasbart": "[[2, 2], [4, 0]]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter"
+      ],
+      "plats_i_losning": "s. 9, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{-\\frac{56}{5}}$",
+      "korrekt_md": "$-\\dfrac{56}{5}$",
+      "maskinlasbart": "-56/5",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 9, under (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\underline{4\\ln 2 - 2\\ln(1 + e^2)}$",
+      "korrekt_md": "$4\\ln 2 - 2\\ln(1 + e^2)$",
+      "maskinlasbart": "4*log(2) - 2*log(1 + exp(2))",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln",
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 10, första raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [
+          "b",
+          "c"
+        ],
+        "motivering": "Kurvintegraler av vektorfält längs en parametriserad kurva."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Fältet i (c) har potentialen x ln(1 + e^y), så integralen är slutvärde minus startvärde."
+      },
+      {
+        "id": "8.2",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Start- och slutpunkt och genomloppsriktning för en plan parameterkurva."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -1,
+              4.5
+            ],
+            "y": [
+              -1.0,
+              4.0
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C, ritad i sin helhet.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd, heldragen",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$x = 4t^3 + 3t^2 - 3t,\\ y = -4t^3 + t^2 + 3t,\\ -1 \\le t \\le 1$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkter markerade med röda prickar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röda prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                0
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Självskärning (ingen markering i figuren).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "–",
+            "orientering": null,
+            "koordinater": [
+              2.25,
+              0.75
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Kurvan går genom origo (t = 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "",
+            "orientering": null,
+            "koordinater": [
+              0,
+              0
+            ]
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Öglans vänstra ytterpunkt ungefär (−0,52; 0,91) (t ≈ 0,31); kurvans högsta punkt på öglan ungefär (0,10; 1,30) (t ≈ 0,59); lägsta punkt ungefär (1,51; −0,79) (t ≈ −0,42).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "röd kurva med två markerade ändpunkter, en ögla som går genom origo och en självskärning till höger om y-axeln",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "ändpunkternas och självskärningens koordinater, punkterna på öglan (räknade ur parametriseringen)",
+          "mätning i bilden bekräftar självskärningen vid ungefär (2,25; 0,74) med skalan från ändpunkten (4, 0)",
+          "öglan är kurvdelen −√3/2 ≤ t ≤ √3/2 mellan de två passagerna genom självskärningen; origo (t = 0) ligger på öglan"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf s. 4, sidan som bild (110 dpi), 2026-12-18; tredje jämförelsen (fas 6, 150 dpi) 2026-12-19: axlarnas utsträckning mätt till x ≈ −1,0…4,5 och y ≈ −1,0…4,0 (skala 105 px per enhet)"
+      },
+      "kritisk": true,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Röd kurva $C$ i $xy$-planet **utan riktningspilar**, med två ändpunkter markerade: $(2, 2)$ och $(4, 0)$ på $x$-axeln. Kurvan bildar en ögla som går genom origo (och genom andra och fjärde kvadranten) och korsar sig själv i $\\left(\\tfrac94, \\tfrac34\\right)$ till höger om $y$-axeln. Figuren har inga koordinater; de följer av parametriseringen."
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror utöver ändpunkternas koordinater."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C med en ögla som går genom origo.",
+            "exakthet": "ungefarlig",
+            "stil": "röd",
+            "orientering": "från (2, 2) nedåt genom korsningen, genom origo, uppåt på öglans vänstra sida och sedan ut till (4, 0); tre pilar"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "röda prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                0
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(2,2)",
+            "placering": "vid övre ändpunkten, röd"
+          },
+          {
+            "text": "(4,0)",
+            "placering": "vid ändpunkten på x-axeln, röd"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "riktningspilar: nedåt på delen från (2, 2), uppåt på öglans vänstra sida, mot (4, 0) på sista delen"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf, sidan som bild (110 dpi, detaljer 300 dpi), 2026-12-18"
+      },
+      "kritisk": true,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Fas 4 (2026-12-18): konverteringens figurbeskrivning i uppgiftstexten anger att kurvan korsar sig själv \"vid ungefär $(1{,}8;\\ 1)$\". Rätt är $\\left(\\tfrac94, \\tfrac34\\right)$ ($t = \\pm\\sqrt3/2$), bekräftat både ur parametriseringen och genom mätning i pdf-bilden. Figurens `beskrivning_md` är rättad; uppgiftstexten (ordagrann kopia av konverteringen) är orörd."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. Kurvan saknar pilar i figuren, så (a) start- och slutpunkt ur $t = \\mp 1$ är en fälla. (b) är en direkt kurvintegral där udda termer försvinner. (c) kräver att man ser potentialen $x\\ln(1 + e^y)$. Självkorsande kurva; svårare än okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2,
+      "c": 3
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-03-13_u6",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-03-13",
+  "kurs": "M0055M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Kurvintegral runt en triangel med Greens sats",
+  "kort": "Greens sats runt triangel",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\n> **[Figur]** Triangeln med hörn $A = (-1, 0)$, $B = (0, -1)$ och $P = (1, 1)$.\n\nLåt $C$ beteckna den moturs orienterade kurva i planet som med räta linjer förbinder punkterna $A = (-1, 0)$, $B = (0, -1)$ och $P = (1, 1)$. Beräkna kurvintegralen\n\n$$\n\\oint_C xy\\, dx + (x^2 + 3x)\\, dy.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250313_svar",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Triangeln med hörn $A = (-1, 0)$, $B = (0, -1)$ och $P = (1, 1)$.",
+      "beskrivning_md": "Ett koordinatsystem med triangeln som har hörnen $A = (-1, 0)$ på negativa $x$-axeln, $B = (0, -1)$ på negativa $y$-axeln och $P = (1, 1)$ i första kvadranten. Triangeln är ofylld och orienteringen är inte utritad.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen markerade med prickar och bokstäver."
+        },
+        "objekt": [
+          {
+            "slag": "stracka",
+            "beskrivning": "Triangelns tre sidor AB, BP och PA.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta sträckor, ingen fyllning",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                0
+              ],
+              [
+                0,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "A",
+            "placering": "ovanför vänstra hörnet, på x-axeln"
+          },
+          {
+            "text": "B",
+            "placering": "till höger om nedersta hörnet, på y-axeln"
+          },
+          {
+            "text": "P",
+            "placering": "till höger om övre hörnet"
+          },
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "ofylld triangel genom A på negativa x-axeln och B på negativa y-axeln",
+          "inga pilar för orienteringen"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250313_svar.pdf s. 4, övre halvan av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250313_svar",
+        "sidor": "4"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**6.** Kurvan $C$ omsluter triangelområdet $T$. Greens sats ger\n\n$$\n\\int_C F_1\\, dx + F_2\\, dy = \\iint_T \\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y}\\, dA = \\iint_T (x + 3)\\, dA = \\frac{9}{2}.\n$$\n\nIntegralen av $x$ blir noll och integralen av 3 fås genom att multiplicera med arean $|T| = 3/2$.",
+    "kallor": [
+      {
+        "dokument": "tenta250313_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\int_C F_1\\, dx + F_2\\, dy = \\iint_T \\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y}\\, dA = \\iint_T (x + 3)\\, dA = \\frac{9}{2}$",
+      "korrekt_md": "$\\dfrac{9}{2}$",
+      "maskinlasbart": "9/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 6, svar 6"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-03-13_u6.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-03-13_u6.py`.\n\nDirekt kurvintegral runt triangeln, utan Greens sats.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral",
+      "greens-sats"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "udda-term-symmetri"
+    ],
+    "kapitel": [
+      {
+        "id": "17.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Greens sats gör kurvintegralen till ∬(x + 3) dA över triangeln."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "16.4, 17.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Greens sats över en triangel.\n- **Knep:** \"Integralen av $x$ blir noll\" (tyngdpunkten har $\\bar x = 0$).\n- **Konstruktion:** $Q_x - P_y = x + 3$. Svaret är $3 \\cdot |T| = 9/2$.\n\n- **Adams:** 16.4, 17.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Greens sats runt en triangel ger $\\iint_T (x + 3)\\,dA$; integralen av $x$ blir noll (tyngdpunkten har $x = 0$) eller räknas med två delområden. Orienteringen $A \\to B \\to P$ måste kontrolleras. Mindre räkning än sektorn i maj u5.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$\\frac{9}{2}$",
+    "svar_omraknat": "9/2",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "6",
+        "svar_md": "$\\frac{9}{2}$",
+        "kalla": "tentor optimerade/tenta250313_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-03-13_u6.md",
+        "sha256": "72e71547456f1271f6017044074a2887520e8c7b8cca1a80403911226334bbb2"
+      },
+      {
+        "fil": "tentor optimerade/tenta250313_svar.md",
+        "sha256": "94749c9fc2fcd721cc5873a50ce512c5f9ab5fd10aa2344bba97f0689138c54a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

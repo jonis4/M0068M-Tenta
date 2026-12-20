@@ -1,0 +1,220 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-01-09, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Tangentlinje till ellips och extremvärden på ellipsen (Lagrange)",
+  "kort": "Tangentlinje till nivåkurva + Lagrange på ellips",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$2x - y = 5$",
+      "korrekt_md": "$2x - y = 5$",
+      "maskinlasbart": "Eq(2*x - y, 5)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "linjeekvation"
+      ],
+      "plats_i_losning": "s. 8, inramat under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "Största värdet är $f(3, 1) = 5$. Minsta värdet är $f(-3, -1) = -5$.",
+      "korrekt_md": "Största värdet är $f(3, 1) = 5$ och minsta värdet är $f(-3, -1) = -5$.",
+      "maskinlasbart": "[5, -5]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 9, sista raden (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Extremvärden av 2x − y under bivillkoret att punkten ligger på ellipsen, med Lagranges metod."
+      },
+      {
+        "id": "13.7",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Gradienten är normal till nivåkurvan och ger tangentlinjen."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              -3,
+              3.2
+            ],
+            "y": [
+              -2.2,
+              2.2
+            ]
+          },
+          "skalstreck": "Inga skalstreck eller siffror."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Ellipsen E, snedställd med storaxeln uppåt åt höger, centrerad i origo.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå, heldragen",
+            "orientering": null,
+            "ekvation_md": "$x^2 - 2xy + 2y^2 = 5$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "E",
+            "placering": "inne i ellipsen till höger om y-axeln, ljusblå, med pil mot ellipsens övre högra del"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "snedställd ellips runt origo, axlarna genom mitten"
+        ],
+        "harlett": [
+          "storaxelns lutning, ungefär 32° (ur ekvationen: riktningen (1, (√5 − 1)/2))",
+          "skärningarna med axlarna, x = ±√5 och y = ±√(5/2)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 2, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "En snedställd ellips $E$ centrerad i origo, med storaxeln uppåt åt höger (lutning ungefär $32^\\circ$ enligt ekvationen). Inga koordinater är utskrivna."
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror utöver punkten."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Ellipsen E.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$x^2 - 2xy + 2y^2 = 5$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Punkten (3, 1) på ellipsen, markerad med prick.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prick",
+            "orientering": null,
+            "koordinater": [
+              3,
+              1
+            ]
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Tangentlinjen genom (3, 1), lutande uppåt åt höger.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$2x - y = 5$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "E",
+            "placering": "uppe till höger, med streck mot ellipsen"
+          },
+          {
+            "text": "tangentlinje",
+            "placering": "uppe till höger"
+          },
+          {
+            "text": "(3,1)",
+            "placering": "vid punkten"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "ellips med en markerad punkt och en tangentlinje genom den"
+        ],
+        "harlett": [
+          "tangentlinjens ekvation (ur lösningen)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240109_losn.pdf s. 8, sidan som bild (75–80 dpi, detaljer 200–250 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. (a) Tangentlinje till ellipsen via gradienten (rutin). (b) Lagranges metod för en linjär funktion på en sned ellips: λ elimineras genom kvoten av två ekvationer, sedan insättning i bivillkoret. Två delar men ingen ovanlig idé; ungefär som maj u1/aug u2 i arbetsmängd.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

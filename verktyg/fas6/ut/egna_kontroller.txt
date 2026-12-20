@@ -1,0 +1,5 @@
+AI_A_u2 a: lagrat [[3/5, 4/5], 5], omräknat [[3/5, 4/5], 5] -> stämmer
+AI_B_u2 a: lagrat [[3/5, -4/5], -5*exp(-1)], omräknat [[3/5, -4/5], -5*exp(-1)] -> stämmer
+AI_C_u2 b: lagrat [4/25, 3/25], omräknat [4/25, 3/25] -> stämmer
+AI_C_u2 c: lagrat [[4/5, 3/5], 1/5], omräknat [[4/5, 3/5], 1/5] -> stämmer
+PS3a u6: lagrat log(4), omräknat log(4) -> stämmer

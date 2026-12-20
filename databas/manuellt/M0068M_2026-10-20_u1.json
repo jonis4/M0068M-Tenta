@@ -1,0 +1,58 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M 2026-10-20, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på triangel",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_{\\min} = f(0, 0) = f(2, 2) = 0$, $\\quad f_{\\max} = f(2, 0) = 4$.",
+      "korrekt_md": "Största värdet är $f(2, 0) = 4$ och minsta värdet är $f(0, 0) = f(2, 2) = 0$.",
+      "maskinlasbart": "[4, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 2, sista raden (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i tre delar."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 33.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 7 av 18 (lättast = 1), kriteriesumma 4/10. Max/min på en triangel: en inre kritisk punkt (där $(-\\sqrt2, 1)$ ska sorteras bort) och tre randsegment. Längs $y = x$ finns en egen kritisk punkt, $x = 4/3$. Fler steg än maj u1 och aug u2, men ingen särskild insikt behövs.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "Kursplanens innehåll för M0068M, ordagrant.",
+  "kalla": "kallmaterial/PLAN.md, avsnittet Kursplanens innehåll",
+  "poster": [
+    {
+      "nr": 1,
+      "text": "Representationer av kurvor, ytor och områden i två och tre dimensioner"
+    },
+    {
+      "nr": 2,
+      "text": "Gränsvärde, kontinuitet och differentierbarhet"
+    },
+    {
+      "nr": 3,
+      "text": "Partiella derivator, kedjeregeln och taylorutveckling"
+    },
+    {
+      "nr": 4,
+      "text": "Tangentplan och linjär approximation"
+    },
+    {
+      "nr": 5,
+      "text": "Gradient, riktningsderivata, extremvärdesproblem på kompakta mängder och optimering med bivillkor"
+    },
+    {
+      "nr": 6,
+      "text": "Multipelintegraler, variabelbyte och Jacobideterminant"
+    },
+    {
+      "nr": 7,
+      "text": "Kurvintegraler och Greens formel"
+    },
+    {
+      "nr": 8,
+      "text": "Flödesintegraler och Gauss och Stokes satser"
+    },
+    {
+      "nr": 9,
+      "text": "Klassiska tillämpningar"
+    }
+  ]
+}

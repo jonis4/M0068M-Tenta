@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 5, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Flödet genom en halvsfär (direkt i sfäriska koordinater)",
+  "kort": "Flöde genom halvsfär, direkt beräkning",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\frac{2\\pi}{3}$",
+      "korrekt_md": "$\\dfrac{2\\pi}{3}$",
+      "maskinlasbart": "2*pi/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "ark 7, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Flödesintegral genom halvsfären med N̂ = (x, y, z) och dS = sin φ dφ dθ."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Flödet av $(x, -z, y)$ ut genom övre enhetshalvsfären, direkt. Tipset ger $\\hat{\\mathbf N} = (x, y, z)$ och att sfäriska koordinater ska användas; $\\mathbf F \\cdot \\hat{\\mathbf N} = x^2$, och $\\int\\!\\!\\int \\sin^3\\varphi\\cos^2\\theta\\, d\\varphi\\, d\\theta = \\tfrac{2\\pi}{3}$. Lättare än okt u4, där halvsfären ska slutas och Gauss användas.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

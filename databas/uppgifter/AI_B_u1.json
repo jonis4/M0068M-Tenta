@@ -1,0 +1,185 @@
+{
+  "schemaversion": 1,
+  "id": "AI_B_u1",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_B",
+  "kurs": "M0068M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Största och minsta värde på en triangel",
+  "kort": "Max/min på triangel (kritisk punkt + tre randsidor)",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\nK:\\ 0 \\le y \\le 3,\\ 0 \\le x \\le y.\n$$\n\nBestäm det största och det minsta värde som funktionen\n\n$$\nf(x, y) = 3x^2 - 2xy + y^2 - 2x - 2y\n$$\n\nantar på området $K$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_B",
+        "sidor": null,
+        "not": "### Uppgift 1 (5p)"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "$K$ är triangeln med hörnen $(0, 0)$, $(0, 3)$ och $(3, 3)$.\n\n$$\nf(x, y) = 3x^2 - 2xy + y^2 - 2x - 2y\n$$\n\n**1. Inre kritiska punkter**\n\n$$\n\\begin{cases} f_1 = 0 \\\\ f_2 = 0 \\end{cases}\n\\iff\n\\begin{cases} 6x - 2y - 2 = 0 \\\\ -2x + 2y - 2 = 0 \\end{cases}\n\\iff\n\\begin{cases} 4x - 4 = 0 \\\\ y = x + 1 \\end{cases}\n\\iff (x, y) = (1, 2)\n$$\n\nDetta är en inre punkt, eftersom $0 < 1 < 2 < 3$. $f(1, 2) = 3 - 4 + 4 - 2 - 4 = -3$.\n\n**2.** Singulära punkter saknas.\n\n**3. Randgenomsökning:** $\\partial K = \\gamma_1 \\cup \\gamma_2 \\cup \\gamma_3$.\n\n- $\\gamma_1$: $x = 0$, $0 \\le y \\le 3$. $f(0, y) = y^2 - 2y = (y - 1)^2 - 1$. Minst för $y = 1$. *Intressanta punkter:* $(0, 1)$, $(0, 0)$ och $(0, 3)$.\n- $\\gamma_2$: $y = 3$, $0 \\le x \\le 3$. $f(x, 3) = 3x^2 - 8x + 3$, med derivatan $6x - 8 = 0$ för $x = \\frac43$. *Intressanta punkter:* $\\left( \\frac43, 3 \\right)$, $(0, 3)$ och $(3, 3)$.\n- $\\gamma_3$: $y = x$, $0 \\le x \\le 3$. $f(x, x) = 2x^2 - 4x = 2(x - 1)^2 - 2$. Minst för $x = 1$. *Intressanta punkter:* $(1, 1)$, $(0, 0)$ och $(3, 3)$.\n\nTabell över de intressanta punkterna:\n\n| $(x, y)$ | $f(x, y)$ | |\n|---|---|---|\n| $(1, 2)$ | $-3$ | ← minst |\n| $(0, 0)$ | $0$ | |\n| $(0, 3)$ | $3$ | |\n| $(3, 3)$ | $6$ | ← störst |\n| $(0, 1)$ | $-1$ | |\n| $\\left( \\frac43, 3 \\right)$ | $-\\frac73$ | |\n| $(1, 1)$ | $-2$ | |\n\n> **Svar:** Det största värdet är $f(3, 3) = 6$, det minsta är $f(1, 2) = -3$.",
+    "kallor": [
+      {
+        "dokument": "losning_B",
+        "sidor": null,
+        "not": "## Uppgift 1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Det största värdet är $f(3, 3) = 6$, det minsta är $f(1, 2) = -3$.",
+      "korrekt_md": "Största värdet är $f(3, 3) = 6$ och minsta värdet är $f(1, 2) = -3$.",
+      "maskinlasbart": "[6, -3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "punkter"
+      ],
+      "plats_i_losning": "Uppgift 1, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_B.py",
+    "metod_md": "Kontrollskriptet för tenta B söker max och min med ett numeriskt rutnät över triangeln och räknar f(3, 3) = 6 och f(1, 2) = −3 exakt (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i tre delar."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': okt u1 (triangel med hörn i origo)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Max och min av ett andragradspolynom på triangeln $0 \\le x \\le y \\le 3$: en inre kritisk punkt $(1, 2)$ och tre randsidor, varav diagonalen $x = y$ ger en egen parabel, plus hörnen. Samma mall och omfång som okt u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-10-20_u1"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "okt u1 (triangel med hörn i origo)",
+    "knep_md": "En-variabelfunktioner på varje sida, tre kritiska punkter på randen",
+    "motivering_md": null,
+    "andringar": [],
+    "kontrollskript": "verifiering/ai/kontroll_B.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "1",
+        "svar_md": "$f_{\\max} = f(3, 3) = 6$, $f_{\\min} = f(1, 2) = -3$",
+        "kalla": "genererade-tentor/losning_B.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "max 6, min −3"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_B.md",
+        "sha256": "47cadb8b88593ea20965b8334e2789672a56f9b5bb447a94ca388a0ef1047413"
+      },
+      {
+        "fil": "genererade-tentor/losning_B.md",
+        "sha256": "ee1ccd0cfc9288282328c8d9fdfcf0a6a1a5aa9981f59f52aab5a47d841e0b33"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

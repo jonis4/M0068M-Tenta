@@ -1,0 +1,246 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3a_u2",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3a",
+  "kurs": "M0068M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Integrationsgränser i två ordningar mellan hyperbel och linje",
+  "kort": "Dubbelintegral: gränser i båda ordningarna",
+  "uppgift": {
+    "text_md": "Låt $U$ beteckna det område i $\\mathbb{R}^2$ som definieras av olikheten\n\n$$\nU:\\ \\frac{4}{x + 1} \\le y \\le 7 - 2x.\n$$\n\nAntag att $f : U \\to \\mathbb{R}$ är en kontinuerlig funktion. Skriv integralen av $f$ över $U$ som en itererad integral på två olika sätt\n\n$$\n\\iint_U f(x, y)\\, dA = \\int_*^* \\left( \\int_*^* f(x, y)\\, dy \\right) dx = \\int_*^* \\left( \\int_*^* f(x, y)\\, dx \\right) dy\n$$\n\ngenom att fylla i rätt integrationsgränser.\n\n<!-- s. 2 -->\n> **[Figur: området $U$]** Skuggat område mellan hyperbelgrenen $y = \\frac{4}{x+1}$ (nedre, konvex kurva) och den fallande räta linjen $y = 7 - 2x$ (övre). De två kurvorna skär varandra i en övre vänstra och en nedre högra punkt; utanför området är kurvorna förlängda med streckade linjer. Inga axlar eller koordinater är utsatta.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3a",
+        "sidor": "1–2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: området $U$]** Skuggat område mellan hyperbelgrenen $y = \\frac{4}{x+1}$ (nedre, konvex kurva) och den fallande räta linjen $y = 7 - 2x$ (övre). De två kurvorna skär varandra i en övre vänstra och en nedre högra punkt; utanför området är kurvorna förlängda med streckade linjer. Inga axlar eller koordinater är utsatta.",
+      "beskrivning_md": "Ett blått område $U$ mellan hyperbelgrenen $y = \\frac{4}{x+1}$ (nedtill, konvex: brant uppe till vänster, flack nere till höger) och den fallande linjen $y = 7 - 2x$ (upptill). Kurvorna skär varandra uppe till vänster, i $(-\\tfrac12, 8)$, och nere till höger, i $(3, 1)$, och fortsätter streckade utanför området. Figuren har inga axlar; den enda etiketten är $U$.",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "skalstreck": "Inga axlar, skalstreck eller koordinater."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Hyperbelgrenen, nedre gränsen: konvex, brant uppe till vänster och flack nere till höger.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, heldragen inom området, streckad utanför",
+            "orientering": null,
+            "ekvation_md": "$y = \\frac{4}{x+1}$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Den fallande linjen, övre gränsen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, heldragen inom området, streckad utanför",
+            "orientering": null,
+            "ekvation_md": "$y = 7 - 2x$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Området U mellan kurvorna.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå fyllning",
+            "orientering": null,
+            "ekvation_md": "$\\frac{4}{x+1} \\le y \\le 7 - 2x$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Skärningspunkterna uppe till vänster och nere till höger.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "små svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -0.5,
+                8
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "U",
+            "placering": "mitt i området"
+          }
+        ],
+        "syns_i_figuren": [
+          "blått område mellan en konvex kurva (nedtill) och en rät linje (upptill)",
+          "kurvorna fortsätter streckade förbi skärningspunkterna",
+          "inga axlar"
+        ],
+        "harlett": [
+          "vilken kurva som är vilken, och skärningspunkterna (ur texten och lösningen)"
+        ],
+        "osakert": [
+          "Figuren saknar axlar, så skalan kan inte läsas av. Den ser ut att vara samma figur som i M0055M 2025-03-13 u4."
+        ],
+        "kontrollerad_mot": "PS3a.pdf s. 2, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS3a",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Skärningspunkter\n\n$$\n\\frac{4}{x + 1} = 7 - 2x \\iff 2x^2 - 5x - 3 = 0 \\iff x = -\\frac{1}{2} \\text{ eller } x = 3.\n$$\n\nFöljande beskrivningar av området är ekvivalenta\n\n$$\nU:\\ \\begin{cases} -\\frac{1}{2} \\le x \\le 3 \\\\[1mm] \\frac{4}{x + 1} \\le y \\le 7 - 2x \\end{cases}\n\\iff\n\\begin{cases} 1 \\le y \\le 8 \\\\[1mm] \\frac{4}{y} - 1 \\le x \\le \\frac{7 - y}{2}. \\end{cases}\n$$\n\nDen första kallas $y$-enkel, den andra $x$-enkel. Integralen kan därför itereras på två olika sätt\n\n$$\n\\iint_U f(x, y)\\, dA = \\int_{-1/2}^{3} \\left( \\int_{\\frac{4}{x+1}}^{7 - 2x} f(x, y)\\, dy \\right) dx = \\int_{1}^{8} \\left( \\int_{\\frac{4}{y} - 1}^{\\frac{7 - y}{2}} f(x, y)\\, dx \\right) dy.\n$$",
+    "kallor": [
+      {
+        "dokument": "PS3a_svar",
+        "sidor": "1"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\iint_U f(x, y)\\, dA = \\int_{-1/2}^{3} \\left( \\int_{\\frac{4}{x+1}}^{7 - 2x} f(x, y)\\, dy \\right) dx = \\int_{1}^{8} \\left( \\int_{\\frac{4}{y} - 1}^{\\frac{7 - y}{2}} f(x, y)\\, dx \\right) dy$",
+      "korrekt_md": "$\\displaystyle\\int_{-1/2}^{3}\\int_{4/(x+1)}^{7-2x} f(x, y)\\,dy\\,dx = \\int_1^8\\int_{4/y - 1}^{(7-y)/2} f(x, y)\\,dx\\,dy$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "integrationsgranser"
+      ],
+      "plats_i_losning": "s. 1, uppgift 2, sista formeln"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3a_u2.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3a_u2.py`.\n\nBåda ordningarna ger samma värde för en testfunktion.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "byt-integrationsordning"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Området beskrivs i båda integrationsordningarna; skärningspunkterna är (−1/2, 8) och (3, 1)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Ange gränser i båda ordningarna.\n- **Konstruktion:** **identisk** med M0055M 2025-03-13 u4 (samma område $\\frac{4}{x+1} \\le y \\le 7 - 2x$).\n\n- **Adams:** 15.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": {
+    "av": "M0055M_2025-03-13_u4",
+    "kopierad_till": [],
+    "grad": "samma-uppgift-omformulerad",
+    "not_md": "Samma uppgift som M0055M-tentan 2025-03-13, uppgift 4, tagen som samma uppgift med annan formulering till problemseminarium 3a."
+  },
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Samma uppgift som M0055M_2025-03-13_u4, omformulerad (gränserna fylls i i en given mall). Gränser i båda ordningarna för $\\frac{4}{x + 1} \\le y \\le 7 - 2x$: skärningspunkterna ur $2x^2 - 5x - 3 = 0$, och för den $x$-enkla beskrivningen ska hyperbeln lösas ut som $x = \\frac4y - 1$ och $y$-gränserna $1$ och $8$ hittas. Inget ska räknas ut; lättare än okt u3 och aug u3.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "kopia",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "Den här uppgiften är en kopia av M0055M-tentan 2025-03-13, uppgift 4 (som samma uppgift med annan formulering)."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "gränser enligt svaret",
+    "svarsform": "gränser",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3a_u2.md",
+        "sha256": "8af61742ed0eeaa93f8cc542b0e48067cb30ed7cff8a8f9fcaf933fbd7bbf29d"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a.md",
+        "sha256": "d6a72fcf633a0f86ec0eb7c47940aaca4f9e0ac442032bfc0326a1e304e9c5c2"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a_svar.md",
+        "sha256": "2bed46aa8fcd15f4500272f72ccee972a0ad79903d47ccace5f6cf4220320678"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

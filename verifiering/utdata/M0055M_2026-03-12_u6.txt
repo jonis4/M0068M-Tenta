@@ -1,0 +1,3 @@
+(a) start (2, 2)   slut (4, 0)
+(b) int (x+y) dy = -56/5
+(c) direkt numeriskt = -1.4812672998461687   jfr 4 ln2 - 2 ln(1+e^2) = -1.4812672998461633

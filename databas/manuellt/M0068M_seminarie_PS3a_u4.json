@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3a, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral av $x\\cos(y^2)$ med bytt integrationsordning",
+  "kort": "Dubbelintegral: byt integrationsordning",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\frac{\\sin 81}{4}$",
+      "korrekt_md": "$\\dfrac{\\sin 81}{4}$",
+      "maskinlasbart": "sin(81)/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-trig"
+      ],
+      "plats_i_losning": "s. 2, uppgift 4, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Integrationsordningen byts så att den inre integralen går att beräkna."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. $\\int_0^3\\int_{x^2}^9 x\\cos(y^2)\\, dy\\, dx$: ordningen måste bytas till $0 \\le x \\le \\sqrt y$, vilket ger $\\tfrac12\\int_0^9 y\\cos(y^2)\\, dy = \\tfrac14\\sin 81$. Tipset säger att gränserna ska ändras, så insikten är bara halv. Samma idé som aug u3 (a) men utan symmetridelen, alltså lättare än aug u3.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 2, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde av $x + 3y$ på en sned ellips (Lagrange)",
+  "kort": "Lagrange: extremvärden på ellips",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Alltså $x = \\pm 1/\\sqrt{7} \\implies y = \\mp 3/\\sqrt{7}$.\n\n$-\\frac{8}{\\sqrt{7}} \\quad (\\text{min.})$\n\n$\\frac{8}{\\sqrt{7}} \\quad (\\text{max.})$",
+      "korrekt_md": "Största värdet $\\dfrac{8}{\\sqrt7}$ antas i $\\left(-\\tfrac{1}{\\sqrt7}, \\tfrac{3}{\\sqrt7}\\right)$ och minsta värdet $-\\dfrac{8}{\\sqrt7}$ i $\\left(\\tfrac{1}{\\sqrt7}, -\\tfrac{3}{\\sqrt7}\\right)$.",
+      "maskinlasbart": "[8/sqrt(7), -8/sqrt(7)]",
+      "status": "avviker",
+      "avvikelser": [
+        "AV-17"
+      ],
+      "svarsform": [
+        "rotuttryck",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 5, uppgift 10, sista formeln"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor med Lagranges metod."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Lagrange för $x + 3y$ på ellipsen $x^2 + 3xy + 4y^2 = 4$: $\\lambda$ elimineras ur $1 = \\lambda(2x + 3y)$ och $3 = \\lambda(3x + 8y)$, vilket ger $y = -3x$, och insättning i bivillkoret. En kurva utan inre del; lättare än maj u1 och aug u2, där både inre och rand ska undersökas.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

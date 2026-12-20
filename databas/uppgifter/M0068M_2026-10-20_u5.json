@@ -1,0 +1,237 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_2026-10-20_u5",
+  "kategori": "stromberg",
+  "tillfalle": "M0068M_2026-10-20",
+  "kurs": "M0068M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Två fält: konservativa? Potential och kurvintegral längs linjestycke",
+  "kort": "Två fält: konservativa? potential, kurvintegral längs linjestycke",
+  "uppgift": {
+    "text_md": "<!-- s. 2 -->\nBetrakta vektorfälten\n\n$$\n\\mathbf{F}(x, y) = \\begin{bmatrix} x\\sin y + y \\\\ x^2 + \\cos(y^3) \\end{bmatrix}\n$$\n\noch\n\n$$\n\\mathbf{G}(x, y, z) = \\begin{bmatrix} z\\cos(xz) \\\\ 2y \\\\ x\\cos(xz) \\end{bmatrix}\n$$\n\n**a)** Är $\\mathbf{F}: \\mathbb{R}^2 \\to \\mathbb{R}^2$ ett konservativt vektorfält? Ange i så fall en potential.\n\n**b)** Är $\\mathbf{G}: \\mathbb{R}^3 \\to \\mathbb{R}^3$ ett konservativt vektorfält? Ange i så fall en potential.\n\n**c)** Beräkna kurvintegralen\n\n$$\n\\int_\\gamma \\mathbf{G} \\cdot d\\mathbf{r}\n$$\n\ndär $\\gamma$ är det räta linjestycket från punkten $(1, -1, 3)$ till $(0, 2, 4)$.",
+    "ingress_md": "<!-- s. 2 -->\nBetrakta vektorfälten\n\n$$\n\\mathbf{F}(x, y) = \\begin{bmatrix} x\\sin y + y \\\\ x^2 + \\cos(y^3) \\end{bmatrix}\n$$\n\noch\n\n$$\n\\mathbf{G}(x, y, z) = \\begin{bmatrix} z\\cos(xz) \\\\ 2y \\\\ x\\cos(xz) \\end{bmatrix}\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "**a)** ",
+        "text_md": "Är $\\mathbf{F}: \\mathbb{R}^2 \\to \\mathbb{R}^2$ ett konservativt vektorfält? Ange i så fall en potential.\n",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "**b)** ",
+        "text_md": "Är $\\mathbf{G}: \\mathbb{R}^3 \\to \\mathbb{R}^3$ ett konservativt vektorfält? Ange i så fall en potential.\n",
+        "poang": null
+      },
+      {
+        "del": "c",
+        "markor": "**c)** ",
+        "text_md": "Beräkna kurvintegralen\n\n$$\n\\int_\\gamma \\mathbf{G} \\cdot d\\mathbf{r}\n$$\n\ndär $\\gamma$ är det räta linjestycket från punkten $(1, -1, 3)$ till $(0, 2, 4)$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "M0068M_tenta-1",
+        "sidor": "2"
+      },
+      {
+        "dokument": "M0055M_okt_26",
+        "sidor": "3–4"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Officiell lösning (maskinskriven)",
+    "text_md": "<!-- s. 9 -->\n**Sammanfattning av problem 5:** Vi ska avgöra om vektorfälten\n\n$$\n\\mathbf{F}(x, y) = \\begin{pmatrix} x\\sin(y) + y \\\\ x^2 + \\cos(y^3) \\end{pmatrix}, \\qquad \\mathbf{G}(x, y, z) = \\begin{pmatrix} z\\cos(xz) \\\\ 2y \\\\ x\\cos(xz) \\end{pmatrix}\n$$\n\när konservativa och i så fall bestämma potentialer. Dessutom ska vi beräkna kurvintegralen av $\\mathbf{G}$ längs det räta linjestycket från $(1, -1, 3)$ till $(0, 2, 4)$.\n\n**(a)** För ett konservativt fält med kontinuerliga partiella derivator måste\n\n$$\n\\frac{\\partial F_1}{\\partial y} = \\frac{\\partial F_2}{\\partial x}\n$$\n\ngälla på hela definitionsområdet. Här är\n\n$$\n\\frac{\\partial F_1}{\\partial y}(x, y) = x\\cos(y) + 1, \\qquad \\frac{\\partial F_2}{\\partial x}(x, y) = 2x.\n$$\n\nDessa är inte lika överallt. Till exempel är värdena i $(0, 0)$ lika med $1$ respektive $0$. Det nödvändiga villkoret är alltså inte uppfyllt.\n\n> **Svar:** $\\mathbf{F}$ är inte konservativt.\n\n<!-- s. 10 -->\n**(b)** Vi söker en potential $\\varphi$ genom att lösa\n\n$$\n\\nabla\\varphi = \\mathbf{G} \\iff \\begin{cases} \\frac{\\partial\\varphi}{\\partial x}(x, y, z) = z\\cos(xz), \\\\[1mm] \\frac{\\partial\\varphi}{\\partial y}(x, y, z) = 2y, \\\\[1mm] \\frac{\\partial\\varphi}{\\partial z}(x, y, z) = x\\cos(xz). \\end{cases}\n$$\n\nDen andra ekvationen är enklast att integrera. Den ger\n\n$$\n\\varphi(x, y, z) = y^2 + C(x, z).\n$$\n\nJämförelse med den första ekvationen ger\n\n$$\n\\frac{\\partial C}{\\partial x}(x, z) = z\\cos(xz).\n$$\n\nEftersom $\\frac{\\partial}{\\partial x}\\sin(xz) = z\\cos(xz)$ kan vi skriva\n\n$$\nC(x, z) = \\sin(xz) + D(z), \\qquad \\varphi(x, y, z) = y^2 + \\sin(xz) + D(z).\n$$\n\nDerivering med avseende på $z$ och jämförelse med den tredje ekvationen ger\n\n$$\nx\\cos(xz) + D'(z) = x\\cos(xz), \\qquad D'(z) = 0.\n$$\n\nAlltså är $D(z) = C_0$, där $C_0$ är en konstant. Vi har därmed en potential på hela $\\mathbb{R}^3$, vilket visar att $\\mathbf{G}$ är konservativt. Vi kan också kontrollera detta direkt:\n\n$$\n\\nabla\\left( y^2 + \\sin(xz) + C_0 \\right) = \\begin{pmatrix} z\\cos(xz) \\\\ 2y \\\\ x\\cos(xz) \\end{pmatrix} = \\mathbf{G}(x, y, z).\n$$\n\n> **Svar:** $\\mathbf{G}$ är konservativt med potential $\\varphi(x, y, z) = y^2 + \\sin(xz) + C_0$, $C_0 \\in \\mathbb{R}$.\n\n**(c)** Eftersom $\\mathbf{G} = \\nabla\\varphi$ behöver vi inte parametrisera linjestycket. Kurvintegralen är potentialens värde i slutpunkten minus dess värde i startpunkten. Vi väljer $C_0 = 0$ och får\n\n$$\n\\begin{aligned}\n\\int_\\gamma \\mathbf{G} \\cdot d\\mathbf{r} &= \\varphi(0, 2, 4) - \\varphi(1, -1, 3) \\\\\n&= 2^2 + \\sin(0 \\cdot 4) - \\left( (-1)^2 + \\sin(1 \\cdot 3) \\right) \\\\\n&= 4 - (1 + \\sin(3)) = 3 - \\sin(3).\n\\end{aligned}\n$$\n\n> **Svar:** $\\displaystyle\\int_\\gamma \\mathbf{G} \\cdot d\\mathbf{r} = 3 - \\sin(3)$.",
+    "kallor": [
+      {
+        "dokument": "M0068M_tentamen_2026-10-20_losningsforslag",
+        "sidor": "9–10"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\mathbf{F}$ är inte konservativt.",
+      "korrekt_md": "Nej. $\\dfrac{\\partial F_1}{\\partial y} = x\\cos y + 1$ och $\\dfrac{\\partial F_2}{\\partial x} = 2x$ är inte lika (till exempel i origo), så $\\mathbf{F}$ är inte konservativt.",
+      "maskinlasbart": "False",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej"
+      ],
+      "plats_i_losning": "s. 9, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\mathbf{G}$ är konservativt med potential $\\varphi(x, y, z) = y^2 + \\sin(xz) + C_0$, $C_0 \\in \\mathbb{R}$.",
+      "korrekt_md": "Ja, $\\mathbf{G}$ är konservativt med potentialen $\\varphi(x, y, z) = y^2 + \\sin(xz)$ (plus en godtycklig konstant).",
+      "maskinlasbart": "y**2 + sin(x*z)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "ja-nej",
+        "uttryck-trig"
+      ],
+      "plats_i_losning": "s. 10, Svar under (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\displaystyle\\int_\\gamma \\mathbf{G} \\cdot d\\mathbf{r} = 3 - \\sin(3)$",
+      "korrekt_md": "$3 - \\sin 3$",
+      "maskinlasbart": "3 - sin(3)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-trig"
+      ],
+      "plats_i_losning": "s. 10, sista raden (Svar)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_2026-10-20_u5.py",
+    "metod_md": "Skript: `verifiering/M0068M_2026-10-20_u5.py`.\n\n$\\nabla \\times \\mathbf G = \\mathbf 0$. (c) räknas direkt längs linjestycket, utan potential, och ger $2.85888 = 3 - \\sin 3$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "konservativt-falt-potential",
+      "kurvintegral"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "potential-ger-slutpunkt-minus-startpunkt"
+    ],
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Villkor för konservativt fält och bestämning av potential."
+      },
+      {
+        "id": "16.4",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Kurvintegral av ett vektorfält, beräknad med potentialen (slutpunkt minus startpunkt)."
+      }
+    ],
+    "kapitel_kursverktyget": [
+      "16.2",
+      "16.4"
+    ]
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "stromberg",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "medel",
+      "not": "trolig"
+    }
+  },
+  "bok": {
+    "adams_md": "16.2, 16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Avgör om två fält är konservativa. Bestäm en potential och beräkna en kurvintegral.\n- **Knep:** `potential-ger-slutpunkt-minus-startpunkt`: med $\\varphi = y^2 + \\sin(xz)$ behövs ingen parametrisering av linjestycket.\n- **Konstruktion:** $\\mathbf F$ är ett \"nästan\"-fält ($x\\sin y + y$ mot $x^2 + \\cos(y^3)$), med kontroll i en punkt. $\\mathbf G$ är konservativt med en trigonometrisk potential. Ändpunkterna ger $\\sin(0) = 0$, och svaret blir $3 - \\sin 3$.\n\n- **Adams:** 16.2, 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "typ": "samma-mall",
+        "not_md": "(a) konservativt? + (b)/(c) kurvintegral: Ett fält som \"nästan\" är konservativt och ett som är det. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom Strömbergs M0068M-tentor (maj, aug, okt 2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 1 av 18 (lättast = 1), kriteriesumma 3/10. Standarduppgift om konservativa fält. (a) prövar villkoret $F_{1,y} = F_{2,x}$, (b) tar fram en potential steg för steg, och (c) ges direkt av potentialen i ändpunkterna, så ingen parametrisering behövs. Inga fällor utöver att välja potentialvägen.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2,
+      "c": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\mathbf{F}$ är inte konservativt; (b) $\\mathbf{G}$ konservativt, $\\varphi = y^2 + \\sin(xz) + C_0$; (c) $\\int_\\gamma \\mathbf{G} \\cdot d\\mathbf{r} = 3 - \\sin(3)$",
+    "svar_omraknat": "(a) ej konservativt; (b) φ = y² + sin(xz); (c) 3 - sin 3",
+    "svarsform": "uttryck med sin",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_2026-10-20_u5.md",
+        "sha256": "b20dee29de09a0986386116bca80f09c1b9e8267816f2a2cfd1588b1b4145a68"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tenta-1.md",
+        "sha256": "c789f9a4dd7cdf5bb76b8b0a3d3b434b2cc8188fa54e74ab7ffb31e25d84f331"
+      },
+      {
+        "fil": "tentor optimerade/M0055M_okt_26.md",
+        "sha256": "a1780d4f8101939b1dc4488093f4a1c4c9aac68d75e996ccbc4b56d25dfe89c2"
+      },
+      {
+        "fil": "tentor optimerade/M0068M_tentamen_2026-10-20_losningsforslag.md",
+        "sha256": "88b8cde85d7210a7d6c0688839c30a40d3588b162835e0ee91cc0280f5d76e7c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

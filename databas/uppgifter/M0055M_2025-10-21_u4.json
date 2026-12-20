@@ -1,0 +1,203 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-10-21_u4",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-10-21",
+  "kurs": "M0055M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Två itererade integraler, den ena kräver byte av integrationsordning",
+  "kort": "Dubbelintegral: direkt + byt integrationsordning",
+  "uppgift": {
+    "text_md": "<!-- s. 2 -->\nBeräkna integralen\n\n$$\n\\int_0^2 \\left( \\int_{x^2}^{4} f(x, y)\\, dy \\right) dx,\n$$\n\n- (a) om $f(x, y) = \\dfrac{e^x}{\\sqrt{y}}$,\n- (b) om $f(x, y) = xe^{y^2}$.\n*Tips: Kan man ändra på integrationsordningen?*",
+    "ingress_md": "<!-- s. 2 -->\nBeräkna integralen\n\n$$\n\\int_0^2 \\left( \\int_{x^2}^{4} f(x, y)\\, dy \\right) dx,\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "om $f(x, y) = \\dfrac{e^x}{\\sqrt{y}}$,",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "om $f(x, y) = xe^{y^2}$.\n*Tips: Kan man ändra på integrationsordningen?*",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**4.** (a) Utan att ändra på integrationsordningen\n\n$$\n\\int_0^2 \\left( \\int_{x^2}^{4} \\frac{e^x}{\\sqrt{y}}\\, dy \\right) dx = \\int_0^2 e^x\\Big[ 2\\sqrt{y} \\Big]_{y=x^2}^{4} dx = 2\\int_0^2 e^x(2 - x)\\, dx = 2(e^2 - 3).\n$$\n\n(b) Med ändring av integrationsordningen\n\n$$\n\\int_0^2 \\left( \\int_{x^2}^{4} xe^{y^2}\\, dy \\right) dx = \\int_0^4 \\left( \\int_0^{\\sqrt{y}} xe^{y^2}\\, dx \\right) dy = \\int_0^4 e^{y^2}\\left[ \\frac{x^2}{2} \\right]_{x=0}^{\\sqrt{y}} dy\n= \\frac{1}{2}\\int_0^4 ye^{y^2}\\, dy = \\frac{e^{16} - 1}{4}.\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$2(e^2 - 3)$",
+      "korrekt_md": "$2(e^2 - 3) = 2e^2 - 6$",
+      "maskinlasbart": "2*(exp(2) - 3)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 5, svar 4 (a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{e^{16} - 1}{4}$",
+      "korrekt_md": "$\\dfrac{e^{16} - 1}{4}$",
+      "maskinlasbart": "(exp(16) - 1)/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 5, svar 4 (b), sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-10-21_u4.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-10-21_u4.py`.\n\n(a) räknas symboliskt och (b) numeriskt, i den givna ordningen.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "byt-integrationsordning"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererade integraler; i (b) byts integrationsordningen."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2 Example 3 (s. 843): byte av integrationsordning för e^{y³}",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Samma område med två integrander: (a) direkt, (b) med byte av ordning.\n- **Knep:** `byt-integrationsordning` för $xe^{y^2}$ (\"*Tips:* Kan man ändra på integrationsordningen?\").\n- **Konstruktion:** svaret $(e^{16} - 1)/4$.\n\n- **Adams:** 15.2 Example 3 (s. 843): byte av integrationsordning för e^{y³}, alltså `liknande-ide`. Samma idé ($e^{y^2}$ i stället för $e^{y^3}$, med faktorn $x$ som behövs). Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-03-14_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS3a_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) räknas i given ordning ($\\int e^x(2 - x)\\,dx$, partiell integration). (b) saknar primitiv i given ordning; tipset säger att ordningen ska bytas, och de nya gränserna är $0 \\le x \\le \\sqrt y$. Samma idé som aug u3 (a), men med tips och enklare område.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $2(e^2 - 3)$; (b) $\\frac{e^{16} - 1}{4}$",
+    "svar_omraknat": "(a) 2(e² - 3); (b) (e¹⁶ - 1)/4",
+    "svarsform": "uttryck med e",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "4a",
+        "svar_md": "$2(e^2 - 3)$",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "4b",
+        "svar_md": "$\\frac{e^{16} - 1}{4}$",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-10-21_u4.md",
+        "sha256": "65130a7635e768c05c15ab20b43e78aea006683037aea9daba5053c5afabc3a5"
+      },
+      {
+        "fil": "tentor optimerade/tenta251021_svar.md",
+        "sha256": "5c4db9be44276b9dbdfbcf6ebf70b0aa37f0f6f2affac87b507d0ccab7bed0eb"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

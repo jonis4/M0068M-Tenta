@@ -1,0 +1,310 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-03-12_u4",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-03-12",
+  "kurs": "M0055M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Area och dubbelintegral med byte av integrationsordning",
+  "kort": "Area + dubbelintegral av $e^{y^3}$ (integrera x först)",
+  "uppgift": {
+    "text_md": "<!-- s. 3 -->\nLåt $D$ beteckna det område i $\\mathbb{R}^2$ som definieras av\n\n$$\nD:\\ \\frac{\\sqrt{x}}{2} \\le y \\le 1,\\ x \\ge 0.\n$$\n\n- (a) Skissa området $D$ i $xy$-planet och beräkna arean av $D$. (2 p)\n- (b) Beräkna integralen\n$$\n\\iint_D e^{y^3}\\, dA.\n$$\n*Tips:* Integrera $x$ först, sedan $y$. (3 p)",
+    "ingress_md": "<!-- s. 3 -->\nLåt $D$ beteckna det område i $\\mathbb{R}^2$ som definieras av\n\n$$\nD:\\ \\frac{\\sqrt{x}}{2} \\le y \\le 1,\\ x \\ge 0.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Skissa området $D$ i $xy$-planet och beräkna arean av $D$. (2 p)",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna integralen\n$$\n\\iint_D e^{y^3}\\, dA.\n$$\n*Tips:* Integrera $x$ först, sedan $y$. (3 p)",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Området $D$ (skrafferat) mellan kurvan $y = \\frac{\\sqrt{x}}{2}$ (underifrån), linjen $y = 1$ (ovanifrån) och $y$-axeln; kurvan når $y = 1$ i punkten $(4, 1)$.",
+      "beskrivning_md": "Området $D$ (skrafferat) mellan kurvan $y = \\frac{\\sqrt{x}}{2}$ (underifrån), linjen $y = 1$ (ovanifrån) och $y$-axeln; kurvan når $y = 1$ i punkten $(4, 1)$.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              4.5
+            ],
+            "y": [
+              0,
+              1.3
+            ]
+          },
+          "skalstreck": "Skalstreck på x-axeln; 4 utskrivet. 1 på y-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan y = √x/2 från origo till (4, 1).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = \\frac{\\sqrt{x}}{2}$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjen y = 1.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = 1$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Området D mellan kurvan, linjen och y-axeln.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "skrafferat",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Skärningspunkten (4, 1).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "prick",
+            "orientering": null,
+            "koordinater": [
+              4,
+              1
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "D",
+            "placering": "ovanför området"
+          },
+          {
+            "text": "y = √x/2",
+            "placering": "vid kurvan, uppe till höger"
+          },
+          {
+            "text": "y = 1",
+            "placering": "vid linjen"
+          },
+          {
+            "text": "(4,1)",
+            "placering": "vid skärningspunkten"
+          },
+          {
+            "text": "1",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "4",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferat område mellan en växande kurva och en vågrät linje"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta260312_losn.pdf, sidan som bild (110 dpi, detaljer 300 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta260312_losn",
+        "sidor": "8"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 8 -->\n**(a)**\n\n> **[Handritad figur]** Området $D$ (skrafferat) mellan kurvan $y = \\frac{\\sqrt{x}}{2}$ (underifrån), linjen $y = 1$ (ovanifrån) och $y$-axeln; kurvan når $y = 1$ i punkten $(4, 1)$.\n\n$$\nD:\\ \\begin{cases} 0 \\le x \\le 4 \\\\ \\frac{\\sqrt{x}}{2} \\le y \\le 1 \\end{cases} \\iff \\begin{cases} 0 \\le y \\le 1 \\\\ 0 \\le x \\le 4y^2 \\end{cases}\n$$\n\nArean av $D$ ges av\n\n$$\n|D| = \\iint_D dA = \\int_0^4\\int_{\\sqrt{x}/2}^{1} dy\\, dx = \\int_0^4 \\left( 1 - \\frac{\\sqrt{x}}{2} \\right) dx = \\left[ x - \\frac{x^{3/2}}{3} \\right]_{x=0}^{4} = 4 - \\frac{8}{3} = \\underline{\\frac{4}{3}} \\text{ a.e.}\n$$\n\nAlternativt:\n\n$$\n|D| = \\iint_D dA = \\int_0^1\\int_0^{4y^2} dx\\, dy = \\int_0^1 4y^2\\, dy = \\left[ \\frac{4y^3}{3} \\right]_{y=0}^{1} = \\underline{\\frac{4}{3}} \\text{ a.e.}\n$$\n\n**(b)** Enligt ledningen bör $x$ integreras först. Således\n\n$$\n\\iint_D e^{y^3}\\, dA = \\int_0^1\\int_0^{4y^2} e^{y^3}\\, dx\\, dy = \\int_0^1 e^{y^3} \\cdot 4y^2\\, dy \\quad \\left[ \\begin{array}{l} u = y^3 \\\\ du = 3y^2\\, dy \\end{array} \\right]\n= 4\\int_{u=0}^{1} e^u \\cdot \\frac{1}{3}\\, du = \\frac{4}{3}\\Big[ e^u \\Big]_{u=0}^{1} = \\frac{4}{3}(e^1 - e^0) = \\underline{\\underline{\\frac{4(e - 1)}{3}}}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "8"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\underline{\\frac{4}{3}} \\text{ a.e.}$",
+      "korrekt_md": "Arean är $\\dfrac{4}{3}$ a.e. Området begränsas av $y = \\sqrt{x}/2$, $y = 1$ och $y$-axeln ($0 \\le x \\le 4$).",
+      "maskinlasbart": "4/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 8, under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{\\underline{\\frac{4(e - 1)}{3}}}$",
+      "korrekt_md": "$\\dfrac{4(e - 1)}{3}$",
+      "maskinlasbart": "4*(E - 1)/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": "s. 8, sista raden under (b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-03-12_u4.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-03-12_u4.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nsympy ger arean $4/3$ och integralen $\\frac{4e}{3} - \\frac43$. En numerisk kontroll i den **givna** ordningen ($y$ inre, där elementär primitiv saknas) ger $2.2910424379 = \\frac{4(e - 1)}{3}$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "byt-integrationsordning"
+    ],
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererade dubbelintegraler; området beskrivs i båda ordningarna och x integreras först i (b)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2 Example 3 (s. 843)",
+    "koppling": "modifierad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Area och dubbelintegral där integrationsordningen måste väljas rätt, alltså `dubbelintegral`.\n- **Knep:** `byt-integrationsordning`: $e^{y^3}$ saknar elementär primitiv i $y$. Med $x$ först uppstår faktorn $4y^2$, och substitutionen $u = y^3$ fungerar.\n- **Konstruktion:** Gränsen $y = \\sqrt{x}/2 \\iff x = 4y^2$ ger exakt faktorn $y^2$ som behövs. Tipset står i uppgiften: \"*Tips:* Integrera $x$ först, sedan $y$.\"\n\n- **Adams:** 15.2 Example 3 (s. 843), alltså `modifierad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-03-14_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-10-21_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS3a_u4",
+        "typ": "samma-mall",
+        "not_md": "Byte av integrationsordning eftersom primitiv saknas (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) kräver att området skissas och att arean räknas. (b) $\\iint_D e^{y^3}\\,dA$ går bara med $x$ innerst ($0 \\le x \\le 4y^2$); tipset säger det, men den nya beskrivningen av området måste man ta fram själv. Samma idé som aug u3 (a), men med tips.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) Area = 4/3; (b) 4(e - 1)/3",
+    "svar_omraknat": "(a) 4/3; (b) 4(e - 1)/3",
+    "svarsform": "(a) rationellt; (b) uttryck med e",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "4a",
+        "svar_md": "Area $= \\frac43$",
+        "kalla": "tentor optimerade/tenta260312_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "4b",
+        "svar_md": "$\\frac{4(e-1)}{3}$",
+        "kalla": "tentor optimerade/tenta260312_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-03-12_u4.md",
+        "sha256": "a79b518303c45721a75f9266fe95899b7aa19bf699791ff7383687a1a1bac758"
+      },
+      {
+        "fil": "tentor optimerade/tenta260312_losn.md",
+        "sha256": "27289b217244ad5dbfe352714cbf47606846b5058cfed87daa2096d88fb71b99"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

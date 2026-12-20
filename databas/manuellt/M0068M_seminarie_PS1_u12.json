@@ -1,0 +1,62 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M problemseminarium 1, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Blandad andraderivata av $g(x, y) = f(2x + 3y, xy)$",
+  "kort": "Kedjeregeln: blandad andraderivata g_xy",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_1 + 6f_{11} + (2x + 3y)f_{12} + xy f_{22}$",
+      "korrekt_md": "$g_{xy} = f_2 + 6f_{11} + (2x + 3y)f_{12} + xy f_{22}$",
+      "maskinlasbart": null,
+      "status": "avviker",
+      "avvikelser": [
+        "AV-15"
+      ],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 3, uppgift 12, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln för en sammansatt funktion av två variabler."
+      },
+      {
+        "id": "13.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Blandad andraderivata; de blandade derivatorna f₁₂ och f₂₁ slås ihop."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. $g_{xy}$ för $g = f(2x + 3y, xy)$: först $g_x = 2f_1 + yf_2$ och sedan derivering med avseende på $y$, där $f_1$ och $f_2$ själva är sammansatta och produktregeln ger termen $f_2$. Fällorna är just produktregeln och de blandade derivatorna $f_{12} = f_{21}$. Svårare än maj u2, lättare än aug u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

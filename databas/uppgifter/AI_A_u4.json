@@ -1,0 +1,213 @@
+{
+  "schemaversion": 1,
+  "id": "AI_A_u4",
+  "kategori": "ai-genererad",
+  "tillfalle": "AI_A",
+  "kurs": "M0068M",
+  "nummer": 4,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Flödet genom en paraboloid (slut ytan, Gauss sats)",
+  "kort": "Flöde genom paraboloid med Gauss sats",
+  "uppgift": {
+    "text_md": "Låt $Y$ vara den del av paraboloiden $z = 4 - x^2 - y^2$ där $z \\ge 0$. Denna yta är orienterad med snett uppåtpekande normal (så att normalvektorns tredje komponent är positiv). Beräkna flödet av vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{bmatrix} x^3 + e^{yz} \\\\ y^3 + \\cos(xz) \\\\ 2 - z \\end{bmatrix}\n$$\n\ngenom $Y$. *Ledning:* Gauss sats kan underlätta beräkningen.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta_A",
+        "sidor": null,
+        "not": "### Uppgift 4 (5p)"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "ai-genererad",
+    "form": null,
+    "rubrik": "AI-lösningsförslag (inte officiellt)",
+    "text_md": "För att kunna använda Gauss sats sluter vi ytan med \"botten\" $B:\\ x^2 + y^2 \\le 4,\\ z = 0$.\n\nLåt $K:\\ 0 \\le z \\le 4 - x^2 - y^2$. Då är $\\partial K = Y \\cup B$, orienterad med utåtpekande normal $\\hat{\\mathbf{N}}$. På $Y$ pekar den utåtpekande normalen snett uppåt, alltså som i uppgiften. På $B$ pekar den nedåt.\n\nEnligt Gauss sats är\n\n$$\n\\underbrace{\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS}_{\\text{söks}} + \\iint_B \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\iiint_K \\operatorname{div}\\mathbf{F}\\, dV\n$$\n\noch därför är\n\n$$\n(\\ast) \\qquad \\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\underbrace{\\iiint_K \\operatorname{div}\\mathbf{F}\\, dV}_{(1)} - \\underbrace{\\iint_B \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS}_{(2)}\n$$\n\n**(1)** $e^{yz}$ beror inte på $x$ och $\\cos(xz)$ beror inte på $y$, så\n\n$$\n\\operatorname{div}\\mathbf{F} = 3x^2 + 3y^2 - 1.\n$$\n\nMed $E:\\ x^2 + y^2 \\le 2^2$:\n\n$$\n\\begin{aligned}\n\\iiint_K \\operatorname{div}\\mathbf{F}\\, dV &= \\iint_E \\left( \\int_{z=0}^{z=4 - x^2 - y^2} (3x^2 + 3y^2 - 1)\\, dz \\right) dx\\, dy \\\\\n&= \\iint_{\\substack{0 \\le r \\le 2 \\\\ 0 \\le \\theta \\le 2\\pi}} (3r^2 - 1)(4 - r^2)\\, r\\, dr\\, d\\theta\n= 2\\pi \\int_0^2 (13r^3 - 3r^5 - 4r)\\, dr \\\\\n&= 2\\pi \\left[ \\frac{13r^4}{4} - \\frac{r^6}{2} - 2r^2 \\right]_0^2 = 2\\pi(52 - 32 - 8) = 24\\pi\n\\end{aligned}\n$$\n\n**(2)** På $B$ är $z = 0$ och $\\hat{\\mathbf{N}} = \\begin{bmatrix} 0 \\\\ 0 \\\\ -1 \\end{bmatrix}$, så\n\n$$\n\\iint_B \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\iint_E -(2 - 0)\\, dA = -2 \\cdot \\pi \\cdot 2^2 = -8\\pi.\n$$\n\nTill sist är, enligt $(\\ast)$,\n\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = 24\\pi - (-8\\pi) = 32\\pi.\n$$",
+    "kallor": [
+      {
+        "dokument": "losning_A",
+        "sidor": null,
+        "not": "## Uppgift 4"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$24\\pi - (-8\\pi) = 32\\pi$",
+      "korrekt_md": "$32\\pi$",
+      "maskinlasbart": "32*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "Uppgift 4, sista raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/ai/kontroll_A.py",
+    "metod_md": "Kontrollskriptet för tenta A räknar flödet direkt som ytintegral över paraboloiden, numeriskt och utan Gauss sats. Det ger 32π (körning 2026-12-18).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "gauss-sats",
+      "flodesintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "sluta-ytan-gauss",
+      "div-dodar-fula-komponenter"
+    ],
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gauss sats; ytan sluts med bottenskivan."
+      },
+      {
+        "id": "15.5",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Volymintegralen itereras med z innerst."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Efter z-integrationen räknas resten i cylindriska koordinater över skivan (0 ≤ r ≤ 2); beslut F2 2026-12-19."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Flödet genom bottenskivan räknas direkt."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": "genererad 2026-12-18 i Strömbergs stil"
+    },
+    "losning": {
+      "person": "ai",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": null,
+    "koppling": null
+  },
+  "analys_md": null,
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u6, okt u4 (ledningen ordagrant)"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "typ": "ai-belagg",
+        "not_md": "Nämns i motiveringens kolumn 'Mall och belägg': maj u6, okt u4 (ledningen ordagrant)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Flöde genom paraboloiden $z = 4 - x^2 - y^2$ med Gauss sats, med ledning. Man sluter ytan med bottenskivan (flödet $-8\\pi$ med nedåtriktad normal) och integrerar $\\operatorname{div}\\mathbf F = 3x^2 + 3y^2 - 1$ polärt. Samma mall som okt u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": {
+    "genererad": "2026-12-18",
+    "modell": null,
+    "belagg": [
+      "M0068M_2026-05-29_u6",
+      "M0068M_2026-10-20_u4"
+    ],
+    "avvikande": false,
+    "mall_och_belagg_md": "maj u6, okt u4 (ledningen ordagrant)",
+    "knep_md": "`sluta-ytan-gauss`, `div-dodar-fula-komponenter`",
+    "motivering_md": null,
+    "andringar": [],
+    "kontrollskript": "verifiering/ai/kontroll_A.py",
+    "inte_riktig_tenta": true
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "AI-genererad övningsuppgift i Thomas Strömbergs stil. **Inte en riktig tentauppgift.**"
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": null,
+    "svar_omraknat": null,
+    "svarsform": null,
+    "verifiering": null,
+    "snabbsvar": [
+      {
+        "etikett": "4",
+        "svar_md": "Flödet genom $Y$ är $32\\pi$",
+        "kalla": "genererade-tentor/losning_A.md, snabbsvarstabellen"
+      }
+    ],
+    "motiveringens_svar_md": "$32\\pi$"
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "genererade-tentor/tenta_A.md",
+        "sha256": "7191a883fd5805bc5720a5223579bdf0389a7764b94d1d2dddd2462a6192cfdd"
+      },
+      {
+        "fil": "genererade-tentor/losning_A.md",
+        "sha256": "506aa2c35dfec5a337a1b53a0641077095ce1fda9749ad1e4600df63072c6909"
+      },
+      {
+        "fil": "genererade-tentor/motivering.md",
+        "sha256": "57096d04199b87fcb51287c3335a5d00dcc50311c24a261548701df790a5d644"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,196 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-10-23, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritiska punkter ur nivåkurvor och största/minsta värde på en skiva",
+  "kort": "Visa kritiska punkter + största/minsta värde på cirkelskiva",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "Insättning visar att $\\nabla f(3, 4) = \\nabla f(-3, -4) = \\mathbf{0}$.",
+      "korrekt_md": "Visat: med $f_x$ och $f_y$ enligt kvotregeln blir $\\nabla f(3, 4) = \\nabla f(-3, -4) = \\mathbf{0}$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 6, svar 3 a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "Alltså $f_{\\max} = \\frac{1}{2}$ och $f_{\\min} = -\\frac{1}{2}$.",
+      "korrekt_md": "Största värdet är $f(3, 4) = \\tfrac12$ och minsta värdet är $f(-3, -4) = -\\tfrac12$.",
+      "maskinlasbart": "[1/2, -1/2]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, svar 3 b), sista meningen"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Största och minsta värde på en sluten skiva: kritiska punkter och randen (parametriserad cirkel)."
+      },
+      {
+        "id": "14.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Kritiska punkter: gradienten är noll."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "nivakurvor",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": false,
+          "skalstreck": "Inga axlar eller skalstreck i plotten; färgskalan till höger har skalstrecken −0,4, −0,3, …, 0,4."
+        },
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Fylld konturplot med svarta nivåkurvor; färgen går från mörkblått (lägst) nere till vänster till mörkrött (högst) uppe till höger.",
+            "exakthet": "ungefarlig",
+            "stil": "färgskala blå–cyan–grön–gul–röd",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Maximipunkten, svart prick mitt i slutna nivåkurvor i det mörkröda området, uppe till höger.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart prick",
+            "orientering": null,
+            "koordinater": [
+              3,
+              4
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Minimipunkten, svart prick mitt i slutna nivåkurvor i det mörkblå området, nere till vänster.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart prick",
+            "orientering": null,
+            "koordinater": [
+              -3,
+              -4
+            ]
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Övriga nivåkurvor är bågar som går diagonalt (uppifrån vänster nedåt höger) mellan de två områdena.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta, tunna",
+            "orientering": null
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Färgskala till höger om plotten.",
+            "exakthet": "ungefarlig",
+            "stil": "stapel från mörkblått (nederst) till mörkrött (överst)",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "0.4",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0.3",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0.2",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0.1",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "0",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "-0.1",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "-0.2",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "-0.3",
+            "placering": "färgskalan"
+          },
+          {
+            "text": "-0.4",
+            "placering": "färgskalan"
+          }
+        ],
+        "syns_i_figuren": [
+          "konturplot med två markerade extrempunkter",
+          "färgskala med skalstreck −0,4 till 0,4"
+        ],
+        "harlett": [
+          "punkternas koordinater (ur uppgiften; mätning i bilden stämmer med ett utsnitt ungefär −10 ≤ x, y ≤ 10)",
+          "att färgskalans ändar ligger nära ±0,5 = f(±3, ±4)"
+        ],
+        "osakert": [
+          "Plottens exakta utsnitt går inte att läsa, eftersom axlarna saknas."
+        ],
+        "kontrollerad_mot": "tenta241023_svar.pdf s. 2, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Nivåkurvor till $f$ i en fylld konturplot (färgskala från blått, ungefär $-0{,}5$, till rött, ungefär $0{,}5$; skalstreck $-0{,}4$ till $0{,}4$). Två punkter är markerade: en uppe till höger i mitten av slutna nivåkurvor i det röda området (maximum) och en nere till vänster i mitten av slutna nivåkurvor i det blå området (minimum). Övriga nivåkurvor är bågar som går diagonalt mellan dem. Plotten saknar axlar."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) Visa genom insättning att två givna punkter är kritiska (kvotregeln). (b) Max/min på skivan $x^2 + y^2 \\le 100$: randen parametriseras och $f$ förenklas till $\\tfrac{2}{25}(3\\cos t + 4\\sin t)$, som jämförs med de inre värdena $\\pm\\tfrac12$. Samma mall som aug u2.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  }
+}

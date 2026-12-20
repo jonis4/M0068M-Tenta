@@ -1,0 +1,399 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-05-28_u7",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-05-28",
+  "kurs": "M0055M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Divergens och flöde genom en halvsfär (slut ytan, Gauss)",
+  "kort": "Divergens + flöde genom halvsfär med Gauss sats",
+  "uppgift": {
+    "text_md": "<!-- s. 5 -->\n> **[Figur]** Övre halvsfären (enhetssfär) med $x$-, $y$- och $z$-axlarna.\n\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = x^3\\,\\mathbf{i} + y^3\\sin z\\,\\mathbf{j} + 3y^2\\cos z\\,\\mathbf{k}.\n$$\n\n- (a) Beräkna divergensen av $\\mathbf{F}$. (1 p)\n- (b) Bestäm flödet av $\\mathbf{F}$ genom halvsfären\n$$\nY:\\ x^2 + y^2 + z^2 = 1,\\ z \\ge 0,\n$$\nom $Y$ är orienterad så att enhetsnormalen pekar bort från origo. (4 p)",
+    "ingress_md": "<!-- s. 5 -->\n> **[Figur]** Övre halvsfären (enhetssfär) med $x$-, $y$- och $z$-axlarna.\n\nLåt $\\mathbf{F}$ beteckna vektorfältet\n\n$$\n\\mathbf{F}(x, y, z) = x^3\\,\\mathbf{i} + y^3\\sin z\\,\\mathbf{j} + 3y^2\\cos z\\,\\mathbf{k}.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna divergensen av $\\mathbf{F}$. (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm flödet av $\\mathbf{F}$ genom halvsfären\n$$\nY:\\ x^2 + y^2 + z^2 = 1,\\ z \\ge 0,\n$$\nom $Y$ är orienterad så att enhetsnormalen pekar bort från origo. (4 p)",
+        "poang": 4
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Övre halvsfären (enhetssfär) med $x$-, $y$- och $z$-axlarna.",
+      "beskrivning_md": "3D-figur av den övre halvan av enhetssfären ($z \\ge 0$) i blått, med randcirkeln i $xy$-planet och axlarna $x$, $y$ och $z$ utritade (axlarna syns genom ytan).",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan, något ovanifrån; z uppåt."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Övre halvan av enhetssfären.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 = 1,\\ z \\ge 0$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Randcirkeln i xy-planet, sedd snett som en ellips; axlarna syns genom ytan.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå halvsfär på xy-planet",
+          "axlarna x, y, z"
+        ],
+        "harlett": [
+          "ytans ekvation (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250528_losn.pdf s. 5, sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250528_losn",
+        "sidor": "5"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Halvsfären $Y$ (normal $\\hat{N}$ utåt) $\\cup$ bottenskivan $B$ (normal $\\hat{N}$ nedåt) $=$ randen $\\partial H$ till halvklotet.",
+      "beskrivning_md": "Halvsfären $Y$ (normal $\\hat{N}$ utåt) $\\cup$ bottenskivan $B$ (normal $\\hat{N}$ nedåt) $=$ randen $\\partial H$ till halvklotet.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Skiss 1: halvsfären Y, skrafferad, med normalpilar N̂ utåt.",
+            "exakthet": "ungefarlig",
+            "stil": "blå skraffering, pilar",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 2: bottenskivan B, skrafferad, med en streckad båge ovanför och normalen N̂ nedåt.",
+            "exakthet": "ungefarlig",
+            "stil": "blå skraffering, pil nedåt",
+            "orientering": null
+          },
+          {
+            "slag": "kropp",
+            "beskrivning": "Skiss 3: halvklotet med hela randen ∂H skrafferad.",
+            "exakthet": "ungefarlig",
+            "stil": "blå skraffering",
+            "orientering": null
+          },
+          {
+            "slag": "text",
+            "beskrivning": "Skisserna är förbundna med tecknen ∪ och =.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "N̂",
+            "placering": "skiss 1, uppe till höger"
+          },
+          {
+            "text": "Y",
+            "placering": "skiss 1, nedanför"
+          },
+          {
+            "text": "∪",
+            "placering": "mellan skiss 1 och 2"
+          },
+          {
+            "text": "B",
+            "placering": "skiss 2, nedanför"
+          },
+          {
+            "text": "N̂",
+            "placering": "skiss 2, vid pilen nedåt"
+          },
+          {
+            "text": "=",
+            "placering": "mellan skiss 2 och 3"
+          },
+          {
+            "text": "∂H",
+            "placering": "skiss 3, till höger med pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "Y ∪ B = ∂H som tre små skisser"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250528_losn.pdf s. 11, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250528_losn",
+        "sidor": "11"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 11 -->\n**(a)**\n\n$$\n\\nabla \\cdot \\bar{F} = \\frac{\\partial}{\\partial x}(x^3) + \\frac{\\partial}{\\partial y}(y^3\\sin z) + \\frac{\\partial}{\\partial z}(3y^2\\cos z) = 3x^2 + 3y^2\\sin z + 3y^2(-\\sin z) = \\underline{3x^2}\n$$\n\n**(b)** Vi använder Gauss sats, men halvsfären är inte sluten, så vi sluter till den med en plan cirkulär yta i planet $z = 0$.\n\n> **[Handritad figur]** Halvsfären $Y$ (normal $\\hat{N}$ utåt) $\\cup$ bottenskivan $B$ (normal $\\hat{N}$ nedåt) $=$ randen $\\partial H$ till halvklotet.\n\n$Y \\cup B$ utgör då randen till halvklotet $H:\\ x^2 + y^2 + z^2 \\le 1$, $z \\ge 0$.\n\nEnligt Gauss sats gäller då\n\n$$\n\\underbrace{\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS}_{= I_1} + \\underbrace{\\iint_B \\bar{F} \\cdot \\hat{N}\\, dS}_{= I_2} = \\iint_{\\partial H} \\bar{F} \\cdot \\hat{N}\\, dS = \\underbrace{\\iiint_H (\\nabla \\cdot \\bar{F})\\, dV}_{= I_3},\n$$\n\ndär\n\n$$\n\\begin{aligned}\nI_3 &= \\iiint_H 3x^2\\, dV = 3\\iiint_H x^2\\, dV = 3 \\cdot \\frac{1}{2}\\iiint_{x^2 + y^2 + z^2 \\le 1} x^2\\, dV \\\\\n&= \\frac{1}{2} \\cdot \\iiint_{x^2 + y^2 + z^2 \\le 1} (x^2 + y^2 + z^2)\\, dV = \\frac{1}{2}\\int_0^{2\\pi}\\int_0^{\\pi}\\int_0^1 R^2 \\cdot R^2\\sin\\phi\\, dR\\, d\\phi\\, d\\theta \\\\\n&= \\frac{1}{2} \\cdot 4\\pi\\left[ \\frac{R^5}{5} \\right]_{R=0}^{1} = \\underline{\\frac{2\\pi}{5}}\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\nI_2 &= \\iint_B \\begin{pmatrix} x^3 \\\\ y^3\\sin 0 \\\\ 3y^2\\cos 0 \\end{pmatrix} \\cdot \\begin{pmatrix} 0 \\\\ 0 \\\\ -1 \\end{pmatrix} dx\\, dy = \\iint_{x^2 + y^2 \\le 1} (-3y^2)\\, dx\\, dy \\\\\n&= -3 \\cdot \\frac{1}{2}\\iint_{x^2 + y^2 \\le 1} (x^2 + y^2)\\, dx\\, dy = -\\frac{3}{2}\\int_0^{2\\pi}\\int_0^1 r^2 \\cdot r\\, dr\\, d\\theta \\\\\n&= -\\frac{3}{2} \\cdot 2\\pi \\cdot \\frac{1}{4} = \\underline{-\\frac{3\\pi}{4}}\n\\end{aligned}\n$$\n\n> **Svar:** $I_1 = I_3 - I_2 = \\dfrac{2\\pi}{5} - \\left( -\\dfrac{3\\pi}{4} \\right) = \\underline{\\dfrac{23\\pi}{20}}$",
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "11"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\underline{3x^2}$",
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = 3x^2$",
+      "maskinlasbart": "3*x**2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 11, (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$I_1 = I_3 - I_2 = \\dfrac{2\\pi}{5} - \\left( -\\dfrac{3\\pi}{4} \\right) = \\underline{\\dfrac{23\\pi}{20}}$",
+      "korrekt_md": "$\\dfrac{23\\pi}{20}$",
+      "maskinlasbart": "23*pi/20",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 11, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-05-28_u7.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-05-28_u7.py`.\n\nDirekt numerisk ytintegral över halvsfären, utan Gauss sats.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "flodesintegral",
+      "gauss-sats",
+      "sfariska-koordinater"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "sluta-ytan-gauss",
+      "symmetri-tre-integraler"
+    ],
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Gauss sats för halvklotet; ytan sluts med bottenskivan."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Divergensen räknas uttryckligen."
+      },
+      {
+        "id": "15.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Volymintegralen räknas i sfäriska koordinater."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Flödet genom bottenskivan räknas direkt."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Integralen över bottenskivan räknas i polära koordinater."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "15.6, 16.6, 17.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Divergens och flöde genom en halvsfär.\n- **Knep:** `sluta-ytan-gauss`. `symmetri-tre-integraler`: $3\\iiint x^2 = \\iiint R^2$, och $\\iint y^2 = \\frac12\\iint r^2$.\n- **Konstruktion:** termerna $3y^2\\sin z$ tar ut varandra i divergensen, som blir $3x^2$. Svaret är $23\\pi/20$.\n\n- **Adams:** 15.6, 16.6, 17.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-03-13_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-01-13_u7",
+        "typ": "samma-mall",
+        "not_md": "Divergens + flöde genom öppen yta, sluten med lock (sista uppgiften) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 69.4,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 2,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 6/10. Divergensen $3x^2$ och flöde genom halvsfären med Gauss sats, utan ledning i uppgiften. $\\iiint_H 3x^2\\,dV$ kräver symmetri ($x^2 \\to \\frac13 R^2$) och sfäriska koordinater, och bottenskivan med nedåtriktad normal ger $-\\frac{3\\pi}{4}$. Fler och tyngre integraler än okt u4; ungefär som maj u6.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 4
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\nabla \\cdot \\mathbf{F} = 3x^2$; (b) Flöde $= \\frac{23\\pi}{20}$",
+    "svar_omraknat": "(a) 3x²; (b) 23π/20",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "7a",
+        "svar_md": "$\\nabla \\cdot \\mathbf{F} = 3x^2$",
+        "kalla": "tentor optimerade/tenta250528_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7b",
+        "svar_md": "Flöde $= \\frac{23\\pi}{20}$",
+        "kalla": "tentor optimerade/tenta250528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-05-28_u7.md",
+        "sha256": "a3f63e081d2afb5efc86ad497be061790588c67b4854f0dbd1fbb72f95caa609"
+      },
+      {
+        "fil": "tentor optimerade/tenta250528_losn.md",
+        "sha256": "37787102482f8fe36b86b4780b0f78af2f8ca491b9ae4a91b9fd3d4a4d59580d"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

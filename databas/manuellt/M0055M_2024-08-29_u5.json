@@ -1,0 +1,125 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-08-29, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Volym under ett lutande plan ovanför ett parabelområde",
+  "kort": "Volym: hitta gränserna för x och y",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$2 \\cdot \\frac{15 - 10 + 3}{30} = \\underline{\\frac{8}{15}} \\text{ v.e.}$",
+      "korrekt_md": "$\\dfrac{8}{15}$ v.e.",
+      "maskinlasbart": "8/15",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 8, sista raden under 5"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Volymen som trippelintegral; gränserna y ≤ 1 och −1 ≤ x ≤ 1 följer ur olikheterna."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "(−1, 1) och (1, 1) utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Parabeln y = x².",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = x^2$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Linjen y = 1.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = 1$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Området D mellan parabeln och linjen, skrafferat.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "ekvation_md": "$-1 \\le x \\le 1,\\ x^2 \\le y \\le 1$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(-1,1)",
+            "placering": "vid vänstra skärningspunkten"
+          },
+          {
+            "text": "(1,1)",
+            "placering": "vid högra skärningspunkten"
+          },
+          {
+            "text": "y = x²",
+            "placering": "ovanför, till höger"
+          },
+          {
+            "text": "y = 1",
+            "placering": "till höger om linjen"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferat område mellan parabeln och linjen y = 1"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Axlarna syns inte tydligt i 75 dpi."
+        ],
+        "kontrollerad_mot": "tenta240829_losn.pdf s. 8, sidan som bild (75 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Volym där gränserna för $x$ och $y$ måste härledas: $0 \\le z \\le 1 - y$ ger $y \\le 1$ och därmed $-1 \\le x \\le 1$. Sedan en polynomintegral. Fällan är att missa att $y \\le 1$ följer av $z$-gränserna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

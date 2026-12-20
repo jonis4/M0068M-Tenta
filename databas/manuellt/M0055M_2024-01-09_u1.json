@@ -1,0 +1,91 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-01-09, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Gradient, riktningsderivata och en riktning där två riktningsderivator är noll",
+  "kort": "Gradient + riktningsderivata + riktning vinkelrät mot två gradienter",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$3\\,\\hat{\\imath} + 0\\,\\hat{\\jmath} + 12\\,\\hat{k}$",
+      "korrekt_md": "$\\nabla f(P) = (3, 0, 12)$",
+      "maskinlasbart": "[3, 0, 12]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 7, under a), understruket"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{42}{\\sqrt{14}}$",
+      "korrekt_md": "$\\dfrac{42}{\\sqrt{14}} = 3\\sqrt{14}$",
+      "maskinlasbart": "3*sqrt(14)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rotuttryck"
+      ],
+      "plats_i_losning": "s. 7, under b), understruket"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\bar{v} = t\\begin{pmatrix} 4 \\\\ 5 \\\\ -1 \\end{pmatrix}$ ($t \\in \\mathbb{R}$), t ex $\\bar{v} = 4\\hat{\\imath} + 5\\hat{\\jmath} - \\hat{k}$.",
+      "korrekt_md": "$\\mathbf{v} = t(4, 5, -1)$ med $t \\ne 0$, till exempel $\\mathbf{v} = (4, 5, -1)$.",
+      "maskinlasbart": "[4, 5, -1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 7, sista raden (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradient och riktningsderivata; en riktning vinkelrät mot båda gradienterna fås med kryssprodukt."
+      }
+    ]
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Svaret på (c) skriver $t \\in \\mathbb{R}$, men uppgiften kräver $\\mathbf{v} \\ne \\mathbf{0}$, alltså $t \\ne 0$. Snabbsvarstabellen skriver $t \\ne 0$. Facit (`korrekt_md`) skriver $t \\ne 0$; det officiella svaret står kvar ordagrant."
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Tre korta delar à 1 p: gradient, riktningsderivata (riktningen måste normeras) och en riktning vinkelrät mot två gradienter, som fås med kryssprodukt. Insikten i (c) är den enda tröskeln; räkningen är minimal. Lättare än riktningsderivatadelen plus kritiska punkter i maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 2
+    }
+  }
+}

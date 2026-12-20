@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 2-exempel, tas över i fas 4). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritiska punkter till $x + y + 4/(xy^2)$",
+  "kort": "Bestäm och klassificera kritiska punkter",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Funktionen har två k.p. $(1, 2)$ lok. min. och $(-1, -2)$ lok. max.",
+      "korrekt_md": "$(1, 2)$ är en lokal minimipunkt och $(-1, -2)$ en lokal maximipunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 6, svar 2"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter bestäms och klassificeras med andraderivatorna."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Kritiska punkter till $x + y + 4/(xy^2)$: systemet $x^2y^2 = 4$, $xy^3 = 8$ måste kombineras (ger $y = 2x$), och klassificeringen görs med en hessian av rationella uttryck; den ena punkten är max, den andra min. Lite krångligare ekvationssystem än maj u2 (b).",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

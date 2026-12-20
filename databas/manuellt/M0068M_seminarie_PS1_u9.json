@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M problemseminarium 1, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Gradienten ur två riktningsderivator",
+  "kort": "Bestäm gradienten ur två riktningsderivator",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Alltså $\\nabla f(a, b) = 7\\,\\mathbf{i} - \\mathbf{j}$.",
+      "korrekt_md": "$\\nabla f(a, b) = (7, -1)$",
+      "maskinlasbart": "[7, -1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 2, uppgift 9, sista meningen"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Riktningsderivatan är gradienten skalärt med enhetsvektorn; två riktningar ger ett linjärt ekvationssystem."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. Omvänt problem: ur $D_{\\mathbf u} f = 3\\sqrt2$ och $D_{\\mathbf v} f = 5$ ställs ett linjärt $2\\times2$-system upp för $\\nabla f(a, b)$. Insikten är att $D_{\\mathbf u} f = \\nabla f \\cdot \\mathbf u$ ger två ekvationer; ovanligt upplägg men liten räkning. Ungefär som maj u2, lättare än aug u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

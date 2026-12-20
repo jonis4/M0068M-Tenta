@@ -1,0 +1,331 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-05-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Volymen av ett tält med liksidiga triangulära tvärsnitt",
+  "kort": "Area av liksidig triangel + volym genom skivning",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\underline{\\frac{\\sqrt{3}L^2}{4}}$",
+      "korrekt_md": "$A = \\dfrac{\\sqrt3}{4}L^2$",
+      "maskinlasbart": "sqrt(3)*L**2/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck"
+      ],
+      "plats_i_losning": "s. 9, (a), understruket"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$L(x) = 2\\sqrt{a^2 - x^2}.$",
+      "korrekt_md": "$L(x) = 2\\sqrt{a^2 - x^2}$ för $-a \\le x \\le a$",
+      "maskinlasbart": "2*sqrt(a**2 - x**2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck"
+      ],
+      "plats_i_losning": "s. 9, (b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\underline{\\frac{4\\sqrt{3}a^3}{3}}$",
+      "korrekt_md": "$V = \\dfrac{4\\sqrt3}{3}a^3$",
+      "maskinlasbart": "4*sqrt(3)*a**3/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck"
+      ],
+      "plats_i_losning": "s. 10, c), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Volymen genom skivning i x-led: tvärsnittsarean (a, b) integreras (c)."
+      }
+    ]
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "I den handritade skissen till (b) (s. 9) står toppen på den största triangeln (vid $x = 0$, bas från $-a$ till $a$) som $(0, \\frac{\\sqrt3 a}{2})$. Med sidan $2a$ är höjden $\\sqrt3\\,a$, så toppen bör vara $(0, \\sqrt3\\,a)$. Svaret påverkas inte: arean räknas med formeln från (a). Ej rättat i källan."
+    }
+  ],
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan; z uppåt, y åt höger, x snett mot betraktaren."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Tältet: många tunna, blå liksidiga trianglar i plan parallella med yz-planet, uppställda i x-led; störst i mitten och mindre mot kanterna.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, svarta kanter",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Den cirkulära basytans rand i xy-planet.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart, sedd snett som en ellips",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 = a^2$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "tältformad kropp av blå triangelskivor",
+          "cirkulär bas",
+          "axlarna x, y, z"
+        ],
+        "harlett": [
+          "att skivorna är liksidiga trianglar (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250528_losn.pdf s. 3, sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "3D-figur av tältet: många tunna blå liksidiga trianglar som står i plan parallella med $yz$-planet och är uppställda efter varandra i $x$-led. Den största triangeln står vid $x = 0$ och trianglarna blir mindre mot kanten av den cirkulära basytan $x^2 + y^2 \\le a^2$ i $xy$-planet. Axlarna $x$, $y$ och $z$ är utritade."
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Liksidig triangel med sidorna L.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Höjden h från toppen ned till basens mitt, med rätvinkelmarkering.",
+            "exakthet": "ungefarlig",
+            "stil": "blå, streckad",
+            "orientering": null
+          },
+          {
+            "slag": "pil",
+            "beskrivning": "Basens två halvor, var och en markerad med en dubbelpil.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "L",
+            "placering": "vid vänstra sidan"
+          },
+          {
+            "text": "L",
+            "placering": "vid högra sidan"
+          },
+          {
+            "text": "h",
+            "placering": "vid höjden"
+          },
+          {
+            "text": "L/2",
+            "placering": "under vänstra halvan av basen"
+          },
+          {
+            "text": "L/2",
+            "placering": "under högra halvan av basen"
+          }
+        ],
+        "syns_i_figuren": [
+          "liksidig triangel med höjd och halverad bas"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250528_losn.pdf s. 9, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l2",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "y",
+            "z",
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Ändpunkternas koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "stracka",
+            "beskrivning": "Skiss 1 (yz-planet): den största triangeln, med bas från −a till a.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 1: en mindre triangel T(x) inuti, skrafferad, med bas från (−√(a² − x²), 0) till (√(a² − x²), 0).",
+            "exakthet": "ungefarlig",
+            "stil": "blå skraffering",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Skiss 2 (xy-planet): basytans rand, cirkeln.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 = a^2$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Skiss 2: en lodrät korda vid ett positivt x, mellan (x, −√(a² − x²)) och (x, √(a² − x²)), kraftig.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå, kraftig",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "y",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "(0, √3a/2)",
+            "placering": "skiss 1, vid den största triangelns topp"
+          },
+          {
+            "text": "T(x)",
+            "placering": "skiss 1, pil mot den mindre triangeln"
+          },
+          {
+            "text": "−a",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "a",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "(−√(a²−x²), 0)",
+            "placering": "skiss 1, under"
+          },
+          {
+            "text": "(√(a²−x²), 0)",
+            "placering": "skiss 1, under"
+          },
+          {
+            "text": "y",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "x",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "(x, √(a²−x²))",
+            "placering": "skiss 2, överst"
+          },
+          {
+            "text": "x² + y² = a²",
+            "placering": "skiss 2, till höger"
+          },
+          {
+            "text": "T(x)",
+            "placering": "skiss 2, pil mot kordan"
+          },
+          {
+            "text": "(x, −√(a²−x²))",
+            "placering": "skiss 2, nederst"
+          }
+        ],
+        "syns_i_figuren": [
+          "två triangeltvärsnitt i yz-planet",
+          "cirkeln sedd uppifrån med kordan T(x)"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Etiketten (0, √3a/2) vid den största triangelns topp stämmer inte med en liksidig triangel med sidan 2a (toppen bör vara (0, √3 a)); se anmärkningen."
+        ],
+        "kontrollerad_mot": "tenta250528_losn.pdf s. 9, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. Tältet: arean av en liksidig triangel, sidan $L(x) = 2\\sqrt{a^2 - x^2}$ ur basytan och volymen som $\\int_{-a}^{a} \\frac{\\sqrt3}{4}L(x)^2\\,dx$. Deluppgifterna leder steg för steg och integralen är ett polynom. Ovanligare inramning, men lätt; ungefär som aug u1.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 2
+    }
+  }
+}

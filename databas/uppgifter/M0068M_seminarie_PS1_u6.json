@@ -1,0 +1,169 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS1_u6",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS1",
+  "kurs": "M0068M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "För vilket C är ett plan tangentplan till en sadelyta?",
+  "kort": "Bestäm konstanten så att planet tangerar ytan",
+  "uppgift": {
+    "text_md": "För vilka värden på konstanten $C$ är planet\n\n$$\n6x - 4y - z = C\n$$\n\nett tangentplan till ytan $z = x^2 - y^2$?",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS1",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "<!-- s. 2 -->\nLåt $f(x, y) = z - x^2 + y^2$. Gradienten $\\nabla f(x, y, z) = -2x\\,\\mathbf{i} + 2y\\,\\mathbf{j} + \\mathbf{k}$ är en normalvektor till ytan i varje punkt. Planets normalvektor är $\\mathbf{n} = 6\\,\\mathbf{i} - 4\\,\\mathbf{j} - \\mathbf{k}$. Således\n\n$$\n\\nabla f(x, y, z) = t\\,\\mathbf{n} \\ (\\text{för något } t \\in \\mathbb{R}) \\implies\n\\begin{cases} -2x = 6t \\\\ 2y = -4t \\\\ 1 = -t \\end{cases} \\implies t = -1.\n$$\n\nPlanet måste tangera ytan i punkten $P = (3, 2, 5)$. Insättning i planets ekvation ger $C = 5$.",
+    "kallor": [
+      {
+        "dokument": "PS1_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Insättning i planets ekvation ger $C = 5$.",
+      "korrekt_md": "$C = 5$ (planet tangerar ytan i $(3, 2, 5)$)",
+      "maskinlasbart": "5",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 2, uppgift 6, sista meningen"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS1_u6.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS1_u6.py`.\n\nTangeringspunkten är $(3, 2, 5)$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "tangentplan-normal-linjar-approximation"
+    ],
+    "kursplanmoment": [
+      4
+    ],
+    "knep": [
+      "gradient-parallell-normal"
+    ],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Ytans normal (gradienten) ska vara parallell med planets normal."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** För vilka $C$ är planet ett tangentplan till $z = x^2 - y^2$?\n- **Knep:** `gradient-parallell-normal`, med normalen $(6, -4, -1)$.\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-03-14_u1",
+        "typ": "samma-mall",
+        "not_md": "Punkter där tangentplanet är parallellt med ett givet plan (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Punkter där tangentplanet är parallellt med ett givet plan (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Bestäm $C$ så att planet $6x - 4y - z = C$ tangerar $z = x^2 - y^2$: normalerna $(2x, -2y, -1)$ och $(6, -4, -1)$ ska vara parallella, vilket ger $(3, 2)$, och sedan ska $C$ sättas så att tangeringspunkten ligger i planet. Fällan är att glömma det sista villkoret. Ungefär som maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Lösningen skriver $f(x, y) = z - x^2 + y^2$ men sedan $\\nabla f(x, y, z)$; funktionen beror på tre variabler. Svaret påverkas inte."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "C = 5",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS1_u6.md",
+        "sha256": "7c43c09171dcf9b3d9978cd3060c4635438d847fd96972b66d93c3e4779a2482"
+      },
+      {
+        "fil": "Övningar optimerade/PS1.md",
+        "sha256": "e61197a2a87aa3d44496692acbcf962603017d1304a01b3c15a4744b537eb4b5"
+      },
+      {
+        "fil": "Övningar optimerade/PS1_svar.md",
+        "sha256": "a00847a707275bc9f00757c7f65aa1c47fd83fdd2f14a6d8956a0b6122454b2c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

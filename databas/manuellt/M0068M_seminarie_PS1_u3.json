@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M problemseminarium 1, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Normalvektor och tangentvektor till en nivåkurva",
+  "kort": "Normal + tangentvektor till nivåkurva",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Normalvektor $\\mathbf{n} = -5\\,\\mathbf{i} + \\mathbf{j}$. En tangentvektor ska uppfylla $\\mathbf{n} \\cdot \\mathbf{v} = 0$, t ex $\\mathbf{v} = \\mathbf{i} + 5\\,\\mathbf{j}$ eller $\\mathbf{v} = -\\mathbf{i} - 5\\,\\mathbf{j}$.",
+      "korrekt_md": "$\\mathbf{n} = \\nabla f(-1, 1) = (-5, 1)$ och $\\mathbf{v} = (1, 5)$ (eller nollskilda multipler).",
+      "maskinlasbart": "[[-5, 1], [1, 5]]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 1, uppgift 3, sista meningen"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåkurvan; tangentvektorn är vinkelrät mot den."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Gradienten till $3x^2 + xy + y^2$ i $(-1, 1)$ ger normalen (tipset säger det) och en vinkelrät vektor ger tangenten. Två korta steg; lättare än maj u2 (a) och okt u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

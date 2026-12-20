@@ -1,0 +1,187 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-05-28_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-05-28",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Kritisk punkt till $2\\ln x + \\ln y - 4x - y$",
+  "kort": "Bestäm och klassificera kritiska punkter",
+  "uppgift": {
+    "text_md": "Bestäm och klassificera de kritiska punkterna till\n\n$$\nf(x, y) = 2\\ln x + \\ln y - 4x - y.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240528_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 8 -->\n$f(x, y) = 2\\ln x + \\ln y - 4x - y$\n\n$$\n\\begin{cases} f_x = \\frac{2}{x} - 4 = 0 \\\\ f_y = \\frac{1}{y} - 1 = 0 \\end{cases}\n\\iff\n\\begin{cases} x = \\frac{1}{2} \\\\ y = 1 \\end{cases}\n$$\n\n$f$ har en k.p. $\\left( \\frac{1}{2}, 1 \\right)$. Klassificering:\n\n$$\nf_{xx} = -\\frac{2}{x^2}, \\quad f_{xy} = f_{yx} = 0, \\quad f_{yy} = -\\frac{1}{y^2} \\implies\n$$\n\nHessian:\n\n$$\nD^2 f(x, y) = \\begin{pmatrix} -\\frac{2}{x^2} & 0 \\\\ 0 & -\\frac{1}{y^2} \\end{pmatrix}, \\qquad D^2 f\\left( \\tfrac{1}{2}, 1 \\right) = \\begin{pmatrix} -8 & 0 \\\\ 0 & -1 \\end{pmatrix}\n$$\n\nKvadratisk form:\n\n$$\nQ(h, k) = -8h^2 - k^2 < 0 \\quad \\text{för alla } (h, k) \\ne (0, 0).\n$$\n\n> **Svar:** $\\left( \\frac{1}{2}, 1 \\right)$ är ett lokalt maximum.",
+    "kallor": [
+      {
+        "dokument": "tenta240528_losn",
+        "sidor": "8"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\left( \\frac{1}{2}, 1 \\right)$ är ett lokalt maximum.",
+      "korrekt_md": "$\\left(\\tfrac12, 1\\right)$ är den enda kritiska punkten och en lokal maximipunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 8, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-05-28_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-05-28_u3.py`.\n\nEgenvärdena är $-8$ och $-1$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kritiska-punkter-klassificering"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritisk punkt klassificeras med Hessianens kvadratiska form."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "14.1: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kritiska punkter till $2\\ln x + \\ln y - 4x - y$.\n- **Konstruktion:** separerbar funktion med diagonal Hessian. Punkten $(1/2, 1)$ är ett lokalt max.\n\n- **Adams:** 14.1: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-01-14_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-10-21_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-01-13_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. En kritisk punkt till $2\\ln x + \\ln y - 4x - y$ fås direkt ur två separata ekvationer, och hessianen är diagonal och negativt definit. Inga fällor; klart lättare än alla ankaruppgifter med kritiska punkter.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$(1/2, 1)$ lokalt max",
+    "svar_omraknat": "(1/2, 1) lokalt max",
+    "svarsform": "punkt med typ",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3",
+        "svar_md": "$(1/2, 1)$ lokalt max",
+        "kalla": "tentor optimerade/tenta240528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-05-28_u3.md",
+        "sha256": "5a3038ab69d8f4299607a1384f889f9e319283e42d427c4364c127f01f9046fe"
+      },
+      {
+        "fil": "tentor optimerade/tenta240528_losn.md",
+        "sha256": "27c16b1c1d88663cabd1d8e0feabd465a384fd31be875f70f2c052f16725f5d6"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

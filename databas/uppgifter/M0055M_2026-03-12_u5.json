@@ -1,0 +1,190 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2026-03-12_u5",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2026-03-12",
+  "kurs": "M0055M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Gränser och volym för en kropp i rummet",
+  "kort": "Trippelintegral: gränser för y + volym",
+  "uppgift": {
+    "text_md": "Låt $U$ beteckna det område i $\\mathbb{R}^3$ som definieras av\n\n$$\nU:\\ \\begin{cases} 0 \\le z \\le 1 - y^2 \\\\ 0 \\le x \\le 2 - y - z. \\end{cases}\n$$\n\n- (a) Låt $P = (x, y, z)$ vara en godtycklig punkt i området $U$. Bestäm största och minsta värdet som $P$:s $y$-koordinat kan anta.\n- (b) Beräkna volymen av området $U$.",
+    "ingress_md": "Låt $U$ beteckna det område i $\\mathbb{R}^3$ som definieras av\n\n$$\nU:\\ \\begin{cases} 0 \\le z \\le 1 - y^2 \\\\ 0 \\le x \\le 2 - y - z. \\end{cases}\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Låt $P = (x, y, z)$ vara en godtycklig punkt i området $U$. Bestäm största och minsta värdet som $P$:s $y$-koordinat kan anta.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna volymen av området $U$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$U:\\ \\begin{cases} 0 \\le z \\le 1 - y^2 \\\\ 0 \\le x \\le 2 - y - z \\end{cases}$\n\n**(a)** $0 \\le z \\le 1 - y^2 \\implies 0 \\le 1 - y^2 \\implies y^2 \\le 1 \\implies \\boxed{-1 \\le y \\le 1}$\n\nÄr alla $y$ i detta intervall förenliga med den andra olikheten? $0 \\le x \\le 2 - y - z \\implies z \\le 2 - y$. Dessutom $z \\ge 0 \\implies \\boxed{y \\le 2}$. Ja, ingen motsägelse!\n\n> **Svar:** $-1 \\le y \\le 1$.\n\n**(b)**\n\n$$\nU:\\ \\begin{cases} -1 \\le y \\le 1 \\\\ 0 \\le z \\le 1 - y^2 \\\\ 0 \\le x \\le 2 - y - z \\end{cases}\n\\implies |U| = \\iiint_U dV = \\int_{-1}^{1}\\int_0^{1-y^2}\\int_0^{2-y-z} dx\\, dz\\, dy\n$$\n\n$$\n\\begin{aligned}\n&= \\int_{-1}^{1}\\int_0^{1-y^2} (2 - y - z)\\, dz\\, dy = \\int_{-1}^{1} \\left[ 2z - yz - \\frac{z^2}{2} \\right]_{z=0}^{1-y^2} dy = \\int_{-1}^{1} \\left( 2(1 - y^2) - y(1 - y^2) - \\frac{1}{2}(1 - y^2)^2 \\right) dy \\\\\n&= \\int_{-1}^{1} \\Big( 2 - 2y^2 \\underbrace{- y + y^3}_{\\text{udda}} - \\frac{1}{2}(1 - 2y^2 + y^4) \\Big) dy = \\int_{-1}^{1} \\underbrace{\\left( \\frac{3}{2} - y^2 - \\frac{1}{2}y^4 \\right)}_{\\text{jämn}} dy = \\dots\n\\end{aligned}\n$$\n\n<!-- s. 9 -->\n$$\n\\dots = 2\\int_0^1 \\left( \\frac{3}{2} - y^2 - \\frac{y^4}{2} \\right) dy = 2\\left[ \\frac{3y}{2} - \\frac{y^3}{3} - \\frac{y^5}{10} \\right]_{y=0}^{1} = 2 \\cdot \\left( \\frac{3}{2} - \\frac{1}{3} - \\frac{1}{10} \\right) = 2 \\cdot \\frac{45 - 10 - 3}{30} = \\underline{\\frac{32}{15}} \\text{ v.e.}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta260312_losn",
+        "sidor": "8–9"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$-1 \\le y \\le 1$",
+      "korrekt_md": "Största värdet är $y = 1$ och minsta värdet $y = -1$ (alltså $-1 \\le y \\le 1$).",
+      "maskinlasbart": "[1, -1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "intervall"
+      ],
+      "plats_i_losning": "s. 8, Svar under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{\\frac{32}{15}} \\text{ v.e.}$",
+      "korrekt_md": "$\\dfrac{32}{15}$ v.e.",
+      "maskinlasbart": "32/15",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 9, första raden"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2026-03-12_u5.py",
+    "metod_md": "Skript: `verifiering/M0055M_2026-03-12_u5.py` (sympy, och scipy/numpy för numerisk kontroll).\n\nsympy ger $-1 \\le y \\le 1$. Minimum av $2 - y - (1 - y^2)$ på $[-1, 1]$ är $3/4 > 0$, så villkoret på $x$ ger ingen ytterligare begränsning. Volymen blir $32/15$. Monte Carlo med $4 \\cdot 10^6$ punkter ger $2.1345$ (jämfört med $2.1333$).",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6,
+      1
+    ],
+    "knep": [
+      "udda-term-symmetri"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Trippelintegral: gränserna i y bestäms ur olikheterna och volymen räknas som itererad integral."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "15.2 övn. 22 (s. 845)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Gränser för en koordinat ur olikheter, och volym via itererad trippelintegral. Typerna är `trippelintegral` och `volym-massa-tillampning`.\n- **Knep:** `udda-term-symmetri`: termerna $-y + y^3$ är udda och försvinner över $[-1, 1]$. Resten är jämnt, $\\int_{-1}^1 = 2\\int_0^1$.\n- **Konstruktion:**\n  - (a) leder fram till integrationsgränserna i (b).\n  - Det andra villkoret $x \\le 2 - y - z$ ger bara $y \\le 2$, som inte begränsar. Lösningen kontrollerar uttryckligen att det inte finns någon motsägelse.\n\n- **Adams:** 15.2 övn. 22 (s. 845), alltså `liknande-ide`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) kräver att $-1 \\le y \\le 1$ härleds ur olikheterna (och att man kontrollerar att den andra olikheten inte begränsar mer). (b) är en itererad trippelintegral med polynom i $y$. Ungefär som okt u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) -1 ≤ y ≤ 1; (b) Volym = 32/15",
+    "svar_omraknat": "(a) -1 ≤ y ≤ 1; (b) 32/15",
+    "svarsform": "(a) intervall; (b) rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "5a",
+        "svar_md": "$-1 \\le y \\le 1$",
+        "kalla": "tentor optimerade/tenta260312_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "5b",
+        "svar_md": "Volym $= \\frac{32}{15}$",
+        "kalla": "tentor optimerade/tenta260312_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2026-03-12_u5.md",
+        "sha256": "346785398a9bc92973b81ba9159d2d31293512e7f4fa25732fea2defe8300e1e"
+      },
+      {
+        "fil": "tentor optimerade/tenta260312_losn.md",
+        "sha256": "27289b217244ad5dbfe352714cbf47606846b5058cfed87daa2096d88fb71b99"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,320 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-05-28_u7",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-05-28",
+  "kurs": "M0055M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Paraboloid ovanför parabolisk cylinder: ytelement, flöde och area",
+  "kort": "Parametriserad yta (x, y): ytelement + flöde + ställ upp area",
+  "uppgift": {
+    "text_md": "<!-- s. 5 -->\n> **[Figur]** 3D-rendering av ytan $Y$: en kupolformad del av paraboloiden $z = 2 - x^2 - 2y^2$, avskuren underifrån av den paraboliska cylindern $z = x^2$ (randkurvan är böjd, sadelliknande). Normalpilar pekar utåt/uppåt från ytan.\n\nLåt $Y$ beteckna den del av paraboloiden $z = 2 - x^2 - 2y^2$ som ligger ovanför ytan $z = x^2$, d v s\n\n$$\nY:\\ z = 2 - x^2 - 2y^2,\\ z \\ge x^2.\n$$\n\n- (a) Bestäm en parametrisering av ytan $Y$ och beräkna det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$, om $Y$ är orienterad enligt figuren d v s så att enhetsnormalen $\\hat{\\mathbf{N}}$ har positiv $z$-komponent. *Tips: Använd $x$ och $y$ som parametrar.*\n- (b) Beräkna flödet av vektorfältet $\\mathbf{F}(x, y, z) = x\\,\\mathbf{i} + y\\,\\mathbf{j} + 2z\\,\\mathbf{k}$ genom $Y$.\n- (c) Ställ upp en integral som ger arean av ytan $Y$. *Obs! Integralen behöver ej beräknas.*",
+    "ingress_md": "<!-- s. 5 -->\n> **[Figur]** 3D-rendering av ytan $Y$: en kupolformad del av paraboloiden $z = 2 - x^2 - 2y^2$, avskuren underifrån av den paraboliska cylindern $z = x^2$ (randkurvan är böjd, sadelliknande). Normalpilar pekar utåt/uppåt från ytan.\n\nLåt $Y$ beteckna den del av paraboloiden $z = 2 - x^2 - 2y^2$ som ligger ovanför ytan $z = x^2$, d v s\n\n$$\nY:\\ z = 2 - x^2 - 2y^2,\\ z \\ge x^2.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm en parametrisering av ytan $Y$ och beräkna det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$, om $Y$ är orienterad enligt figuren d v s så att enhetsnormalen $\\hat{\\mathbf{N}}$ har positiv $z$-komponent. *Tips: Använd $x$ och $y$ som parametrar.*",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna flödet av vektorfältet $\\mathbf{F}(x, y, z) = x\\,\\mathbf{i} + y\\,\\mathbf{j} + 2z\\,\\mathbf{k}$ genom $Y$.",
+        "poang": null
+      },
+      {
+        "del": "c",
+        "markor": "- (c) ",
+        "text_md": "Ställ upp en integral som ger arean av ytan $Y$. *Obs! Integralen behöver ej beräknas.*",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240528_losn",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** 3D-rendering av ytan $Y$: en kupolformad del av paraboloiden $z = 2 - x^2 - 2y^2$, avskuren underifrån av den paraboliska cylindern $z = x^2$ (randkurvan är böjd, sadelliknande). Normalpilar pekar utåt/uppåt från ytan.",
+      "beskrivning_md": "3D-rendering av ytan $Y$: en blå kupolformad del av paraboloiden $z = 2 - x^2 - 2y^2$, avskuren underifrån av den paraboliska cylindern $z = x^2$, så att nederkanten är böjd och sadelliknande. Röda normalpilar pekar utåt och uppåt från ytan. Figuren har inga axlar eller etiketter.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett från sidan, något ovanifrån."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Kupolen Y, blå och skuggad, med en böjd sadelliknande nederkant där den skärs av den paraboliska cylindern.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, skuggad 3D-rendering, ljusare upptill",
+            "orientering": null,
+            "ekvation_md": "$z = 2 - x^2 - 2y^2,\\ z \\ge x^2$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Många normalpilar ut från ytan.",
+            "exakthet": "ungefarlig",
+            "stil": "röda pilar",
+            "orientering": "utåt/uppåt från kupolen; pilarna på den bortre delen syns förkortade"
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "blå kupol med böjd nederkant",
+          "röda normalpilar utåt",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "ytans ekvationer (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240528_losn.pdf s. 5, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240528_losn",
+        "sidor": "5"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad markering]** Tredje komponenten $1$ är streckat inringad med pilen \"positiv!\".",
+      "beskrivning_md": "Tredje komponenten $1$ är streckat inringad med pilen \"positiv!\".",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Tredje komponenten 1 i (±)(2x, 4y, 1) streckat inringad, med en pil till ordet \"positiv!\".",
+            "exakthet": "ungefarlig",
+            "stil": "blå, streckad",
+            "orientering": null
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Tecknet ± i samma rad står inom parentes.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "positiv !",
+            "placering": "under till höger om den inringade komponenten"
+          }
+        ],
+        "syns_i_figuren": [
+          "streckad markering i uträkningen av N̂ dS"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240528_losn.pdf s. 12, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta240528_losn",
+        "sidor": "12"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "**a)** Om vi använder $x$ och $y$ som parametrar får vi parametervektorn\n\n$$\n\\bar{r}(x, y) = \\begin{pmatrix} x \\\\ y \\\\ 2 - x^2 - 2y^2 \\end{pmatrix} \\implies \\frac{\\partial\\bar{r}}{\\partial x} = \\begin{pmatrix} 1 \\\\ 0 \\\\ -2x \\end{pmatrix}, \\quad \\frac{\\partial\\bar{r}}{\\partial y} = \\begin{pmatrix} 0 \\\\ 1 \\\\ -4y \\end{pmatrix}\n$$\n\n$$\n\\frac{\\partial\\bar{r}}{\\partial x} \\times \\frac{\\partial\\bar{r}}{\\partial y} = \\begin{vmatrix} \\hat{\\imath} & \\hat{\\jmath} & \\hat{k} \\\\ 1 & 0 & -2x \\\\ 0 & 1 & -4y \\end{vmatrix} = \\begin{pmatrix} 0 \\cdot (-4y) - (-2x) \\cdot 1 \\\\ -\\big( 1 \\cdot (-4y) - (-2x) \\cdot 0 \\big) \\\\ 1 \\cdot 1 - 0 \\cdot 0 \\end{pmatrix} = \\begin{pmatrix} 2x \\\\ 4y \\\\ 1 \\end{pmatrix}\n$$\n\nDet orienterade ytelementet beräknas enligt formeln\n\n$$\n\\hat{N}\\, dS = \\pm\\frac{\\partial\\bar{r}}{\\partial x} \\times \\frac{\\partial\\bar{r}}{\\partial y}\\, dx\\, dy = (\\pm)\\begin{pmatrix} 2x \\\\ 4y \\\\ 1 \\end{pmatrix} dx\\, dy\n$$\n\n> **[Handritad markering]** Tredje komponenten $1$ är streckat inringad med pilen \"positiv!\".\n\nEftersom vektorn $\\hat{N}$ ska ha positiv $z$-komp. måste vi välja $+$ (istället för minus), dvs\n\n$$\n\\underline{\\hat{N}\\, dS = \\begin{pmatrix} 2x \\\\ 4y \\\\ 1 \\end{pmatrix} dx\\, dy} \\quad (\\text{orientering enligt figur})\n$$\n\n<!-- s. 13 -->\n**b)** Ytan $Y$ är inte sluten, så det förefaller rimligt att göra en direkt beräkning av flödet. Integrationsgränser för $x$ och $y$ fås av\n\n$$\nY:\\ \\begin{cases} z = 2 - x^2 - 2y^2 \\\\ z \\ge x^2 \\end{cases} \\implies x^2 \\le 2 - x^2 - 2y^2 \\implies 2x^2 + 2y^2 \\le 2 \\implies \\boxed{x^2 + y^2 \\le 1}.\n$$\n\nSåledes\n\n$$\n\\begin{aligned}\n\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS &= \\iint_{x^2 + y^2 \\le 1} \\begin{pmatrix} x \\\\ y \\\\ 2z \\end{pmatrix} \\cdot \\begin{pmatrix} 2x \\\\ 4y \\\\ 1 \\end{pmatrix} dx\\, dy \\\\\n&= \\iint_{x^2 + y^2 \\le 1} (2x^2 + 4y^2 + 2z)\\, dx\\, dy \\overset{z = 2 - x^2 - 2y^2}{=} \\iint_{x^2 + y^2 \\le 1} 4\\, dx\\, dy \\quad (\\text{cirkelskiva med radie ett!}) \\\\\n&= 4 \\cdot \\pi \\cdot 1^2 = \\underline{4\\pi}\n\\end{aligned}\n$$\n\n**c)** Arean av $Y$ ges av\n\n$$\n\\operatorname{Area}(Y) = \\iint_Y dS = \\iint_{x^2 + y^2 \\le 1} \\left\\lVert \\frac{\\partial\\bar{r}}{\\partial x} \\times \\frac{\\partial\\bar{r}}{\\partial y} \\right\\rVert dx\\, dy = \\iint_{x^2 + y^2 \\le 1} \\sqrt{4x^2 + 16y^2 + 1}\\, dx\\, dy\n$$\n\n*Obs!* Även om man byter till polära koord. är integralen svår (omöjlig?) att beräkna analytiskt.",
+    "kallor": [
+      {
+        "dokument": "tenta240528_losn",
+        "sidor": "12–13"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\bar{r}(x, y) = \\begin{pmatrix} x \\\\ y \\\\ 2 - x^2 - 2y^2 \\end{pmatrix}$\n\n$\\hat{N}\\, dS = \\begin{pmatrix} 2x \\\\ 4y \\\\ 1 \\end{pmatrix} dx\\, dy$",
+      "korrekt_md": "$\\mathbf{r}(x, y) = (x,\\ y,\\ 2 - x^2 - 2y^2)$ med $x^2 + y^2 \\le 1$, och $\\hat{\\mathbf{N}}\\,dS = (2x,\\ 4y,\\ 1)\\,dx\\,dy$ (plustecken, eftersom $z$-komponenten ska vara positiv).",
+      "maskinlasbart": "[2*x, 4*y, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "parametrisering",
+        "vektor"
+      ],
+      "plats_i_losning": "s. 12, första raden under a) och understruket sist"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$4 \\cdot \\pi \\cdot 1^2 = \\underline{4\\pi}$",
+      "korrekt_md": "$4\\pi$",
+      "maskinlasbart": "4*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 13, sista raden under b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$\\iint_{x^2 + y^2 \\le 1} \\sqrt{4x^2 + 16y^2 + 1}\\, dx\\, dy$",
+      "korrekt_md": "$\\operatorname{Area}(Y) = \\displaystyle\\iint_{x^2 + y^2 \\le 1} \\sqrt{4x^2 + 16y^2 + 1}\\,dx\\,dy$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "integral"
+      ],
+      "plats_i_losning": "s. 13, under c)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-05-28_u7.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-05-28_u7.py`.\n\n(b) ger $\\mathbf F \\cdot \\mathbf N = 4$ och flödet $4\\pi$. (c) är bara en uppställning. Numeriskt värde: $7.3123$.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "parametriserad-yta",
+      "flodesintegral"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Orienterat ytelement och flöde genom en graf z = f(x, y) över enhetsskivan."
+      },
+      {
+        "id": "16.5",
+        "roll": "ocksa",
+        "delar": [
+          "a",
+          "c"
+        ],
+        "motivering": "Ytan parametriseras med x och y, och arean ställs upp som ∬‖r_x × r_y‖ dx dy."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "16.6 övn. 9 (s. 930): flöde av x i + y j uppåt genom z = 2 - x² - 2y²; 16.3 Example (s. 904): snittkurvan mellan z = x² och z = 2 - x² - 2y²",
+    "koppling": "modifierad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Parametrisering med $x$ och $y$, $\\hat N\\,dS$, flöde och en uppställning av arean.\n- **Knep:** integranden $2x^2 + 4y^2 + 2z$ blir konstant $4$ när $z = 2 - x^2 - 2y^2$ sätts in.\n- **Konstruktion:** projektionen blir enhetsskivan ($x^2 \\le 2 - x^2 - 2y^2$). (c) \"Integralen behöver ej beräknas\" (svår eller omöjlig analytiskt).\n\n- **Adams:** 16.6 övn. 9 (s. 930): flöde av x i + y j uppåt genom z = 2 - x² - 2y²; 16.3 Example (s. 904): snittkurvan mellan z = x² och z = 2 - x² - 2y², alltså `modifierad`. Samma ytor. Tentan kombinerar Adams paraboloid med villkoret $z \\ge x^2$ från exemplet i 16.3, och tar fältet $(x, y, 2z)$. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Ytan är en graf, så $x, y$ som parametrar (tipset ges) ger $\\hat{\\mathbf N}dS = (2x, 4y, 1)\\,dx\\,dy$. I (b) förenklas $\\mathbf F \\cdot \\hat{\\mathbf N}$ till konstanten 4 på ytan, och projektionen ($z \\ge x^2$ ger $x^2 + y^2 \\le 1$) måste hittas; (c) ställer upp en areaintegral. Tre delar men inga tunga integraler.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 3,
+      "c": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\hat{\\mathbf{N}}\\, dS = (2x, 4y, 1)\\, dx\\, dy$; (b) Flöde $= 4\\pi$; (c) $\\iint_{x^2+y^2\\le1}\\sqrt{4x^2 + 16y^2 + 1}\\, dx\\, dy$",
+    "svar_omraknat": "(a) (2x, 4y, 1) dx dy; (b) 4π; (c) ∬_{x²+y²≤1} √(4x² + 16y² + 1) dx dy",
+    "svarsform": "π-multipel; integral",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "7a",
+        "svar_md": "$\\hat{\\mathbf{N}}\\, dS = (2x, 4y, 1)\\, dx\\, dy$",
+        "kalla": "tentor optimerade/tenta240528_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7b",
+        "svar_md": "Flöde $= 4\\pi$",
+        "kalla": "tentor optimerade/tenta240528_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7c",
+        "svar_md": "$\\iint_{x^2+y^2\\le1}\\sqrt{4x^2 + 16y^2 + 1}\\, dx\\, dy$",
+        "kalla": "tentor optimerade/tenta240528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-05-28_u7.md",
+        "sha256": "ba22c3a0a9e9bacbfae56ad48a8945985c7821839f77912b9c6c9b01fe60b5f7"
+      },
+      {
+        "fil": "tentor optimerade/tenta240528_losn.md",
+        "sha256": "27c16b1c1d88663cabd1d8e0feabd465a384fd31be875f70f2c052f16725f5d6"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

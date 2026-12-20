@@ -1,0 +1,149 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 2, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på området mellan en parabel och en linje",
+  "kort": "Max/min på kompakt område (inre punkt + randen i två delar)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Största värdet är $f_{\\max} = f(-1/\\sqrt{3}, 1) = (9 + 4\\sqrt{3})/18$. Minsta värdet är $f_{\\min} = f(1/3, 1/3) = -1/54$.",
+      "korrekt_md": "Största värdet är $f\\left(-\\tfrac{1}{\\sqrt3}, 1\\right) = \\dfrac{9 + 4\\sqrt3}{18}$ och minsta värdet är $f\\left(\\tfrac13, \\tfrac13\\right) = -\\tfrac{1}{54}$.",
+      "maskinlasbart": "[(9 + 4*sqrt(3))/18, -1/54]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rotuttryck",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 4, uppgift 9, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritisk punkt och randen i två delar."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; skärningspunkterna markerade med prickar."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Parabeln y = x², som fortsätter ovanför linjen.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$y = x^2$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Den vågräta linjen y = 1.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svart",
+            "orientering": null,
+            "ekvation_md": "$y = 1$"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Området U mellan parabeln och linjen.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå fyllning",
+            "orientering": null,
+            "ekvation_md": "$x^2 \\le y \\le 1$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Skärningspunkterna (±1, 1).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "y = x²",
+            "placering": "uppe till höger vid parabeln"
+          },
+          {
+            "text": "y = 1",
+            "placering": "till höger om linjen"
+          },
+          {
+            "text": "U",
+            "placering": "i området, till höger om y-axeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blått område mellan parabeln och linjen y = 1",
+          "två markerade skärningspunkter"
+        ],
+        "harlett": [
+          "skärningspunkternas koordinater (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "PS2.pdf s. 3, sidan som bild (80 och 150 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med parabeln $y = x^2$ och den vågräta linjen $y = 1$, båda utskrivna. Området $U$ mellan dem är blått; det har sin lägsta punkt i origo och är symmetriskt kring $y$-axeln. Skärningspunkterna $(\\pm 1, 1)$ är markerade med prickar (utan koordinater)."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Max och min av $x^3 - xy + \\tfrac12 y^2$ på $x^2 \\le y \\le 1$: inre punkter ur $3x^2 = y$ och $y = x$ (där $(0, 0)$ hamnar på randen och $(\\tfrac13, \\tfrac13)$ ligger inne), randen $y = x^2$ ger ett fjärdegradspolynom och $y = 1$ ett tredjegradspolynom, plus hörnen $(\\pm1, 1)$. Ungefär som okt u1 och aug u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

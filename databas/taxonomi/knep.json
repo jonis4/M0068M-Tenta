@@ -1,0 +1,241 @@
+{
+  "schemaversion": 1,
+  "beskrivning": "Knepkatalogen. Id och beskrivning ordagrant ur förra analysens slutversion.",
+  "kalla": "kallmaterial/analys/knepkatalog.md",
+  "poster": [
+    {
+      "id": "udda-term-symmetri",
+      "beskrivning_md": "En \"ful\" term i integranden blir 0 av symmetriskäl, eftersom den är udda över ett symmetriskt intervall eller område.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "bivillkor-forenklar-f",
+      "beskrivning_md": "På randen eller under bivillkoret förenklas $f$ när villkoret sätts in, ofta till en linjär funktion eller en funktion av en variabel. Det beror på att $f$ innehåller randens uttryck.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "byt-integrationsordning",
+      "beskrivning_md": "Integranden saknar elementär primitiv i den givna ordningen, eller uppgiften gäller gränser i en annan ordning. Efter bytet ger gränsen exakt den faktor som behövs.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "potential-ger-slutpunkt-minus-startpunkt",
+      "beskrivning_md": "Fältet är konservativt, så kurvintegralen blir potentialens värde i slutpunkten minus värdet i startpunkten. Kurvan är ofta avsiktligt krånglig.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "sluta-ytan-gauss",
+      "beskrivning_md": "En öppen yta sluts med ett lock eller en botten för att Gauss sats ska kunna användas.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "berattelseinramning",
+      "beskrivning_md": "Uppgiften har en berättelse med namngivna personer eller platser, ibland med fotografi. *(Stilmarkör, inte matematiskt knep.)*",
+      "stilmarkor": true,
+      "metodval": false
+    },
+    {
+      "id": "kryssprodukt-ger-ortogonal-vektor",
+      "beskrivning_md": "En vektor som ska vara ortogonal mot två givna vektorer fås som deras kryssprodukt, till exempel tangent till en snittkurva eller en riktning där två riktningsderivator är noll.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "dela-upp-omrade",
+      "beskrivning_md": "Området delas i två delar, till exempel vid $x = 0$, för att få enkla integrationsgränser.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "kvadratkomplettering-Q",
+      "beskrivning_md": "Den kvadratiska formen $Q(h, k)$ klassificeras genom kvadratkomplettering, inte med determinanttest. (Metodval i lösningen.)",
+      "stilmarkor": false,
+      "metodval": true
+    },
+    {
+      "id": "skivning-tvarsnitt",
+      "beskrivning_md": "Volymen eller integralen beräknas genom skivning, där tvärsnittets area är en känd figur (kvadrat, triangel eller cirkel).",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "symmetri-spegling-y-lika-x",
+      "beskrivning_md": "Området är symmetriskt kring $y = x$, så $\\iint f(x, y) = \\iint f(y, x)$, till exempel $\\iint x = \\iint y$.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "symmetri-tre-integraler",
+      "beskrivning_md": "$\\iiint x^2 = \\iiint y^2 = \\iiint z^2$ (eller $\\iint x^2 = \\iint y^2$) av symmetriskäl, så en integral av $x^2$ blir $\\frac13$ (eller $\\frac12$) av integralen av $r^2$.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "ellipsbyte-jacobian",
+      "beskrivning_md": "Variabelbytet $x = au$, $y = bv$ (och $z = cw$) avbildar en ellips eller ellipsoid på enhetsskivan, med jacobianen $ab$ (eller $abc$).",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "gradient-parallell-normal",
+      "beskrivning_md": "Villkoret \"tangentplanet är parallellt med ett plan\" skrivs $\\nabla F = t\\,\\mathbf n$ och sätts in i ytans ekvation.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "lagrange-kvot",
+      "beskrivning_md": "$\\lambda$ elimineras genom att två uttryck för $\\lambda$ sätts lika, eller genom korsmultiplikation, vilket ger ett linjärt samband mellan $x$ och $y$.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "parametrisera-randen",
+      "beskrivning_md": "En cirkel- eller ellipsrand parametriseras med $\\cos t$ och $\\sin t$ i stället för att Lagrange används.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "densitet-forenklar-integrand",
+      "beskrivning_md": "Densiteten eller integranden är vald så att den inre integralen och jacobianen ger ett polynom, till exempel $z\\sqrt{x^2 + y^2}$ i cylindriska koordinater.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "div-dodar-fula-komponenter",
+      "beskrivning_md": "Komponenter som $e^{y+z}$ i $F_1$ eller $e^{xz}$ i $F_2$ försvinner i divergensen, eller tar ut varandra.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "green-dodar-fula-termer",
+      "beskrivning_md": "Fula termer i $P$ eller $Q$ beror bara på \"fel\" variabel och försvinner i $Q_x - P_y$, till exempel $\\cos y$ i $Q$ eller $x^3\\cos x$ i $P$.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "linjar-avbildning-till-standardtriangel",
+      "beskrivning_md": "En linjär avbildning $L(\\mathbf e_1) = \\overrightarrow{OA}$, $L(\\mathbf e_2) = \\overrightarrow{OB}$ avbildar standardtriangeln på den givna triangeln, och jacobianen är $\\det L$.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "min-max-funktion-dela-upp",
+      "beskrivning_md": "En integrand med $\\min$ eller $\\max$ hanteras genom att området delas där argumenten byter ordning, eller med symmetri.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "pythagoreisk-gradient",
+      "beskrivning_md": "Gradienten eller riktningen är en pythagoreisk vektor, till exempel $(3, 4)$ eller $\\frac15(3, -4)$, så längder och riktningsderivator blir heltal.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "pythagoreisk-radie",
+      "beskrivning_md": "Talen är valda så att snittcirkeln eller projektionen får heltalsradie, till exempel $13 - 2^2 = 3^2$ eller $x^2 + y^2 = 2^2$.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "symmetri-ger-y-lika-x",
+      "beskrivning_md": "Funktionen eller ekvationssystemet är symmetriskt eller enkelt, så de kritiska punkterna ligger på $y = x$.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "symmetri-halvera",
+      "beskrivning_md": "Området är symmetriskt, så det räcker att räkna på halva området och multiplicera med två.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "dela-falt-konservativt-plus-rest",
+      "beskrivning_md": "Fältet delas upp i en konservativ del (potential) och en enkel icke-konservativ rest som räknas direkt.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "fel-parametervarde-falla",
+      "beskrivning_md": "Den givna punkten ger två kandidater för parametern, men bara en ger rätt punkt, till exempel för att $\\cos(\\pi t)$ byter tecken.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "kanda-serier",
+      "beskrivning_md": "Ett taylorpolynom fås genom insättning i kända serier för $\\cos$, $\\sin$, $e^x$ och liknande.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "kann-igen-ytan",
+      "beskrivning_md": "Ytan ska identifieras eller namnges (helikoid, kon, paraboloid) ur en parametrisering, med motivering och bild.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "kedjeregel-visa-identitet",
+      "beskrivning_md": "En \"visa att\"-identitet följer direkt av de partiella derivatorna som räknats fram i föregående deluppgift.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "las-av-nivakurvor",
+      "beskrivning_md": "Kritiska punkter klassificeras ur en figur med nivåkurvor: slutna kurvor betyder extremum, korsande kurvor betyder sadelpunkt.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "maximera-via-integrandens-tecken",
+      "beskrivning_md": "En integral över ett område maximeras genom att området väljs exakt där integranden är positiv.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "pythagoreisk-punkt",
+      "beskrivning_md": "Punkten är vald så att $r$ blir ett heltal, till exempel $(4, 3)$ med $r = 5$, och $\\cos\\theta$ och $\\sin\\theta$ blir rationella.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "skillnad-blir-rotationssymmetrisk",
+      "beskrivning_md": "Ingen av de två ytorna är rotationssymmetrisk, men deras skillnad är det, så polära koordinater fungerar.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "sluta-kurvan-green",
+      "beskrivning_md": "En öppen kurva sluts med en sträcka där kurvintegralen blir 0, så att Greens sats kan användas.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "termer-tar-ut-varandra",
+      "beskrivning_md": "I $\\mathbf F \\cdot \\hat{\\mathbf N}$ eller i integranden tar termer ut varandra exakt, så att bara en enkel term blir kvar.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "tetraedervolym-formel",
+      "beskrivning_md": "När $\\operatorname{div}\\mathbf F = 1$ blir flödet ut ur en tetraeder lika med volymen $Bh/3$.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "trig-ettan",
+      "beskrivning_md": "Koefficienterna i parametriseringen är valda så att $\\cos^2 + \\sin^2 = 1$ visar att kurvan ligger på ytan.",
+      "stilmarkor": false,
+      "metodval": false
+    },
+    {
+      "id": "valj-integrationsordning",
+      "beskrivning_md": "Integralen är enkel i den ena ordningen och svår i den andra, till exempel $\\int 4y\\sin(2xy)\\,dx$.",
+      "stilmarkor": false,
+      "metodval": false
+    }
+  ]
+}

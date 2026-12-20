@@ -1,0 +1,70 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-08-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Trippelintegraler av $\\max\\{x, y, z\\}$",
+  "kort": "Trippelintegral av max-funktion (uppdelning + symmetri)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\frac{1}{4} - 0 = \\underline{\\frac{1}{4}}$",
+      "korrekt_md": "$\\dfrac14$",
+      "maskinlasbart": "1/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 9, (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$3I_3 \\overset{(a)}{=} 3 \\cdot \\frac{1}{4} = \\underline{\\frac{3}{4}}$",
+      "korrekt_md": "$\\dfrac34$",
+      "maskinlasbart": "3/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 9, (b), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererade trippelintegraler; kuben delas i tre symmetriska delar där max är x, y respektive z."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 2,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. Trippelintegraler av $\\max\\{x, y, z\\}$. (a) är lätt när man ser att $f = z$ i området. (b) kräver insikten att dela kuben i tre symmetriska delar där max är $x$, $y$ respektive $z$, och att (a) då ger svaret $3 \\cdot \\frac14$. Ingen räkning – en ren idéuppgift. Ovanlighet 1, inte 2: samma mall som M0055M 2024-08-29 u4 ($\\min\\{x, y\\}$), som också har 1 (konsistenskontrollen 2026-12-18).",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 4
+    }
+  }
+}

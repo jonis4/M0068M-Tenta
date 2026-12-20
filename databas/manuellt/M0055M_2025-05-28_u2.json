@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-05-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritiska punkter till ett tredjegradspolynom i två variabler",
+  "kort": "Kritiska punkter + klassificering",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\boxed{(0, 0) \\text{ sadelpunkt}}$\n\n$\\boxed{(-2, -2) \\text{ lok. max.}}$",
+      "korrekt_md": "$(0, 0)$ är en sadelpunkt och $(-2, -2)$ är en lokal maximipunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 7, de två inramade svaren"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter och klassificering med hessianen (kvadratisk form)."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Kritiska punkter till ett tredjegradspolynom: $y = x$ ger två punkter, som klassificeras med kvadratkomplettering. Ren mall; som (b) i maj u2 men utan riktningsderivatan.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

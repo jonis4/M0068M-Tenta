@@ -1,0 +1,252 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-10-21_u7",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-10-21",
+  "kurs": "M0055M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Ytelement och flöde genom en vriden parameteryta",
+  "kort": "Ytelement N̂ dS för parameteryta + flöde",
+  "uppgift": {
+    "text_md": "<!-- s. 4 -->\n> **[Figur]** 3D-rendering av den vridna, bladlika ytan $Y$ (sadelformad skiva).\n\nVid en utgrävning i Sakkara har arkeologer påträffat en utsökt stenskiva från fördynastisk tid tillverkad av ett tunt lager skiffer. Efter närmare undersökning visar det sig att föremålets form kan approximeras som en parametriserad yta\n\n$$\nY:\\ \\begin{cases} x = u - \\frac{v^2}{2} \\\\ y = v + \\frac{u^2}{2} \\\\ z = uv \\end{cases} \\qquad (u^2 + v^2 \\le 1).\n$$\n\n- (a) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ för ytan $Y$, orienterade så att enhetsnormalen har positiv $z$-komponent.\n- (b) För att undersöka skifferskivans kapacitans appliceras ett elektriskt fält\n$$\n\\mathbf{F}(x, y, z) = z\\,\\mathbf{k}\n$$\nkring föremålet. Bestäm flödet av $\\mathbf{F}$ genom $Y$ orienterad enligt (a).",
+    "ingress_md": "<!-- s. 4 -->\n> **[Figur]** 3D-rendering av den vridna, bladlika ytan $Y$ (sadelformad skiva).\n\nVid en utgrävning i Sakkara har arkeologer påträffat en utsökt stenskiva från fördynastisk tid tillverkad av ett tunt lager skiffer. Efter närmare undersökning visar det sig att föremålets form kan approximeras som en parametriserad yta\n\n$$\nY:\\ \\begin{cases} x = u - \\frac{v^2}{2} \\\\ y = v + \\frac{u^2}{2} \\\\ z = uv \\end{cases} \\qquad (u^2 + v^2 \\le 1).\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ för ytan $Y$, orienterade så att enhetsnormalen har positiv $z$-komponent.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "För att undersöka skifferskivans kapacitans appliceras ett elektriskt fält\n$$\n\\mathbf{F}(x, y, z) = z\\,\\mathbf{k}\n$$\nkring föremålet. Bestäm flödet av $\\mathbf{F}$ genom $Y$ orienterad enligt (a).",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "4"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** 3D-rendering av den vridna, bladlika ytan $Y$ (sadelformad skiva).",
+      "beskrivning_md": "3D-rendering av ytan $Y$: en blå, vriden och bladlik skiva (sadelformad) med röd randkurva. Ytan vrider sig så att undersidan syns som en mörkare spets nedtill till vänster. Figuren har inga axlar eller etiketter.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett från sidan; inga axlar."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Den vridna, bladlika ytan Y (sadelformad skiva): vänstra delen vrider sig så att undersidan syns i en mörk spets nedtill.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, skuggad 3D-rendering; undersidan mörkare",
+            "orientering": null
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Ytans randkurva.",
+            "exakthet": "ungefarlig",
+            "stil": "röd, tunn",
+            "orientering": null
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "blå vriden skiva med röd rand",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "ytans parametrisering (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta251021_svar.pdf s. 4, övre delen av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta251021_svar",
+        "sidor": "4"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**7.** (a) Det orienterade ytelementet är\n\n$$\n\\hat{\\mathbf{N}}\\, dS = \\pm\\begin{pmatrix} u^2 - v \\\\ -u - v^2 \\\\ 1 + uv \\end{pmatrix} du\\, dv.\n$$\n\nFör att $z$-komponenten ska bli positiv måste vi välja plustecken. Observera att $|uv| \\le 1/2$.\n\n(b) En direkt beräkning av flödet ger\n\n$$\n\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\iint_{u^2 + v^2 \\le 1} uv(1 + uv)\\, du\\, dv = \\frac{\\pi}{24}.\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\pm\\begin{pmatrix} u^2 - v \\\\ -u - v^2 \\\\ 1 + uv \\end{pmatrix} du\\, dv$\n\nFör att $z$-komponenten ska bli positiv måste vi välja plustecken.",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\,dS = (u^2 - v,\\ -u - v^2,\\ 1 + uv)\\,du\\,dv$ (plustecknet, eftersom $1 + uv \\ge \\tfrac12 > 0$)",
+      "maskinlasbart": "[u**2 - v, -u - v**2, 1 + u*v]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, svar 7 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\iint_Y \\mathbf{F} \\cdot \\hat{\\mathbf{N}}\\, dS = \\iint_{u^2 + v^2 \\le 1} uv(1 + uv)\\, du\\, dv = \\frac{\\pi}{24}$",
+      "korrekt_md": "$\\dfrac{\\pi}{24}$",
+      "maskinlasbart": "pi/24",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 6, svar 7 (b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-10-21_u7.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-10-21_u7.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "parametriserad-yta",
+      "flodesintegral"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "berattelseinramning"
+    ],
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Orienterat ytelement för en parameteryta och flödesintegral."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "16.5, 16.6: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\hat N\\,dS$ för en parameteryta och flöde av $z\\mathbf k$.\n- **Knep:** `berattelseinramning` (en stenskiva från Sakkara, kapacitans).\n- **Konstruktion:** \"Observera att $|uv| \\le 1/2$\" motiverar tecknet. Svaret är $\\pi/24$.\n\n- **Adams:** 16.5, 16.6: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2025-01-14_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. Orienterat ytelement för en vriden parameteryta (en kryssprodukt med flera termer) och flödet av $z\\mathbf k$, som blir $\\iint (uv + u^2v^2)\\,du\\,dv$ över enhetsskivan. $uv$-termen försvinner av symmetri, och resten räknas polärt. Berättelseinramning; lättare än helikoiden i aug u6.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\hat{\\mathbf{N}}\\, dS = (u^2 - v,\\ -u - v^2,\\ 1 + uv)\\, du\\, dv$; (b) Flöde $= \\frac{\\pi}{24}$",
+    "svar_omraknat": "(a) (u² - v, -u - v², 1 + uv) du dv; (b) π/24",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "7a",
+        "svar_md": "$\\hat{\\mathbf{N}}\\, dS = (u^2 - v,\\ -u - v^2,\\ 1 + uv)\\, du\\, dv$",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7b",
+        "svar_md": "Flöde $= \\frac{\\pi}{24}$",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-10-21_u7.md",
+        "sha256": "8aac9cb5834312e1e18324b88442f1d3108f537e117aa3d7c808d21750b39df8"
+      },
+      {
+        "fil": "tentor optimerade/tenta251021_svar.md",
+        "sha256": "5c4db9be44276b9dbdfbcf6ebf70b0aa37f0f6f2affac87b507d0ccab7bed0eb"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

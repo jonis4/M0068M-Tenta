@@ -1,0 +1,93 @@
+[
+{
+"bredd": 1100,
+"hojd": 900,
+"hash": "#/uppgifter/tentan",
+"js": "(() => { localStorage.clear(); const p3=Bank.platsUppgifter(3); p3.slice(0,10).forEach(id=>Status.satt(id,'sjalv')); p3.slice(10,15).forEach(id=>Status.satt(id,'hjalp')); Bank.platsUppgifter(1).forEach(id=>Status.satt(id,'sjalv')); Router.rendera(false); return 'ok'; })()",
+"vanta": 400
+},
+{
+"js": "(() => { const r=[...document.querySelectorAll('.prad')]; const ut=[r.length+' rader']; const fel=[]; for(const a of r){ const id=a.getAttribute('href').split('/').pop(); const p=id==='utanfor'||id==='tentan'?null:+id; const ids=Bank.platsDelar(p).karna; const n=Bank.rakna(ids,Status.status); const andel=Math.round(100*Bank.andel(ids,Status.status))+' %'; if(a.querySelector('.prad-antal').textContent!==(n.sjalv+n.hjalp)+'/'+ids.length) fel.push(id+' antal'); if(a.querySelector('.krad-andel').textContent!==andel) fel.push(id+' andel'); const s=a.querySelector('.st-sjalv'), h=a.querySelector('.st-hjalp'); const w=x=>x?parseFloat(x.style.width):0; if(Math.abs(w(s)-100*n.sjalv/ids.length)>0.01||Math.abs(w(h)-100*n.hjalp/ids.length)>0.01) fel.push(id+' stapel'); ut.push(a.querySelector('.prad-nr').textContent+' '+a.querySelector('.prad-namn').textContent+' | '+a.querySelector('.prad-antal').textContent+' | '+andel+' | '+a.querySelector('.krad-andel').className); } const alla=Bank.PLATSER.flatMap(p=>Bank.platsUppgifter(p)).concat(Bank.platsUppgifter(null)); ut.push('fel: '+fel.length+' '+fel.join(',')); ut.push('platser '+alla.length+' unika '+new Set(alla).size+' av '+Object.keys(Bank.data.uppgifter).length); return ut; })()",
+"bild": "1_tentan",
+"helsida": true
+},
+{
+"js": "document.querySelector('.prad[href$=\"/tentan/4\"]').click(); 1",
+"vanta": 700
+},
+{
+"js": "(() => { const s=document.querySelector('.plats-utfallt'); const d4=Bank.platsDelar(4); const ids=d4.karna.concat(d4.ocksa); const visade=[...s.querySelectorAll('.urad')].map(a=>decodeURIComponent(a.getAttribute('href').split('/')[2].split('?')[0])); const rubriker=[...s.querySelectorAll('h3')].map(h=>h.textContent); const h=s.querySelector('.huvudhandling'); return [location.hash, s.querySelector('.plats-thomas').textContent, 'visade '+visade.length+' av '+ids.length+', samma ordning: '+(JSON.stringify(visade)===JSON.stringify(ids)), rubriker.join('|'), h.textContent+' '+h.getAttribute('href'), document.querySelector('.prad.vald').getAttribute('aria-expanded')]; })()",
+"bild": "2_plats4",
+"helsida": true
+},
+{
+"js": "document.querySelector('.plats-utfallt .urad').click(); 1",
+"vanta": 700
+},
+{
+"js": "(() => [location.hash, document.querySelector('.kontext').textContent])()"
+},
+{
+"js": "(() => { document.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true})); return 1; })()",
+"vanta": 600
+},
+{
+"js": "(() => [location.hash, Bank.platsDelar(4).karna[1]])()"
+},
+{
+"js": "document.querySelector('[data-tillbaka]').click(); 1",
+"vanta": 700
+},
+{
+"js": "(() => [location.hash, !!document.querySelector('.plats-utfallt')])()"
+},
+{
+"hash": "#/uppgifter/tentan/utanfor",
+"vanta": 600
+},
+{
+"js": "(() => { const s=document.querySelector('.plats-utfallt'); return [s.querySelector('p').textContent, [...s.querySelectorAll('.urad')].length, !!s.querySelector('.huvudhandling')]; })()"
+},
+{
+"js": "document.querySelector('.plats-utfallt .urad').click(); 1",
+"vanta": 700
+},
+{
+"js": "(() => [location.hash, document.querySelector('.kontext').textContent])()"
+},
+{
+"hash": "#/uppgifter/tentan/6",
+"js": "(() => { document.querySelector('[data-niva=\"3\"]').click(); return 1; })()",
+"vanta": 600
+},
+{
+"js": "(() => { const s=document.querySelector('.plats-utfallt'); const v=[...s.querySelectorAll('.urad')].length; const facit=(d6=>d6.karna.concat(d6.ocksa))(Bank.platsDelar(6)).filter(id=>(Bank.uppgift(id).svarighet||{}).niva===3).length; return ['filter niva 3: visar '+v+', datan '+facit, (s.querySelector('.filter-aktivt')||{}).textContent]; })()",
+"bild": "3_filter"
+},
+{
+"js": "(() => { document.querySelector('[data-filter-rensa]').click(); return Filter.aktivt(); })()"
+},
+{
+"hash": "#/uppgifter/tentan/3",
+"js": "(() => { localStorage.clear(); localStorage.setItem('m0068m.tentasida.kanocksa','1'); Bank.platsDelar(3).ocksa.forEach(id=>Status.satt(id,'sjalv')); Router.rendera(false); const a=document.querySelector('.prad[href$=\"/tentan\"]')||document.querySelector('.prad.vald'); const d=document.querySelector('details.kan-ocksa'); return ['plats 3 med alla '+Bank.platsDelar(3).ocksa.length+' kan-också gjorda själv: '+a.querySelector('.krad-andel').textContent+' '+a.querySelector('.prad-antal').textContent, 'utfälld: '+d.open+', '+d.querySelector('summary').textContent, 'kopior visas: '+[...document.querySelectorAll('.plats-utfallt .urad')].filter(x=>{const id=decodeURIComponent(x.getAttribute('href').split('/')[2].split('?')[0]); return Bank.arKopia(id);}).length]; })()",
+"vanta": 600,
+"bild": "5_plats3",
+"helsida": true
+},
+{
+"hash": "#/uppgifter/tentan/2",
+"js": "(() => { localStorage.clear(); Router.rendera(false); return [...document.querySelectorAll('.plats-utfallt .urad-meta')].map(m=>m.textContent).filter(t=>t.includes('också')); })()",
+"vanta": 600
+},
+{
+"bredd": 320,
+"hojd": 800,
+"hash": "#/uppgifter/tentan/2",
+"vanta": 600,
+"bild": "4_smal",
+"helsida": true
+},
+{
+"js": "(() => { const r=[...document.querySelectorAll('.prad')].map(a=>a.scrollWidth<=a.clientWidth+1); return ['ingen rad bredare än skärmen: '+r.every(Boolean), document.documentElement.scrollWidth+' px sida']; })()"
+}
+]

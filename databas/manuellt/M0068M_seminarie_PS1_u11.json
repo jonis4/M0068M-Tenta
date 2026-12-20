@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M problemseminarium 1, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kedjeregeln för en sammansättning i flera led",
+  "kort": "Kedjeregeln: g′(x) för nästlad sammansättning",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$f_1 + y' f_2 + (u_1 + y' u_2) f_3$",
+      "korrekt_md": "$g'(x) = f_1 + y' f_2 + (u_1 + y' u_2) f_3$, där $u_1 = \\partial u/\\partial x$ och $u_2 = \\partial u/\\partial y$",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 3, uppgift 11, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln med beroenden i flera led."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. $g'(x)$ för $g(x) = f(x, y(x), u(x, y(x)))$: man ska hålla isär det direkta $x$-beroendet och vägen genom $y$ i $u$, så $u_x + u_y y'$ kommer in. Fällan är att missa ett led. Ungefär som maj u2, lättare än aug u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

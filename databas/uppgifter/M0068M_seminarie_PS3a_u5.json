@@ -1,0 +1,150 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS3a_u5",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS3a",
+  "kurs": "M0068M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Dubbelintegral över en kvartscirkel i polära koordinater",
+  "kort": "Dubbelintegral i polära koordinater",
+  "uppgift": {
+    "text_md": "Låt $D$ beteckna det område i $\\mathbb{R}^2$ som definieras av\n\n$$\nD:\\ x^2 + y^2 \\le 9,\\ x \\ge 0,\\ y \\ge 0.\n$$\n\nBeräkna integralen\n\n$$\n\\iint_D 2xy\\, dA\n$$\n\ngenom att byta till polära koordinater.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS3a",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Beskrivning av området i polära koordinater\n\n$$\nD:\\ 0 \\le r \\le 3,\\ 0 \\le \\theta \\le \\frac{\\pi}{2}.\n$$\n\n<!-- s. 3 -->\nMed $dA = r\\, dr\\, d\\theta$ fås\n\n$$\n\\begin{aligned}\n\\iint_D 2xy\\, dA &= \\int_0^{\\pi/2} \\left( \\int_0^3 2 \\cdot r\\cos\\theta \\cdot r\\sin\\theta \\cdot r\\, dr \\right) d\\theta \\\\\n&= \\int_0^{\\pi/2} 2\\cos\\theta\\sin\\theta \\left( \\int_0^3 r^3\\, dr \\right) d\\theta \\\\\n&= \\left( \\int_0^{\\pi/2} \\sin 2\\theta\\, d\\theta \\right) \\left( \\int_0^3 r^3\\, dr \\right) \\\\\n&= \\left[ -\\frac{\\cos 2\\theta}{2} \\right]_{\\theta=0}^{\\pi/2} \\left[ \\frac{r^4}{4} \\right]_{r=0}^{3} = \\frac{81}{4}.\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS3a_svar",
+        "sidor": "2–3"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\left[ -\\frac{\\cos 2\\theta}{2} \\right]_{\\theta=0}^{\\pi/2} \\left[ \\frac{r^4}{4} \\right]_{r=0}^{3} = \\frac{81}{4}$",
+      "korrekt_md": "$\\dfrac{81}{4}$",
+      "maskinlasbart": "81/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 3, uppgift 5, sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS3a_u5.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS3a_u5.py`.\n\nIntegrationen görs i kartesiska koordinater, utan polära.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "dubbelintegral",
+      "polara-koordinater"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "15.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Dubbelintegral i polära koordinater över en kvartscirkelskiva."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "15.2, 15.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\iint 2xy$ över en kvartscirkel i polära koordinater.\n- **Konstruktion:** radie 3.\n\n- **Adams:** 15.2, 15.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 0/10. $\\iint 2xy\\, dA$ över en kvarts cirkelskiva med radie 3, och uppgiften säger att polära koordinater ska användas: integranden blir $r^3\\sin 2\\theta$, och integralen faktoriserar direkt till $\\tfrac{81}{4}$. Ren rutin; klart lättare än alla ankare.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "81/4",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS3a_u5.md",
+        "sha256": "aad171f27ea4eea001492f9a4042dfb2b16944c86da33e51228ae671f1bf2033"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a.md",
+        "sha256": "d6a72fcf633a0f86ec0eb7c47940aaca4f9e0ac442032bfc0326a1e304e9c5c2"
+      },
+      {
+        "fil": "Övningar optimerade/PS3a_svar.md",
+        "sha256": "2bed46aa8fcd15f4500272f72ccee972a0ad79903d47ccace5f6cf4220320678"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

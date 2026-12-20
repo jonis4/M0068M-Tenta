@@ -1,0 +1,316 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Största och minsta värde på halv ellipsskiva",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Det största värdet är $f(0, \\pm 1) = 8$, det minsta är $f\\left( \\tfrac{1}{4}, 0 \\right) = -\\tfrac{1}{8}$.",
+      "korrekt_md": "Största värdet är $f(0, \\pm 1) = 8$ och minsta värdet är $f\\left(\\tfrac14, 0\\right) = -\\tfrac18$.",
+      "maskinlasbart": "[8, -1/8]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "rationellt",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 4, sista raden (Svar)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inre kritiska punkter och randgenomsökning."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              2.3
+            ],
+            "y": [
+              -1.2,
+              1.4
+            ]
+          },
+          "skalstreck": "Röda markeringar: 1 och −1 på y-axeln, 2 på x-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Högra halvan av ellipsskivan, rödskrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + 4y^2 \\le 4,\\ x \\ge 0$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Ellipsbågen från (0, 1) via (2, 0) till (0, −1).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön, heldragen",
+            "orientering": null,
+            "ekvation_md": "$x^2 + 4y^2 = 4,\\ x \\ge 0$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Vänsterkanten längs y-axeln från (0, −1) till (0, 1).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd",
+            "orientering": null,
+            "ekvation_md": "$x = 0,\\ -1 \\le y \\le 1$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "K",
+            "placering": "uppe till höger, med en böjd pil in i området"
+          },
+          {
+            "text": "1",
+            "placering": "på y-axeln, röd"
+          },
+          {
+            "text": "-1",
+            "placering": "på y-axeln, röd"
+          },
+          {
+            "text": "2",
+            "placering": "på x-axeln, röd"
+          },
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "halv ellipsskiva till höger om y-axeln",
+          "skrafferad",
+          "etiketterna 1, −1, 2 och K"
+        ],
+        "harlett": [
+          "ellipsens ekvation och halvaxlarna 2 och 1 (från uppgiftstexten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l2",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              2.3
+            ],
+            "y": [
+              -1.2,
+              1.3
+            ]
+          },
+          "skalstreck": "1 och −1 på y-axeln, 2 på x-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "γ₁: ellipsbågen från (0, 1) via (2, 0) till (0, −1).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön, heldragen",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$x^2 + 4y^2 = 4,\\ x \\ge 0$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "γ₂: sträckan på y-axeln från (0, −1) till (0, 1).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röd",
+            "orientering": "ingen riktning utritad",
+            "ekvation_md": "$x = 0,\\ -1 \\le y \\le 1$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "γ₁",
+            "placering": "uppe till höger, med pil mot ellipsbågen"
+          },
+          {
+            "text": "γ₂",
+            "placering": "till vänster, med pil mot y-axeln"
+          },
+          {
+            "text": "1",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "-1",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "2",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "∂K = γ₁ ∪ γ₂",
+            "placering": "text till höger om figuren"
+          }
+        ],
+        "syns_i_figuren": [
+          "randen uppdelad i en ellipsbåge (grön) och en sträcka på y-axeln (röd)",
+          "inga riktningspilar på randen"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l3",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "intervall": {
+            "x": [
+              0,
+              2.3
+            ],
+            "y": [
+              -1.2,
+              1.4
+            ]
+          },
+          "skalstreck": "1 och −1 på y-axeln; 1 och 2 på x-axeln."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Halva ellipsskivan, grönskrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "grön skraffering",
+            "orientering": null,
+            "ekvation_md": "$x^2 + 4y^2 \\le 4,\\ x \\ge 0$"
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Fem kandidatpunkter markerade med röda ringar.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "röda ringar/prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                -1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0.25,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "K",
+            "placering": "uppe till höger, med böjd pil in i området"
+          },
+          {
+            "text": "1",
+            "placering": "y-axeln och x-axeln"
+          },
+          {
+            "text": "-1",
+            "placering": "y-axeln"
+          },
+          {
+            "text": "2",
+            "placering": "x-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "fem röda markeringar: två på y-axeln vid ±1, en i origo, en strax till höger om origo och en vid x = 2"
+        ],
+        "harlett": [
+          "punkternas exakta koordinater (ur tabellen bredvid figuren)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0068M_maj_26.pdf, sidan som bild (110 dpi, detaljer 200–300 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 6 av 18 (lättast = 1), kriteriesumma 4/10. Max/min på en halv ellipsskiva: en inre kritisk punkt, och randen i två delar där $f = 2(x^2 + 4y^2) - x$ förenklas på bågen. Samma mall som aug u2. Lösningen har ett skrivfel (AV-2) men räkningen är kort.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

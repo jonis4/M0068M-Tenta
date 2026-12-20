@@ -1,0 +1,157 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS2_u12",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS2",
+  "kurs": "M0068M",
+  "nummer": 12,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Absolut max och min på en ellipsoid (Lagrange i tre variabler)",
+  "kort": "Lagrange i tre variabler",
+  "uppgift": {
+    "text_md": "Använd Lagranges multiplikatormetod för att hitta absolut maximum och absolut minimum till funktionen\n\n$$\nf(x, y, z) = x^2 + y^2 + 3(z - 1)^2\n$$\n\nunder bivillkoret\n\n$$\n\\frac{x^2}{4} + y^2 + z^2 = 4.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS2",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Lagrangian\n\n$$\nL(x, y, z, \\lambda) = x^2 + y^2 + 3(z - 1)^2 + \\lambda(x^2 + 4y^2 + 4z^2 - 16).\n$$\n\nKritiska punkter till $L$\n\n$$\n\\begin{cases}\nL_x = 2x + 2\\lambda x = 0 \\\\\nL_y = 2y + 8\\lambda y = 0 \\\\\nL_z = 6(z - 1) + 8\\lambda z = 0 \\\\\nL_\\lambda = x^2 + 4y^2 + 4z^2 - 16 = 0.\n\\end{cases}\n$$\n\n<!-- s. 6 -->\nDen första ekvationen ger $x = 0$ eller $\\lambda = -1$. Antag $\\lambda = -1$. Ekvation två och tre ger då $y = 0$ och $z = -3$. Insättning i bivillkoret ger\n\n$$\nx^2 + 4 \\cdot 0^2 + 4 \\cdot (-3)^2 - 16 = 0 \\iff x^2 = -20,\n$$\n\nvilket är en motsägelse. Alltså måste vi ha $x = 0$.\n\nDen andra ekvationen, $2y(1 + 4\\lambda) = 0$, ger att $y = 0$ eller $\\lambda = -1/4$. Om $y = 0$ så ger bivillkoret $4z^2 = 16 \\iff x = \\pm 2$. Om vi antar att $\\lambda = -1/4$ så ger den tredje ekvationen att $z = 3/2$. Enligt bivillkoret gäller då\n\n$$\n0 + 4y^2 + 4(3/2)^2 - 16 = 0 \\iff y^2 = \\frac{7}{4} \\iff y = \\pm\\frac{\\sqrt{7}}{2}.\n$$\n\n> **[Anm. vid konvertering]** \"$4z^2 = 16 \\iff x = \\pm 2$\" ska vara $z = \\pm 2$ (tryckfel i originalet).\n\nSammanfattningsvis kan vi säga att $L$ har fyra st kritiska punkter: $(0, 0, \\pm 2)$, $(0, \\pm\\sqrt{7}/2, 3/2)$. Vilken punkt ger största/minsta värdet?\n\n$$\n\\begin{aligned}\nf(0, 0, 2) &= 3 \\\\\nf(0, 0, -2) &= 27 \\quad (\\text{max.}) \\\\\nf\\left(0, \\pm\\frac{\\sqrt{7}}{2}, \\frac{3}{2}\\right) &= \\frac{5}{2} \\quad (\\text{min.}).\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "PS2_svar",
+        "sidor": "5–6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$27 \\quad (\\text{max.})$\n\n$\\frac{5}{2} \\quad (\\text{min.})$",
+      "korrekt_md": "Största värdet är $f(0, 0, -2) = 27$ och minsta värdet är $f\\left(0, \\pm\\tfrac{\\sqrt7}{2}, \\tfrac32\\right) = \\tfrac52$.",
+      "maskinlasbart": "[27, 5/2]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 6, uppgift 12, sista formeln"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS2_u12.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS2_u12.py`.\n\nAlla kandidatpunkter räknas fram. Tryckfelet $x = \\pm2$ (AV-18) påverkar inte svaret.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "lagrange-bivillkor"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor med Lagranges metod, tre variabler."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "14.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Lagrange i tre variabler på en ellipsoid.\n- **Konstruktion:** det officiella svaret har tryckfelet $x = \\pm 2$ i stället för $z = \\pm 2$ (AV-18).\n\n- **Adams:** 14.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. Lagrange i tre variabler, $x^2 + y^2 + 3(z - 1)^2$ på ellipsoiden $\\tfrac{x^2}{4} + y^2 + z^2 = 4$: ekvationerna ger fallen $x = 0$ eller $\\lambda = 4$, och $y = 0$ eller $\\lambda = 1$, vilket ger flera fall att kombinera och kandidater att jämföra. Fallanalysen är fällan. Svårare än okt u1, ungefär som okt u2.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-18",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-18): där står \"$4z^2 = 16 \\iff x = \\pm 2$\"; bör vara $z = \\pm 2$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "max 27 i (0, 0, -2), min 5/2 i (0, ±√7/2, 3/2)",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS2_u12.md",
+        "sha256": "82dc6a59fb544095fb9f83bd72a321aa6862eb548869a95afc3b192376229970"
+      },
+      {
+        "fil": "Övningar optimerade/PS2.md",
+        "sha256": "e7d34e0ca912b826d459d852f9e5233e1ec8f90fb5a70e3ee5b5acb3006a5480"
+      },
+      {
+        "fil": "Övningar optimerade/PS2_svar.md",
+        "sha256": "741776d876505e628a057ecb0c0b0f021fb34c7c8990047ae8f9ce5d69fed51a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

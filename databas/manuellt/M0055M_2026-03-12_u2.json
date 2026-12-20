@@ -1,0 +1,70 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, pilot 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kedjeregeln för $w = f(xz, yz)$",
+  "kort": "Kedjeregeln: partiella derivator + visa en identitet",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$f_1 \\cdot z + f_2 \\cdot 0 = zf_1$\n\n$f_1 \\cdot 0 + f_2 \\cdot z = zf_2$\n\n$f_1 \\cdot x + f_2 \\cdot y = xf_1 + yf_2$",
+      "korrekt_md": "$w_x = zf_1$, $w_y = zf_2$, $w_z = xf_1 + yf_2$, där $f_1, f_2$ beräknas i $(xz, yz)$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "partiella-derivator"
+      ],
+      "plats_i_losning": "s. 7, under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\text{VL} = xw_x + yw_y = x \\cdot zf_1 + y \\cdot zf_2 = z(xf_1 + yf_2) = zw_z = \\text{HL} \\quad \\text{v.s.v.}$",
+      "korrekt_md": "Visat: $xw_x + yw_y = xzf_1 + yzf_2 = z(xf_1 + yf_2) = zw_z$.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "visa"
+      ],
+      "plats_i_losning": "s. 7, under (b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kedjeregeln för w = f(u, v) med u = xz, v = yz."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. Kedjeregeln för $w = f(xz, yz)$ av första ordningen, och en identitet som följer direkt av (a). Inga fällor; lättare än kedjeregeluppgiften aug u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 1
+    }
+  }
+}

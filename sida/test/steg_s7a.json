@@ -1,0 +1,22 @@
+[
+ {"bredd":1100,"hojd":900,"hash":"#/uppgifter/kalla/M0055M_2024-01-09","js":"(() => { localStorage.clear(); location.reload(); return 1; })()","vanta":900},
+ {"js":"(() => { const n=()=>[...document.querySelectorAll('.urad')].map(a=>{const id=decodeURIComponent(a.getAttribute('href').split('/')[2].split('?')[0]); return (Bank.uppgift(id).svarighet||{}).niva;}).join(''); const fore=n(); document.querySelector('[data-ordning=\"svar\"]').click(); return ['som i källan: '+fore, 'svårast först: '+n(), document.querySelector('details.filter summary').textContent]; })()","vanta":300},
+ {"js":"(() => { const ids=[...document.querySelectorAll('.urad')].map(a=>a.getAttribute('href')); location.hash=ids[0]; window._ids=ids; return 1; })()","vanta":600},
+ {"js":"(() => { document.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true})); return 1; })()","vanta":600},
+ {"js":"(() => ['Nästa följer ordningen: '+(location.hash===window._ids[1])])()"},
+ {"hash":"#/uppgifter/kapitel/15.5","vanta":600},
+ {"js":"(() => { const s=document.querySelector('.kapitel-utfallt'); const grupp=(ul)=>[...ul.querySelectorAll('.urad')].map(a=>(Bank.uppgift(decodeURIComponent(a.getAttribute('href').split('/')[2].split('?')[0])).svarighet||{}).niva||0); const listor=[...s.querySelectorAll('ul.ulista')]; const ok=listor.every(ul=>{const v=grupp(ul); return v.every((x,i)=>i===0||x<=v[i-1]);}); return ['15.5 huvud: '+grupp(listor[0]).join(''), 'också: '+grupp(listor[1]).join(''), 'varje grupp fallande: '+ok]; })()"},
+ {"hash":"#/uppgifter/tentan/3","vanta":600},
+ {"js":"(() => { const s=document.querySelector('.plats-utfallt'); const listor=[...s.querySelectorAll('ul.ulista')]; const v=(ul)=>[...ul.querySelectorAll('.urad')].map(a=>(Bank.uppgift(decodeURIComponent(a.getAttribute('href').split('/')[2].split('?')[0])).svarighet||{}).niva||0); const ok=listor.every(ul=>{const x=v(ul); return x.every((y,i)=>i===0||y<=x[i-1]);}); const vy=listor.flatMap(ul=>[...ul.querySelectorAll('.urad')].map(a=>decodeURIComponent(a.getAttribute('href').split('/')[2].split('?')[0]))); const k=Delar.kontext(vy[0],'plats:3').ids; return [listor.length+' listor, varje fallande: '+ok, 'Nästa-listan = visningsordningen: '+(JSON.stringify(k)===JSON.stringify(vy))]; })()"},
+ {"js":"(() => { document.querySelector('[data-niva=\"3\"]').click(); document.querySelector('[data-filter-rensa]').click(); return ['efter Rensa filter: '+document.querySelector('details.filter summary').textContent]; })()","vanta":300},
+ {"js":"(() => { document.querySelector('[data-ordning=\"kalla\"]').click(); return [document.querySelector('details.filter summary').textContent]; })()","vanta":300},
+ {"hash":"#/uppgift/M0068M_2026-05-29_u1","vanta":600},
+ {"js":"(() => { document.querySelector('.visa-losning').click(); const k='m0068m.tentasida.status.v1'; const d=JSON.parse(localStorage.getItem(k)||'{\"version\":1,\"uppgifter\":{},\"sparade\":{}}'); d.uppgifter['M0068M_2026-05-29_u1']={status:'sjalv',tid:new Date().toISOString(),historik:[]}; d.sparade['M0068M_2026-05-29_u1']=new Date().toISOString(); localStorage.setItem(k, JSON.stringify(d)); window.dispatchEvent(new StorageEvent('storage',{key:k})); return 1; })()","vanta":400},
+ {"js":"(() => ['lösningen står kvar: '+!document.querySelector('#losning').hidden, 'vald knapp: '+document.querySelector('.statusval[aria-pressed=true]').textContent, 'bokmärke: '+document.querySelector('[data-spara]').getAttribute('aria-pressed')])()"},
+ {"hash":"#/uppgift/AI_A_u1","vanta":600},
+ {"js":"(() => { document.querySelector('.visa-losning').click(); return [document.querySelector('.uv-verktyg').innerText, (document.querySelector('.uv-verktyg a')||{}).title, (document.querySelector('.losningstext .kalla')||{}).innerText]; })()"},
+ {"hash":"#/uppgifter/kalla/AI_A","vanta":600},
+ {"js":"(() => [document.querySelector('.verktyg').innerText])()"},
+ {"hash":"#/uppgifter/kalla/M0068M_2026-08-27","vanta":600},
+ {"js":"(() => ['riktig tenta: '+document.querySelector('.verktyg').innerText])()"}
+]

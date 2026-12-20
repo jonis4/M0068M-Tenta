@@ -1,0 +1,11 @@
+ensamt **	databas/uppgifter/AI_A_u3.json:uppgift.deluppgifter[0].text_md	dubbelintegralen** (3p)⏎⏎ ⏎⏎där   är parallellogrammen⏎⏎
+ensamt **	databas/uppgifter/AI_A_u3.json:uppgift.deluppgifter[1].text_md	trippelintegralen** (2p)⏎⏎ ⏎⏎där⏎⏎ 
+ensamt **	databas/uppgifter/AI_C_u3.json:uppgift.deluppgifter[0].text_md	dubbelintegralen** (3p)⏎⏎ ⏎⏎där   är området⏎⏎ ⏎
+ensamt **	databas/uppgifter/AI_C_u3.json:uppgift.deluppgifter[1].text_md	trippelintegralen** (2p)⏎⏎ ⏎⏎där⏎⏎ 
+ensamt $	databas/uppgifter/M0055M_2026-03-12_u1.json:verifiering.metod_md	  är  . Skalärprodukten med normalen är $⏎e 0$ (tecknet beror på vald normalrikt
+ensamt **	databas/uppgifter/M0068M_2026-08-27_u3.json:uppgift.deluppgifter[0].text_md	dubbelintegralen** (3 p)⏎⏎ ⏎⏎där   är området⏎⏎ ⏎
+ensamt **	databas/uppgifter/M0068M_2026-08-27_u3.json:uppgift.deluppgifter[1].text_md	trippelintegralen** (2 p)⏎⏎ ⏎⏎där⏎⏎ 
+ensamt **	databas/uppgifter/M0068M_2026-10-20_u3.json:uppgift.deluppgifter[0].text_md	dubbelintegralen**⏎⏎ ⏎⏎där   är området mellan kurvorna 
+ensamt **	databas/uppgifter/M0068M_2026-10-20_u3.json:uppgift.deluppgifter[1].text_md	trippelintegralen**⏎⏎ ⏎⏎där⏎⏎ 
+
+205 filer, 2971 textfält, 8207 formler. Fynd: 9 {"ensamt **":8,"ensamt $":1}.

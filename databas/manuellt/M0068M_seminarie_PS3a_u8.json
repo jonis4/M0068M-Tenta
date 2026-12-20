@@ -1,0 +1,150 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3a, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral över en sned triangel med linjärt variabelbyte",
+  "kort": "Dubbelintegral med variabelbyte (jacobian)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$28\\left[ \\frac{u^2}{2} - \\frac{u^3}{3} \\right]_{u=0}^{1} = \\frac{14}{3}$",
+      "korrekt_md": "$\\dfrac{49}{6}$ (integranden blir $2(2u - v) + (3u + 2v) = 7u$, så integralen är $49\\iint_{T'} u\\,du\\,dv = \\tfrac{49}{6}$)",
+      "maskinlasbart": "49/6",
+      "status": "avviker",
+      "avvikelser": [
+        "AV-19"
+      ],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 4, uppgift 8, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Variabelbyte i dubbelintegral med jacobian (linjär avbildning till standardtriangeln)."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Hörnen (−1, 2) och (2, 3) utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, fylld.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "ljusblå fyllning, svarta kanter",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                -1,
+                2
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                -1,
+                2
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(2, 3)",
+            "placering": "till höger om övre högra hörnet"
+          },
+          {
+            "text": "(−1, 2)",
+            "placering": "till vänster om vänstra hörnet"
+          },
+          {
+            "text": "T",
+            "placering": "i triangeln"
+          },
+          {
+            "text": "x",
+            "placering": "x-axeln"
+          },
+          {
+            "text": "y",
+            "placering": "y-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå triangel med spetsen i origo och de två andra hörnen ovanför"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Origo är inte utskrivet men hörnet ligger där."
+        ],
+        "kontrollerad_mot": "PS3a.pdf s. 4, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med den blå triangeln $T$ med hörnen origo, $(2, 3)$ och $(-1, 2)$; de två sistnämnda är utskrivna. Triangeln har spetsen nedåt i origo, och $y$-axeln går genom den."
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. $\\iint_T (2x + y)\\, dA$ över triangeln med hörn $(0, 0)$, $(2, 3)$ och $(-1, 2)$, med det givna variabelbytet $x = 2u - v$, $y = 3u + 2v$: hörnen avbildas på standardtriangeln, jacobianen är $7$ och integranden blir $7u$, vilket ger $\\tfrac{49}{6}$. Bytet är givet, så insikten är liten. Fällan är att förenkla integranden: lösningen i källan skriver $4u$ (se konverteringsanmärkningen). Variabelbyte med jacobian förekommer inte i ankarna, därav ovanlighet 1. Lättare än okt u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

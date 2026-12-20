@@ -1,0 +1,115 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-03-14, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Integralerna av $x^2$, $y^2$ och $z^2$ över ett halvklot",
+  "kort": "Trippelintegraler över halvklot (symmetri)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$I_1 = I_2 = I_3 = \\frac{2\\pi a^5}{15}$",
+      "korrekt_md": "$I_1 = I_2 = I_3 = \\dfrac{2\\pi a^5}{15}$",
+      "maskinlasbart": "2*pi*a**5/15",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel",
+        "parameter"
+      ],
+      "plats_i_losning": "s. 6, svar 5"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.6",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Trippelintegraler över halvklotet i sfäriska koordinater; symmetrin ger I₁ = I₂ = I₃ = ⅓∭ρ² dV."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror; radien a är inte utsatt.",
+          "vy": "Snett ovanifrån: z uppåt, x snett nedåt vänster, y snett nedåt höger."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Halvklotet H, ljusblått och massivt, med den plana botten (en ellips i perspektiv) i xy-planet.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusblå fyllning, svart kontur kring botten",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 \\le a^2,\\ z \\ge 0$"
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Axlarna ritade genom kroppen från origo; delarna inne i kroppen syns som mörkare linjer.",
+            "exakthet": "ungefarlig",
+            "stil": "svart/mörkblå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets, nere till vänster"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets, nere till höger"
+          },
+          {
+            "text": "z",
+            "placering": "z-axelns pilspets, ovanför kupolen"
+          }
+        ],
+        "syns_i_figuren": [
+          "blått halvklot med plan botten, axlarna genom origo i bottens mitt"
+        ],
+        "harlett": [
+          "att radien är a (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240314_svar.pdf s. 3, sidan som bild (110 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 4/10. Tre trippelintegraler av $x^2$, $y^2$, $z^2$ över ett halvklot. Insikten är att de är lika av symmetri, så att $3I = \\iiint \\rho^2\\,dV$ räknas i sfäriska koordinater; utan den insikten blir det tre längre räkningar. Bara 3 p.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

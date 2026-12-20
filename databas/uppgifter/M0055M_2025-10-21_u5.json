@@ -1,0 +1,189 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-10-21_u5",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-10-21",
+  "kurs": "M0055M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Volym och trippelintegral under en paraboloid i en cylinder",
+  "kort": "Volym + trippelintegral (symmetri)",
+  "uppgift": {
+    "text_md": "Låt $U$ beteckna det område i $\\mathbb{R}^3$ vars punkter ligger under paraboloiden $z = x^2 + y^2$, ovanför planet $z = 0$ och inuti cylindern $x^2 + y^2 = 4$. Med andra ord\n\n$$\nU:\\ 0 \\le z \\le x^2 + y^2,\\ x^2 + y^2 \\le 4.\n$$\n\n- (a) Beräkna volymen av området $U$. (2 p)\n- (b) Beräkna integralen (3 p)\n$$\n\\iiint_U (x + y + z)\\, dV.\n$$",
+    "ingress_md": "Låt $U$ beteckna det område i $\\mathbb{R}^3$ vars punkter ligger under paraboloiden $z = x^2 + y^2$, ovanför planet $z = 0$ och inuti cylindern $x^2 + y^2 = 4$. Med andra ord\n\n$$\nU:\\ 0 \\le z \\le x^2 + y^2,\\ x^2 + y^2 \\le 4.\n$$\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna volymen av området $U$. (2 p)",
+        "poang": 2
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna integralen (3 p)\n$$\n\\iiint_U (x + y + z)\\, dV.\n$$",
+        "poang": 3
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "svar-och-skisser",
+    "form": "maskinskriven",
+    "rubrik": "Officiella svar och lösningsskisser",
+    "text_md": "**5.** (a) Volymen av $U$ är\n\n$$\n|U| = \\iiint_U dV = \\iint_{x^2 + y^2 \\le 4} (x^2 + y^2)\\, dx\\, dy = 8\\pi \\text{ v.e.}\n$$\n\n<!-- s. 6 -->\n(b) Området är symmetriskt kring $z$-axeln, således\n\n$$\n\\begin{aligned}\n\\iiint_U (x + y + z)\\, dV &= \\iiint_U x\\, dV + \\iiint_U y\\, dV + \\iiint_U z\\, dV \\\\\n&= 0 + 0 + \\iint_{x^2 + y^2 \\le 4} \\left( \\int_0^{x^2 + y^2} z\\, dz \\right) dx\\, dy \\\\\n&= \\frac{32\\pi}{3}.\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta251021_svar",
+        "sidor": "5–6"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$|U| = \\iiint_U dV = \\iint_{x^2 + y^2 \\le 4} (x^2 + y^2)\\, dx\\, dy = 8\\pi \\text{ v.e.}$",
+      "korrekt_md": "$8\\pi$",
+      "maskinlasbart": "8*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 5, svar 5 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{32\\pi}{3}$",
+      "korrekt_md": "$\\dfrac{32\\pi}{3}$",
+      "maskinlasbart": "32*pi/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 6, svar 5 (b), sista ledet"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-10-21_u5.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-10-21_u5.py`.\n\nsympy ger samma resultat, med hela integranden.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "trippelintegral",
+      "cylindriska-koordinater",
+      "volym-massa-tillampning"
+    ],
+    "kursplanmoment": [
+      6
+    ],
+    "knep": [
+      "udda-term-symmetri"
+    ],
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Trippelintegraler som itererade integraler över skivan x² + y² ≤ 4; symmetri ger att x- och y-termerna blir noll."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "bok": {
+    "adams_md": "15.5, 15.6, 15.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Volym under en paraboloid inom en cylinder, och $\\iiint (x + y + z)$.\n- **Knep:** `udda-term-symmetri`: $\\iiint x = \\iiint y = 0$.\n- **Konstruktion:** svaren är $8\\pi$ och $32\\pi/3$.\n\n- **Adams:** 15.5, 15.6, 15.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Volymen under paraboloiden innanför cylindern, och $\\iiint (x + y + z)\\,dV$ där $x$ och $y$ försvinner av symmetri. Båda delarna är enkla polära integraler; ungefär som aug u1.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) Volym $= 8\\pi$; (b) $\\frac{32\\pi}{3}$",
+    "svar_omraknat": "(a) 8π; (b) 32π/3",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "5a",
+        "svar_md": "Volym $= 8\\pi$",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "5b",
+        "svar_md": "$\\frac{32\\pi}{3}$",
+        "kalla": "tentor optimerade/tenta251021_svar.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-10-21_u5.md",
+        "sha256": "534ae5b2feaaa92a11282b16c3f3f1c2c0ad013aa14bc25155d956d99ed0414d"
+      },
+      {
+        "fil": "tentor optimerade/tenta251021_svar.md",
+        "sha256": "5c4db9be44276b9dbdfbcf6ebf70b0aa37f0f6f2affac87b507d0ccab7bed0eb"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

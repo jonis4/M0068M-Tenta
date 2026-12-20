@@ -1,0 +1,11 @@
+[
+ {"bredd":1100,"hojd":900,"hash":"#/hem","js":"(() => { localStorage.clear(); localStorage.setItem('m0068m.tentasida.tema','light'); location.reload(); return 1; })()","vanta":1200},
+ {"js":"(() => { const m=document.querySelector('main'); const ram=(e)=>{const c=getComputedStyle(e); return c.borderTopWidth+' '+c.borderTopStyle;}; return ['föreläsning i texten: '+/föreläsning/i.test(m.innerText), 'E231/sal: '+/E231|A1545/.test(m.innerText), 'prickar: '+document.querySelectorAll('.tid-pass').length, 'länkar till schema: '+m.querySelectorAll('a[href=\"#/schema\"]').length, 'ram tidslinje: '+ram(document.querySelector('.hem-tid')), 'ram kapitel: '+ram(document.querySelector('.hem-kort')), 'modulrutor: '+document.querySelectorAll('.hem-tm .tm-ruta').length+' ('+[...document.querySelectorAll('.hem-tm .tm-titel')].map(e=>e.textContent).join(', ')+')', 'namnlösa rutor: '+[...document.querySelectorAll('.hem-tm .tm-ruta')].filter(r=>!r.textContent.trim()).length, 'rubrik: '+document.querySelector('.hem-namn').textContent]; })()","bild":"s73_hem_1100","helsida":true},
+ {"js":"(() => { Hjalp.visa(); const t=document.querySelector('#hjalp').innerText; document.querySelector('[data-hjalp-stang]').click(); return ['hjälpen nämner föreläsningar: '+/föreläsning/i.test(t)]; })()"},
+ {"js":"(() => { document.querySelector('.hem-kort').click(); return 1; })()","vanta":600},
+ {"js":"(() => ['kartan → '+location.hash])()"},
+ {"js":"(() => { localStorage.setItem('m0068m.tentasida.tema','dark'); location.hash='#/hem'; location.reload(); return 1; })()","vanta":1200},
+ {"js":"1","bild":"s73_hem_1100_mork","helsida":true},
+ {"bredd":390,"hojd":844,"hash":"#/uppgifter/kalla","vanta":300},
+ {"hash":"#/hem","vanta":900,"js":"(() => ['390 scrollWidth '+document.documentElement.scrollWidth])()","bild":"s73_hem_390","helsida":true}
+]

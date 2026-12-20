@@ -1,0 +1,218 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-08-28_u1",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-08-28",
+  "kurs": "M0055M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Tangentplan till en hyperboloid och punkter med givet tangentplan",
+  "kort": "Tangentplan + punkter där tangentplanet är parallellt med ett plan",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\n- (a) Bestäm tangentplanet till hyperboloiden $x^2 + 4y^2 - z^2 = 4$ i punkten $P = (1, 1, 1)$. (1 p)\n- (b) Bestäm de två punkter på hyperboloiden $x^2 + 4y^2 - z^2 = 4$ i vilka tangentplanet är parallellt med planet $2x + 2y + z = 5$. (2 p)",
+    "ingress_md": "<!-- s. 1 -->",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm tangentplanet till hyperboloiden $x^2 + 4y^2 - z^2 = 4$ i punkten $P = (1, 1, 1)$. (1 p)",
+        "poang": 1
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm de två punkter på hyperboloiden $x^2 + 4y^2 - z^2 = 4$ i vilka tangentplanet är parallellt med planet $2x + 2y + z = 5$. (2 p)",
+        "poang": 2
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250828_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "Hyperboloiden är en nivåyta till $f(x, y, z) = x^2 + 4y^2 - z^2$. I punkten $P = (1, 1, 1)$ gäller $f(1, 1, 1) = 4$.\n\n**(a)** Gradienten till $f$ är en normalvektor till ytan i varje punkt.\n\n$$\n\\nabla f(x, y, z) = \\begin{pmatrix} 2x \\\\ 8y \\\\ -2z \\end{pmatrix} = 2\\begin{pmatrix} x \\\\ 4y \\\\ -z \\end{pmatrix} \\implies \\bar{N} = \\begin{pmatrix} x \\\\ 4y \\\\ -z \\end{pmatrix}.\n$$\n\nI punkten $P$ gäller $\\bar{N} = \\underline{\\begin{pmatrix} 1 \\\\ 4 \\\\ -1 \\end{pmatrix}}$. Tangentplanets ekv. fås av\n\n$$\n\\bar{N} \\cdot \\begin{pmatrix} x - x_0 \\\\ y - y_0 \\\\ z - z_0 \\end{pmatrix} = 0 \\iff \\begin{pmatrix} 1 \\\\ 4 \\\\ -1 \\end{pmatrix} \\cdot \\begin{pmatrix} x - 1 \\\\ y - 1 \\\\ z - 1 \\end{pmatrix} = 0 \\iff \\boxed{x + 4y - z = 4}\n$$\n\n**(b)** Enligt (a) är $\\bar{N}(x, y, z) = \\begin{pmatrix} x \\\\ 4y \\\\ -z \\end{pmatrix}$ en normalvektor till ytans tangentplan. En normalvektor till planet $2x + 2y + z = 5$ är $\\bar{N}_p = \\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}$. Planen är parallella om och endast om $\\bar{N}$ är en skalär multipel av $\\bar{N}_p$ dvs\n\n$$\n\\bar{N} = t\\bar{N}_p \\iff \\begin{pmatrix} x \\\\ 4y \\\\ -z \\end{pmatrix} = t\\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix} \\iff \\begin{cases} x = 2t \\\\ 4y = 2t \\\\ -z = t \\end{cases}\n$$\n\n<!-- s. 5 -->\nför något $t \\in \\mathbb{R}$. Således\n\n$$\n\\begin{cases} x = 2t \\\\ y = \\frac{t}{2} \\\\ z = -t. \\end{cases}\n$$\n\nFör att bestämma $t$ utnyttjar vi att $(x, y, z)$ ska vara en punkt på hyperboloiden $\\implies$\n\n$$\n(2t)^2 + 4 \\cdot \\left( \\frac{t}{2} \\right)^2 - (-t)^2 = 4 \\iff 4t^2 + t^2 - t^2 = 4 \\iff t^2 = 1 \\iff \\underline{t = \\pm 1}\n$$\n\n> **Svar:** De sökta punkterna är $\\left( 2, \\frac{1}{2}, -1 \\right)$ och $\\left( -2, -\\frac{1}{2}, 1 \\right)$.",
+    "kallor": [
+      {
+        "dokument": "tenta250828_losn",
+        "sidor": "4–5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$x + 4y - z = 4$",
+      "korrekt_md": "$x + 4y - z = 4$",
+      "maskinlasbart": "Eq(x + 4*y - z, 4)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "s. 4, (a), inramat"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "De sökta punkterna är $\\left( 2, \\frac{1}{2}, -1 \\right)$ och $\\left( -2, -\\frac{1}{2}, 1 \\right)$.",
+      "korrekt_md": "$\\left(2, \\tfrac12, -1\\right)$ och $\\left(-2, -\\tfrac12, 1\\right)$",
+      "maskinlasbart": "[(2, 1/2, -1), (-2, -1/2, 1)]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter"
+      ],
+      "plats_i_losning": "s. 5, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-08-28_u1.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-08-28_u1.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "tangentplan-normal-linjar-approximation"
+    ],
+    "kursplanmoment": [
+      4
+    ],
+    "knep": [
+      "gradient-parallell-normal"
+    ],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåytan; tangentplanen är parallella när normalerna är parallella."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Tangentplan till en hyperboloid, och punkter där tangentplanet är parallellt med ett plan.\n- **Knep:** `gradient-parallell-normal`: $\\mathbf N = t\\mathbf N_p$, och sedan insättning.\n- **Konstruktion:** $t^2 = 1$. Samma mall som M0055M 2024-03-14 u1.\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-03-14_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-10-23_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS1_u6",
+        "typ": "samma-mall",
+        "not_md": "Punkter där tangentplanet är parallellt med ett givet plan (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. (a) är ett rutintangentplan. (b) kräver insikten att tangentplanen är parallella när $\\nabla f = t\\,\\mathbf N_p$, och att $t$ bestäms genom insättning i ytans ekvation; båda tecknen på $t$ ger en punkt. Lättare än maj u3.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $x + 4y - z = 4$; (b) $(2, \\frac12, -1)$ och $(-2, -\\frac12, 1)$",
+    "svar_omraknat": "(a) x + 4y - z = 4; (b) (2, 1/2, -1), (-2, -1/2, 1)",
+    "svarsform": "planekvation; punkter",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "1a",
+        "svar_md": "$x + 4y - z = 4$",
+        "kalla": "tentor optimerade/tenta250828_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "1b",
+        "svar_md": "$(2, \\frac12, -1)$ och $(-2, -\\frac12, 1)$",
+        "kalla": "tentor optimerade/tenta250828_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-08-28_u1.md",
+        "sha256": "3e281fa5eb4a38c9e6c87b992cb88dff8ace7861b56ffe88bbea9946c2b6bbe6"
+      },
+      {
+        "fil": "tentor optimerade/tenta250828_losn.md",
+        "sha256": "2e8aee85110aa30faaca8c3d144f7dfd0d9870ac9929fce9038ddb1d63e13844"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

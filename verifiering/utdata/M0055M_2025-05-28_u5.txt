@@ -1,0 +1,1 @@
+(a) area liksidig triangel med sida L = sqrt(3)*L**2/4  (c) volym = 4*sqrt(3)*a**3/3

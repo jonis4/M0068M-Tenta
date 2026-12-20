@@ -1,0 +1,226 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2024-08-29_u1",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2024-08-29",
+  "kurs": "M0055M",
+  "nummer": 1,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Tangentplan till nivåyta och tangentvektor till en skärningskurva",
+  "kort": "Tangentplan + tangentvektor till skärningskurva (kryssprodukt)",
+  "uppgift": {
+    "text_md": "<!-- s. 1 -->\nLåt $Y_1$ beteckna ytan som definieras av ekvationen\n\n$$\nY_1:\\ xz^2 - 2xyz + y^2 = 1.\n$$\n\nPunkten $P = (1, 2, 1)$ ligger både på ytan $Y_1$ och på planet $Y_2:\\ y = 2z$.\n\n- (a) Bestäm en ekvation för tangentplanet till $Y_1$ i punkten $P$.\n- (b) Låt $C$ beteckna skärningskurvan mellan ytorna $Y_1$ och $Y_2$. Bestäm en tangentvektor $\\mathbf{v}$ till $C$ i punkten $P$.",
+    "ingress_md": "<!-- s. 1 -->\nLåt $Y_1$ beteckna ytan som definieras av ekvationen\n\n$$\nY_1:\\ xz^2 - 2xyz + y^2 = 1.\n$$\n\nPunkten $P = (1, 2, 1)$ ligger både på ytan $Y_1$ och på planet $Y_2:\\ y = 2z$.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm en ekvation för tangentplanet till $Y_1$ i punkten $P$.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Låt $C$ beteckna skärningskurvan mellan ytorna $Y_1$ och $Y_2$. Bestäm en tangentvektor $\\mathbf{v}$ till $C$ i punkten $P$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta240829_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "**a)** Låt $f(x, y, z) = xz^2 - 2xyz + y^2$. $Y_1$ kan då beskrivas som en nivåyta till $f$, dvs $Y_1:\\ f(x, y, z) = 1$. Gradienten till $f$ är en normal till $Y_1$ i varje punkt.\n\n$$\n\\nabla f(x, y, z) = \\begin{pmatrix} z^2 - 2yz \\\\ -2xz + 2y \\\\ 2xz - 2xy \\end{pmatrix}, \\qquad\n\\nabla f(1, 2, 1) = \\begin{pmatrix} 1 - 4 \\\\ -2 + 4 \\\\ 2 - 4 \\end{pmatrix} = \\begin{pmatrix} -3 \\\\ 2 \\\\ -2 \\end{pmatrix}\n$$\n\n$\\implies \\bar{N}_1 = \\begin{pmatrix} 3 \\\\ -2 \\\\ 2 \\end{pmatrix}$ är en normal till $Y_1$ i punkten $P$. Tangentplanets ekv. fås av\n\n$$\n\\bar{N}_1 \\cdot \\begin{pmatrix} x - 1 \\\\ y - 2 \\\\ z - 1 \\end{pmatrix} = 0 \\iff 3(x - 1) - 2(y - 2) + 2(z - 1) = 0 \\iff \\boxed{3x - 2y + 2z = 1}\n$$\n\n**b)** En normal till $Y_2:\\ y = 2z$ i $P$ är $\\bar{N}_2 = \\begin{pmatrix} 0 \\\\ 1 \\\\ -2 \\end{pmatrix}$. En tangentvektor $\\bar{v}$ till $C$ är vinkelrät mot $\\bar{N}_1$ och $\\bar{N}_2$, t ex\n\n$$\n\\bar{v} = \\bar{N}_1 \\times \\bar{N}_2 = \\begin{vmatrix} \\hat{\\imath} & \\hat{\\jmath} & \\hat{k} \\\\ 3 & -2 & 2 \\\\ 0 & 1 & -2 \\end{vmatrix} = \\begin{pmatrix} 4 - 2 \\\\ 0 - (-6) \\\\ 3 - 0 \\end{pmatrix} = \\underline{\\begin{pmatrix} 2 \\\\ 6 \\\\ 3 \\end{pmatrix}}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta240829_losn",
+        "sidor": "5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$3x - 2y + 2z = 1$",
+      "korrekt_md": "$3x - 2y + 2z = 1$",
+      "maskinlasbart": "Eq(3*x - 2*y + 2*z, 1)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "s. 5, inramat under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\begin{pmatrix} 2 \\\\ 6 \\\\ 3 \\end{pmatrix}$",
+      "korrekt_md": "$\\mathbf{v} = (2, 6, 3)$, eller en nollskild multipel av den.",
+      "maskinlasbart": "[2, 6, 3]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 5, understruket under b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2024-08-29_u1.py",
+    "metod_md": "Skript: `verifiering/M0055M_2024-08-29_u1.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "tangentplan-normal-linjar-approximation",
+      "kurvor-ytor-parametrisering"
+    ],
+    "kursplanmoment": [
+      4,
+      1
+    ],
+    "knep": [
+      "kryssprodukt-ger-ortogonal-vektor"
+    ],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåytan; tangentvektorn till skärningskurvan är vinkelrät mot båda ytornas normaler."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "12.3, 13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Tangentplan till en nivåyta, och tangentvektor till skärningskurvan mellan ytan och ett plan.\n- **Knep:** `kryssprodukt-ger-ortogonal-vektor`: $\\mathbf v = \\mathbf N_1 \\times \\mathbf N_2$.\n- **Konstruktion:** heltalsnormaler. Svaren är $3x - 2y + 2z = 1$ och $(2, 6, 3)$.\n\n- **Adams:** 12.3, 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-03-14_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-10-23_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-05-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-08-28_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-03-12_u1",
+        "typ": "samma-mall",
+        "not_md": "Tangentplan till nivåyta (+ tangentvektor eller parallellt plan) (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0068M_seminarie_PS1_u5",
+        "typ": "samma-mall",
+        "not_md": "Tangentvektor till en snittkurva via $\\mathbf N_1 \\times \\mathbf N_2$ (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "typ": "samma-mall",
+        "not_md": "$\\mathbf n \\times \\mathbf v$. Gemensamt knep. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      },
+      {
+        "id": "M0055M_2024-01-09_u1",
+        "typ": "samma-mall",
+        "not_md": "$\\mathbf n \\times \\mathbf v$. Gemensamt knep. (Källa: analys/inbordes-likheter.md, avsnitt 3 (Mellan Strömberg och M0055M-serien).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. (a) Tangentplan till en nivåyta via gradienten. (b) Tangentvektor till skärningskurvan med ett plan, som kryssprodukten av de två normalerna. Kort och rutinartat; maj u3 har samma tema men en parameterfälla och fler steg.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $3x - 2y + 2z = 1$; (b) $\\mathbf{v} = (2, 6, 3)$",
+    "svar_omraknat": "(a) 3x - 2y + 2z = 1; (b) v ∥ (2, 6, 3)",
+    "svarsform": "planekvation; vektor",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "1a",
+        "svar_md": "$3x - 2y + 2z = 1$",
+        "kalla": "tentor optimerade/tenta240829_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "1b",
+        "svar_md": "$\\mathbf{v} = (2, 6, 3)$",
+        "kalla": "tentor optimerade/tenta240829_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2024-08-29_u1.md",
+        "sha256": "669212b9e4f9e23798fe613ba253ff82bcdedf997691341ba4475bd8152c52df"
+      },
+      {
+        "fil": "tentor optimerade/tenta240829_losn.md",
+        "sha256": "d2548abebe51d210147f55112ad6cef75d40ddd0defb56873d676f3459086c6e"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

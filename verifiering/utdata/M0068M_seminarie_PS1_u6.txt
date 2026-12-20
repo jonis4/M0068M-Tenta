@@ -1,0 +1,1 @@
+tangeringspunkt (3, 2, 5)  C = 5

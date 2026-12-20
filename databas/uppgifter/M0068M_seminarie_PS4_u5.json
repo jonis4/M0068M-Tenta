@@ -1,0 +1,285 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS4_u5",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS4",
+  "kurs": "M0068M",
+  "nummer": 5,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Kurvintegraler längs en parameterkurva: $\\int_C x\\,dy$ och ett konservativt fält",
+  "kort": "Kurvintegral direkt och med potential",
+  "uppgift": {
+    "text_md": "Låt $C$ beteckna parameterkurvan i första kvadranten som definieras av\n\n$$\nC:\\ \\begin{cases} x = t^2 - 3t + 3 \\\\ y = 2t^2 - t + 1 \\end{cases} \\qquad (0 \\le t \\le 1),\n$$\n\ngenomlöpt från $t = 0$ till $t = 1$ (se figur nedan).\n\n> **[Figur: kurvan $C$]** En båge i första kvadranten mellan två markerade ändpunkter: $(3, 1)$ ($t = 0$, nere till höger) och $(1, 2)$ ($t = 1$, uppe till vänster). Från vänstra ändpunkten sjunker kurvan brant, planar ut och stiger sedan svagt mot den högra ändpunkten. Inga koordinater är utsatta i figuren.\n\n- (a) Beräkna kurvintegralen\n$$\n\\int_C x\\, dy.\n$$\n- (b) Beräkna kurvintegralen\n$$\n\\int_C \\frac{2x}{x^2 + y^2}\\, dx + \\frac{2y}{x^2 + y^2}\\, dy.\n$$",
+    "ingress_md": "Låt $C$ beteckna parameterkurvan i första kvadranten som definieras av\n\n$$\nC:\\ \\begin{cases} x = t^2 - 3t + 3 \\\\ y = 2t^2 - t + 1 \\end{cases} \\qquad (0 \\le t \\le 1),\n$$\n\ngenomlöpt från $t = 0$ till $t = 1$ (se figur nedan).\n\n> **[Figur: kurvan $C$]** En båge i första kvadranten mellan två markerade ändpunkter: $(3, 1)$ ($t = 0$, nere till höger) och $(1, 2)$ ($t = 1$, uppe till vänster). Från vänstra ändpunkten sjunker kurvan brant, planar ut och stiger sedan svagt mot den högra ändpunkten. Inga koordinater är utsatta i figuren.\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Beräkna kurvintegralen\n$$\n\\int_C x\\, dy.\n$$",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Beräkna kurvintegralen\n$$\n\\int_C \\frac{2x}{x^2 + y^2}\\, dx + \\frac{2y}{x^2 + y^2}\\, dy.\n$$",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS4",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur: kurvan $C$]** En båge i första kvadranten mellan två markerade ändpunkter: $(3, 1)$ ($t = 0$, nere till höger) och $(1, 2)$ ($t = 1$, uppe till vänster). Från vänstra ändpunkten sjunker kurvan brant, planar ut och stiger sedan svagt mot den högra ändpunkten. Inga koordinater är utsatta i figuren.",
+      "beskrivning_md": "Ett koordinatsystem med axlarna $x$ och $y$ och kurvan $C$ i första kvadranten mellan två markerade ändpunkter: $(1, 2)$ uppe till vänster och $(3, 1)$ nere till höger. Från den vänstra ändpunkten sjunker bågen, planar ut och stiger svagt mot den högra. Figuren har inga koordinater eller riktningspilar; enligt parametriseringen går kurvan från $(3, 1)$ ($t = 0$) till $(1, 2)$ ($t = 1$).",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck eller koordinater."
+        },
+        "objekt": [
+          {
+            "slag": "kurva",
+            "beskrivning": "Kurvan C: från den vänstra ändpunkten sjunker bågen, planar ut och stiger svagt mot den högra.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svart",
+            "orientering": null
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Ändpunkterna: (1, 2) uppe till vänster (t = 1) och (3, 1) nere till höger (t = 0).",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "kurvbåge i första kvadranten mellan två prickar",
+          "inga riktningspilar"
+        ],
+        "harlett": [
+          "ändpunkterna och genomloppsriktningen (ur parametriseringen)"
+        ],
+        "osakert": [
+          "Figuren ser ut att vara samma som i M0055M 2025-05-28 u6."
+        ],
+        "kontrollerad_mot": "PS4.pdf s. 2, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "PS4",
+        "sidor": "2"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 5:** Vi ska beräkna två kurvintegraler längs den parametriserade kurvan\n\n$$\nC:\\ \\begin{cases} x = t^2 - 3t + 3, \\\\ y = 2t^2 - t + 1, \\end{cases} \\qquad 0 \\le t \\le 1.\n$$\n\nVi skriver kurvan som en vektorvärd funktion:\n\n$$\n\\mathbf{r}(t) = \\begin{pmatrix} t^2 - 3t + 3 \\\\ 2t^2 - t + 1 \\end{pmatrix}, \\qquad 0 \\le t \\le 1.\n$$\n\nDå är\n\n$$\n\\begin{aligned}\nx(t) &= t^2 - 3t + 3, & y(t) &= 2t^2 - t + 1, \\\\\nx'(t) &= 2t - 3, & y'(t) &= 4t - 1.\n\\end{aligned}\n$$\n\nKurvans start- och slutpunkt är\n\n$$\n\\mathbf{r}(0) = \\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}, \\qquad \\mathbf{r}(1) = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}.\n$$\n\n**(a)** *Sammanfattning av deluppgift (a):* Vi ska beräkna kurvintegralen $\\displaystyle\\int_C x\\, dy$.\n\n<!-- ark 7 V -->\nEftersom kurvan redan är parametriserad använder vi direkt beräkning. Från parametriseringen får vi\n\n$$\ndy = y'(t)\\, dt = (4t - 1)\\, dt.\n$$\n\nDärför blir\n\n$$\n\\begin{aligned}\n\\int_C x\\, dy &= \\int_0^1 x(t)y'(t)\\, dt = \\int_0^1 (t^2 - 3t + 3)(4t - 1)\\, dt \\\\\n&= \\int_0^1 (4t^3 - 13t^2 + 15t - 3)\\, dt = \\left[ t^4 - \\frac{13}{3}t^3 + \\frac{15}{2}t^2 - 3t \\right]_0^1 \\\\\n&= 1 - \\frac{13}{3} + \\frac{15}{2} - 3 = \\frac{7}{6}.\n\\end{aligned}\n$$\n\n> **Svar:** $\\displaystyle\\int_C x\\, dy = \\frac{7}{6}$.\n\n**(b)** *Sammanfattning av deluppgift (b):* Vi ska beräkna kurvintegralen\n\n$$\n\\int_C \\frac{2x}{x^2 + y^2}\\, dx + \\frac{2y}{x^2 + y^2}\\, dy.\n$$\n\nIntegralen kan skrivas som en kurvintegral av vektorfältet\n\n$$\n\\mathbf{F}(x, y) = \\begin{pmatrix} \\frac{2x}{x^2 + y^2} \\\\[1mm] \\frac{2y}{x^2 + y^2} \\end{pmatrix}.\n$$\n\nPå kurvan ligger vi i första kvadranten, så $x^2 + y^2 \\ne 0$. Vi känner igen vektorfältet som gradienten av\n\n$$\n\\phi(x, y) = \\ln(x^2 + y^2),\n$$\n\neftersom\n\n$$\n\\nabla\\phi(x, y) = \\begin{pmatrix} \\frac{\\partial\\phi}{\\partial x}(x, y) \\\\[1mm] \\frac{\\partial\\phi}{\\partial y}(x, y) \\end{pmatrix} = \\begin{pmatrix} \\frac{2x}{x^2 + y^2} \\\\[1mm] \\frac{2y}{x^2 + y^2} \\end{pmatrix} = \\mathbf{F}(x, y).\n$$\n\nAlltså är vektorfältet konservativt, och kurvintegralen beror bara på kurvans start- och slutpunkt.\n\nMed startpunkten $\\mathbf{r}(0) = (3, 1)$ och slutpunkten $\\mathbf{r}(1) = (1, 2)$ får vi\n\n$$\n\\begin{aligned}\n\\int_C \\frac{2x}{x^2 + y^2}\\, dx + \\frac{2y}{x^2 + y^2}\\, dy &= \\phi(1, 2) - \\phi(3, 1) = \\ln(1^2 + 2^2) - \\ln(3^2 + 1^2) \\\\\n&= \\ln(5) - \\ln(10) = \\ln\\left( \\frac{1}{2} \\right) = -\\ln(2).\n\\end{aligned}\n$$\n\n> **Svar:** $\\displaystyle\\int_C \\frac{2x}{x^2 + y^2}\\, dx + \\frac{2y}{x^2 + y^2}\\, dy = -\\ln(2)$.",
+    "kallor": [
+      {
+        "dokument": "PS4_sammanfattning",
+        "sidor": "ark 6–7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\displaystyle\\int_C x\\, dy = \\frac{7}{6}$",
+      "korrekt_md": "$\\dfrac{7}{6}$",
+      "maskinlasbart": "7/6",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "> **Svar:** under (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\displaystyle\\int_C \\frac{2x}{x^2 + y^2}\\, dx + \\frac{2y}{x^2 + y^2}\\, dy = -\\ln(2)$",
+      "korrekt_md": "$-\\ln 2$",
+      "maskinlasbart": "-log(2)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "> **Svar:** under (b)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS4_u5.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS4_u5.py`.\n\nSamma resultat som M0055M 2025-05-28 u6.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kurvintegral",
+      "konservativt-falt-potential"
+    ],
+    "kursplanmoment": [
+      7
+    ],
+    "knep": [
+      "potential-ger-slutpunkt-minus-startpunkt"
+    ],
+    "kapitel": [
+      {
+        "id": "16.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kurvintegraler av vektorfält längs en parametriserad kurva."
+      },
+      {
+        "id": "16.2",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Fältet i (b) är gradienten av ln(x² + y²), så det är konservativt och integralen ges av potentialen."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.2, 16.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\int x\\,dy$ och en konservativ kurvintegral.\n- **Konstruktion:** **identisk** med M0055M 2025-05-28 u6. Rubriken har till och med kvar \"(5 p)\" från tentan.\n\n- **Adams:** 16.2, 16.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": {
+    "av": "M0055M_2025-05-28_u6",
+    "kopierad_till": [],
+    "grad": "ordagrann-med-tillagg",
+    "not_md": "Samma uppgift som M0055M-tentan 2025-05-28, uppgift 6, tagen ordagrant, med ett litet tillägg till problemseminarium 4."
+  },
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u5",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Kopia av M0055M_2025-05-28_u6; tillägget är bara hänvisningen ”(se figur nedan)”, så tillägget påverkar inte bedömningen. (a): $\\int_C x\\, dy$ direkt med den givna parametriseringen, ett polynom av grad tre. (b): man ska känna igen $\\frac{2x\\, dx + 2y\\, dy}{x^2 + y^2}$ som $d\\ln(x^2 + y^2)$ och få $\\ln 5 - \\ln 10 = -\\ln 2$ ur ändpunkterna. Det är den insikten som bär (b). Ungefär som okt u5, lättare än aug u5.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2
+    }
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "import",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Analystexten hade artefakten \\\" (backslash före citattecken) från förra projektets skript; ersatt med \" vid import."
+    },
+    {
+      "typ": "kopia",
+      "avvikelse": null,
+      "synlig": true,
+      "text_md": "Den här uppgiften är en kopia av M0055M-tentan 2025-05-28, uppgift 6 (ordagrant, med ett litet tillägg)."
+    },
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Fas 6 (2026-12-19): pdf:en (PS4 s. 2) har ”(5 p)” efter (b), kvar från tentan M0055M 2025-05-28 u6. Konverteringen har inte med det, och seminarieuppgifterna har ingen poäng, så `poang` är `null`."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "(a) 7/6; (b) -ln 2",
+    "svarsform": "rationellt; ln",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS4_u5.md",
+        "sha256": "5999237437c958699237dd5628bda7cd6bce7ce58fdf2eb7196db2f160bf39d7"
+      },
+      {
+        "fil": "Övningar optimerade/PS4.md",
+        "sha256": "331defd0536c27073b72658ed56e0087c822864f9e1ad591d1f042ae1e162630"
+      },
+      {
+        "fil": "Övningar optimerade/PS4; sammanfattning, uppgifter och svar [2-on-1 Adobe].md",
+        "sha256": "62d5c81fe25a0ec9265eb7385d2b5bd9c75c08b3919ef562be40b43094ee5b5f"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

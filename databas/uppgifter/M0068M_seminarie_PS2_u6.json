@@ -1,0 +1,165 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS2_u6",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS2",
+  "kurs": "M0068M",
+  "nummer": 6,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Högsta och lägsta temperatur på en cirkel",
+  "kort": "Extremvärden på cirkel (parametrisering)",
+  "uppgift": {
+    "text_md": "Temperaturen i en punkt med koordinater $(x, y)$ i en metallplatta ges av\n\n$$\nT(x, y) = 5xy + 20 \\quad [^\\circ\\mathrm{C}].\n$$\n\nBeräkna högsta och lägsta temperaturen på cirkeln $x^2 + y^2 = 4$.\n\n*Tips:* Parametrisera cirkeln.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS2",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Parametrisering\n\n$$\nx^2 + y^2 = 4 \\iff \\begin{cases} x = 2\\cos t \\\\ y = 2\\sin t \\end{cases} \\quad (0 \\le t < 2\\pi).\n$$\n\nInsättning i $T(x, y)$ ger sammansatt funktion\n\n$$\nf(t) = T(2\\cos t, 2\\sin t) = 5 \\cdot 2\\cos t \\cdot 2\\sin t + 20 = 10\\sin 2t + 20.\n$$\n\nStörsta och minsta värde fås då $\\sin 2t = \\pm 1 \\implies T_{\\max} = 30\\ [^\\circ\\mathrm{C}]$, $T_{\\min} = 10\\ [^\\circ\\mathrm{C}]$.",
+    "kallor": [
+      {
+        "dokument": "PS2_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$T_{\\max} = 30\\ [^\\circ\\mathrm{C}]$, $T_{\\min} = 10\\ [^\\circ\\mathrm{C}]$",
+      "korrekt_md": "Högsta temperaturen är $30\\,{}^\\circ\\mathrm{C}$ (i $\\pm(\\sqrt2, \\sqrt2)$) och lägsta $10\\,{}^\\circ\\mathrm{C}$ (i $\\pm(\\sqrt2, -\\sqrt2)$).",
+      "maskinlasbart": "[30, 10]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal",
+        "enhet"
+      ],
+      "plats_i_losning": "s. 2, uppgift 6, sista meningen"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS2_u6.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS2_u6.py`.\n\nsympy (maximum/minimum) ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "parametrisera-randen"
+    ],
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor (cirkeln)."
+      },
+      {
+        "id": "14.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Lösningen parametriserar cirkeln och söker extremvärden i en variabel, i stället för Lagranges metod."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "14.2: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Max och min av $5xy + 20$ på en cirkel.\n- **Knep:** `parametrisera-randen` (\"*Tips:* Parametrisera cirkeln.\").\n\n- **Adams:** 14.2: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 1/10. $T = 5xy + 20$ på cirkeln $x^2 + y^2 = 4$; tipset säger att man ska parametrisera, och $xy = 2\\sin 2t$ ger svaret direkt. Bara randen och ingen inre analys; klart lättare än aug u2 och maj u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "import",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Analystexten hade artefakten \\\" (backslash före citattecken) från förra projektets skript; ersatt med \" vid import."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "T_max = 30, T_min = 10 °C",
+    "svarsform": "heltal",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS2_u6.md",
+        "sha256": "a1938dade1928bd2e14722bac28d6b577e43c7e241e8df2d2aaa6f52bd14552e"
+      },
+      {
+        "fil": "Övningar optimerade/PS2.md",
+        "sha256": "e7d34e0ca912b826d459d852f9e5233e1ec8f90fb5a70e3ee5b5acb3006a5480"
+      },
+      {
+        "fil": "Övningar optimerade/PS2_svar.md",
+        "sha256": "741776d876505e628a057ecb0c0b0f021fb34c7c8990047ae8f9ce5d69fed51a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

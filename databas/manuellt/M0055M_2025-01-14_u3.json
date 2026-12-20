@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-01-14, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Kritisk punkt och dess typ för en funktion med logaritm",
+  "kort": "Kritisk punkt + klassificering",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\left( -\\frac{1}{2}, \\frac{3}{2} \\right)$ sadelpunkt.",
+      "korrekt_md": "$\\left(-\\tfrac12, \\tfrac32\\right)$ är den enda kritiska punkten, och den är en sadelpunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 8, Svar (inramat)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter och klassificering med hessianen (kvadratisk form)."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. En kritisk punkt till $\\ln(x + y) + x^2 - y$ fås direkt ur $f_y = 0$ ($x + y = 1$) och $f_x = 0$; hessianen ger en sadelpunkt via kvadratisk form. En punkt och inga exponentialfaktorer, så lättare än maj u2 (b). Kopierad till PS2 u4.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

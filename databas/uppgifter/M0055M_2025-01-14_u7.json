@@ -1,0 +1,394 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-01-14_u7",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-01-14",
+  "kurs": "M0055M",
+  "nummer": 7,
+  "alternativ_till": null,
+  "poang": 5,
+  "titel": "Orienterat ytelement och flöde genom en sfärisk kalott",
+  "kort": "Ytelement N̂ dS för parameteryta + flöde av konstant fält",
+  "uppgift": {
+    "text_md": "<!-- s. 5 -->\n> **[Figur]** Enhetssfären (grå) där den översta kalotten (ovanför en streckad cirkel) är blå. Det är ytan $Y$.\n\nLåt $Y$ beteckna parameterytan som definieras av\n\n$$\n\\begin{cases} x = \\sin s\\cos t \\\\ y = \\sin s\\sin t \\\\ z = \\cos s \\end{cases} \\qquad \\left( 0 \\le s \\le \\frac{\\pi}{3},\\ 0 \\le t \\le 2\\pi \\right).\n$$\n\n*Obs!* $Y$ är den del av enhetssfären $x^2 + y^2 + z^2 = 1$ som uppfyller $z \\ge \\frac{1}{2}$ (se figur).\n\n- (a) Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ till $Y$, givet att enhetsnormalen $\\hat{\\mathbf{N}}$ har positiv $z$-komponent.\n- (b) Bestäm flödet av det konstanta vektorfältet\n$$\n\\mathbf{F}(x, y, z) = c\\,\\mathbf{k},\n$$\ndär $c$ är en konstant, genom den orienterade ytan $Y$.",
+    "ingress_md": "<!-- s. 5 -->\n> **[Figur]** Enhetssfären (grå) där den översta kalotten (ovanför en streckad cirkel) är blå. Det är ytan $Y$.\n\nLåt $Y$ beteckna parameterytan som definieras av\n\n$$\n\\begin{cases} x = \\sin s\\cos t \\\\ y = \\sin s\\sin t \\\\ z = \\cos s \\end{cases} \\qquad \\left( 0 \\le s \\le \\frac{\\pi}{3},\\ 0 \\le t \\le 2\\pi \\right).\n$$\n\n*Obs!* $Y$ är den del av enhetssfären $x^2 + y^2 + z^2 = 1$ som uppfyller $z \\ge \\frac{1}{2}$ (se figur).\n",
+    "deluppgifter": [
+      {
+        "del": "a",
+        "markor": "- (a) ",
+        "text_md": "Bestäm det orienterade ytelementet $\\hat{\\mathbf{N}}\\, dS$ till $Y$, givet att enhetsnormalen $\\hat{\\mathbf{N}}$ har positiv $z$-komponent.",
+        "poang": null
+      },
+      {
+        "del": "b",
+        "markor": "- (b) ",
+        "text_md": "Bestäm flödet av det konstanta vektorfältet\n$$\n\\mathbf{F}(x, y, z) = c\\,\\mathbf{k},\n$$\ndär $c$ är en konstant, genom den orienterade ytan $Y$.",
+        "poang": null
+      }
+    ],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250114_losn",
+        "sidor": "5"
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "plats": "uppgift",
+      "del": null,
+      "ankare": "> **[Figur]** Enhetssfären (grå) där den översta kalotten (ovanför en streckad cirkel) är blå. Det är ytan $Y$.",
+      "beskrivning_md": "Enhetssfären i grått, där den översta kalotten ($z \\ge \\tfrac12$) är blå. Det är ytan $Y$. Kalottens rand är en streckad cirkel, som syns snett ovanifrån som en ellips. Figuren har inga axlar eller etiketter.",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Från sidan, något ovanifrån; z-axeln lodrät."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Enhetssfären.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "ljusgrå, skuggad",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 = 1$"
+          },
+          {
+            "slag": "yta",
+            "beskrivning": "Den översta kalotten Y.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$z \\ge \\tfrac12$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Kalottens rand, cirkeln där z = 1/2, sedd snett som en ellips.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "streckad",
+            "orientering": null,
+            "ekvation_md": "$z = \\tfrac12,\\ x^2 + y^2 = \\tfrac34$"
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "grå sfär med blå kalott upptill",
+          "streckad randcirkel",
+          "inga axlar eller etiketter"
+        ],
+        "harlett": [
+          "kalottens läge (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250114_losn.pdf s. 5, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250114_losn",
+        "sidor": "5"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l1",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad markering]** Komponenten $z$ är streckat inringad med pilen \"Skall vara $>0$\". Under $\\sin s$ står \"$\\geq 0$\".",
+      "beskrivning_md": "Komponenten $z$ är streckat inringad med pilen \"Skall vara $>0$\". Under $\\sin s$ står \"$\\geq 0$\".",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Tredje komponenten z i (x, y, z) streckat inringad, med en pil till texten \"Skall vara > 0\".",
+            "exakthet": "ungefarlig",
+            "stil": "blå, streckad",
+            "orientering": null
+          },
+          {
+            "slag": "ovrigt",
+            "beskrivning": "Under sin s en klammer med \"≥ 0\"; tecknet ± i samma rad står inom parentes.",
+            "exakthet": "ungefarlig",
+            "stil": "blå",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "Skall vara > 0",
+            "placering": "under den inringade komponenten"
+          },
+          {
+            "text": "≥ 0",
+            "placering": "under sin s"
+          }
+        ],
+        "syns_i_figuren": [
+          "streckad markering i uträkningen av N̂ dS"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250114_losn.pdf s. 12, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250114_losn",
+        "sidor": "12"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    },
+    {
+      "id": "l2",
+      "plats": "losning",
+      "del": null,
+      "ankare": "> **[Handritad figur]** Skivan $B$ under kalotten, med normalen $\\hat{N} = (0, 0, -1)$ nedåt.",
+      "beskrivning_md": "Skivan $B$ under kalotten, med normalen $\\hat{N} = (0, 0, -1)$ nedåt.",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": null,
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Skivan B, ritad snett som en skrafferad ellips.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "ekvation_md": "$z = \\tfrac12,\\ x^2 + y^2 \\le \\tfrac34$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "En streckad båge ovanför skivan.",
+            "exakthet": "ungefarlig",
+            "stil": "blå, streckad",
+            "orientering": null
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Normalen N̂ från skivans mitt.",
+            "exakthet": "ungefarlig",
+            "stil": "blå pil",
+            "orientering": "nedåt"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "B",
+            "placering": "uppe till höger, med streck till skivan"
+          },
+          {
+            "text": "N̂ = (0, 0, −1)",
+            "placering": "under skivan, vid pilen"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad skiva med en normal nedåt"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Den streckade bågen ovanför skivan är troligen skivans bortre kant eller kalotten antydd; det framgår inte."
+        ],
+        "kontrollerad_mot": "tenta250114_losn.pdf s. 13, sidan som bild (90 och 200 dpi), 2026-12-18"
+      },
+      "kalla": {
+        "dokument": "tenta250114_losn",
+        "sidor": "13"
+      },
+      "kritisk": false,
+      "status": "beskriven"
+    }
+  ],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$Y:\\ \\bar{r}(s, t) = \\begin{pmatrix} \\sin s\\cos t \\\\ \\sin s\\sin t \\\\ \\cos s \\end{pmatrix}$ (parametervektor), $\\quad \\begin{pmatrix} 0 \\le s \\le \\frac{\\pi}{3} \\\\ 0 \\le t \\le 2\\pi \\end{pmatrix}$\n\n**a)**\n\n$$\n\\frac{\\partial\\bar{r}}{\\partial s} \\times \\frac{\\partial\\bar{r}}{\\partial t} = \\begin{vmatrix} \\hat{\\imath} & \\hat{\\jmath} & \\hat{k} \\\\ \\cos s\\cos t & \\cos s\\sin t & -\\sin s \\\\ -\\sin s\\sin t & \\sin s\\cos t & 0 \\end{vmatrix} = \\sin s\\begin{pmatrix} \\sin s\\cos t \\\\ \\sin s\\sin t \\\\ \\cos s \\end{pmatrix} = \\sin s\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\n$$\n\nDet orienterade ytelementet ges av\n\n$$\n\\begin{aligned}\n\\hat{N}\\, dS &= \\pm\\frac{\\partial\\bar{r}}{\\partial s} \\times \\frac{\\partial\\bar{r}}{\\partial t}\\, ds\\, dt = \\pm\\sin s\\begin{pmatrix} \\sin s\\cos t \\\\ \\sin s\\sin t \\\\ \\cos s \\end{pmatrix} ds\\, dt \\\\\n&= (\\pm)\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\underbrace{\\sin s}_{\\ge 0}\\, ds\\, dt = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\sin s\\, ds\\, dt\n\\end{aligned}\n$$\n\n> **[Handritad markering]** Komponenten $z$ är streckat inringad med pilen \"Skall vara $>0$\". Under $\\sin s$ står \"$\\geq 0$\".\n\n**b)** En direkt beräkning med parametriseringen ger\n\n$$\n\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS = \\int_0^{2\\pi}\\int_0^{\\pi/3} \\underbrace{\\begin{pmatrix} 0 \\\\ 0 \\\\ c \\end{pmatrix} \\cdot \\begin{pmatrix} \\sin s\\cos t \\\\ \\sin s\\sin t \\\\ \\cos s \\end{pmatrix}}_{= \\cos s} \\sin s\\, ds\\, dt\n$$\n\n> **[Anm. vid konvertering]** Skrivfel i originalet: under klammern står \"$= \\cos s$\", men skalärprodukten är $c\\cos s$. Nästa rad räknar med $c$. Se `analys/avvikelser.md` AV-10.\n\n<!-- s. 13 -->\n$$\n\\begin{aligned}\n&= \\int_0^{2\\pi} dt\\int_0^{\\pi/3} c\\underbrace{\\sin s\\cos s}_{= \\frac{1}{2}\\sin 2s}\\, ds = c\\, 2\\pi \\cdot \\frac{1}{2}\\left[ -\\frac{1}{2}\\cos 2s \\right]_{s=0}^{\\pi/3} \\\\\n&= c\\frac{\\pi}{2}\\left( -\\cos\\frac{2\\pi}{3} + \\cos 0 \\right) = c\\frac{\\pi}{2}\\left( -\\left( -\\frac{1}{2} \\right) + 1 \\right) \\\\\n&= \\underline{\\frac{3\\pi c}{4}}\n\\end{aligned}\n$$\n\n**Alternativ lösning:** Eftersom $\\nabla \\cdot \\bar{F} = \\frac{\\partial}{\\partial x}(0) + \\frac{\\partial}{\\partial y}(0) + \\frac{\\partial}{\\partial z}(c) = 0$ kan man även utnyttja Gauss sats:\n\n$$\n\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS + \\iint_B \\bar{F} \\cdot \\hat{N}\\, dS = \\iiint_U \\underbrace{\\nabla \\cdot \\bar{F}}_{= 0}\\, dV = 0,\n$$\n\ndär $B$ är en godtycklig yta som sluter till $Y$, t ex $B:\\ z = \\frac{1}{2}$, $x^2 + y^2 \\le \\frac{3}{4}$.\n\n> **[Handritad figur]** Skivan $B$ under kalotten, med normalen $\\hat{N} = (0, 0, -1)$ nedåt.\n\nSåledes får vi\n\n$$\n\\begin{aligned}\n\\iint_Y \\bar{F} \\cdot \\hat{N}\\, dS &= -\\iint_B \\bar{F} \\cdot \\hat{N}\\, dS = -\\iint_{x^2 + y^2 \\le \\frac{3}{4}} \\begin{pmatrix} 0 \\\\ 0 \\\\ c \\end{pmatrix} \\cdot \\begin{pmatrix} 0 \\\\ 0 \\\\ -1 \\end{pmatrix} dx\\, dy \\\\\n&= c\\operatorname{Area}(B) = c \\cdot \\pi \\cdot \\left( \\frac{\\sqrt{3}}{2} \\right)^2 = \\underline{\\frac{3\\pi c}{4}}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250114_losn",
+        "sidor": "12–13"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}\\sin s\\, ds\\, dt$",
+      "korrekt_md": "$\\hat{\\mathbf{N}}\\,dS = (x, y, z)\\sin s\\,ds\\,dt = \\sin s\\,(\\sin s\\cos t, \\sin s\\sin t, \\cos s)\\,ds\\,dt$",
+      "maskinlasbart": "[sin(s)**2*cos(t), sin(s)**2*sin(t), sin(s)*cos(s)]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 12, a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\underline{\\frac{3\\pi c}{4}}$",
+      "korrekt_md": "$\\dfrac{3\\pi c}{4}$",
+      "maskinlasbart": "3*pi*c/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 13, b), första lösningen"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-01-14_u7.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-01-14_u7.py`.\n\nsympy ger samma resultat.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "parametriserad-yta",
+      "flodesintegral",
+      "gauss-sats",
+      "sfariska-koordinater"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [
+      "sluta-ytan-gauss"
+    ],
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Orienterat ytelement för en parameteryta och flödesintegral."
+      },
+      {
+        "id": "17.4",
+        "roll": "ocksa",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Alternativ lösning: Gauss sats med en sluten yta (skivan B)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "15.6, 16.5, 16.6, 17.4: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** $\\hat N\\,dS$ för en sfärisk kalott ($0 \\le s \\le \\pi/3$), och flöde av ett konstant fält.\n- **Knep:** `sluta-ytan-gauss` som alternativ: $\\operatorname{div} = 0$, så flödet är lika med flödet genom skivan $z = \\frac12$.\n- **Konstruktion:** svaret $3\\pi c/4$ är skivans area gånger $c$. Lösningen visar två metoder.\n\n- **Adams:** 15.6, 16.5, 16.6, 17.4: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2026-03-12_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-10-21_u7",
+        "typ": "samma-mall",
+        "not_md": "Parametriserad rotationsyta, $\\hat N\\,dS$ med positiv $z$-komponent, flöde (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u6",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Sfärisk kalott given som parameteryta: $\\mathbf r_s \\times \\mathbf r_t = \\sin s\\,(x, y, z)$, och tecknet väljs så att $z$-komponenten blir positiv. (b) Flödet av $c\\,\\mathbf k$ blir en enkel integral av $\\sin s\\cos s$. Standardkryssprodukt utan ovanlig yta; lättare än aug u6.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 3
+    }
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-10",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-10): där står $(0,0,c)\\cdot(\\ldots) = \\cos s$; bör vara $c\\cos s$."
+    },
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Fas 6 (2026-12-19): pdf:en har ”den del del av enhetssfären” (ordet dubblerat). Konverteringen, och därmed uppgiftstexten, har rättat det tyst till ”den del av”. Innehållet påverkas inte."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "(a) $\\hat{\\mathbf{N}}\\, dS = (x, y, z)\\sin s\\, ds\\, dt$; (b) Flöde $= \\frac{3\\pi c}{4}$",
+    "svar_omraknat": "(a) sin s (x, y, z) ds dt; (b) 3πc/4",
+    "svarsform": "π-multipel med parameter",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "7a",
+        "svar_md": "$\\hat{\\mathbf{N}}\\, dS = (x, y, z)\\sin s\\, ds\\, dt$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      },
+      {
+        "etikett": "7b",
+        "svar_md": "Flöde $= \\frac{3\\pi c}{4}$",
+        "kalla": "tentor optimerade/tenta250114_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-01-14_u7.md",
+        "sha256": "23ac5dbf170353703fecbba106eaa735a6d99522c28063e6384bfdaa09dd3efb"
+      },
+      {
+        "fil": "tentor optimerade/tenta250114_losn.md",
+        "sha256": "0fbb3c919e2086d6bf104adea6bfd926c720785eed209e388496c244f798296c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

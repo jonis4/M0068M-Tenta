@@ -1,0 +1,189 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-05-28_u2",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-05-28",
+  "kurs": "M0055M",
+  "nummer": 2,
+  "alternativ_till": null,
+  "poang": 4,
+  "titel": "Kritiska punkter till ett tredjegradspolynom i två variabler",
+  "kort": "Kritiska punkter + klassificering",
+  "uppgift": {
+    "text_md": "Bestäm och klassificera de kritiska punkterna till\n\n$$\nf(x, y) = x^3 + x^2 + 4xy - 2y^2.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "<!-- s. 7 -->\n$f(x, y) = x^3 + x^2 + 4xy - 2y^2$. Kritiska punkter:\n\n$$\n\\begin{cases} f_x = 3x^2 + 2x + 4y = 0 \\\\ f_y = 4x - 4y = 0 \\end{cases}\n\\implies\n\\begin{cases} 3x^2 + 6x = 0 \\implies 3x(x + 2) = 0 \\implies x = 0 \\text{ eller } x = -2 \\\\ x = y \\end{cases}\n$$\n\n$f$ har 2 st k.p. $(0, 0)$ och $(-2, -2)$.\n\nAndra ordningens derivator:\n\n$$\nf_{xx} = 6x + 2, \\quad f_{xy} = 4, \\quad f_{yx} = 4, \\quad f_{yy} = -4 \\implies D^2 f(x, y) = \\begin{pmatrix} 6x + 2 & 4 \\\\ 4 & -4 \\end{pmatrix} \\ (\\text{Hessian})\n$$\n\nKlassificering av $(0, 0)$:\n\n$$\nD^2 f(0, 0) = \\begin{pmatrix} 2 & 4 \\\\ 4 & -4 \\end{pmatrix} \\implies Q(h, k) = 2h^2 + 8hk - 4k^2 = 2\\left( (h + 2k)^2 - 6k^2 \\right)\n$$\n\nväxlar tecken! $\\implies \\boxed{(0, 0) \\text{ sadelpunkt}}$\n\nKlassificering av $(-2, -2)$:\n\n$$\nD^2 f(-2, -2) = \\begin{pmatrix} -10 & 4 \\\\ 4 & -4 \\end{pmatrix} \\implies Q(h, k) = -10h^2 + 8hk - 4k^2 = -6h^2 - 4(k - h)^2\n$$\n\nnegativt definit $\\implies \\boxed{(-2, -2) \\text{ lok. max.}}$",
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "7"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\boxed{(0, 0) \\text{ sadelpunkt}}$\n\n$\\boxed{(-2, -2) \\text{ lok. max.}}$",
+      "korrekt_md": "$(0, 0)$ är en sadelpunkt och $(-2, -2)$ är en lokal maximipunkt.",
+      "maskinlasbart": null,
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter-med-typ"
+      ],
+      "plats_i_losning": "s. 7, de två inramade svaren"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-05-28_u2.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-05-28_u2.py`.\n\nKlassificeringen görs med egenvärden.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "kritiska-punkter-klassificering"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "kvadratkomplettering-Q"
+    ],
+    "kapitel": [
+      {
+        "id": "14.1",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Kritiska punkter och klassificering med hessianen (kvadratisk form)."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "14.1 övn. 3 (s. 777)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kritiska punkter till $x^3 + x^2 + 4xy - 2y^2$.\n- **Konstruktion:** $(0, 0)$ är en sadel och $(-2, -2)$ ett lokalt max, med $Q = -6h^2 - 4(k - h)^2$.\n\n- **Adams:** 14.1 övn. 3 (s. 777), alltså `liknande-ide`. Kubiskt polynom med $xy$-term. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0055M_2024-01-09_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-03-14_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-05-28_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2024-08-29_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-01-14_u3",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2025-10-21_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      },
+      {
+        "id": "M0055M_2026-01-13_u2",
+        "typ": "samma-mall",
+        "not_md": "\"Bestäm och klassificera samtliga/de kritiska punkterna till $f$\" (Källa: analys/inbordes-likheter.md, avsnitt 3 (Inom M0055M-serien (2024–2026)).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Kritiska punkter till ett tredjegradspolynom: $y = x$ ger två punkter, som klassificeras med kvadratkomplettering. Ren mall; som (b) i maj u2 men utan riktningsderivatan.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$(0,0)$ sadelpunkt, $(-2,-2)$ lokalt max",
+    "svar_omraknat": "(0, 0) sadel, (-2, -2) lokalt max",
+    "svarsform": "punkter med typ",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "2",
+        "svar_md": "$(0,0)$ sadelpunkt, $(-2,-2)$ lokalt max",
+        "kalla": "tentor optimerade/tenta250528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-05-28_u2.md",
+        "sha256": "13baaff36d2183b0765a438dc91e42da5cee19d49c0f4fe1ff84930dacad4ffb"
+      },
+      {
+        "fil": "tentor optimerade/tenta250528_losn.md",
+        "sha256": "37787102482f8fe36b86b4780b0f78af2f8ca491b9ae4a91b9fd3d4a4d59580d"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

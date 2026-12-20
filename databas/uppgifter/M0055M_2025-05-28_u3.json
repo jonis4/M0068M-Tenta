@@ -1,0 +1,160 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-05-28_u3",
+  "kategori": "m0055m",
+  "tillfalle": "M0055M_2025-05-28",
+  "kurs": "M0055M",
+  "nummer": 3,
+  "alternativ_till": null,
+  "poang": 3,
+  "titel": "Största och minsta värde av $x + y$ på en ellips",
+  "kort": "Extremvärden på ellips (parametrisering)",
+  "uppgift": {
+    "text_md": "Bestäm maximum och minimum av $f(x, y) = x + y$ under bivillkoret $x^2 + 4y^2 = 4$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "1"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "handskriven",
+    "rubrik": "Officiell lösning (handskriven)",
+    "text_md": "$f(x, y) = x + y$, $\\quad x^2 + 4y^2 = 4 \\iff \\frac{x^2}{4} + y^2 = 1$\n\n$$\n\\iff \\begin{cases} x = 2\\cos t \\\\ y = \\sin t \\end{cases} \\quad (0 \\le t \\le 2\\pi) \\qquad \\text{Vi parametriserar kurvan!}\n$$\n\n<!-- s. 8 -->\n$$\ng(t) = f(2\\cos t, \\sin t) = 2\\cos t + \\sin t \\implies g'(t) = -2\\sin t + \\cos t = 0 \\implies \\cos t = 2\\sin t\n$$\n\n$\\implies \\frac{x}{2} = 2y \\implies \\boxed{x = 4y}$. Insättning i kurvans ekv. ger\n\n$$\n(4y)^2 + 4y^2 = 4 \\iff 5y^2 = 1 \\iff y = \\pm\\frac{1}{\\sqrt{5}} \\implies x = \\pm\\frac{4}{\\sqrt{5}}\n$$\n\n$$\n\\begin{aligned}\nf_{\\max} &= f\\left( \\tfrac{4}{\\sqrt{5}}, \\tfrac{1}{\\sqrt{5}} \\right) = \\frac{4 + 1}{\\sqrt{5}} = \\underline{\\sqrt{5}} \\\\\nf_{\\min} &= f\\left( -\\tfrac{4}{\\sqrt{5}}, -\\tfrac{1}{\\sqrt{5}} \\right) = \\frac{-4 - 1}{\\sqrt{5}} = \\underline{-\\sqrt{5}}\n\\end{aligned}\n$$",
+    "kallor": [
+      {
+        "dokument": "tenta250528_losn",
+        "sidor": "7–8"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\frac{4 + 1}{\\sqrt{5}} = \\underline{\\sqrt{5}}$\n\n$\\frac{-4 - 1}{\\sqrt{5}} = \\underline{-\\sqrt{5}}$",
+      "korrekt_md": "Största värdet $\\sqrt5$ antas i $\\left(\\tfrac{4}{\\sqrt5}, \\tfrac{1}{\\sqrt5}\\right)$ och minsta värdet $-\\sqrt5$ i $\\left(-\\tfrac{4}{\\sqrt5}, -\\tfrac{1}{\\sqrt5}\\right)$.",
+      "maskinlasbart": "[sqrt(5), -sqrt(5)]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rotuttryck",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 8, f_max och f_min (understrukna)"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0055M_2025-05-28_u3.py",
+    "metod_md": "Skript: `verifiering/M0055M_2025-05-28_u3.py`.\n\nLagranges metod, alltså inte parametrisering.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "lagrange-bivillkor"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "parametrisera-randen"
+    ],
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor (ellipsen)."
+      },
+      {
+        "id": "14.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Lösningen parametriserar kurvan och söker extremvärden i en variabel, i stället för Lagranges metod."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losning": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren; hög säkerhet att det inte är Strömberg"
+    }
+  },
+  "bok": {
+    "adams_md": "14.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Max och min av $x + y$ på ellipsen $x^2 + 4y^2 = 4$.\n- **Knep:** `parametrisera-randen`: $x = 2\\cos t$, $y = \\sin t$ (inte Lagrange).\n- **Konstruktion:** svaren är $\\pm\\sqrt5$.\n\n- **Adams:** 14.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Max och min av $x + y$ på ellipsen $x^2 + 4y^2 = 4$, löst genom att parametrisera ellipsen ($x = 2\\cos t$, $y = \\sin t$) eller med Lagrange. En variabel och två punkter; lättare än max/min på område (maj u1, aug u2), där också det inre och flera randdelar ska undersökas.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "$f_{\\max} = \\sqrt5$ i $(4/\\sqrt5, 1/\\sqrt5)$, $f_{\\min} = -\\sqrt5$ i $(-4/\\sqrt5, -1/\\sqrt5)$",
+    "svar_omraknat": "max √5, min -√5",
+    "svarsform": "rotuttryck",
+    "verifiering": "stammer",
+    "snabbsvar": [
+      {
+        "etikett": "3",
+        "svar_md": "$f_{\\max} = \\sqrt5$ i $(4/\\sqrt5, 1/\\sqrt5)$, $f_{\\min} = -\\sqrt5$ i $(-4/\\sqrt5, -1/\\sqrt5)$",
+        "kalla": "tentor optimerade/tenta250528_losn.md, snabbsvarstabellen"
+      }
+    ]
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0055M_2025-05-28_u3.md",
+        "sha256": "9566703ac6a7131ad169e1528e9e20955293d40d60e75c9562d148974620eb62"
+      },
+      {
+        "fil": "tentor optimerade/tenta250528_losn.md",
+        "sha256": "37787102482f8fe36b86b4780b0f78af2f8ca491b9ae4a91b9fd3d4a4d59580d"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

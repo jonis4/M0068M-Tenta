@@ -1,0 +1,278 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-05-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegralerna av $x^2$ och $y^2$ över en triangel",
+  "kort": "Dubbelintegral över triangel (uppdelning + spegelsymmetri)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\underline{\\frac{1}{4}}$",
+      "korrekt_md": "$\\dfrac14$",
+      "maskinlasbart": "1/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 8, (a), sista raden"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\iint_T y^2\\, dA = \\iint_T x^2\\, dA = \\underline{\\frac{1}{4}}$",
+      "korrekt_md": "$\\dfrac14$ (triangeln är symmetrisk kring linjen $y = x$)",
+      "maskinlasbart": "1/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 9, (b)"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad dubbelintegral med området delat i två; (b) med spegelsymmetri i y = x."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "2d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga skalstreck; hörnen markerade med prickar och bokstäver."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, fylld.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå fyllning, svarta kanter",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen A, B och C.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "svarta prickar",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "A",
+            "placering": "ovanför högra hörnet, på x-axeln"
+          },
+          {
+            "text": "B",
+            "placering": "till höger om översta hörnet, på y-axeln"
+          },
+          {
+            "text": "C",
+            "placering": "nedanför hörnet nere till vänster"
+          },
+          {
+            "text": "x",
+            "placering": "under x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå triangel med A på positiva x-axeln, B på positiva y-axeln och C i tredje kvadranten"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250528_losn.pdf s. 2, sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "Ett koordinatsystem med den blå triangeln $T$: hörnet $A = (1, 0)$ ligger på positiva $x$-axeln, $B = (0, 1)$ på positiva $y$-axeln och $C = (-1, -1)$ i tredje kvadranten. Axlarna går genom triangeln."
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "skalstreck": "Inga axlar; bara linjen x = 0 är utritad."
+        },
+        "objekt": [
+          {
+            "slag": "omrade",
+            "beskrivning": "Triangeln T, skrafferad.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          },
+          {
+            "slag": "linje",
+            "beskrivning": "Den lodräta linjen x = 0 genom B, som delar triangeln i T₁ (vänster) och T₂ (höger).",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå, streckad",
+            "orientering": null,
+            "ekvation_md": "$x = 0$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Sidan CB.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = 2x + 1$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Sidan AB.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$x + y = 1$"
+          },
+          {
+            "slag": "stracka",
+            "beskrivning": "Sidan CA.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå",
+            "orientering": null,
+            "ekvation_md": "$y = \\frac{x - 1}{2}$"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "B",
+            "placering": "ovanför översta hörnet"
+          },
+          {
+            "text": "A",
+            "placering": "under högra hörnet"
+          },
+          {
+            "text": "C",
+            "placering": "nere till vänster"
+          },
+          {
+            "text": "T₁",
+            "placering": "till vänster, pil in i vänstra delen"
+          },
+          {
+            "text": "T₂",
+            "placering": "uppe till höger, pil in i högra delen"
+          },
+          {
+            "text": "y = 2x + 1",
+            "placering": "uppe till vänster, pil mot CB"
+          },
+          {
+            "text": "x + y = 1",
+            "placering": "till höger, pil mot AB"
+          },
+          {
+            "text": "y = (x − 1)/2",
+            "placering": "under triangeln, pil mot CA"
+          },
+          {
+            "text": "x = 0",
+            "placering": "under triangeln, vid den streckade linjen"
+          }
+        ],
+        "syns_i_figuren": [
+          "skrafferad triangel delad av den streckade linjen x = 0",
+          "sidornas ekvationer utskrivna"
+        ],
+        "harlett": [],
+        "osakert": [],
+        "kontrollerad_mot": "tenta250528_losn.pdf s. 8, sidan som bild (90 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. (a) kräver att triangeln delas vid $x = 0$, med sidornas ekvationer $y = 2x + 1$, $x + y = 1$ och $y = \\frac{x - 1}{2}$, och två polynomintegraler. (b) följer direkt av symmetrin kring $y = x$, om man ser den. Ungefär som okt u3.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 3,
+      "b": 2
+    }
+  }
+}

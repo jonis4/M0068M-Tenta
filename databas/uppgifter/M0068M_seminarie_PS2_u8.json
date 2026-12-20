@@ -1,0 +1,159 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS2_u8",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS2",
+  "kurs": "M0068M",
+  "nummer": 8,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Största och minsta värde av $y(1 - 3xy)$ på en triangel",
+  "kort": "Max/min på triangel (randen i tre delar)",
+  "uppgift": {
+    "text_md": "Bestäm det största och minsta värde som funktionen\n\n$$\nf(x, y) = y(1 - 3xy)\n$$\n\nantar på det triangelformade området\n\n$$\nT:\\ 0 \\le x \\le 1,\\ 0 \\le y \\le x.\n$$",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS2",
+        "sidor": "2"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Kritiska punkter: saknas! Singulära punkter: saknas!\n\nRandundersökning: Randen består av 3 st räta linjer.\n\nPå randen $y = 0$, $0 \\le x \\le 1$ antar $f$ samma värden som funktionen\n\n$$\ng_1(x) = f(x, 0) = 0 \\quad (\\text{konstant!})\n$$\n\nPå randen $x = 1$, $0 \\le y \\le 1$ antar $f$ samma värden som funktionen\n\n$$\ng_2(y) = f(1, y) = y - 3y^2, \\qquad g_2'(y) = 1 - 6y = 0 \\implies y = \\frac{1}{6} \\quad (\\text{lok. max.})\n$$\n\nMinimum ligger i någon av ändpunkterna. Således $g_2(1/6) = 1/12$ (max.) och $g_2(1) = -2$ (min.).\n\nPå randen $y = x$, $0 \\le x \\le 1$ antar $f$ samma värden som\n\n$$\ng_3(x) = f(x, x) = x - 3x^3, \\qquad g_3'(x) = 1 - 9x^2 = 0 \\implies x = \\frac{1}{3}, \\qquad g_3(1/3) = \\frac{2}{9}.\n$$\n\nÄndpunkter: $g_3(0) = 0$ och $g_3(1) = -2$. Således $g_2(1/3) = 2/9$ (max.) och $g_3(1) = -2$ (min.).\n\n> **[Anm. vid konvertering]** \"$g_2(1/3)$\" i raden ovan ska vara $g_3(1/3)$ (tryckfel i originalet).\n\n**Svar:** Största värdet är $f_{\\max} = f(1/3, 1/3) = 2/9$. Minsta värdet är $f_{\\min} = f(1, 1) = -2$.",
+    "kallor": [
+      {
+        "dokument": "PS2_svar",
+        "sidor": "3"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Största värdet är $f_{\\max} = f(1/3, 1/3) = 2/9$. Minsta värdet är $f_{\\min} = f(1, 1) = -2$.",
+      "korrekt_md": "Största värdet är $f\\left(\\tfrac13, \\tfrac13\\right) = \\tfrac29$ och minsta värdet är $f(1, 1) = -2$.",
+      "maskinlasbart": "[2/9, -2]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 3, uppgift 8, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS2_u8.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS2_u8.py`.\n\nKontrollerat med ett numeriskt rutnät: $0.2222$ och $-2$. Tryckfelet $g_2(1/3)$ (AV-16) påverkar inte svaret.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "extremvarden-kompakt-omrade"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "bivillkor-forenklar-f"
+    ],
+    "kapitel": [
+      {
+        "id": "14.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Största och minsta värde på ett kompakt område: inga kritiska punkter, randen i tre delar."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "14.2 övn. 6 (s. 783): f = xy(1 - x - y)",
+    "koppling": "liknande-ide"
+  },
+  "analys_md": "- **Uppgiftstyp:** Extremvärden på triangeln $0 \\le y \\le x \\le 1$.\n- **Konstruktion:** samma triangeltyp som M0068M 2026-10-20 u1. Det officiella svaret har tryckfelet $g_2(1/3)$ (AV-16).\n\n- **Adams:** 14.2 övn. 6 (s. 783): f = xy(1 - x - y), alltså `liknande-ide`. Polynom över en triangel. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 27.8,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 4/10. Max och min av $y(1 - 3xy)$ på triangeln $0 \\le y \\le x \\le 1$: inre kritiska punkter (inga i det inre) och tre randsträckor, varav $y = x$ ger $x - 3x^3$ och $x = 1$ ger $y - 3y^2$, plus hörnen. Samma typ och omfattning som triangeln i okt u1 och ellipshalvan i maj u1.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-16",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-16): där står \"$g_2(1/3)$\"; bör vara $g_3(1/3)$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "max 2/9 i (1/3, 1/3), min -2 i (1, 1)",
+    "svarsform": "rationellt",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS2_u8.md",
+        "sha256": "17448fd96e0cdcd78752adea724bf28613f5a5998d985e2fbcf93dcb0eae6e90"
+      },
+      {
+        "fil": "Övningar optimerade/PS2.md",
+        "sha256": "e7d34e0ca912b826d459d852f9e5233e1ec8f90fb5a70e3ee5b5acb3006a5480"
+      },
+      {
+        "fil": "Övningar optimerade/PS2_svar.md",
+        "sha256": "741776d876505e628a057ecb0c0b0f021fb34c7c8990047ae8f9ce5d69fed51a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

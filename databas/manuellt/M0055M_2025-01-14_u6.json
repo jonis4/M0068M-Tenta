@@ -1,0 +1,98 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-01-14, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Rotation, potential och kurvintegral för ett fält med logaritm",
+  "kort": "Rotation + potential + kurvintegral (konservativt fält)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix} = \\underline{\\bar{0}}$",
+      "korrekt_md": "$\\nabla \\times \\mathbf{F} = \\mathbf{0}$",
+      "maskinlasbart": "[0, 0, 0]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 11, a), sista ledet"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\boxed{\\phi(x, y, z) = x^2\\ln y - xyz + C}$",
+      "korrekt_md": "$\\phi(x, y, z) = x^2\\ln y - xyz + C$",
+      "maskinlasbart": "x**2*log(y) - x*y*z",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "s. 11, b), Svar"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$25\\ln 2 - 29$",
+      "korrekt_md": "$25\\ln 2 - 29$",
+      "maskinlasbart": "25*log(2) - 29",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-ln"
+      ],
+      "plats_i_losning": "s. 12, c), sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.2",
+        "roll": "huvud",
+        "delar": [
+          "b",
+          "c"
+        ],
+        "motivering": "Konservativt fält: potential och kurvintegral som potentialskillnad."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Rotationen räknas uttryckligen."
+      },
+      {
+        "id": "16.4",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Kurvintegral av ett vektorfält."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Samma mall som okt u5: rotationen (noll), en potential $x^2\\ln y - xyz$ steg för steg, och kurvintegralen som potentialskillnad mellan ändpunkterna.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2,
+      "c": 2
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-05-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Gradient, snabbast avtagande och taylorpolynom av ordning ett",
+  "kort": "Gradient + riktning för snabbast avtagande + linjärt taylorpolynom",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$\\nabla f(x, y) = \\frac{1}{(xy + 2)^2}\\begin{pmatrix} 2 + y^2 \\\\ -2 - x^2 \\end{pmatrix}$",
+      "korrekt_md": "$\\nabla f(x, y) = \\dfrac{1}{(xy + 2)^2}\\left(2 + y^2,\\ -2 - x^2\\right)$",
+      "maskinlasbart": "[(2 + y**2)/(x*y + 2)**2, (-2 - x**2)/(x*y + 2)**2]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektorfalt"
+      ],
+      "plats_i_losning": "s. 6, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$f$ avtar snabbast i riktningen $-\\nabla f(P)$, dvs i riktningen $\\bar{v} = -\\hat{\\imath} + \\hat{\\jmath} = \\begin{pmatrix} -1 \\\\ 1 \\end{pmatrix}$.",
+      "korrekt_md": "I riktningen $-\\nabla f(P) = (-3, 3)$, alltså längs $(-1, 1)$ (enhetsvektorn $\\tfrac{1}{\\sqrt2}(-1, 1)$).",
+      "maskinlasbart": "[-1, 1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 6, Svar under b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$-4 + 3x - 3y$",
+      "korrekt_md": "$p(x, y) = -4 + 3x - 3y$",
+      "maskinlasbart": "-4 + 3*x - 3*y",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": "s. 6, sista raden under c), understruket"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [
+          "a",
+          "b"
+        ],
+        "motivering": "Gradienten och riktningen för snabbast avtagande, −∇f(P)."
+      },
+      {
+        "id": "13.9",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Taylorpolynomet av ordning ett kring P."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Gradient med kvotregeln, riktningen där $f$ avtar snabbast ($-\\nabla f(P)$, teckenfälla) och taylorpolynom av ordning ett. Tre rutinsteg; kvotregeln ger lite räkning. Ungefär som riktningsderivatadelen i maj u2.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2,
+      "c": 2
+    }
+  }
+}

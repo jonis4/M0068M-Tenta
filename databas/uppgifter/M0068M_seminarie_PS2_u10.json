@@ -1,0 +1,161 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS2_u10",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS2",
+  "kurs": "M0068M",
+  "nummer": 10,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Största och minsta värde av $x + 3y$ på en sned ellips (Lagrange)",
+  "kort": "Lagrange: extremvärden på ellips",
+  "uppgift": {
+    "text_md": "Bestäm det största och minsta värde som funktionen\n\n$$\nf(x, y) = x + 3y\n$$\n\nkan anta, under bivillkoret $x^2 + 3xy + 4y^2 = 4$. Punkterna som uppfyller bivillkoret ligger på en ellips.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS2",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Lagrangian\n\n$$\nL(x, y, \\lambda) = x + 3y + \\lambda(x^2 + 3xy + 4y^2 - 4).\n$$\n\nKritiska punkter till $L$ ger extremvärden till målfunktionen som uppfyller bivillkoret:\n\n$$\n\\begin{cases}\nL_x = 1 + \\lambda(2x + 3y) = 0 \\\\\nL_y = 3 + \\lambda(3x + 8y) = 0 \\\\\nL_\\lambda = x^2 + 3xy + 4y^2 - 4 = 0 \\quad (\\text{bivillkoret}).\n\\end{cases}\n$$\n\nOm vi löser ut $\\lambda$ ur ekvation ett och två får vi\n\n$$\n\\lambda = -\\frac{1}{2x + 3y}, \\quad \\lambda = -\\frac{3}{3x + 8y} \\implies 3x + 8y = 3(2x + 3y) \\implies y = -3x.\n$$\n\n<!-- s. 5 -->\nInsättning i bivillkoret ger\n\n$$\nx^2 + 3x(-3x) + 4(-3x)^2 = 4 \\iff 28x^2 = 4 \\iff x^2 = \\frac{1}{7}.\n$$\n\nAlltså $x = \\pm 1/\\sqrt{7} \\implies y = \\mp 3/\\sqrt{7}$. Insättning i målfunktionen ger\n\n$$\n\\begin{aligned}\nf\\left(\\frac{1}{\\sqrt{7}},\\ -\\frac{3}{\\sqrt{7}}\\right) &= -\\frac{8}{\\sqrt{7}} \\quad (\\text{min.}) \\\\\nf\\left(\\frac{1}{\\sqrt{7}},\\ -\\frac{3}{\\sqrt{7}}\\right) &= \\frac{8}{\\sqrt{7}} \\quad (\\text{max.})\n\\end{aligned}\n$$\n\n> **[Anm. vid konvertering]** Båda raderna har samma punkt i originalet. Rätt: min i $\\left(\\frac{1}{\\sqrt{7}}, -\\frac{3}{\\sqrt{7}}\\right)$ med värdet $-\\frac{8}{\\sqrt{7}}$, max i $\\left(-\\frac{1}{\\sqrt{7}}, \\frac{3}{\\sqrt{7}}\\right)$ med värdet $\\frac{8}{\\sqrt{7}}$.\n\n*Kommentar:* Det är även möjligt att räkna ut värden motsvarande värden på multiplikatorn $\\lambda$, men det är en hjälpvariabel som inte är intressant i detta fall.",
+    "kallor": [
+      {
+        "dokument": "PS2_svar",
+        "sidor": "4–5"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Alltså $x = \\pm 1/\\sqrt{7} \\implies y = \\mp 3/\\sqrt{7}$.\n\n$-\\frac{8}{\\sqrt{7}} \\quad (\\text{min.})$\n\n$\\frac{8}{\\sqrt{7}} \\quad (\\text{max.})$",
+      "korrekt_md": "Största värdet $\\dfrac{8}{\\sqrt7}$ antas i $\\left(-\\tfrac{1}{\\sqrt7}, \\tfrac{3}{\\sqrt7}\\right)$ och minsta värdet $-\\dfrac{8}{\\sqrt7}$ i $\\left(\\tfrac{1}{\\sqrt7}, -\\tfrac{3}{\\sqrt7}\\right)$.",
+      "maskinlasbart": "[8/sqrt(7), -8/sqrt(7)]",
+      "status": "avviker",
+      "avvikelser": [
+        "AV-17"
+      ],
+      "svarsform": [
+        "rotuttryck",
+        "punkter"
+      ],
+      "plats_i_losning": "s. 5, uppgift 10, sista formeln"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS2_u10.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS2_u10.py`.\n\nsympy ger max $8/\\sqrt7$ i $(-1/\\sqrt7, 3/\\sqrt7)$ och min $-8/\\sqrt7$ i $(1/\\sqrt7, -3/\\sqrt7)$. Den officiella lösningen anger **samma punkt** $(1/\\sqrt7, -3/\\sqrt7)$ för både min och max. Värdena stämmer, men maxpunkten är fel. Bedömning: omräkningen är rätt, med hög säkerhet. Se AV-17.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "lagrange-bivillkor"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "lagrange-kvot"
+    ],
+    "kapitel": [
+      {
+        "id": "14.3",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Extremvärden under ett bivillkor med Lagranges metod."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "14.3: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Lagrange med en linjär målfunktion på en roterad ellips.\n- **Konstruktion:** samma mall som M0055M 2024-08-29 u3. Det officiella svaret anger samma punkt för min och max (AV-17).\n\n- **Adams:** 14.3: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Lagrange för $x + 3y$ på ellipsen $x^2 + 3xy + 4y^2 = 4$: $\\lambda$ elimineras ur $1 = \\lambda(2x + 3y)$ och $3 = \\lambda(3x + 8y)$, vilket ger $y = -3x$, och insättning i bivillkoret. En kurva utan inre del; lättare än maj u1 och aug u2, där både inre och rand ska undersökas.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "fel-i-originalet",
+      "avvikelse": "AV-17",
+      "synlig": true,
+      "text_md": "Fel i originalet (AV-17): där står min och max anges med samma punkt; bör vara max i $(-1/\\sqrt7, 3/\\sqrt7)$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "max 8/√7 i (-1/√7, 3/√7), min -8/√7 i (1/√7, -3/√7)",
+    "svarsform": "rotuttryck med punkter",
+    "verifiering": "avviker",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS2_u10.md",
+        "sha256": "05b6b6ef09a499a6cf7aee0cbde7ea733e2961f8a2762cbe4b70b0757e657038"
+      },
+      {
+        "fil": "Övningar optimerade/PS2.md",
+        "sha256": "e7d34e0ca912b826d459d852f9e5233e1ec8f90fb5a70e3ee5b5acb3006a5480"
+      },
+      {
+        "fil": "Övningar optimerade/PS2_svar.md",
+        "sha256": "741776d876505e628a057ecb0c0b0f021fb34c7c8990047ae8f9ce5d69fed51a"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

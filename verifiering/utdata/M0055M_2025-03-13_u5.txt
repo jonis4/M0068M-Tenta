@@ -1,0 +1,2 @@
+(a) numerisk area vid z = 1.5, 2.5: 0.25 2.1249990017942597  formel: 0.25 2.125
+(b) Monte Carlo volym = 2.502954  jfr 15/6 = 2.5

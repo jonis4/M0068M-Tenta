@@ -1,0 +1,56 @@
+{
+  "schemaversion": 1,
+  "id": "M0055M_2025-10-21",
+  "kategori": "m0055m",
+  "typ": "tenta",
+  "namn": "Tenta 21 okt 2025",
+  "kurs": "M0055M",
+  "datum": "2025-10-21",
+  "datum_not": null,
+  "kurskoder_forsattsblad": [],
+  "jourhavande_ordagrant": null,
+  "antal_uppgifter": 7,
+  "totalpoang": 30,
+  "betygsgranser": null,
+  "skrivtid_h": null,
+  "hjalpmedel": null,
+  "uppgifter": [
+    "M0055M_2025-10-21_u1",
+    "M0055M_2025-10-21_u2",
+    "M0055M_2025-10-21_u3",
+    "M0055M_2025-10-21_u4",
+    "M0055M_2025-10-21_u5",
+    "M0055M_2025-10-21_u6",
+    "M0055M_2025-10-21_u7"
+  ],
+  "alternativa_uppgifter": [],
+  "fragedokument": [
+    {
+      "dokument": "tenta251021_svar",
+      "sidor": "1–4"
+    }
+  ],
+  "losningsdokument": [
+    {
+      "dokument": "tenta251021_svar",
+      "sidor": "5–6"
+    }
+  ],
+  "losning_typ": "svar-och-skisser",
+  "forfattare": {
+    "uppgifter": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "hog",
+      "not": null
+    },
+    "losningar": {
+      "person": "m0055m-forfattare",
+      "sakerhet": "medel",
+      "not": "troligen tentaförfattaren"
+    }
+  },
+  "ai": null,
+  "beskrivning_md": "Digital tenta i den avvecklade kursen M0055M (inte Strömberg). Sju uppgifter, 30 p.",
+  "anmarkningar": [],
+  "osakert": []
+}

@@ -1,0 +1,138 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3b, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Trippelintegral över en tetraeder med symmetri",
+  "kort": "Trippelintegral med symmetri (udda term + spegling)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$2\\left[ \\frac{x^2}{2} - \\frac{2x^3}{3} + \\frac{x^4}{4} \\right]_{x=0}^{1} = \\frac{1}{6}$",
+      "korrekt_md": "$\\dfrac16$",
+      "maskinlasbart": "1/6",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 2, uppgift 2, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad trippelintegral; symmetri ger att y-termen blir noll och att x- och z-termerna är lika."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Snett från sidan; z uppåt, y åt höger, x snett nedåt mot betraktaren."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Tetraedern T med basen i xy-planet och toppen på z-axeln.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, kanter svarta",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta prickar",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "vid x-axelns pil"
+          },
+          {
+            "text": "y",
+            "placering": "vid y-axelns pil"
+          },
+          {
+            "text": "z",
+            "placering": "vid z-axeln"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå tetraeder med hörn på x-, y- och z-axlarna",
+          "inga koordinater eller hörnnamn utskrivna"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur texten)"
+        ],
+        "osakert": [
+          "Hörnnamnen A, B, C och D från texten står inte i figuren."
+        ],
+        "kontrollerad_mot": "PS3b.pdf s. 2, sidan som bild (80 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "3D-figur med axlarna $x$, $y$ och $z$ och den blå tetraedern $T$: basen ligger i $xy$-planet med hörnen $(1, 0, 0)$ på $x$-axeln och $(0, \\pm 1, 0)$ på $y$-axeln, och toppen $(0, 0, 1)$ ligger på $z$-axeln. Tetraedern är symmetrisk kring planet $y = 0$. Hörnen är markerade med prickar men inte namngivna."
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 5/10. $\\iiint_T (x + y + z)\\, dV$ över tetraedern $ABCD$, utan tips. Insikten är dubbel: speglingen $y \\mapsto -y$ tar bort $y$-termen, och speglingen i planet $z = x$ (som byter $A$ och $D$) ger $\\iiint z = \\iiint x$, så att det räcker med $2\\iiint_T x\\, dV$ över en tetraeder som delas i två standardtetraedrar. Utan symmetrierna blir gränserna besvärliga (två plan). Svårare än okt u3, lättare än aug u3, där symmetrin kombineras med ett ordningsbyte.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

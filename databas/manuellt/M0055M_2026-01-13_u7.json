@@ -1,0 +1,129 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2026-01-13, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Divergens och flöde genom en konyta",
+  "kort": "Divergens + flöde genom kon (slut ytan, Gauss)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": null,
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = z$",
+      "maskinlasbart": "z",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "polynom"
+      ],
+      "plats_i_losning": null
+    },
+    {
+      "del": "b",
+      "officiellt_md": null,
+      "korrekt_md": "$4\\pi\\left(1 - e^{-2}\\right)$",
+      "maskinlasbart": "4*pi*(1 - exp(-2))",
+      "status": "endast-omraknat",
+      "avvikelser": [],
+      "svarsform": [
+        "uttryck-e"
+      ],
+      "plats_i_losning": null
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "16.6",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Flödet genom den orienterade konytan."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Divergensen räknas uttryckligen."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "z"
+          ],
+          "axlar_syns": true,
+          "vy": "Från sidan, något ovanifrån."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Konytan Y med spetsen nedåt i origo och öppningen, en cirkel, upptill.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå, skuggad; insidan ljusare",
+            "orientering": null,
+            "ekvation_md": "$z = \\sqrt{x^2 + y^2},\\ 0 \\le z \\le 2$"
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "z-axeln från spetsen upp genom öppningen.",
+            "exakthet": "ungefarlig",
+            "stil": "svart pil",
+            "orientering": "uppåt"
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "z",
+            "placering": "vid z-axeln, inne i konen"
+          }
+        ],
+        "syns_i_figuren": [
+          "uppochnedvänd blå kon med öppen ovansida",
+          "bara z-axeln utritad"
+        ],
+        "harlett": [
+          "ytans ekvation (ur texten)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "M0055M_260113 s. 5, övre delen av sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "3D-rendering av konytan $Y$ i blått: en uppochnedvänd kon med spetsen nedåt i origo och den cirkulära öppningen högst upp ($z = 2$). $z$-axeln är utritad som en pil från spetsen uppåt genom öppningen; andra axlar saknas."
+    }
+  ],
+  "svarighet": {
+    "niva": 4,
+    "percentil_mot_stromberg": 88.9,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "svarare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "svarare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 2,
+      "fallor": 2,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 7/10. Divergensen $z$ och flöde genom konen $z = \\sqrt{x^2 + y^2}$, $0 \\le z \\le 2$, utan ledning om Gauss. Man måste själv sluta ytan med locket $z = 2$ (flödet blir $4\\pi e^{-2}$) och integrera $z$ över konkroppen ($4\\pi$). Orienteringen bort från axeln med negativ $z$-komponent är utåtriktad för konkroppen, men lätt att missförstå. Svårare än maj u6, som har ledning.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 4
+    }
+  }
+}

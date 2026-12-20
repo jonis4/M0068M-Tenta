@@ -1,0 +1,138 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M problemseminarium 1, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Tangentvektor till skärningskurvan mellan en sfär och en sadelyta",
+  "kort": "Tangentvektor till skärningskurva (kryssprodukt)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Således $\\mathbf{v} = \\mathbf{i} + \\mathbf{j} + 4\\,\\mathbf{k}$.",
+      "korrekt_md": "$\\mathbf{v} = (1, 1, 4)$ (eller varje nollskild multipel)",
+      "maskinlasbart": "[1, 1, 4]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 1, uppgift 5, sista meningen"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienterna är normaler till de två ytorna; deras kryssprodukt är tangent till skärningskurvan."
+      },
+      {
+        "id": "12.3",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Tangentvektor till en skärningskurva mellan två ytor."
+      }
+    ]
+  },
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Lösningen skriver $g(x, y) = z - x^2 + y^2$, men funktionen beror på tre variabler, $g(x, y, z)$. Uträkningen använder rätt gradient $(-2x, 2y, 1)$; svaret påverkas inte."
+    },
+    {
+      "typ": "ovrigt",
+      "avvikelse": null,
+      "synlig": false,
+      "text_md": "Fas 6 (2026-12-19): pdf:en (PS1 s. 2) har en figur som konverteringen saknar. Den är beskriven i figurer[] (u1, utan figurrad i texten). Figuren behövs inte för att lösa uppgiften."
+    }
+  ],
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 2/10. Tangent till skärningskurvan mellan sfären och $z = x^2 - y^2$ i $(1, -1, 0)$: man ska inse att tangenten är vinkelrät mot båda gradienterna och ta kryssprodukten. Kort räkning; lättare än maj u3 (b), där en kurva på en yta behandlas i flera steg.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [],
+          "axlar_syns": false,
+          "vy": "Snett från sidan och något ovanifrån; sadelytans två höga flikar syns till vänster och höger. Axlarnas riktningar går inte att avgöra."
+        },
+        "objekt": [
+          {
+            "slag": "yta",
+            "beskrivning": "Sfären.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "Blå, ogenomskinlig.",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 = 2$"
+          },
+          {
+            "slag": "yta",
+            "beskrivning": "Sadelytan.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "Grå, halvgenomskinlig; sfären syns genom den.",
+            "orientering": null,
+            "ekvation_md": "$z = x^2 - y^2$"
+          },
+          {
+            "slag": "kurva",
+            "beskrivning": "Skärningskurvan C.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "Heldragen, röd; inga pilar.",
+            "orientering": null,
+            "ekvation_md": "$x^2 + y^2 + z^2 = 2,\\ z = x^2 - y^2$"
+          }
+        ],
+        "etiketter": [],
+        "syns_i_figuren": [
+          "Den röda kurvan är sluten och går högt upp till vänster och till höger och lågt ned mellan dem; en del skyms av ytorna.",
+          "Sadelytan sticker ut utanför sfären åt vänster och höger.",
+          "Inga axlar, etiketter eller markerade punkter."
+        ],
+        "harlett": [
+          "Sfärens radie är √2.",
+          "Kurvans högsta punkter har y = 0 och z = 1, de lägsta x = 0 och z = −1.",
+          "P = (1, −1, 0) ligger på kurvan (1 + 1 + 0 = 2 och 0 = 1 − 1) men är inte markerad."
+        ],
+        "osakert": [
+          "Axlarnas riktningar i bilden går inte att avgöra, eftersom axlar saknas."
+        ],
+        "kontrollerad_mot": "PS1.pdf s. 2, sidan som bild (110 dpi) och figuren i 250 dpi, 2026-12-19"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null,
+      "beskrivning_md": "3D-bild utan axlar: sfären $x^2 + y^2 + z^2 = 2$ (blå) och sadelytan $z = x^2 - y^2$ (grå, halvgenomskinlig), som sticker ut utanför sfären åt vänster och höger. Skärningskurvan $C$ är ritad i rött: en sluten kurva som går högt upp till vänster och till höger och lågt ned mellan dem, delvis skymd. Punkten $P$ är inte markerad.",
+      "plats": "uppgift",
+      "ankare": null,
+      "kalla": {
+        "dokument": "PS1",
+        "sidor": "2"
+      }
+    }
+  ]
+}

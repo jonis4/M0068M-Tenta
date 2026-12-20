@@ -1,0 +1,70 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-08-28, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Tangentplan till en hyperboloid och punkter med givet tangentplan",
+  "kort": "Tangentplan + punkter där tangentplanet är parallellt med ett plan",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$x + 4y - z = 4$",
+      "korrekt_md": "$x + 4y - z = 4$",
+      "maskinlasbart": "Eq(x + 4*y - z, 4)",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "planekvation"
+      ],
+      "plats_i_losning": "s. 4, (a), inramat"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "De sökta punkterna är $\\left( 2, \\frac{1}{2}, -1 \\right)$ och $\\left( -2, -\\frac{1}{2}, 1 \\right)$.",
+      "korrekt_md": "$\\left(2, \\tfrac12, -1\\right)$ och $\\left(-2, -\\tfrac12, 1\\right)$",
+      "maskinlasbart": "[(2, 1/2, -1), (-2, -1/2, 1)]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "punkter"
+      ],
+      "plats_i_losning": "s. 5, Svar"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Gradienten är normal till nivåytan; tangentplanen är parallella när normalerna är parallella."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. (a) är ett rutintangentplan. (b) kräver insikten att tangentplanen är parallella när $\\nabla f = t\\,\\mathbf N_p$, och att $t$ bestäms genom insättning i ytans ekvation; båda tecknen på $t$ ger en punkt. Lättare än maj u3.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 3
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tillfalle.schema.json",
+  "title": "Tillfälle",
+  "description": "En tenta, ett problemseminarium eller en AI-genererad tenta. En fil per tillfälle: databas/tillfallen/<id>.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaversion", "id", "kategori", "typ", "namn", "kurs", "datum", "datum_not", "kurskoder_forsattsblad",
+    "jourhavande_ordagrant", "antal_uppgifter", "totalpoang", "betygsgranser", "skrivtid_h", "hjalpmedel",
+    "uppgifter", "alternativa_uppgifter", "fragedokument", "losningsdokument", "losning_typ",
+    "forfattare", "ai", "beskrivning_md", "anmarkningar", "osakert"
+  ],
+  "properties": {
+    "schemaversion": { "const": 1 },
+    "id": { "$ref": "gemensamt.schema.json#/$defs/tillfalle_id" },
+    "kategori": { "$ref": "gemensamt.schema.json#/$defs/kategori" },
+    "typ": { "enum": ["tenta", "seminarium", "ai-tenta"] },
+    "namn": { "type": "string", "description": "Visningsnamn, t.ex. 'Tenta 29 maj 2026'." },
+    "kurs": { "enum": ["M0068M", "M0055M"] },
+    "datum": { "anyOf": [{ "$ref": "gemensamt.schema.json#/$defs/datum" }, { "type": "null" }] },
+    "datum_not": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "T.ex. 'V26' för seminarierna eller osäkerhet om datumet." },
+    "kurskoder_forsattsblad": { "type": "array", "items": { "type": "string" }, "description": "Kurskoder som försättsbladet anger, ordagrant. Tom om försättsblad saknas.", "x-ursprung": "kalla" },
+    "jourhavande_ordagrant": { "anyOf": [{ "type": "string" }, { "type": "null" }], "x-ursprung": "kalla" },
+    "antal_uppgifter": { "type": "integer", "minimum": 1 },
+    "totalpoang": { "anyOf": [{ "type": "integer" }, { "type": "null" }] },
+    "betygsgranser": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["betyg", "fran", "till"],
+            "properties": { "betyg": { "type": "string" }, "fran": { "type": "integer" }, "till": { "type": "integer" } }
+          }
+        },
+        { "type": "null" }
+      ],
+      "x-ursprung": "kalla"
+    },
+    "skrivtid_h": { "anyOf": [{ "type": "number" }, { "type": "null" }], "x-ursprung": "kalla" },
+    "hjalpmedel": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "Ordagrant från försättsbladet.", "x-ursprung": "kalla" },
+    "uppgifter": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" }, "description": "Uppgifterna i ordning (inte alternativa uppgifter)." },
+    "alternativa_uppgifter": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/uppgifts_id" } },
+    "fragedokument": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/kallhanvisning" } },
+    "losningsdokument": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/kallhanvisning" } },
+    "losning_typ": { "enum": ["officiell", "endast-svar", "svar-och-skisser", "ai-genererad", "saknas"] },
+    "forfattare": {
+      "type": "object", "additionalProperties": false, "required": ["uppgifter", "losningar"],
+      "properties": {
+        "uppgifter": { "$ref": "uppgift.schema.json#/$defs/forfattarbedomning" },
+        "losningar": { "anyOf": [{ "$ref": "uppgift.schema.json#/$defs/forfattarbedomning" }, { "type": "null" }] }
+      }
+    },
+    "ai": {
+      "anyOf": [
+        {
+          "type": "object", "additionalProperties": false, "required": ["foljer_tillfalle", "roll", "dokument"],
+          "properties": {
+            "foljer_tillfalle": { "anyOf": [{ "$ref": "gemensamt.schema.json#/$defs/tillfalle_id" }, { "type": "null" }] },
+            "roll": { "type": "string", "description": "T.ex. 'huvudprognos (följer okt plats för plats)'." },
+            "dokument": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/kallhanvisning" } }
+          }
+        },
+        { "type": "null" }
+      ]
+    },
+    "beskrivning_md": { "$ref": "gemensamt.schema.json#/$defs/md_eller_null" },
+    "anmarkningar": { "type": "array", "items": { "$ref": "gemensamt.schema.json#/$defs/anmarkning" } },
+    "osakert": { "$ref": "gemensamt.schema.json#/$defs/osakert" }
+  }
+}

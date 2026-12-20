@@ -1,0 +1,175 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS5_u8",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS5",
+  "kurs": "M0068M",
+  "nummer": 8,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Kurvintegral längs randen till sadelytan med Stokes sats",
+  "kort": "Stokes sats: kurvintegral via flöde av rotationen",
+  "uppgift": {
+    "text_md": "Låt\n\n$$\n\\mathbf{F}(x, y, x) = (xz + y)\\,\\mathbf{i} - (x + yz)\\,\\mathbf{j} + (y^2 - x^2)\\,\\mathbf{k}.\n$$\n\nAnvänd Stokes sats för att beräkna kurvintegralen\n\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r},\n$$\n\nom $C$ är kurvan\n\n$$\nC:\\ z = xy,\\ x^2 + y^2 = 1\n$$\n\nsom är moturs orienterad sett från punkten $(0, 0, 1)$.\n\n*Kommentar:* $C$ är randkurva till ytan $Y$ i Problem 5, d v s $C = \\partial Y$.\n\n> **[Anm. vid konvertering]** \"$\\mathbf{F}(x, y, x)$\" står så i originalet; avsett är $\\mathbf{F}(x, y, z)$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS5",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "**Sammanfattning av problem 8:** Vi ska använda Stokes sats för att beräkna kurvintegralen\n\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r},\n$$\n\ndär\n\n$$\n\\mathbf{F}(x, y, z) = \\begin{pmatrix} xz + y \\\\ -(x + yz) \\\\ y^2 - x^2 \\end{pmatrix}\n$$\n\noch $C$ är kurvan\n\n$$\nC:\\ z = xy, \\qquad x^2 + y^2 = 1,\n$$\n\nmoturs orienterad sett från punkten $(0, 0, 1)$.\n\nEnligt Stokes sats gäller\n\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r} = \\iint_Y (\\nabla \\times \\mathbf{F}) \\cdot \\hat{\\mathbf{N}}\\, dS,\n$$\n\n<!-- ark 8 V -->\ndär $Y$ är en orienterad yta med randkurva $C$.\n\nKurvan $C$ är randen till sadelytan\n\n$$\nY:\\ z = xy, \\qquad x^2 + y^2 \\le 1.\n$$\n\nVi använder samma parametrisering som i problem 5:\n\n$$\n\\mathbf{r}(x, y) = \\begin{pmatrix} x \\\\ y \\\\ xy \\end{pmatrix}, \\qquad D:\\ x^2 + y^2 \\le 1.\n$$\n\nDå är\n\n$$\n\\mathbf{r}_x(x, y) \\times \\mathbf{r}_y(x, y) = \\begin{pmatrix} -y \\\\ -x \\\\ 1 \\end{pmatrix}.\n$$\n\nDenna normalvektor har positiv $z$-komponent och ger randorienteringen moturs sett uppifrån, alltså sett från punkten $(0, 0, 1)$. Den är därför kompatibel med den givna orienteringen av $C$.\n\nVi beräknar rotationen. Med\n\n$$\nF_1 = xz + y, \\qquad F_2 = -(x + yz), \\qquad F_3 = y^2 - x^2\n$$\n\nfår vi\n\n$$\n\\nabla \\times \\mathbf{F} = \\begin{pmatrix} \\frac{\\partial F_3}{\\partial y} - \\frac{\\partial F_2}{\\partial z} \\\\[1mm] \\frac{\\partial F_1}{\\partial z} - \\frac{\\partial F_3}{\\partial x} \\\\[1mm] \\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} \\end{pmatrix} = \\begin{pmatrix} 2y - (-y) \\\\ x - (-2x) \\\\ -1 - 1 \\end{pmatrix} = \\begin{pmatrix} 3y \\\\ 3x \\\\ -2 \\end{pmatrix}.\n$$\n\nStokes sats ger nu\n\n$$\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r} = \\iint_D \\begin{pmatrix} 3y \\\\ 3x \\\\ -2 \\end{pmatrix} \\cdot \\begin{pmatrix} -y \\\\ -x \\\\ 1 \\end{pmatrix} dA = \\iint_D \\left( -3x^2 - 3y^2 - 2 \\right) dA.\n$$\n\nVi använder polära koordinater i enhetsdisken:\n\n$$\nx^2 + y^2 = r^2, \\qquad dA = r\\, dr\\, d\\theta.\n$$\n\nDå får vi\n\n$$\n\\begin{aligned}\n\\int_C \\mathbf{F} \\cdot d\\mathbf{r} &= \\int_0^{2\\pi}\\int_0^1 \\left( -3r^2 - 2 \\right) r\\, dr\\, d\\theta = \\int_0^{2\\pi}\\int_0^1 \\left( -3r^3 - 2r \\right) dr\\, d\\theta \\\\\n&= \\int_0^{2\\pi} \\left[ -3\\frac{r^4}{4} - r^2 \\right]_0^1 d\\theta = \\int_0^{2\\pi} \\left( -\\frac{3}{4} - 1 \\right) d\\theta = -\\int_0^{2\\pi} \\frac{7}{4}\\, d\\theta = -\\frac{7\\pi}{2}.\n\\end{aligned}\n$$\n\n> **Svar:** $\\displaystyle\\int_C \\mathbf{F} \\cdot d\\mathbf{r} = -\\frac{7\\pi}{2}$.",
+    "kallor": [
+      {
+        "dokument": "PS5_sammanfattning",
+        "sidor": "ark 7–8"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\displaystyle\\int_C \\mathbf{F} \\cdot d\\mathbf{r} = -\\frac{7\\pi}{2}$",
+      "korrekt_md": "$-\\dfrac{7\\pi}{2}$",
+      "maskinlasbart": "-7*pi/2",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "ark 8, Svar"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS5_u8.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS5_u8.py`.\n\nDirekt kurvintegral längs $C$, utan Stokes sats. Tryckfelet $\\mathbf F(x, y, x)$ (AV-23) påverkar inte svaret.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "stokes-sats",
+      "kurvintegral"
+    ],
+    "kursplanmoment": [
+      8
+    ],
+    "knep": [],
+    "kapitel": [
+      {
+        "id": "17.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Stokes sats: kurvintegralen blir flödet av rot F genom sadelytan."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Flödet av rot F räknas direkt med parametriseringen (x, y, xy)."
+      },
+      {
+        "id": "15.4",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Dubbelintegralen över enhetsskivan räknas i polära koordinater."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "16.4, 17.5: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Kurvintegral med Stokes sats, där kurvan är randen till sadelytan i PS5 u5.\n- **Konstruktion:** uppgiften har tryckfelet $\\mathbf F(x, y, x)$ (AV-23). Stokes sats förekommer inte på någon av tentorna.\n\n- **Adams:** 16.4, 17.5: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": [
+      {
+        "id": "M0068M_seminarie_PS5_u5",
+        "typ": "samma-objekt",
+        "not_md": "Sadelytan $z = xy$ över enhetsskivan (Källa: analys/inbordes-likheter.md, avsnitt 2 (Samma objekt i olika uppgifter).)"
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 0,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Stokes för $(xz + y,\\ -(x + yz),\\ y^2 - x^2)$ längs $z = xy$, $x^2 + y^2 = 1$. Kommentaren ger ytan (sadelytan från u5) och dess normal $(-y, -x, 1)$; rotationen $(3y, 3x, -2)$ ger integranden $-3(x^2 + y^2) - 2$ och svaret $-\\tfrac{7\\pi}{2}$ i polära koordinater. Fällan är att kontrollera att normalen stämmer med orienteringen sedd från $(0, 0, 1)$. Lättare än maj u5 och okt u4, eftersom ytan är given och inget behöver slutas.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [
+    {
+      "typ": "ovrigt",
+      "avvikelse": "AV-23",
+      "synlig": false,
+      "text_md": "Fel i originalet (AV-23): där står \"$\\mathbf F(x, y, x)$\"; bör vara $\\mathbf F(x, y, z)$."
+    }
+  ],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "-7π/2",
+    "svarsform": "π-multipel",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS5_u8.md",
+        "sha256": "15df9bc49a08f8a7004f4c4c3b8a174902e7e4ceeac457b9f78437da3d20a137"
+      },
+      {
+        "fil": "Övningar optimerade/PS5.md",
+        "sha256": "7645d3f42d8d2734ed7ccc7b85716be9970319d7175ee15005210c0bad31aa9b"
+      },
+      {
+        "fil": "Övningar optimerade/PS5; sammanfattning, uppgifter och svar [2-on-1].md",
+        "sha256": "47bb8da71a400ce4d611e17db187b390fc8a79597adfd8733badf45a27bcdc4c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, problemseminarium 3a, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral över en kvartscirkel i polära koordinater",
+  "kort": "Dubbelintegral i polära koordinater",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\left[ -\\frac{\\cos 2\\theta}{2} \\right]_{\\theta=0}^{\\pi/2} \\left[ \\frac{r^4}{4} \\right]_{r=0}^{3} = \\frac{81}{4}$",
+      "korrekt_md": "$\\dfrac{81}{4}$",
+      "maskinlasbart": "81/4",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 3, uppgift 5, sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Dubbelintegral i polära koordinater över en kvartscirkelskiva."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 1,
+    "percentil_mot_stromberg": 0.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 0,
+      "rakning": 0,
+      "insikt": 0,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 0/10. $\\iint 2xy\\, dA$ över en kvarts cirkelskiva med radie 3, och uppgiften säger att polära koordinater ska användas: integranden blir $r^3\\sin 2\\theta$, och integralen faktoriserar direkt till $\\tfrac{81}{4}$. Ren rutin; klart lättare än alla ankare.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

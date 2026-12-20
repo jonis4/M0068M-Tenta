@@ -1,0 +1,322 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-08-29, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Divergens, flöde ut ur en tetraeder och flöde genom dess sneda sida",
+  "kort": "Divergens + flöde ut ur tetraeder (Gauss) + flöde genom en sida",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$0 + 1 + 0 = \\underline{1}$",
+      "korrekt_md": "$\\nabla \\cdot \\mathbf{F} = 1$",
+      "maskinlasbart": "1",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "heltal"
+      ],
+      "plats_i_losning": "s. 9, under a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{\\frac{1 \\cdot 2}{2} \\cdot 2}{3} = \\underline{\\frac{2}{3}}$",
+      "korrekt_md": "$\\dfrac{2}{3}$",
+      "maskinlasbart": "2/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 9, sista raden under b)"
+    },
+    {
+      "del": "c",
+      "officiellt_md": "$4 - 3 + \\frac{2}{3} = \\underline{\\frac{5}{3}}$",
+      "korrekt_md": "$\\dfrac{5}{3}$",
+      "maskinlasbart": "5/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 10, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "17.4",
+        "roll": "huvud",
+        "delar": [
+          "b"
+        ],
+        "motivering": "Gauss sats: flödet ut ur tetraedern är volymintegralen av div F = 1, alltså volymen."
+      },
+      {
+        "id": "17.1",
+        "roll": "ocksa",
+        "delar": [
+          "a"
+        ],
+        "motivering": "Divergensen av ett vektorfält."
+      },
+      {
+        "id": "16.6",
+        "roll": "ocksa",
+        "delar": [
+          "c"
+        ],
+        "motivering": "Flödet genom den sneda sidan räknas direkt med N̂ dS = (2, 1, 1) dx dy."
+      }
+    ]
+  },
+  "figurer": [
+    {
+      "id": "u1",
+      "rekonstruktion": {
+        "typ": "3d",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Inga siffror.",
+          "vy": "z uppåt, y åt höger, x snett nedåt höger (mot betraktaren)."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Tetraedern T med ett hörn i origo och ett hörn på varje koordinataxel, blåfylld.",
+            "exakthet": "exakt-ur-texten",
+            "stil": "blå fyllning, svarta kanter",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "slag": "punkt",
+            "beskrivning": "Hörnen markerade med små prickar.",
+            "exakthet": "ungefarlig",
+            "stil": "svarta prickar",
+            "orientering": null
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "x",
+            "placering": "x-axelns pilspets"
+          },
+          {
+            "text": "y",
+            "placering": "y-axelns pilspets"
+          },
+          {
+            "text": "z",
+            "placering": "z-axelns pilspets"
+          }
+        ],
+        "syns_i_figuren": [
+          "blå tetraeder i första oktanten med hörn på axlarna",
+          "inga koordinater utskrivna"
+        ],
+        "harlett": [
+          "hörnens koordinater (ur olikheterna)"
+        ],
+        "osakert": [],
+        "kontrollerad_mot": "tenta240829_losn.pdf s. 4, sidan som bild (100 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    },
+    {
+      "id": "l1",
+      "rekonstruktion": {
+        "typ": "skiss",
+        "koordinatsystem": {
+          "axlar": [
+            "x",
+            "y",
+            "z"
+          ],
+          "axlar_syns": true,
+          "skalstreck": "Hörnens koordinater utskrivna."
+        },
+        "objekt": [
+          {
+            "slag": "kropp",
+            "beskrivning": "Skiss 1: tetraedern med den sneda sidan Y skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "slag": "vektor",
+            "beskrivning": "Skiss 1: normalen N̂ från den sneda sidan.",
+            "exakthet": "ungefarlig",
+            "stil": "blå pil",
+            "orientering": "bort från T"
+          },
+          {
+            "slag": "omrade",
+            "beskrivning": "Skiss 2: projektionen Y′ i xy-planet, triangeln under linjen 2x + y = 2, skrafferad.",
+            "exakthet": "exakt-i-figuren",
+            "stil": "blå skraffering",
+            "orientering": null,
+            "koordinater": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          }
+        ],
+        "etiketter": [
+          {
+            "text": "(0,0,2)",
+            "placering": "skiss 1, överst"
+          },
+          {
+            "text": "(0,2,0)",
+            "placering": "skiss 1, höger"
+          },
+          {
+            "text": "(1,0,0)",
+            "placering": "skiss 1, nederst"
+          },
+          {
+            "text": "N̂",
+            "placering": "skiss 1, vid normalen"
+          },
+          {
+            "text": "Y",
+            "placering": "skiss 1, med pil mot sidan"
+          },
+          {
+            "text": "z",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "y",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "x",
+            "placering": "skiss 1"
+          },
+          {
+            "text": "(0,2)",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "(1,0)",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "2x + y = 2",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "Y′",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "x",
+            "placering": "skiss 2"
+          },
+          {
+            "text": "y",
+            "placering": "skiss 2"
+          }
+        ],
+        "syns_i_figuren": [
+          "tetraeder med skrafferad sned sida och en normal",
+          "projektionen Y′ som en triangel i xy-planet"
+        ],
+        "harlett": [],
+        "osakert": [
+          "Normalens exakta riktning i skiss 1 går inte att avgöra i 75 dpi."
+        ],
+        "kontrollerad_mot": "tenta240829_losn.pdf s. 10, sidan som bild (75 dpi), 2026-12-18"
+      },
+      "kritisk": false,
+      "status": "beskriven",
+      "del": null
+    }
+  ],
+  "svarighet": {
+    "niva": 3,
+    "percentil_mot_stromberg": 50.0,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u4",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u6",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 2,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 5/10. (a) Divergensen är 1. (b) Gauss sats ger flödet ut ur tetraedern = dess volym (formel). (c) Flödet genom en sida räknas direkt med $\\hat{\\mathbf N}dS = (2, 1, 1)\\,dx\\,dy$ över projektionstriangeln. Tre delar, orienteringen är fällan; inga tunga integraler.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 1,
+      "b": 2,
+      "c": 3
+    }
+  }
+}

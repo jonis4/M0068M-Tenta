@@ -1,0 +1,151 @@
+{
+  "schemaversion": 1,
+  "id": "M0068M_seminarie_PS1_u9",
+  "kategori": "problemseminarium",
+  "tillfalle": "M0068M_seminarie_PS1",
+  "kurs": "M0068M",
+  "nummer": 9,
+  "alternativ_till": null,
+  "poang": null,
+  "titel": "Gradienten ur två riktningsderivator",
+  "kort": "Bestäm gradienten ur två riktningsderivator",
+  "uppgift": {
+    "text_md": "Låt $\\mathbf{u}$ och $\\mathbf{v}$ beteckna enhetsvektorerna\n\n$$\n\\mathbf{u} = \\frac{1}{\\sqrt{2}} \\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}, \\qquad\n\\mathbf{v} = \\frac{1}{5} \\begin{bmatrix} 3 \\\\ -4 \\end{bmatrix}.\n$$\n\nGivet att $f(x, y)$ är differentierbar i punkten $(a, b)$ med riktningsderivatorna\n\n$$\nD_{\\mathbf{u}} f(a, b) = 3\\sqrt{2}, \\qquad D_{\\mathbf{v}} f(a, b) = 5,\n$$\n\nbestäm gradienten $\\nabla f(a, b)$.",
+    "ingress_md": null,
+    "deluppgifter": [],
+    "avslutning_md": null,
+    "kallor": [
+      {
+        "dokument": "PS1",
+        "sidor": "3"
+      }
+    ]
+  },
+  "figurer": [],
+  "losning": {
+    "typ": "officiell",
+    "form": "maskinskriven",
+    "rubrik": "Lösningsförslag (Fabricius)",
+    "text_md": "Antag att $\\nabla f(a, b) = x\\,\\mathbf{i} + y\\,\\mathbf{j}$. Då gäller\n\n$$\n\\begin{cases} D_{\\mathbf{u}} f(a, b) = 3\\sqrt{2} \\\\ D_{\\mathbf{v}} f(a, b) = 5 \\end{cases}\n\\iff\n\\begin{cases} x + y = 6 \\\\ 3x - 4y = 25 \\end{cases}\n\\iff\n\\begin{cases} x = 7 \\\\ y = -1. \\end{cases}\n$$\n\nAlltså $\\nabla f(a, b) = 7\\,\\mathbf{i} - \\mathbf{j}$.",
+    "kallor": [
+      {
+        "dokument": "PS1_svar",
+        "sidor": "2"
+      }
+    ]
+  },
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "Alltså $\\nabla f(a, b) = 7\\,\\mathbf{i} - \\mathbf{j}$.",
+      "korrekt_md": "$\\nabla f(a, b) = (7, -1)$",
+      "maskinlasbart": "[7, -1]",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "vektor"
+      ],
+      "plats_i_losning": "s. 2, uppgift 9, sista meningen"
+    }
+  ],
+  "verifiering": {
+    "skript": "verifiering/M0068M_seminarie_PS1_u9.py",
+    "metod_md": "Skript: `verifiering/M0068M_seminarie_PS1_u9.py`.\n\nDet linjära ekvationssystemet löses med sympy.",
+    "utdata": null,
+    "kord": null
+  },
+  "klassificering": {
+    "uppgiftstyper": [
+      "riktningsderivata-gradient"
+    ],
+    "kursplanmoment": [
+      5
+    ],
+    "knep": [
+      "pythagoreisk-gradient"
+    ],
+    "kapitel": [
+      {
+        "id": "13.7",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Riktningsderivatan är gradienten skalärt med enhetsvektorn; två riktningar ger ett linjärt ekvationssystem."
+      }
+    ],
+    "kapitel_kursverktyget": null
+  },
+  "forfattare": {
+    "uppgift": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": "sammanställare"
+    },
+    "losning": {
+      "person": "fabricius",
+      "sakerhet": "hog",
+      "not": null
+    }
+  },
+  "bok": {
+    "adams_md": "13.7: inget motsvarande exempel eller övning hittat",
+    "koppling": "ingen-hittad"
+  },
+  "analys_md": "- **Uppgiftstyp:** Bestäm gradienten ur två riktningsderivator, alltså ett linjärt ekvationssystem.\n- **Knep:** $\\mathbf v = \\frac15(3, -4)$, en pythagoreisk enhetsvektor.\n\n- **Adams:** 13.7: inget motsvarande exempel eller övning hittat, alltså `ingen-hittad`. Se `analys/bokkopplingar.md`.",
+  "kopia": null,
+  "relationer": {
+    "liknar": []
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. Omvänt problem: ur $D_{\\mathbf u} f = 3\\sqrt2$ och $D_{\\mathbf v} f = 5$ ställs ett linjärt $2\\times2$-system upp för $\\nabla f(a, b)$. Insikten är att $D_{\\mathbf u} f = \\nabla f \\cdot \\mathbf u$ ger två ekvationer; ovanligt upplägg men liten räkning. Ungefär som maj u2, lättare än aug u4.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  },
+  "ai": null,
+  "anmarkningar": [],
+  "osakert": [],
+  "forra_analysen": {
+    "svar_officiellt": "se Officiell lösning",
+    "svar_omraknat": "∇f(a, b) = (7, -1)",
+    "svarsform": "vektor",
+    "verifiering": "stammer",
+    "snabbsvar": []
+  },
+  "proveniens": {
+    "kallfiler": [
+      {
+        "fil": "uppgifter/M0068M_seminarie_PS1_u9.md",
+        "sha256": "00347d23bc7e3955cce8fad126d23d2bf7775824bce723bd48c0be988ba6b304"
+      },
+      {
+        "fil": "Övningar optimerade/PS1.md",
+        "sha256": "e61197a2a87aa3d44496692acbcf962603017d1304a01b3c15a4744b537eb4b5"
+      },
+      {
+        "fil": "Övningar optimerade/PS1_svar.md",
+        "sha256": "a00847a707275bc9f00757c7f65aa1c47fd83fdd2f14a6d8956a0b6122454b2c"
+      }
+    ],
+    "importerad": "2026-12-19"
+  },
+  "att_gora": []
+}

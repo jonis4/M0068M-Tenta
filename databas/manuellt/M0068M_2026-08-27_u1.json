@@ -1,0 +1,79 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0068M 2026-08-27, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Volym mellan två paraboloider",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$4 \\cdot 2\\pi \\cdot 4 = 32\\pi \\text{ v.e.}$",
+      "korrekt_md": "$V = 32\\pi$ v.e.",
+      "maskinlasbart": "32*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 1, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.4",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Dubbelintegralen räknas helt i polära koordinater (0 ≤ r ≤ 2, 0 ≤ θ ≤ 2π); beslut F3 2026-12-19: huvudkapitlet är metoden, inte kurs.json."
+      },
+      {
+        "id": "15.2",
+        "roll": "ocksa",
+        "delar": [],
+        "motivering": "Volymen ställs upp som dubbelintegral av skillnaden mellan ytorna över projektionen x² + y² ≤ 4."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 5.6,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-10-20_u5",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-05-29_u2",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u5",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-05-29_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u4",
+        "relation": "lattare"
+      },
+      {
+        "id": "M0068M_2026-08-27_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 1,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Ankare 2 av 18 (lättast = 1), kriteriesumma 3/10. Kort volymuppgift: skärningskurvan blir en cirkel, skillnaden mellan ytorna blir rotationssymmetrisk och den polära integralen är elementär. Insikten är att se att skillnaden är $4(4 - x^2 - y^2)$; fällan är att avgöra vilken yta som ligger överst.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}

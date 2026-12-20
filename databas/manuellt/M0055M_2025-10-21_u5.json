@@ -1,0 +1,70 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2025-10-21, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Volym och trippelintegral under en paraboloid i en cylinder",
+  "kort": "Volym + trippelintegral (symmetri)",
+  "svar": [
+    {
+      "del": "a",
+      "officiellt_md": "$|U| = \\iiint_U dV = \\iint_{x^2 + y^2 \\le 4} (x^2 + y^2)\\, dx\\, dy = 8\\pi \\text{ v.e.}$",
+      "korrekt_md": "$8\\pi$",
+      "maskinlasbart": "8*pi",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 5, svar 5 (a)"
+    },
+    {
+      "del": "b",
+      "officiellt_md": "$\\frac{32\\pi}{3}$",
+      "korrekt_md": "$\\dfrac{32\\pi}{3}$",
+      "maskinlasbart": "32*pi/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "pi-multipel"
+      ],
+      "plats_i_losning": "s. 6, svar 5 (b), sista ledet"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.5",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Trippelintegraler som itererade integraler över skivan x² + y² ≤ 4; symmetri ger att x- och y-termerna blir noll."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 1,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 0
+    },
+    "motivering_md": "Kriteriesumma 3/10. Volymen under paraboloiden innanför cylindern, och $\\iiint (x + y + z)\\,dV$ där $x$ och $y$ försvinner av symmetri. Båda delarna är enkla polära integraler; ungefär som aug u1.",
+    "sakerhet": "medel",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null,
+    "per_del": {
+      "a": 2,
+      "b": 2
+    }
+  }
+}

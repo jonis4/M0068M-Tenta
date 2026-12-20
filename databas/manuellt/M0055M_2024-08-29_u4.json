@@ -1,0 +1,54 @@
+{
+  "_kommentar": "Manuellt ifyllda fält (fas 4, M0055M 2024-08-29, 2026-12-18). Läggs ovanpå den importerade posten av verktyg/importera.py.",
+  "titel": "Dubbelintegral av $\\min\\{x, y\\}$ över enhetskvadraten",
+  "kort": "Dubbelintegral av min{x, y} (dela längs y = x)",
+  "svar": [
+    {
+      "del": null,
+      "officiellt_md": "$\\frac{1}{2} - \\frac{1}{6} = \\underline{\\frac{1}{3}}$",
+      "korrekt_md": "$\\dfrac{1}{3}$",
+      "maskinlasbart": "1/3",
+      "status": "stammer",
+      "avvikelser": [],
+      "svarsform": [
+        "rationellt"
+      ],
+      "plats_i_losning": "s. 7, sista raden"
+    }
+  ],
+  "klassificering": {
+    "kapitel": [
+      {
+        "id": "15.2",
+        "roll": "huvud",
+        "delar": [],
+        "motivering": "Itererad dubbelintegral där den inre integralen delas vid x = y."
+      }
+    ]
+  },
+  "svarighet": {
+    "niva": 2,
+    "percentil_mot_stromberg": 8.3,
+    "jamfort_med": [
+      {
+        "id": "M0068M_2026-08-27_u1",
+        "relation": "ungefar-som"
+      },
+      {
+        "id": "M0068M_2026-10-20_u3",
+        "relation": "lattare"
+      }
+    ],
+    "kriterier": {
+      "steg": 1,
+      "rakning": 0,
+      "insikt": 1,
+      "fallor": 0,
+      "ovanlighet": 1
+    },
+    "motivering_md": "Kriteriesumma 3/10. Dubbelintegral av $\\min\\{x, y\\}$ över enhetskvadraten: insikten är att dela längs $y = x$, sedan är integralerna elementära. Min-funktionen är ovanlig men räkningen är kort.",
+    "sakerhet": "hog",
+    "bedomd": "2026-12-18",
+    "ej_bedomd_skal": null
+  }
+}
