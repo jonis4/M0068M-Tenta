@@ -12,6 +12,15 @@
   </script>
   <link rel="stylesheet" href="vendor/katex/katex.min.css">
   <link rel="stylesheet" href="style.css?v=20261221d">
+  <script>
+    window.goatcounter = { no_onload: true };
+    (function () {
+      function rakna() { if (window.goatcounter.count) window.goatcounter.count({ path: location.pathname + location.hash.split("?")[0] }); }
+      window.addEventListener("load", rakna);
+      window.addEventListener("hashchange", rakna);
+    })();
+  </script>
+  <script data-goatcounter="https://jonis4.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
   <a class="hoppa" href="#app">Hoppa till innehållet</a>

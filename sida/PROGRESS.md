@@ -308,3 +308,8 @@ Jonatan: städa upp koden och förbered för GitHub Pages. Hans val: allt publik
 - bygg_webb.py (roten): bygger docs/ med sidan, dist-filerna i docs/data/ och de 43 originalfiler banken länkar till i docs/kallmaterial/ (46 MB); skriver om ../dist/ och ../kallmaterial/; .nojekyll; kontrollerar att inget pekar ut ur docs/ och att alla lokala filer finns. Inget i sida/, dist/, kallmaterial/ ändras.
 - test/klick.js: KLICK_URL för att testa en annan adress. docs/ testad via http (py -m http.server): data, KaTeX, PDF (200 application/pdf), Schema och GeoGebra laddar, 0 konsolfel.
 - git: repo i projektroten (main), .gitignore utan rotens kallmaterial/ (dubblett av docs/kallmaterial), README-avsnitt Webbversion. Första commit 49de744, 36,5 MB. Inget pushat.
+
+## GoatCounter (2026-12-20)
+
+- bygg_webb.py: GOATCOUNTER_KOD = "jonis4"; taggen läggs bara i docs/index.html och docs/geogebra.html. index.html räknar varje #-vy (no_onload + load/hashchange, utan ?fran=). Byggkontrollen hoppar nu över externa adresser.
+- Test via http: count anropas vid start och vybyte (lokalt hoppas räkningen över: localhost), sidan laddar som förut.

@@ -188,3 +188,4 @@ py bygg_webb.py    # bygger docs/ och kontrollerar att inga sökvägar pekar ut 
 - Rotmappen `kallmaterial/` är undantagen i `.gitignore`, eftersom filerna sidan behöver redan ligger i `docs/`.
 - På GitHub: Settings → Pages → Build and deployment → Source: *Deploy from a branch*, Branch: `main`, mapp `/docs`.
 - Framsteg sparas i webbläsaren per adress. Det du markerat lokalt (`file://`) syns inte på github.io: flytta det med Inställningar → Ladda ner / Läs in.
+- GoatCounter (jonis4.goatcounter.com) läggs in i docs/ av bygg_webb.py (`GOATCOUNTER_KOD`). Varje vy räknas som en egen sida (`#/schema`, `#/uppgift/<id>`); den lokala sidan räknas aldrig.
