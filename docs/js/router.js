@@ -16,7 +16,7 @@
 
   function tolka(hash) {
     const [vag, fraga] = hash.replace(/^#\/?/, "").split("?");
-    const d = vag.split("/").filter(Boolean).map(decodeURIComponent);
+    const d = vag.split("/").filter(Boolean).map((x) => { try { return decodeURIComponent(x); } catch (e) { return x; } });   // trasig %-kod: vyn "finns inte"
     const q = new URLSearchParams(fraga || "");
     if (d.length === 0 || (d[0] === "hem" && d.length === 1)) return { vy: "hem" };
     if (d[0] === "uppgifter" && d.length === 1) return { vy: "uppgifter", satt: "kalla", ersatt: true };

@@ -1,0 +1,178 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 351.36 159.822651" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0068M-2026-08-27-u4-l1-figure_1">
+<g id="M0068M-2026-08-27-u4-l1-patch_1">
+<path d="M 0 159.822651 
+L 351.36 159.822651 
+L 351.36 -0 
+L 0 -0 
+L 0 159.822651 
+z
+" style="fill: none"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-axes_1">
+<g id="M0068M-2026-08-27-u4-l1-patch_2">
+<path d="M 190.253494 123.631807 
+Q 261.039036 123.631807 330.818348 123.631807 
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 325.818348 121.131807 
+L 330.818348 123.631807 
+L 325.818348 126.131807 
+z
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-patch_3">
+<path d="M 206.908916 140.287229 
+Q 206.908916 84.075181 206.908916 28.869363 
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 204.408916 33.869363 
+L 206.908916 28.869363 
+L 209.408916 33.869363 
+z
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-line2d_1">
+<path d="M 81.993253 25.781205 
+L 81.993253 42.436627 
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: square"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-line2d_2">
+<path d="M 40.354699 67.419759 
+L 40.354699 42.436627 
+L 123.631807 42.436627 
+L 123.631807 67.419759 
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: square"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-line2d_3">
+<path d="M 40.354699 90.320964 
+L 40.354699 106.976386 
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: square"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-line2d_4">
+<path d="M 17.453494 131.959518 
+L 17.453494 106.976386 
+L 63.255904 106.976386 
+L 63.255904 131.959518 
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: square"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-line2d_5">
+<path d="M 123.631807 90.320964 
+L 123.631807 106.976386 
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: square"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-line2d_6">
+<path d="M 100.730602 131.959518 
+L 100.730602 106.976386 
+L 146.533012 106.976386 
+L 146.533012 131.959518 
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: square"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-line2d_7">
+<path d="M 206.908916 123.631807 
+L 294.34988 86.157108 
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: square"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-line2d_8">
+<defs>
+<path id="M0068M-2026-08-27-u4-l1-mfb42e5b105" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: currentColor"/>
+</defs>
+<g clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)">
+<use xlink:href="#M0068M-2026-08-27-u4-l1-mfb42e5b105" x="294.34988" y="86.157108" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-line2d_9">
+<path d="M 254.793253 123.631807 
+L 254.790672 123.134689 
+L 254.782931 122.637624 
+L 254.77003 122.140666 
+L 254.75197 121.643868 
+L 254.728754 121.147286 
+L 254.700383 120.65097 
+L 254.666862 120.154977 
+L 254.628193 119.659357 
+L 254.584381 119.164167 
+L 254.53543 118.669457 
+L 254.481346 118.175283 
+L 254.422134 117.681696 
+L 254.357802 117.188751 
+L 254.288355 116.6965 
+L 254.213802 116.204997 
+L 254.13415 115.714294 
+L 254.049408 115.224445 
+L 253.959585 114.735502 
+L 253.864691 114.247517 
+L 253.764736 113.760544 
+L 253.659731 113.274635 
+L 253.549687 112.789843 
+L 253.434616 112.306219 
+L 253.314531 111.823815 
+L 253.189443 111.342685 
+L 253.059368 110.862879 
+L 252.924318 110.384449 
+L 252.784309 109.907447 
+L 252.639355 109.431924 
+L 252.489472 108.957931 
+L 252.334677 108.485521 
+L 252.174985 108.014742 
+L 252.010415 107.545647 
+L 251.840983 107.078286 
+L 251.666709 106.612709 
+L 251.48761 106.148966 
+L 251.303707 105.687108 
+L 251.115019 105.227183 
+L 250.921566 104.769243 
+" clip-path="url(#M0068M-2026-08-27-u4-l1-pf42405c6dc)" style="fill: none; stroke: currentColor; stroke-width: 0.8; stroke-linecap: square"/>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="81.993253" y="19.535422" transform="rotate(-0 81.993253 19.535422)">T</text>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="40.354699" y="84.075181" transform="rotate(-0 40.354699 84.075181)">x</text>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_3">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="17.453494" y="150.696867" transform="rotate(-0 17.453494 150.696867)">r</text>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_4">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="63.255904" y="150.696867" transform="rotate(-0 63.255904 150.696867)">θ</text>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_5">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="123.631807" y="84.075181" transform="rotate(-0 123.631807 84.075181)">y</text>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_6">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="100.730602" y="150.696867" transform="rotate(-0 100.730602 150.696867)">r</text>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_7">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="146.533012" y="150.696867" transform="rotate(-0 146.533012 150.696867)">θ</text>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_8">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="333.906506" y="138.205301" transform="rotate(-0 333.906506 138.205301)">x</text>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_9">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="192.335422" y="40.354699" transform="rotate(-0 192.335422 40.354699)">y</text>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_10">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="242.301687" y="95.31759" transform="rotate(-0 242.301687 95.31759)">r</text>
+</g>
+<g id="M0068M-2026-08-27-u4-l1-text_11">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="260.206265" y="118.635181" transform="rotate(-0 260.206265 118.635181)">θ</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0068M-2026-08-27-u4-l1-pf42405c6dc">
+<rect x="2.88" y="2.88" width="345.6" height="154.062651"/>
+</clipPath>
+</defs>
+</svg>

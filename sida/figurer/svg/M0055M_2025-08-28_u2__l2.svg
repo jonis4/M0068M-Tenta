@@ -1,0 +1,96 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 322.56 177.143607" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0055M-2025-08-28-u2-l2-figure_1">
+<g id="M0055M-2025-08-28-u2-l2-patch_1">
+<path d="M 0 177.143607 
+L 322.56 177.143607 
+L 322.56 0 
+L 0 0 
+L 0 177.143607 
+z
+" style="fill: none"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-axes_1">
+<g id="M0055M-2025-08-28-u2-l2-patch_2">
+<path d="M 150.893115 140.50623 
+Q 158.683279 140.50623 164.684588 140.50623 
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: round"/>
+<path d="M 159.684588 138.00623 
+L 164.684588 140.50623 
+L 159.684588 143.00623 
+z
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: var(--fig-linje); stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-patch_3">
+<path d="M 236.584918 96.361967 
+Q 236.584918 88.571803 236.584918 82.570494 
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: round"/>
+<path d="M 234.084918 87.570494 
+L 236.584918 82.570494 
+L 239.084918 87.570494 
+z
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: var(--fig-linje); stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-patch_4">
+<path d="M 166.473443 36.637377 
+Q 158.683279 36.637377 152.681969 36.637377 
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: round"/>
+<path d="M 157.681969 39.137377 
+L 152.681969 36.637377 
+L 157.681969 34.137377 
+z
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: var(--fig-linje); stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-patch_5">
+<path d="M 80.781639 80.781639 
+Q 80.781639 88.571803 80.781639 94.573113 
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: round"/>
+<path d="M 83.281639 89.573113 
+L 80.781639 94.573113 
+L 78.281639 89.573113 
+z
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: var(--fig-linje); stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-patch_6">
+<path d="M 52.217705 88.571803 
+Q 64.422295 88.571803 75.620655 88.571803 
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 70.620655 86.071803 
+L 75.620655 88.571803 
+L 70.620655 91.071803 
+z
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-line2d_1">
+<path d="M 80.781639 140.50623 
+L 236.584918 140.50623 
+L 236.584918 36.637377 
+L 80.781639 36.637377 
+L 80.781639 140.50623 
+" clip-path="url(#M0055M-2025-08-28-u2-l2-pfb705e5c6a)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-text_1">
+<text style="font-size: 10px; font-family: inherit; text-anchor: middle; fill: currentColor" x="158.683279" y="158.490771" transform="rotate(-0 158.683279 158.490771)">C₁: y = 0</text>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-text_2">
+<text style="font-size: 10px; font-family: inherit; text-anchor: start; fill: currentColor" x="245.933115" y="91.16946" transform="rotate(-0 245.933115 91.16946)">C₂ = x = 3</text>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-text_3">
+<text style="font-size: 10px; font-family: inherit; text-anchor: middle; fill: currentColor" x="158.683279" y="26.250492" transform="rotate(-0 158.683279 26.250492)">C₃: y = 2</text>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-text_4">
+<text style="font-size: 10px; font-family: inherit; text-anchor: end; fill: currentColor" x="47.024262" y="80.976017" transform="rotate(-0 47.024262 80.976017)">C₄:</text>
+</g>
+<g id="M0055M-2025-08-28-u2-l2-text_5">
+<text style="font-size: 10px; font-family: inherit; text-anchor: end; fill: currentColor" x="47.024262" y="98.766181" transform="rotate(-0 47.024262 98.766181)">x = 0</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0055M-2025-08-28-u2-l2-pfb705e5c6a">
+<rect x="2.88" y="2.88" width="316.8" height="171.383607"/>
+</clipPath>
+</defs>
+</svg>

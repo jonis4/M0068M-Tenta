@@ -318,3 +318,29 @@ Jonatan: städa upp koden och förbered för GitHub Pages. Hans val: allt publik
 
 - Alla 16 klicktester + test_bank: 0 undantag, 0 konsolfel. Nytt svep över 458 adresser (alla vyer, kapitel, tillfällen, schemadagar, varje uppgift med och utan fran): inga katex-fel, ingen undefined/NaN-text, inga trasiga bilder, inga råa $; enda fynden var tentaläge för seminarier, som ingen länk leder till (kanSkrivas). Mobil 390: ingen sidledes scroll.
 - Fix: #/schema/<datum utanför schemat> visade dagen utan år och tomt innehåll; visar nu dagens schemadag.
+
+## S9, omgång 1: Thomas tentor (2026-12-22)
+
+- [x] Figurer: 17 nya i figurer/rita.py (totalt 21 av 109). Alla figurer i Thomas tre tentor är ritade. Sedda i kontaktark mot PDF-sidorna; väntar på Jonatans OK.
+- [x] GeoGebra: 16 nya uppgifter i kommandon.js (totalt 19). Alla 18 Thomas-uppgifter kör utan saknade objekt och är sedda i skärmbild. M0072M (essäfråga) har ingen knapp.
+- De fyra förslagen från pausen följs som de stod (punkt-uppgifter utan knapp, konstanter som reglage, rena vektorfält ritas, bara originalets område), tills Jonatan säger annat.
+- **Avvikelse att stämma av:** i originalskissen till 29 maj u3 pekar n åt motsatt håll mot (-4, 0, 1) i lösningen. Figuren följer siffrorna.
+- 20 okt u5: det plana fältet F ligger dolt och slås på i algebrafönstret.
+- GeoGebra-lärdomar: Polygon fungerar inte i 2D-räknaren; z trycks ihop med ZoomIn följt av SetAxesRatio(1, 1, k); hjälpfunktioner i x, y ritas som ytor i 3D om de inte döljs med SetVisibleInView.
+- Test: test_bank OK, steg_uppgift utan konsolfel, bygg_webb.py OK. ?v=20261222a. Inte committat.
+
+## S9 klar (2026-12-23, AI/S9-slutforande.md)
+
+- [x] Figurer: 109 av 109 ritade. GeoGebra: 160 uppgifter med knapp. 13 utan: M0072M (essäfråga), kedjeregel/okänd f, eller bara en punkt att rita.
+- Fem agenter (A–E), avstämda: alla kontaktark sedda, sex figurer stickprovade mot PDF, alla 160 GeoGebra-uppgifter omkörda efter ihopslagningen (0 saknade objekt, skärmbilderna sedda).
+- Rättat vid avstämningen: etiketter g1–g3 som originalet saknar (2026-03-12 u3); 20 okt u5:s dolda fält går nu att slå på (SetLayer/HideLayer); en etikettkrock (2024-05-28 u4).
+- Svep: 173 uppgifter i 1100 och 360 px: rätt antal figurer och knappar, ingen sidledsscroll, inga konsolfel. test_bank och alla steg-test utan fel. bygg_webb.py OK. ?v=20261223a.
+- Att stämma av (originalets egna avvikelser, figurerna följer siffrorna eller behåller etiketten): se AI/S9-rapporter/.
+- Inte committat.
+
+## Buggsvep (2026-12-23)
+
+- Svep: alla cirka 880 adresser i 1200 och 360 px, alla 19 tentalägen (18 tentor och slumpad) från start till genomgång, 15 udda adresser. Obs: webbläsaren släpper bara igenom cirka 200 adressbyten per 10 s, så ett svep måste kontrollera att adressen verkligen byttes.
+- Fix: text på 7–8 px i 10 breda figurer (två bilder bredvid varandra). `Delar.figurBredd` ger dem mer plats (minst 11 px text); på mobil minst 9 px och rullning inne i figuren. Höga figurer begränsas till 28rem.
+- Fix: adresser med trasig %-kod (#/uppgift/%) kraschade vyn; visar nu "finns inte".
+- ?v=20261223b. Inte committat.

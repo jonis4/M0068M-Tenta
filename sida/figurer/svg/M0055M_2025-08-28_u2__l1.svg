@@ -1,0 +1,86 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 279.36 203.203299" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0055M-2025-08-28-u2-l1-figure_1">
+<g id="M0055M-2025-08-28-u2-l1-patch_1">
+<path d="M 0 203.203299 
+L 279.36 203.203299 
+L 279.36 0 
+L 0 0 
+L 0 203.203299 
+z
+" style="fill: none"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-axes_1">
+<g id="M0055M-2025-08-28-u2-l1-patch_2">
+<path d="M 33.906804 163.655258 
+L 203.143918 163.655258 
+L 203.143918 50.830515 
+L 33.906804 50.830515 
+z
+" clip-path="url(#M0055M-2025-08-28-u2-l1-p8b675d41e7)" style="fill: var(--fig-fyll); opacity: 0.55"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-patch_3">
+<path d="M 11.341856 163.655258 
+Q 132.628454 163.655258 252.908821 163.655258 
+" clip-path="url(#M0055M-2025-08-28-u2-l1-p8b675d41e7)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 246.908821 160.655258 
+L 252.908821 163.655258 
+L 246.908821 166.655258 
+z
+" clip-path="url(#M0055M-2025-08-28-u2-l1-p8b675d41e7)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-patch_4">
+<path d="M 33.906804 189.040825 
+Q 33.906804 100.19134 33.906804 12.348086 
+" clip-path="url(#M0055M-2025-08-28-u2-l1-p8b675d41e7)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 30.906804 18.348086 
+L 33.906804 12.348086 
+L 36.906804 18.348086 
+z
+" clip-path="url(#M0055M-2025-08-28-u2-l1-p8b675d41e7)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-patch_5">
+<path d="M 236.99134 107.242887 
+Q 203.143918 107.242887 170.302725 107.242887 
+" clip-path="url(#M0055M-2025-08-28-u2-l1-p8b675d41e7)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 175.302725 109.742887 
+L 170.302725 107.242887 
+L 175.302725 104.742887 
+z
+" clip-path="url(#M0055M-2025-08-28-u2-l1-p8b675d41e7)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-line2d_1">
+<path d="M 203.143918 172.117113 
+L 203.143918 42.36866 
+" clip-path="url(#M0055M-2025-08-28-u2-l1-p8b675d41e7)" style="fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-line2d_2">
+<path d="M 25.444948 50.830515 
+L 211.605773 50.830515 
+" clip-path="url(#M0055M-2025-08-28-u2-l1-p8b675d41e7)" style="fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="253.915052" y="180.64017" transform="rotate(-0 253.915052 180.64017)">x</text>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="26.629608" y="21.218809" transform="rotate(-0 26.629608 21.218809)">y</text>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-text_3">
+<text style="font-size: 10px; font-family: inherit; text-anchor: start; fill: currentColor" x="217.24701" y="53.428172" transform="rotate(-0 217.24701 53.428172)">y = 2</text>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-text_4">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="239.811959" y="110.61984" transform="rotate(-0 239.811959 110.61984)">R</text>
+</g>
+<g id="M0055M-2025-08-28-u2-l1-text_5">
+<text style="font-size: 10px; font-family: inherit; text-anchor: middle; fill: currentColor" x="203.143918" y="187.048378" transform="rotate(-0 203.143918 187.048378)">x = 3</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0055M-2025-08-28-u2-l1-p8b675d41e7">
+<rect x="2.88" y="2.88" width="273.6" height="197.443299"/>
+</clipPath>
+</defs>
+</svg>

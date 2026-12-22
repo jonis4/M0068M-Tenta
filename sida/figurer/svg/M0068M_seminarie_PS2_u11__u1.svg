@@ -1,0 +1,165 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 227.298462 236.16" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0068M-seminarie-PS2-u11-u1-figure_1">
+<g id="M0068M-seminarie-PS2-u11-u1-patch_1">
+<path d="M 0 236.16 
+L 227.298462 236.16 
+L 227.298462 0 
+L 0 0 
+L 0 236.16 
+z
+" style="fill: none"/>
+</g>
+<g id="M0068M-seminarie-PS2-u11-u1-axes_1">
+<g id="M0068M-seminarie-PS2-u11-u1-patch_2">
+<path d="M 11.741538 211.126154 
+Q 113.649231 211.126154 214.550692 211.126154 
+" clip-path="url(#M0068M-seminarie-PS2-u11-u1-pa9fd8844f0)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 208.550692 208.126154 
+L 214.550692 211.126154 
+L 208.550692 214.126154 
+z
+" clip-path="url(#M0068M-seminarie-PS2-u11-u1-pa9fd8844f0)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0068M-seminarie-PS2-u11-u1-patch_3">
+<path d="M 25.033846 224.418462 
+Q 25.033846 115.864615 25.033846 8.317 
+" clip-path="url(#M0068M-seminarie-PS2-u11-u1-pa9fd8844f0)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 22.033846 14.317 
+L 25.033846 8.317 
+L 28.033846 14.317 
+z
+" clip-path="url(#M0068M-seminarie-PS2-u11-u1-pa9fd8844f0)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0068M-seminarie-PS2-u11-u1-patch_4">
+<path d="M 97.698462 44.529231 
+Q 104.344615 56.935385 110.515606 68.454566 
+" clip-path="url(#M0068M-seminarie-PS2-u11-u1-pa9fd8844f0)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 110.358198 62.866613 
+L 110.515606 68.454566 
+L 105.950799 65.22772 
+z
+" clip-path="url(#M0068M-seminarie-PS2-u11-u1-pa9fd8844f0)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0068M-seminarie-PS2-u11-u1-line2d_1">
+<path d="M 25.033846 211.126154 
+L 30.267442 211.023122 
+L 35.504535 210.713727 
+L 40.747751 210.197128 
+L 45.99875 209.472028 
+L 51.25821 208.536764 
+L 56.525797 207.389407 
+L 61.800124 206.027854 
+L 67.0787 204.449935 
+L 72.357876 202.653525 
+L 77.632781 200.636664 
+L 82.897259 198.397689 
+L 88.143796 195.935374 
+L 93.363457 193.249085 
+L 98.545819 190.338949 
+L 103.678909 187.206026 
+L 108.749165 183.852506 
+L 113.741394 180.281899 
+L 118.638759 176.499249 
+L 123.422796 172.511337 
+L 128.073444 168.326894 
+L 132.569132 163.956804 
+L 136.886889 159.41429 
+L 141.002514 154.715086 
+L 144.890789 149.877576 
+L 148.525755 144.922891 
+L 151.233625 140.890765 
+L 153.74896 136.812448 
+L 156.058348 132.702601 
+L 158.148665 128.576958 
+L 160.007234 124.452266 
+L 161.622003 120.346193 
+L 162.981725 116.277218 
+L 164.076145 112.264497 
+L 164.896178 108.327705 
+L 165.43409 104.486857 
+L 165.683664 100.762114 
+L 165.640348 97.173571 
+L 165.413929 94.583476 
+L 165.020715 92.089317 
+L 164.460874 89.699049 
+L 163.735211 87.420351 
+L 162.845183 85.260577 
+L 161.792895 83.2267 
+L 160.581105 81.325265 
+L 159.213207 79.562344 
+L 157.693219 77.943493 
+L 156.02576 76.473717 
+L 154.216024 75.157439 
+L 152.269742 73.99847 
+L 150.19315 72.999995 
+L 147.992941 72.164553 
+L 145.676219 71.494035 
+L 143.250453 70.989678 
+L 140.723419 70.652075 
+L 138.103152 70.481182 
+L 135.397886 70.476336 
+L 131.673143 70.72591 
+L 127.832295 71.263822 
+L 123.895503 72.083855 
+L 119.882782 73.178275 
+L 115.813807 74.537997 
+L 111.707734 76.152766 
+L 107.583042 78.011335 
+L 103.457399 80.101652 
+L 99.347552 82.41104 
+L 95.269235 84.926375 
+L 91.237109 87.634245 
+L 87.264712 90.521112 
+L 82.401988 94.360821 
+L 77.673565 98.433021 
+L 73.098371 102.712324 
+L 68.69266 107.174305 
+L 64.470145 111.795734 
+L 60.442163 116.554748 
+L 56.617858 121.430977 
+L 53.004387 126.405632 
+L 49.607122 131.46155 
+L 46.429866 136.583211 
+L 43.475054 141.756726 
+L 40.743958 146.96981 
+L 38.236877 152.211733 
+L 35.953315 157.473269 
+L 33.892153 162.746623 
+L 32.051802 168.025375 
+L 30.430352 173.304401 
+L 29.025699 178.579813 
+L 27.835674 183.848894 
+L 26.858153 189.110039 
+L 26.091163 194.362708 
+L 25.532981 199.607378 
+L 25.182229 204.845517 
+L 25.037966 210.079557 
+L 25.033846 211.126154 
+L 25.033846 211.126154 
+" clip-path="url(#M0068M-seminarie-PS2-u11-u1-pa9fd8844f0)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: square"/>
+</g>
+<g id="M0068M-seminarie-PS2-u11-u1-line2d_2">
+<path d="M 165.702001 224.418462 
+L 165.702001 16.172308 
+" clip-path="url(#M0068M-seminarie-PS2-u11-u1-pa9fd8844f0)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: currentColor; stroke-width: 0.9"/>
+</g>
+<g id="M0068M-seminarie-PS2-u11-u1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="215.556923" y="229.687415" transform="rotate(-0 215.556923 229.687415)">x</text>
+</g>
+<g id="M0068M-seminarie-PS2-u11-u1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="18.919385" y="17.187722" transform="rotate(-0 18.919385 17.187722)">y</text>
+</g>
+<g id="M0068M-seminarie-PS2-u11-u1-text_3">
+<text style="font-style: normal; font-size: 11px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="39.212308" y="34.980499" transform="rotate(-0 39.212308 34.980499)">x³ − 3xy + y³ = 0</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0068M-seminarie-PS2-u11-u1-pa9fd8844f0">
+<rect x="2.88" y="2.88" width="221.538462" height="230.4"/>
+</clipPath>
+</defs>
+</svg>

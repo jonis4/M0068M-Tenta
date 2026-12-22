@@ -1,0 +1,100 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 225.617143 221.76" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0055M-2025-05-28-u4-u1-figure_1">
+<g id="M0055M-2025-05-28-u4-u1-patch_1">
+<path d="M 0 221.76 
+L 225.617143 221.76 
+L 225.617143 0 
+L 0 0 
+L 0 221.76 
+z
+" style="fill: none"/>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-axes_1">
+<g id="M0055M-2025-05-28-u4-u1-patch_2">
+<path d="M 188.022857 110.88 
+L 110.88 33.737143 
+L 33.737143 188.022857 
+z
+" clip-path="url(#M0055M-2025-05-28-u4-u1-p868d966d92)" style="fill: var(--fig-fyll); opacity: 0.85"/>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-patch_3">
+<path d="M 14.451429 110.88 
+Q 114.737143 110.88 214.016627 110.88 
+" clip-path="url(#M0055M-2025-05-28-u4-u1-p868d966d92)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 208.016627 107.88 
+L 214.016627 110.88 
+L 208.016627 113.88 
+z
+" clip-path="url(#M0055M-2025-05-28-u4-u1-p868d966d92)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-patch_4">
+<path d="M 110.88 207.308571 
+Q 110.88 108.951429 110.88 11.600516 
+" clip-path="url(#M0055M-2025-05-28-u4-u1-p868d966d92)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 107.88 17.600516 
+L 110.88 11.600516 
+L 113.88 17.600516 
+z
+" clip-path="url(#M0055M-2025-05-28-u4-u1-p868d966d92)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-line2d_1">
+<path d="M 188.022857 110.88 
+L 110.88 33.737143 
+L 33.737143 188.022857 
+L 188.022857 110.88 
+" clip-path="url(#M0055M-2025-05-28-u4-u1-p868d966d92)" style="fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-line2d_2">
+<defs>
+<path id="M0055M-2025-05-28-u4-u1-m2298fefecd" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: currentColor"/>
+</defs>
+<g clip-path="url(#M0055M-2025-05-28-u4-u1-p868d966d92)">
+<use xlink:href="#M0055M-2025-05-28-u4-u1-m2298fefecd" x="188.022857" y="110.88" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-line2d_3">
+<g clip-path="url(#M0055M-2025-05-28-u4-u1-p868d966d92)">
+<use xlink:href="#M0055M-2025-05-28-u4-u1-m2298fefecd" x="110.88" y="33.737143" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-line2d_4">
+<g clip-path="url(#M0055M-2025-05-28-u4-u1-p868d966d92)">
+<use xlink:href="#M0055M-2025-05-28-u4-u1-m2298fefecd" x="33.737143" y="188.022857" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="215.022857" y="128.625525" transform="rotate(-0 215.022857 128.625525)">x</text>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="104.862857" y="20.471239" transform="rotate(-0 104.862857 20.471239)">y</text>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-text_3">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="190.337143" y="103.937143" transform="rotate(-0 190.337143 103.937143)">A</text>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-text_4">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="117.051429" y="33.737143" transform="rotate(-0 117.051429 33.737143)">B</text>
+</g>
+<g id="M0055M-2025-05-28-u4-u1-text_5">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="39.137143" y="204.071239" transform="rotate(-0 39.137143 204.071239)">C</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0055M-2025-05-28-u4-u1-p868d966d92">
+<rect x="2.88" y="2.88" width="219.857143" height="216"/>
+</clipPath>
+</defs>
+</svg>

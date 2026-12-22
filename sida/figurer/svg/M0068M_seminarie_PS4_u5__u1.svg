@@ -1,0 +1,110 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 228.96 228.96" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0068M-seminarie-PS4-u5-u1-figure_1">
+<g id="M0068M-seminarie-PS4-u5-u1-patch_1">
+<path d="M 0 228.96 
+L 228.96 228.96 
+L 228.96 -0 
+L 0 -0 
+L 0 228.96 
+z
+" style="fill: none"/>
+</g>
+<g id="M0068M-seminarie-PS4-u5-u1-axes_1">
+<g id="M0068M-seminarie-PS4-u5-u1-patch_2">
+<path d="M 8.832 202.272 
+Q 114.48 202.272 219.121769 202.272 
+" clip-path="url(#M0068M-seminarie-PS4-u5-u1-paf45f63eeb)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 213.121769 199.272 
+L 219.121769 202.272 
+L 213.121769 205.272 
+z
+" clip-path="url(#M0068M-seminarie-PS4-u5-u1-paf45f63eeb)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0068M-seminarie-PS4-u5-u1-patch_3">
+<path d="M 23.712 217.152 
+Q 23.712 112.992 23.712 9.838231 
+" clip-path="url(#M0068M-seminarie-PS4-u5-u1-paf45f63eeb)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 20.712 15.838231 
+L 23.712 9.838231 
+L 26.712 15.838231 
+z
+" clip-path="url(#M0068M-seminarie-PS4-u5-u1-paf45f63eeb)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0068M-seminarie-PS4-u5-u1-line2d_1">
+<path d="M 202.272 142.752 
+L 196.36667 144.609483 
+L 190.594493 146.200659 
+L 184.955469 147.52553 
+L 179.449598 148.584096 
+L 174.076879 149.376355 
+L 169.355278 149.861698 
+L 164.741531 150.131332 
+L 160.235638 150.185259 
+L 155.837599 150.023478 
+L 151.547413 149.64599 
+L 147.365081 149.052794 
+L 143.290603 148.24389 
+L 139.323979 147.219279 
+L 135.465209 145.97896 
+L 131.714293 144.522933 
+L 128.07123 142.851199 
+L 124.536021 140.963757 
+L 121.108666 138.860607 
+L 117.789165 136.54175 
+L 114.577518 134.007185 
+L 111.473724 131.256912 
+L 108.477785 128.290932 
+L 105.589699 125.109244 
+L 102.809467 121.711849 
+L 100.137089 118.098746 
+L 97.572564 114.269935 
+L 95.115894 110.225416 
+L 92.767077 105.96519 
+L 90.283776 100.978615 
+L 87.933628 95.725734 
+L 85.716633 90.206547 
+L 83.63279 84.421055 
+L 83.232 83.232 
+L 83.232 83.232 
+" clip-path="url(#M0068M-seminarie-PS4-u5-u1-paf45f63eeb)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: square"/>
+</g>
+<g id="M0068M-seminarie-PS4-u5-u1-line2d_2">
+<defs>
+<path id="M0068M-seminarie-PS4-u5-u1-m2298fefecd" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: currentColor"/>
+</defs>
+<g clip-path="url(#M0068M-seminarie-PS4-u5-u1-paf45f63eeb)">
+<use xlink:href="#M0068M-seminarie-PS4-u5-u1-m2298fefecd" x="202.272" y="142.752" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0068M-seminarie-PS4-u5-u1-line2d_3">
+<g clip-path="url(#M0068M-seminarie-PS4-u5-u1-paf45f63eeb)">
+<use xlink:href="#M0068M-seminarie-PS4-u5-u1-m2298fefecd" x="83.232" y="83.232" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0068M-seminarie-PS4-u5-u1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="220.128" y="220.481753" transform="rotate(-0 220.128 220.481753)">x</text>
+</g>
+<g id="M0068M-seminarie-PS4-u5-u1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="17.37312" y="18.708953" transform="rotate(-0 17.37312 18.708953)">y</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0068M-seminarie-PS4-u5-u1-paf45f63eeb">
+<rect x="2.88" y="2.88" width="223.2" height="223.2"/>
+</clipPath>
+</defs>
+</svg>

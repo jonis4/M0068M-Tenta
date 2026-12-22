@@ -1,0 +1,110 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 247.308387 236.16" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0068M-seminarie-PS3a-u3-u1-figure_1">
+<g id="M0068M-seminarie-PS3a-u3-u1-patch_1">
+<path d="M 0 236.16 
+L 247.308387 236.16 
+L 247.308387 0 
+L 0 0 
+L 0 236.16 
+z
+" style="fill: none"/>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-axes_1">
+<g id="M0068M-seminarie-PS3a-u3-u1-patch_2">
+<path d="M 47.473548 192.402581 
+L 121.796129 192.402581 
+L 196.11871 43.757419 
+z
+" clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)" style="fill: var(--fig-fyll); opacity: 0.6"/>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-patch_3">
+<path d="M 10.312258 192.402581 
+Q 123.654194 192.402581 235.989898 192.402581 
+" clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 229.989898 189.402581 
+L 235.989898 192.402581 
+L 229.989898 195.402581 
+z
+" clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-patch_4">
+<path d="M 121.796129 229.563871 
+Q 121.796129 118.08 121.796129 7.60236 
+" clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 118.796129 13.60236 
+L 121.796129 7.60236 
+L 124.796129 13.60236 
+z
+" clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-patch_5">
+<path d="M 112.134194 95.783226 
+Q 131.829677 103.215484 150.58373 110.292485 
+" clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 146.788365 106.188194 
+L 150.58373 110.292485 
+L 145.023078 110.866203 
+z
+" clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-line2d_1">
+<path d="M 47.473548 192.402581 
+L 121.796129 192.402581 
+L 196.11871 43.757419 
+L 47.473548 192.402581 
+" clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.4; stroke-linecap: square"/>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-line2d_2">
+<defs>
+<path id="M0068M-seminarie-PS3a-u3-u1-me1df5fb76f" d="M 0 1.75 
+C 0.464105 1.75 0.909265 1.565609 1.237437 1.237437 
+C 1.565609 0.909265 1.75 0.464105 1.75 0 
+C 1.75 -0.464105 1.565609 -0.909265 1.237437 -1.237437 
+C 0.909265 -1.565609 0.464105 -1.75 0 -1.75 
+C -0.464105 -1.75 -0.909265 -1.565609 -1.237437 -1.237437 
+C -1.565609 -0.909265 -1.75 -0.464105 -1.75 0 
+C -1.75 0.464105 -1.565609 0.909265 -1.237437 1.237437 
+C -0.909265 1.565609 -0.464105 1.75 0 1.75 
+z
+" style="stroke: currentColor"/>
+</defs>
+<g clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)">
+<use xlink:href="#M0068M-seminarie-PS3a-u3-u1-me1df5fb76f" x="47.473548" y="192.402581" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-line2d_3">
+<g clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)">
+<use xlink:href="#M0068M-seminarie-PS3a-u3-u1-me1df5fb76f" x="121.796129" y="192.402581" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-line2d_4">
+<g clip-path="url(#M0068M-seminarie-PS3a-u3-u1-p942b74ee66)">
+<use xlink:href="#M0068M-seminarie-PS3a-u3-u1-me1df5fb76f" x="196.11871" y="43.757419" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="236.996129" y="211.198243" transform="rotate(-0 236.996129 211.198243)">x</text>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="114.995613" y="16.473082" transform="rotate(-0 114.995613 16.473082)">y</text>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-text_3">
+<text style="font-style: normal; font-size: 12px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="196.11871" y="31.955897" transform="rotate(-0 196.11871 31.955897)">(1, 2)</text>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-text_4">
+<text style="font-style: normal; font-size: 12px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="47.473548" y="210.439415" transform="rotate(-0 47.473548 210.439415)">(−1, 0)</text>
+</g>
+<g id="M0068M-seminarie-PS3a-u3-u1-text_5">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="106.931613" y="99.160179" transform="rotate(-0 106.931613 99.160179)">T</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0068M-seminarie-PS3a-u3-u1-p942b74ee66">
+<rect x="2.88" y="2.88" width="241.548387" height="230.4"/>
+</clipPath>
+</defs>
+</svg>

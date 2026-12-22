@@ -1,0 +1,130 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 163.312941 178.56" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0055M-2025-01-14-u7-l1-figure_1">
+<g id="M0055M-2025-01-14-u7-l1-patch_1">
+<path d="M 0 178.56 
+L 163.312941 178.56 
+L 163.312941 0 
+L 0 0 
+L 0 178.56 
+z
+" style="fill: none"/>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-axes_1">
+<g id="M0055M-2025-01-14-u7-l1-patch_2">
+<path d="M 43.538824 152.809412 
+Q 43.538824 136.291765 43.538824 120.780348 
+" clip-path="url(#M0055M-2025-01-14-u7-l1-p5a572d741e)" style="fill: none; stroke: var(--fig-linje); stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 41.038824 125.780348 
+L 43.538824 120.780348 
+L 46.038824 125.780348 
+z
+" clip-path="url(#M0055M-2025-01-14-u7-l1-p5a572d741e)" style="fill: var(--fig-linje); stroke: var(--fig-linje); stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-line2d_1">
+<path d="M 25.242353 13.044706 
+L 18.127059 13.044706 
+L 18.127059 124.856471 
+L 25.242353 124.856471 
+" clip-path="url(#M0055M-2025-01-14-u7-l1-p5a572d741e)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-line2d_2">
+<path d="M 61.835294 13.044706 
+L 68.950588 13.044706 
+L 68.950588 124.856471 
+L 61.835294 124.856471 
+" clip-path="url(#M0055M-2025-01-14-u7-l1-p5a572d741e)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-line2d_3">
+<path d="M 57.769412 104.527059 
+L 57.65607 102.734578 
+L 57.317851 100.97065 
+L 56.760142 99.263374 
+L 55.991827 97.639944 
+L 55.025144 96.12622 
+L 53.875492 94.746317 
+L 52.561185 93.522213 
+L 51.103158 92.473409 
+L 49.524637 91.61661 
+L 47.850765 90.965466 
+L 46.108208 90.530348 
+L 44.324722 90.318188 
+L 42.528718 90.332365 
+L 40.748804 90.572653 
+L 39.013332 91.035225 
+L 37.349949 91.712712 
+L 35.78515 92.594323 
+L 34.343861 93.666013 
+L 33.049042 94.910713 
+L 31.921317 96.308593 
+L 30.978651 97.837388 
+L 30.236059 99.472744 
+L 29.705371 101.188613 
+L 29.395039 102.95766 
+L 29.310009 104.751706 
+L 29.451633 106.542174 
+L 29.817655 108.300543 
+L 30.402246 109.998803 
+L 31.196094 111.609902 
+L 32.186552 113.108176 
+L 33.357844 114.469759 
+L 34.691311 115.672963 
+L 36.165713 116.698619 
+L 37.757564 117.530392 
+L 39.441505 118.155031 
+L 41.190715 118.562586 
+L 42.977327 118.746565 
+L 44.772884 118.704038 
+L 46.548783 118.435681 
+L 48.276736 117.945771 
+L 49.929217 117.242109 
+L 51.479904 116.335906 
+L 52.904095 115.241597 
+L 54.179104 113.976613 
+L 55.284621 112.561104 
+L 56.203036 111.017618 
+L 56.919719 109.370743 
+L 57.423254 107.646711 
+L 57.70562 105.872985 
+L 57.769412 104.527059 
+L 57.769412 104.527059 
+" clip-path="url(#M0055M-2025-01-14-u7-l1-p5a572d741e)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: var(--fig-linje); stroke-width: 1.1"/>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-line2d_4">
+<path d="M 86.738824 81.656471 
+L 89.28 88.263529 
+L 101.985882 88.263529 
+L 105.543529 94.362353 
+L 109.101176 88.263529 
+L 121.807059 88.263529 
+L 124.348235 81.656471 
+" clip-path="url(#M0055M-2025-01-14-u7-l1-p5a572d741e)" style="fill: none; stroke: var(--fig-linje); stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="43.538824" y="36.751071" transform="rotate(-0 43.538824 36.751071)">x</text>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="43.538824" y="72.327541" transform="rotate(-0 43.538824 72.327541)">y</text>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-text_3">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="43.538824" y="107.904012" transform="rotate(-0 43.538824 107.904012)">z</text>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-text_4">
+<text style="font-size: 12px; font-family: inherit; text-anchor: start; fill: currentColor" x="86.738824" y="72.068244" transform="rotate(-0 86.738824 72.068244)">sin s</text>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-text_5">
+<text style="font-size: 10px; font-family: inherit; text-anchor: middle; fill: var(--fig-linje)" x="105.543529" y="112.124715" transform="rotate(-0 105.543529 112.124715)">≥ 0</text>
+</g>
+<g id="M0055M-2025-01-14-u7-l1-text_6">
+<text style="font-size: 10px; font-family: inherit; text-anchor: start; fill: var(--fig-linje)" x="13.044706" y="165.490202" transform="rotate(-0 13.044706 165.490202)">Skall vara &gt; 0</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0055M-2025-01-14-u7-l1-p5a572d741e">
+<rect x="2.88" y="2.88" width="157.552941" height="172.8"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 250.56 219.96" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0055M-2025-05-28-u6-u1-figure_1">
+<g id="M0055M-2025-05-28-u6-u1-patch_1">
+<path d="M 0 219.96 
+L 250.56 219.96 
+L 250.56 -0 
+L 0 -0 
+L 0 219.96 
+z
+" style="fill: none"/>
+</g>
+<g id="M0055M-2025-05-28-u6-u1-axes_1">
+<g id="M0055M-2025-05-28-u6-u1-patch_2">
+<path d="M 9 195.66 
+Q 123.75 195.66 237.493769 195.66 
+" clip-path="url(#M0055M-2025-05-28-u6-u1-p7d8e4d7d92)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 231.493769 192.66 
+L 237.493769 195.66 
+L 231.493769 198.66 
+z
+" clip-path="url(#M0055M-2025-05-28-u6-u1-p7d8e4d7d92)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-05-28-u6-u1-patch_3">
+<path d="M 24.3 210.96 
+Q 24.3 111.51 24.3 13.066231 
+" clip-path="url(#M0055M-2025-05-28-u6-u1-p7d8e4d7d92)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 21.3 19.066231 
+L 24.3 13.066231 
+L 27.3 19.066231 
+z
+" clip-path="url(#M0055M-2025-05-28-u6-u1-p7d8e4d7d92)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-05-28-u6-u1-line2d_1">
+<path d="M 207.9 134.46 
+L 201.827987 136.369912 
+L 195.892886 138.006001 
+L 190.094696 139.368267 
+L 184.433417 140.456711 
+L 179.455325 141.202193 
+L 174.588131 141.725878 
+L 169.831835 142.027768 
+L 165.186438 142.107861 
+L 160.651938 141.966158 
+L 156.228336 141.602658 
+L 151.915633 141.017363 
+L 147.713828 140.210271 
+L 143.62292 139.181383 
+L 139.642911 137.930699 
+L 135.7738 136.458219 
+L 132.015587 134.763943 
+L 128.368272 132.84787 
+L 124.831855 130.710002 
+L 121.406337 128.350337 
+L 118.091716 125.768876 
+L 114.887993 122.965619 
+L 111.795169 119.940565 
+L 108.813243 116.693716 
+L 105.942214 113.22507 
+L 103.182084 109.534628 
+L 100.532852 105.62239 
+L 97.994518 101.488355 
+L 95.567082 97.132525 
+L 93.250544 92.554898 
+L 90.806679 87.208515 
+L 88.499725 81.58831 
+L 86.329682 75.694281 
+L 85.5 73.26 
+L 85.5 73.26 
+" clip-path="url(#M0055M-2025-05-28-u6-u1-p7d8e4d7d92)" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-05-28-u6-u1-line2d_2">
+<defs>
+<path id="M0055M-2025-05-28-u6-u1-m2298fefecd" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: currentColor"/>
+</defs>
+<g clip-path="url(#M0055M-2025-05-28-u6-u1-p7d8e4d7d92)">
+<use xlink:href="#M0055M-2025-05-28-u6-u1-m2298fefecd" x="85.5" y="73.26" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0055M-2025-05-28-u6-u1-line2d_3">
+<g clip-path="url(#M0055M-2025-05-28-u6-u1-p7d8e4d7d92)">
+<use xlink:href="#M0055M-2025-05-28-u6-u1-m2298fefecd" x="207.9" y="134.46" style="fill: currentColor; stroke: currentColor"/>
+</g>
+</g>
+<g id="M0055M-2025-05-28-u6-u1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="238.5" y="213.492953" transform="rotate(-0 238.5 213.492953)">x</text>
+</g>
+<g id="M0055M-2025-05-28-u6-u1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="17.415" y="21.936953" transform="rotate(-0 17.415 21.936953)">y</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0055M-2025-05-28-u6-u1-p7d8e4d7d92">
+<rect x="2.88" y="2.88" width="244.8" height="214.2"/>
+</clipPath>
+</defs>
+</svg>

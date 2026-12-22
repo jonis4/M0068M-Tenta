@@ -1,0 +1,86 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 199.893333 207.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0055M-2025-05-28-u5-l1-figure_1">
+<g id="M0055M-2025-05-28-u5-l1-patch_1">
+<path d="M -0 207.36 
+L 199.893333 207.36 
+L 199.893333 0 
+L -0 0 
+L -0 207.36 
+z
+" style="fill: none"/>
+</g>
+<g id="M0055M-2025-05-28-u5-l1-axes_1">
+<g id="M0055M-2025-05-28-u5-l1-patch_2">
+<path d="M 26.286231 164.906667 
+Q 62.613333 164.906667 98.940436 164.906667 
+" clip-path="url(#M0055M-2025-05-28-u5-l1-p1b02e8409b)" style="fill: none; stroke: var(--fig-linje); stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 30.286231 166.906667 
+L 26.286231 164.906667 
+L 30.286231 162.906667 
+z
+" clip-path="url(#M0055M-2025-05-28-u5-l1-p1b02e8409b)" style="fill: var(--fig-linje); stroke: var(--fig-linje); stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 94.940436 162.906667 
+L 98.940436 164.906667 
+L 94.940436 166.906667 
+z
+" clip-path="url(#M0055M-2025-05-28-u5-l1-p1b02e8409b)" style="fill: var(--fig-linje); stroke: var(--fig-linje); stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-05-28-u5-l1-patch_3">
+<path d="M 100.952897 164.906667 
+Q 137.28 164.906667 173.607103 164.906667 
+" clip-path="url(#M0055M-2025-05-28-u5-l1-p1b02e8409b)" style="fill: none; stroke: var(--fig-linje); stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 104.952897 166.906667 
+L 100.952897 164.906667 
+L 104.952897 162.906667 
+z
+" clip-path="url(#M0055M-2025-05-28-u5-l1-p1b02e8409b)" style="fill: var(--fig-linje); stroke: var(--fig-linje); stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 169.607103 162.906667 
+L 173.607103 164.906667 
+L 169.607103 166.906667 
+z
+" clip-path="url(#M0055M-2025-05-28-u5-l1-p1b02e8409b)" style="fill: var(--fig-linje); stroke: var(--fig-linje); stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-05-28-u5-l1-line2d_1">
+<path d="M 25.28 148.48 
+L 99.946667 19.15354 
+L 174.613333 148.48 
+L 25.28 148.48 
+" clip-path="url(#M0055M-2025-05-28-u5-l1-p1b02e8409b)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-05-28-u5-l1-line2d_2">
+<path d="M 99.946667 19.15354 
+L 99.946667 148.48 
+" clip-path="url(#M0055M-2025-05-28-u5-l1-p1b02e8409b)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: var(--fig-linje)"/>
+</g>
+<g id="M0055M-2025-05-28-u5-l1-line2d_3">
+<path d="M 99.946667 136.533333 
+L 111.893333 136.533333 
+L 111.893333 148.48 
+" clip-path="url(#M0055M-2025-05-28-u5-l1-p1b02e8409b)" style="fill: none; stroke: currentColor; stroke-width: 0.8; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-05-28-u5-l1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="53.653333" y="77.546667" transform="rotate(-0 53.653333 77.546667)">L</text>
+</g>
+<g id="M0055M-2025-05-28-u5-l1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="146.24" y="77.546667" transform="rotate(-0 146.24 77.546667)">L</text>
+</g>
+<g id="M0055M-2025-05-28-u5-l1-text_3">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: start; fill: currentColor" x="107.413333" y="96.213333" transform="rotate(-0 107.413333 96.213333)">h</text>
+</g>
+<g id="M0055M-2025-05-28-u5-l1-text_4">
+<text style="font-size: 10px; font-family: inherit; text-anchor: middle; fill: currentColor" x="62.613333" y="184.45099" transform="rotate(-0 62.613333 184.45099)">L/2</text>
+</g>
+<g id="M0055M-2025-05-28-u5-l1-text_5">
+<text style="font-size: 10px; font-family: inherit; text-anchor: middle; fill: currentColor" x="137.28" y="184.45099" transform="rotate(-0 137.28 184.45099)">L/2</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0055M-2025-05-28-u5-l1-p1b02e8409b">
+<rect x="2.88" y="2.88" width="194.133333" height="201.6"/>
+</clipPath>
+</defs>
+</svg>

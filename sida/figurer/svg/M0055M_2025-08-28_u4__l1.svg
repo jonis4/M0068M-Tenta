@@ -1,0 +1,83 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 242.833171 221.76" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0055M-2025-08-28-u4-l1-figure_1">
+<g id="M0055M-2025-08-28-u4-l1-patch_1">
+<path d="M 0 221.76 
+L 242.833171 221.76 
+L 242.833171 0 
+L 0 0 
+L 0 221.76 
+z
+" style="fill: none"/>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-axes_1">
+<g id="M0055M-2025-08-28-u4-l1-patch_2">
+<path d="M 45.026341 171.465366 
+L 150.392195 171.465366 
+L 150.392195 66.099512 
+z
+" clip-path="url(#M0055M-2025-08-28-u4-l1-p2b06452926)" style="fill: var(--fig-fyll); opacity: 0.7"/>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-patch_3">
+<path d="M 13.416585 171.465366 
+Q 110.88 171.465366 207.337184 171.465366 
+" clip-path="url(#M0055M-2025-08-28-u4-l1-p2b06452926)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 201.337184 168.465366 
+L 207.337184 171.465366 
+L 201.337184 174.465366 
+z
+" clip-path="url(#M0055M-2025-08-28-u4-l1-p2b06452926)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-patch_4">
+<path d="M 45.026341 203.075122 
+Q 45.026341 108.245854 45.026341 14.422816 
+" clip-path="url(#M0055M-2025-08-28-u4-l1-p2b06452926)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 42.026341 20.422816 
+L 45.026341 14.422816 
+L 48.026341 20.422816 
+z
+" clip-path="url(#M0055M-2025-08-28-u4-l1-p2b06452926)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-line2d_1">
+<path d="M 32.382439 184.109268 
+L 182.001951 34.489756 
+" clip-path="url(#M0055M-2025-08-28-u4-l1-p2b06452926)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.6; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-line2d_2">
+<path d="M 150.392195 184.109268 
+L 150.392195 45.026341 
+" clip-path="url(#M0055M-2025-08-28-u4-l1-p2b06452926)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-line2d_3">
+<path d="M 32.382439 66.099512 
+L 182.001951 66.099512 
+" clip-path="url(#M0055M-2025-08-28-u4-l1-p2b06452926)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="208.343415" y="188.92866" transform="rotate(-0 208.343415 188.92866)">x</text>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: end; fill: currentColor" x="39.178537" y="23.293538" transform="rotate(-0 39.178537 23.293538)">y</text>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-text_3">
+<text style="font-size: 10px; font-family: inherit; text-anchor: start; fill: currentColor" x="182.001951" y="31.32878" transform="rotate(-0 182.001951 31.32878)">y = x</text>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-text_4">
+<text style="font-size: 10px; font-family: inherit; text-anchor: start; fill: currentColor" x="188.323902" y="68.697168" transform="rotate(-0 188.323902 68.697168)">y = 1</text>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-text_5">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="120.889756" y="137.748293" transform="rotate(-0 120.889756 137.748293)">T</text>
+</g>
+<g id="M0055M-2025-08-28-u4-l1-text_6">
+<text style="font-size: 10px; font-family: inherit; text-anchor: middle; fill: currentColor" x="150.392195" y="198.028876" transform="rotate(-0 150.392195 198.028876)">x = 1</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0055M-2025-08-28-u4-l1-p2b06452926">
+<rect x="2.88" y="2.88" width="237.073171" height="216"/>
+</clipPath>
+</defs>
+</svg>

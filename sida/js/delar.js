@@ -31,7 +31,17 @@
   const harFigur = (u, f) => !!(window.FIGURER && window.FIGURER[figurNyckel(u, f)]);
   function figurHtml(u, f) {
     const namn = "Figur: " + String(f.beskrivning_md || "").replace(/\$/g, "").replace(/\\/g, "");
-    return '<figure class="fig" role="img" aria-label="' + esc(namn) + '">' + window.FIGURER[figurNyckel(u, f)] + "</figure>";
+    const svg = window.FIGURER[figurNyckel(u, f)];
+    return '<figure class="fig" role="img" aria-label="' + esc(namn) + '"' + figurBredd(svg) + ">" + svg + "</figure>";
+  }
+  // Breda figurer (två bilder bredvid varandra) får mer plats än 22rem, så att den minsta texten blir minst 11 px;
+  // på smal skärm krymper de till minst 9 px text och rullar sedan i sidled inne i figuren (style.css, .fig).
+  function figurBredd(svg) {
+    const w = parseFloat((svg.match(/viewBox="0 0 ([\d.]+)/) || [])[1]);
+    const text = [...svg.matchAll(/font(?:-size)?:[^;"]*?([\d.]+)px/g)].map((m) => +m[1]);
+    if (!w || !text.length) return "";
+    const px = (mal) => Math.round((mal / Math.min(...text)) * w);
+    return px(11) > 352 ? ' style="--fig-b:' + px(11) + "px;--fig-min:" + px(9) + 'px"' : "";
   }
   function mdFig(text, u, kalla) {
     if (!text) return "";

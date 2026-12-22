@@ -858,8 +858,8 @@ dialog.hjalp li { margin-bottom: var(--steg-2); }
 .hem-not { color: var(--tertiar); font-size: var(--storlek-minst); }
 
 /* S8: egna figurer (figurer/rita.py). Linjer i textfärg, fyllning i accentfärgen; följer temat. */
-.fig, .uppg .text > .fig:not(.formel):not(.tabell) { margin: var(--steg-3) 0; max-width: 22rem; color: var(--text); }
-.fig svg { display: block; width: 100%; height: auto; }
+.fig, .uppg .text > .fig:not(.formel):not(.tabell) { margin: var(--steg-3) 0; max-width: var(--fig-b, 22rem); overflow-x: auto; color: var(--text); }
+.fig svg { display: block; width: 100%; min-width: var(--fig-min, 0); height: auto; max-height: 28rem; }
 .fig text { fill: currentColor; }
 
 /* ==========================================================================
@@ -948,55 +948,55 @@ details.hopfalld > summary::before { content: ""; flex: none; width: 0.4rem; hei
   border-right: 1.5px solid var(--tyst); border-bottom: 1.5px solid var(--tyst); transform: rotate(-45deg); transition: transform 160ms var(--rorelse); }
 details.hopfalld[open] > summary::before { content: ""; transform: rotate(45deg); }
 
-/* ---------- Schema: som Idag i den gamla tentaappen (Documents/tentor/sida/style.css), Jonatan 2026-12-20 ---------- */
-.daghuvud { display: flex; align-items: baseline; gap: 0.8rem; margin-bottom: 0.4rem; }
-.daghuvud h1 { margin: 0; }
-.dagpil { color: var(--tyst); text-decoration: none; font-size: 1.2rem; padding: 0 0.3rem; }
-.dagpil:hover { color: var(--text); }
-.dagpil.av { opacity: 0.3; }
-.kvar { margin-left: auto; color: var(--tyst); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.annan-dag { font-size: 0.9rem; margin: 0.2rem 0 0; }
-.notis { font-size: 1.1rem; margin-top: 2.4rem; }
-.pass { margin-top: 2.6rem; }
-h2.del { margin: 2.4rem 0 0.4rem; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tyst); }
-.pass h2.del { margin-top: 0; }
-.pass-huvud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
-.pass-huvud h2.del { margin: 0; }
-.pass-antal { color: var(--tyst); font-size: 0.88rem; }
-.pass-beskrivning { margin: 0.2rem 0 0.6rem; }
-.pass.pass-nu { margin-top: 2.4rem; }
-.pass.pass-nu .ulista { margin-top: 0.6rem; }
-.text-pass { margin-top: 2rem; }
-.text-pass .pass-beskrivning { margin-top: 0.3rem; }
-.knapp-stor { display: inline-block; margin-top: 0.6rem; padding: 0.7rem 1.2rem; background: var(--yta); border-radius: 8px; text-decoration: none; color: var(--text); }
-.knapp-stor:hover { background: var(--svag); }
-.pass-starta { display: inline-block; margin-top: 0.4rem; }
-details.pass.hopfallt { margin-top: 0; }
-details.pass.hopfallt summary { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
-  padding: 0.8rem 0; cursor: pointer; list-style: none; color: var(--tyst); }
-details.pass.hopfallt summary::-webkit-details-marker { display: none; }
-details.pass.hopfallt summary:hover, details.pass.hopfallt[open] summary { color: var(--text); }
-details.pass.hopfallt .pass-rubrik::after { content: "›"; display: inline-block; margin-left: 0.35rem; }
-details.pass.hopfallt[open] .pass-rubrik::after { transform: rotate(90deg); }
-.pass-nu + details.pass.hopfallt, details.pass.hopfallt:first-of-type { margin-top: 1.6rem; }
-.pass.klart .ulista { opacity: 0.6; }
-.rad-rep { color: var(--tyst); font-size: var(--storlek-minst); margin-left: 0.5rem; white-space: nowrap; }
-.repetera-rad { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-top: 2.4rem; color: var(--tyst); }
-.repetera-rad .pass-starta { margin-top: 0; }
-.hela-schemat { margin-top: 3rem; font-size: 0.92rem; color: var(--tyst); }
-.schemalista { list-style: none; margin: 2rem 0 0; padding: 0; }
-.schemalista a { display: flex; gap: 1.4rem; padding: 0.7rem 0.6rem; margin: 0 -0.6rem; text-decoration: none; border-radius: 6px; color: var(--text); }
-.schemalista a:hover { background: var(--yta); }
-.schema-datum { flex: none; width: 9.5rem; }
-.schema-innehall { color: var(--tyst); }
-.schemalista .idag .schema-datum { font-weight: 600; }
-.schemalista .nu { font-size: var(--storlek-minst); color: var(--tyst); font-weight: 400; }
-@media (max-width: 40rem) {
-  .daghuvud { flex-wrap: wrap; }
-  .daghuvud h1 { font-size: 1.35rem; }
-  .kvar { width: 100%; margin-left: 0; }
-  .schemalista a { flex-direction: column; gap: 0.1rem; }
-  .dagpil { display: inline-block; min-width: 2.75rem; padding: 0.55rem 0; text-align: center; }
-  .hela-schemat a { display: inline-block; padding: 0.6rem 0; }
-  .pass-starta { display: inline-block; padding: 0.65rem 0; }
-}
+/* ---------- Schema: som Idag i den gamla tentaappen (Documents/tentor/sida/style.css), Jonatan 2026-12-20 ---------- */
+.daghuvud { display: flex; align-items: baseline; gap: 0.8rem; margin-bottom: 0.4rem; }
+.daghuvud h1 { margin: 0; }
+.dagpil { color: var(--tyst); text-decoration: none; font-size: 1.2rem; padding: 0 0.3rem; }
+.dagpil:hover { color: var(--text); }
+.dagpil.av { opacity: 0.3; }
+.kvar { margin-left: auto; color: var(--tyst); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.annan-dag { font-size: 0.9rem; margin: 0.2rem 0 0; }
+.notis { font-size: 1.1rem; margin-top: 2.4rem; }
+.pass { margin-top: 2.6rem; }
+h2.del { margin: 2.4rem 0 0.4rem; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tyst); }
+.pass h2.del { margin-top: 0; }
+.pass-huvud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.pass-huvud h2.del { margin: 0; }
+.pass-antal { color: var(--tyst); font-size: 0.88rem; }
+.pass-beskrivning { margin: 0.2rem 0 0.6rem; }
+.pass.pass-nu { margin-top: 2.4rem; }
+.pass.pass-nu .ulista { margin-top: 0.6rem; }
+.text-pass { margin-top: 2rem; }
+.text-pass .pass-beskrivning { margin-top: 0.3rem; }
+.knapp-stor { display: inline-block; margin-top: 0.6rem; padding: 0.7rem 1.2rem; background: var(--yta); border-radius: 8px; text-decoration: none; color: var(--text); }
+.knapp-stor:hover { background: var(--svag); }
+.pass-starta { display: inline-block; margin-top: 0.4rem; }
+details.pass.hopfallt { margin-top: 0; }
+details.pass.hopfallt summary { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  padding: 0.8rem 0; cursor: pointer; list-style: none; color: var(--tyst); }
+details.pass.hopfallt summary::-webkit-details-marker { display: none; }
+details.pass.hopfallt summary:hover, details.pass.hopfallt[open] summary { color: var(--text); }
+details.pass.hopfallt .pass-rubrik::after { content: "›"; display: inline-block; margin-left: 0.35rem; }
+details.pass.hopfallt[open] .pass-rubrik::after { transform: rotate(90deg); }
+.pass-nu + details.pass.hopfallt, details.pass.hopfallt:first-of-type { margin-top: 1.6rem; }
+.pass.klart .ulista { opacity: 0.6; }
+.rad-rep { color: var(--tyst); font-size: var(--storlek-minst); margin-left: 0.5rem; white-space: nowrap; }
+.repetera-rad { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-top: 2.4rem; color: var(--tyst); }
+.repetera-rad .pass-starta { margin-top: 0; }
+.hela-schemat { margin-top: 3rem; font-size: 0.92rem; color: var(--tyst); }
+.schemalista { list-style: none; margin: 2rem 0 0; padding: 0; }
+.schemalista a { display: flex; gap: 1.4rem; padding: 0.7rem 0.6rem; margin: 0 -0.6rem; text-decoration: none; border-radius: 6px; color: var(--text); }
+.schemalista a:hover { background: var(--yta); }
+.schema-datum { flex: none; width: 9.5rem; }
+.schema-innehall { color: var(--tyst); }
+.schemalista .idag .schema-datum { font-weight: 600; }
+.schemalista .nu { font-size: var(--storlek-minst); color: var(--tyst); font-weight: 400; }
+@media (max-width: 40rem) {
+  .daghuvud { flex-wrap: wrap; }
+  .daghuvud h1 { font-size: 1.35rem; }
+  .kvar { width: 100%; margin-left: 0; }
+  .schemalista a { flex-direction: column; gap: 0.1rem; }
+  .dagpil { display: inline-block; min-width: 2.75rem; padding: 0.55rem 0; text-align: center; }
+  .hela-schemat a { display: inline-block; padding: 0.6rem 0; }
+  .pass-starta { display: inline-block; padding: 0.65rem 0; }
+}

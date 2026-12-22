@@ -1,0 +1,93 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 192.96 163.71" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="M0055M-2024-01-09-u5-l1-figure_1">
+<g id="M0055M-2024-01-09-u5-l1-patch_1">
+<path d="M 0 163.71 
+L 192.96 163.71 
+L 192.96 0 
+L 0 0 
+L 0 163.71 
+z
+" style="fill: none"/>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-axes_1">
+<g id="M0055M-2024-01-09-u5-l1-patch_2">
+<path d="M 50.101925 122.04247 
+L 94.915525 136.12883 
+L 94.915525 76.464549 
+L 50.101925 62.378189 
+z
+" clip-path="url(#M0055M-2024-01-09-u5-l1-p7023177792)" style="fill: var(--fig-fyll); opacity: 0.55"/>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-patch_3">
+<path d="M 132.5186 119.34136 
+L 94.915525 136.12883 
+L 94.915525 76.464549 
+L 132.5186 59.677079 
+z
+" clip-path="url(#M0055M-2024-01-09-u5-l1-p7023177792)" style="fill: var(--fig-fyll); opacity: 0.55"/>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-patch_4">
+<path d="M 87.705 45.590719 
+L 50.101925 62.378189 
+L 94.915525 76.464549 
+L 132.5186 59.677079 
+z
+" clip-path="url(#M0055M-2024-01-09-u5-l1-p7023177792)" style="fill: var(--fig-fyll); opacity: 0.55"/>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-patch_5">
+<path d="M 145.3886 39.787079 
+Q 118.280065 37.690022 104.213351 59.773783 
+" clip-path="url(#M0055M-2024-01-09-u5-l1-p7023177792)" style="fill: none; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+<path d="M 109.008125 56.899736 
+L 104.213351 59.773783 
+L 104.790978 54.213536 
+z
+" clip-path="url(#M0055M-2024-01-09-u5-l1-p7023177792)" style="fill: currentColor; stroke: currentColor; stroke-width: 0.9; stroke-linecap: round"/>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-line2d_1">
+<path d="M 50.101925 122.04247 
+L 94.915525 136.12883 
+L 94.915525 76.464549 
+L 50.101925 62.378189 
+L 50.101925 122.04247 
+" clip-path="url(#M0055M-2024-01-09-u5-l1-p7023177792)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.4; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-line2d_2">
+<path d="M 132.5186 119.34136 
+L 94.915525 136.12883 
+L 94.915525 76.464549 
+L 132.5186 59.677079 
+L 132.5186 119.34136 
+" clip-path="url(#M0055M-2024-01-09-u5-l1-p7023177792)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.4; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-line2d_3">
+<path d="M 87.705 45.590719 
+L 50.101925 62.378189 
+L 94.915525 76.464549 
+L 132.5186 59.677079 
+L 87.705 45.590719 
+" clip-path="url(#M0055M-2024-01-09-u5-l1-p7023177792)" style="fill: none; stroke: var(--fig-linje); stroke-width: 1.4; stroke-linecap: square"/>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-text_1">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="155.9186" y="39.65454" transform="rotate(-0 155.9186 39.65454)">dV</text>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-text_2">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="148.8986" y="92.88668" transform="rotate(-0 148.8986 92.88668)">dz</text>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-text_3">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="85.378725" y="150.013111" transform="rotate(-0 85.378725 150.013111)">dy</text>
+</g>
+<g id="M0055M-2024-01-09-u5-l1-text_4">
+<text style="font-style: normal; font-size: 13px; font-family: KaTeX_Math, 'Times New Roman', serif; text-anchor: middle; fill: currentColor" x="54.278462" y="139.256196" transform="rotate(-0 54.278462 139.256196)">dx</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="M0055M-2024-01-09-u5-l1-p7023177792">
+<rect x="2.88" y="2.88" width="187.2" height="157.95"/>
+</clipPath>
+</defs>
+</svg>
