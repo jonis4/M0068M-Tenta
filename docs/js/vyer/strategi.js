@@ -16,17 +16,17 @@
       + (pa ? "Stäng av" : "Slå på") + "</button></p>"
       + thomasAllmant()
       + (block().length ? "" : '<p class="varning">Strategitexten saknas (dist/strategi.js). Kör build.py.</p>')
-      + block().map((b) => '<section class="strategiblock" id="strategi-' + b.nr + '"><h2>' + b.nr + ". " + esc(b.titel) + "</h2>"
-        + '<p class="strategi-kort">' + mdRad(b.kort, "strategi " + b.nr) + "</p>"
+      + block().map((b) => '<section class="strategiblock" id="strategi-' + b.nr + '"><div><h2>' + b.nr + ". " + esc(b.titel) + "</h2>"
+        + '<p class="strategi-kort">' + mdRad(b.kort, "strategi " + b.nr) + "</p></div>"
         + '<div class="text">' + md(b.text, "strategi " + b.nr) + "</div></section>").join("");
   }
   // S8 (Jonatan): "Så vill Thomas ha det", det som gäller alla uppgifter (det typspecifika står i varje uppgift).
   function thomasAllmant() {
     const a = Bank.thomasAllmant();
     if (!a.length) return "";
-    return '<section class="strategiblock" id="strategi-thomas"><h2>Så vill Thomas ha det</h2>'
+    return '<section class="strategiblock" id="strategi-thomas"><h2>Så vill Thomas ha det</h2><div>'
       + a.map((x) => '<div class="text">' + md(x.text_md, "sa-vill-thomas") + "</div>").join("")
-      + '<p class="kalla">Ur Thomas lösningsförslag till maj och aug 2026. Ingen rättningsmall. Det som gäller en viss sorts uppgift står i uppgiften under Så vill Thomas ha det.</p></section>';
+      + '<p class="kalla">Ur Thomas lösningsförslag till maj och aug 2026. Ingen rättningsmall. Det som gäller en viss sorts uppgift står i uppgiften under Så vill Thomas ha det.</p></div></section>';
   }
 
   // Växlingen på Strategi-sidan: installningar.js sparar valet, här ritas sidan om.

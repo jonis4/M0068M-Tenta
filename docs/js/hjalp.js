@@ -9,7 +9,7 @@
     const n = Object.keys(B.uppgifter).length, t = Object.values(B.tillfallen).filter((x) => x.typ !== "seminarium").length;
     const sem = Object.values(B.tillfallen).filter((x) => x.typ === "seminarium").length;
     return '<h2 id="hjalp-rubrik">Så funkar sidan</h2><ul>'
-      + "<li><strong>Hem:</strong> var du fortsätter, dagar kvar till tentan och hur långt du kommit i varje modul.</li>"
+      + "<li><strong>Hem:</strong> dagens pass ur schemat, dagar kvar till tentan och hur långt du kommit i varje modul.</li>"
       + "<li><strong>Kapitel:</strong> en karta där rutans storlek är hur ofta kapitlet kommer på tentan och färgen hur långt du kommit.</li>"
       + "<li><strong>Tentan:</strong> varje uppgift på sin plats 1–6 på Thomas tentor. Thomas tentor och AI-tentorna står på sitt nummer, M0055M och seminarierna där uppgiftens typ oftast står hos Thomas. Stapeln och procenten räknar de uppgifter som liknar Thomas, med hjälp 1 poäng och själv 3 som i Kapitel.</li>"
       + "<li><strong>Uppgifter:</strong> alla " + n + " uppgifter, från " + t + " tentor (Thomas, M0055M och AI-tentorna) och " + sem + " problemseminarier, per källa.</li>"

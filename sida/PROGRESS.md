@@ -336,11 +336,19 @@ Jonatan: städa upp koden och förbered för GitHub Pages. Hans val: allt publik
 - Rättat vid avstämningen: etiketter g1–g3 som originalet saknar (2026-03-12 u3); 20 okt u5:s dolda fält går nu att slå på (SetLayer/HideLayer); en etikettkrock (2024-05-28 u4).
 - Svep: 173 uppgifter i 1100 och 360 px: rätt antal figurer och knappar, ingen sidledsscroll, inga konsolfel. test_bank och alla steg-test utan fel. bygg_webb.py OK. ?v=20261223a.
 - Att stämma av (originalets egna avvikelser, figurerna följer siffrorna eller behåller etiketten): se AI/S9-rapporter/.
-- Inte committat.
+- Committat och publicerat (30f101b).
 
 ## Buggsvep (2026-12-23)
 
 - Svep: alla cirka 880 adresser i 1200 och 360 px, alla 19 tentalägen (18 tentor och slumpad) från start till genomgång, 15 udda adresser. Obs: webbläsaren släpper bara igenom cirka 200 adressbyten per 10 s, så ett svep måste kontrollera att adressen verkligen byttes.
 - Fix: text på 7–8 px i 10 breda figurer (två bilder bredvid varandra). `Delar.figurBredd` ger dem mer plats (minst 11 px text); på mobil minst 9 px och rullning inne i figuren. Höga figurer begränsas till 28rem.
 - Fix: adresser med trasig %-kod (#/uppgift/%) kraschade vyn; visar nu "finns inte".
-- ?v=20261223b. Inte committat.
+- ?v=20261223b. Committat och publicerat (30f101b).
+
+## S10: putsning efter Mac-genomgången (2026-12-23, AI/S10-plan.md)
+
+- [x] Smårättningar, text 13 px, en knappstil, en pil per betydelse, full bredd, Hem med dagens schema till höger (sist på mobil), ikon (ikon.svg, ikon-180.png).
+- [x] Rättat på vägen: formler skars av i nederkanten (588 av 973). Ett test som mäter `.formel` missar det; det är `.katex-display` som klipper.
+- Utgick: Inställningar i menyn och stöd för ökad kontrast (Jonatan).
+- Test: 14 vyer i 1280 och 360 px, ljust och mörkt; bredderna 320–1700; Hem med 12 datum och med klara pass; alla steg-test och test_bank. Bara Edge på Windows, inte Safari.
+- ?v=20261223c. Committat och publicerat 2026-12-23.

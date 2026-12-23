@@ -14,7 +14,7 @@
 
 Innehållet kommer från uppgiftsdatabasen (`../dist/uppgiftsbank.js`). Sidan läser den och ändrar den aldrig.
 
-**Skal och ark (riktning c, Jonatan 2026-12-20 "ser bra ut, genomför"):** samma skal överallt: naven och sidfoten på bakgrunden, sidan 72rem. Varje vy utom uppgiftsvyn och tentaläget står på ett ark (`main` med ram, rundning och svag skugga, `--ark-yta` #f3f3f2 / mörkt #343437 för rutor i arket). h1 är 32 px på alla vyer (26 px under 40rem) med ett hårstreck under. Uppgiftsvyn och tentaläget har kortet och panelen (§5, §6) i stället för arket. På mobil går arket kant i kant.
+**Skal och ark (riktning c, Jonatan 2026-12-20 "ser bra ut, genomför"):** samma skal överallt: naven och sidfoten på bakgrunden, sidan 72rem. Varje vy utom uppgiftsvyn och tentaläget står på ett ark (`main` med ram, rundning och svag skugga, `--ark-yta` #f3f3f2 / mörkt #343437 för rutor i arket). h1 är 32 px på alla vyer (26 px under 40rem) med ett hårstreck under. Uppgiftsvyn och tentaläget har kortet och panelen (§5, §6) i stället för arket. På mobil går arket kant i kant. **S10 (Jonatan 2026-12-23):** arket använder hela skalets bredd i alla vyer utan högerkolumn; Hem har arket och en högerkolumn med dagens schema.
 
 ---
 
@@ -205,7 +205,7 @@ Som förut (fokusläge, helskärm, timer som går att dölja och överlever omla
 
 Som förut:
 - Sidfoten är en tyst rad: Hjälp · Strategi · Inställningar. Varningar (sparfel) syns där tills de är lösta.
-- Hem (S8, förslag 1): överst en rad Fortsätt / Börja / Öva vidare: nästa ogjorda uppgift i den senaste listan, annars Tentans första plats med ogjorda uppgifter. Kartan över modulerna 140 px hög (200 px på mobil) med "X % gjort" i varje ruta.
+- Hem (S10, Jonatan 2026-12-23): arket till vänster och dagens pass ur Schema i en ruta till höger (`Schema.hemRuta`), sist på sidan under 60rem. Ersätter raden Fortsätt / Börja / Öva vidare (S8, förslag 1). Kartan över modulerna 140 px hög (200 px på mobil) med "X % gjort" i varje ruta.
 - Inställningar: tema, studietips på/av, kopia på disken, ladda ner / läs in, rensa (med ångra).
 - Hjälpruta första gången, kort.
 - Strategi: först "Så vill Thomas ha det", det som gäller alla uppgifter (S8), sedan de 15 blocken ur *A Mind for Numbers* (samma text som förut, utom två exempel om linjär algebra i block 5 och 14 som skrivits om för flervariabelanalys, S6). Studietipsen visas som tysta, hopfällda rader: block 3 när en lösning öppnas, block 12 på tentalägets startsida och block 14 i Lämna in-frågan.
@@ -231,3 +231,7 @@ Som förut:
 | Ett ark per vy med ram, rundning och svag skugga (§4 "ett ark per vy" utan ram, §8 "Kortramar, skuggor") | Alla vyer utom uppgiftsvyn och tentaläget (`main` via `body:not([data-vy="uppgift"])`) | Samma material som uppgiftsvyns kort, så att sidan hänger ihop (agentgranskningen 2026-12-20). Agenten föreslog att DESIGNLAG §4 skrivs om till "ett ark per vy, med ram" | Jonatan 2026-12-20 (riktning c, "genomför") |
 | h1 32 px i stället för 40 px (S8-raden ovan) | Alla vyer | Samma rubrikstorlek som i uppgiftsvyns kort; 40 px kändes för stort på arket. Återgår till DESIGNLAG §4:s 32 px | Jonatan 2026-12-20 (riktning c) |
 | Valt läge i `.val` som segment: grå skena, vald knapp vit med svag skugga (§8 skuggor) | Tema och Studietips i Inställningar (`.val`); flikarna (`.flik`: källflikarna, Karta/Svagast först, filtret) har kvar sin understrykning | Samma segment som uppgiftsvyns kompakta rad | Jonatan 2026-12-20 (riktning c) |
+| Typskalan 11 · 13 · 16 · 32 (var 11 · 12 · 16 · 32) | Hela sidan (`--storlek-liten`); 11 px bara som etiketter i kartan och tidslinjen, 12 px kvar i rutornas nummer och chips | Text som ska läsas var för liten (Mac-genomgången); närmare DESIGNLAG §4:s 13 px | Jonatan 2026-12-23 ("fixa utan att förstöra hierarkin") |
+| Huvudhandling på Hem ("Starta pass 1" i schemarutan) (S7 beslut 3: ingen huvudhandling på Hem) | Hem | Dagens schema ska synas och gå att starta därifrån | Jonatan 2026-12-23 (S10) |
+| Alla knappar är kapslar: huvudhandling svart, `.knapp` med kant | Hela sidan; ersätter `.knapp-stor` och `.pass-starta` i Schema | Samma sorts handling ska se likadan ut | Jonatan 2026-12-23 (S10) |
+| Tecken: ← tillbaka, ‹ › bläddra mellan dagar och uppgifter, → gå vidare, en vinkel för allt som fälls ut | Hela sidan | Ett tecken per betydelse | Jonatan 2026-12-23 (S10) |

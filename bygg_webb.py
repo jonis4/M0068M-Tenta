@@ -3,7 +3,7 @@
 sida/ hämtar data från ../dist/ och original-PDF:erna från ../kallmaterial/. Det fungerar lokalt men inte på
 GitHub Pages, som bara serverar en mapp. Skriptet gör docs/ självbärande:
 
-  docs/                    index.html, geogebra.html, style.css, js/, figurer/figurer.js, geogebra/, vendor/
+  docs/                    index.html, geogebra.html, style.css, ikon.svg, ikon-180.png, js/, figurer/figurer.js, geogebra/, vendor/
   docs/data/               dist/uppgiftsbank.js, kursdata.js, strategi.js
   docs/kallmaterial/       originalfilerna som bankens dokumentlista pekar på (samma relativa sökvägar)
   docs/.nojekyll           GitHub Pages ska servera filerna som de är
@@ -20,7 +20,7 @@ from pathlib import Path
 ROT = Path(__file__).resolve().parent
 SIDA, DIST, KALL, UT = ROT / "sida", ROT / "dist", ROT / "kallmaterial", ROT / "docs"
 
-FILER = ["index.html", "geogebra.html", "style.css", "figurer/figurer.js", "geogebra/kommandon.js"]
+FILER = ["index.html", "geogebra.html", "style.css", "ikon.svg", "ikon-180.png", "figurer/figurer.js", "geogebra/kommandon.js"]
 MAPPAR = ["js", "vendor"]
 DATA = ["uppgiftsbank.js", "kursdata.js", "strategi.js"]
 OMSKRIV = {"../dist/": "data/", "../kallmaterial/": "kallmaterial/"}

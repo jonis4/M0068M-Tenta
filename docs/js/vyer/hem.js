@@ -1,5 +1,6 @@
 // Hem (S7.2–S7.3, AI/S7-plan.md): tidslinje fram till tentan och en förenklad treemap (moduler i stället för kapitel),
-// som är en länk till Kapitel. Ingen huvudhandling (beslut 3), inga ramar (beslut A) och inga föreläsningar (Jonatan 2026-12-19).
+// som är en länk till Kapitel. Till höger dagens pass ur Schema (S10, Jonatan 2026-12-23: ersätter raden Börja/Fortsätt;
+// på smal skärm sist på sidan). Inga föreläsningar (Jonatan 2026-12-19).
 (function () {
   "use strict";
   const { esc } = Delar;
@@ -50,32 +51,6 @@
       + "</section>";
   }
 
-  // ---------- Fortsätt (S8, förslag 1) ----------
-  // En tyst rad överst (ingen huvudhandling, beslut 3): nästa ogjorda uppgift i listan där man senast var, räknat
-  // från den uppgiften. Har man inte öppnat någon (eller allt där är gjort): första uppgiften att öva på plats 1–6
-  // på Thomas tentor, i Tentans ordning (inte klarade först, sedan ej gjorda).
-  const gjord = (id) => { const s = Status.status(id); return s === "sjalv" || s === "hjalp"; };
-  function fortsatt() {
-    let s = null;
-    try { s = JSON.parse(localStorage.getItem("m0068m.tentasida.senast")); } catch (e) { /* ingen */ }
-    let etikett = "Börja", id = null, fran = null, var_ = "";
-    if (s && Bank.uppgift(s.id)) {
-      const k = Delar.kontext(s.id, s.fran), i = Math.max(0, k.ids.indexOf(s.id));
-      id = k.ids.slice(i).concat(k.ids.slice(0, i)).find((x) => !gjord(x)) || null;
-      if (id) { etikett = "Fortsätt"; fran = k.fran; var_ = String(k.fran || "").startsWith("tillfalle:") ? "nästa ogjorda där du slutade" : "från " + k.namn; }
-    }
-    if (!id) {
-      for (const p of Bank.PLATSER) {
-        const d = Bank.platsDelar(p), x = Bank.forstAttOva(d.karna, Status.status);
-        if (x && !gjord(x)) { id = x; fran = "plats:" + p; var_ = "uppgift " + p + " på tentan"; if (s) etikett = "Öva vidare"; break; }
-      }
-    }
-    if (!id) return "";
-    const u = Bank.uppgift(id);
-    return '<a class="hem-fortsatt" href="' + esc(Delar.uppgiftHref(id, fran)) + '"><span><b>' + etikett + ": " + esc(Delar.uppgiftNamn(u)) + "</b>"
-      + '<small>' + esc(Delar.tillfalleKort(u.tillfalle)) + " · " + esc(var_) + '</small></span><span class="pil" aria-hidden="true">→</span></a>';
-  }
-
   // ---------- Förenklad treemap: en ruta per modul ----------
   function modulLage(g) {
     const ids = [...new Set(g.kapitel.flatMap((k) => { const u = Bank.kapitelUppgifter(k.id); return u.huvud.concat(u.ocksa); }))];
@@ -109,7 +84,7 @@
 
   function rita(el) {
     document.title = "Hem · M0068M";
-    el.innerHTML = "<h1>Hem</h1>" + fortsatt() + tidslinje() + kapitelKort();
+    el.innerHTML = '<div class="hem-skal"><div class="hem-ark"><h1>Hem</h1>' + tidslinje() + kapitelKort() + "</div>" + Schema.hemRuta() + "</div>";
     const plats = el.querySelector(".hem-tm-plats");
     const bredd = Math.max(200, Math.floor(plats.clientWidth));
     plats.innerHTML = minikarta(bredd, bredd < 400 ? 200 : 140);   // S8 (förslag 6): lägre, rutorna var nästan tomma

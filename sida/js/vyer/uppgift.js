@@ -201,7 +201,6 @@
     const href = (id) => Delar.uppgiftHref(id, ctx.fran);
     aktuell = { id: u.id, forra: i > 0 ? href(ctx.ids[i - 1]) : null, nasta: i >= 0 && i + 1 < ctx.ids.length ? href(ctx.ids[i + 1]) : null, foralder: ctx.foralder, pos: i, antal: ctx.ids.length };
     document.title = Delar.uppgiftNamn(u) + " · " + Delar.tillfalleNamn(u.tillfalle) + " · M0068M";
-    try { localStorage.setItem("m0068m.tentasida.senast", JSON.stringify({ id: u.id, fran: ctx.fran || null })); } catch (e) { /* utan lagring ingen Fortsätt */ }
 
     const delat = delaTips(Bank.uppgiftText(u));
     const fakta = [
@@ -214,7 +213,7 @@
     el.innerHTML = '<div class="uv">'
       + '<article class="uppg uv-kort">'
       + '<header class="uv-huvud"><div><nav class="kontext uv-bak" aria-label="Tillbaka"><a href="' + esc(ctx.foralder) + '" data-tillbaka="' + esc(ctx.foralder) + '">'
-      + '<span aria-hidden="true">‹</span> ' + esc(ctx.namn.split(' – ')[0]) + "</a>"
+      + '<span aria-hidden="true">←</span> ' + esc(ctx.namn.split(' – ')[0]) + "</a>"
       + (aktuell.pos >= 0 ? '<span class="uv-pos-smal siffror"> · ' + (aktuell.pos + 1) + " av " + aktuell.antal + "</span>" : "") + "</nav>"
       + '<div class="uv-titelrad"><h1>' + esc(Delar.uppgiftNamn(u)) + "</h1>" + (u.poang ? '<span class="uv-poang">' + u.poang + " p</span>" : "") + "</div></div>"
       + Delar.bokmarke(u.id) + "</header>"

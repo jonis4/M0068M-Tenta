@@ -29,13 +29,13 @@
   --status-4: #207788; --status-text-4: #ffffff;
   --status-5: #0c515f; --status-text-5: #ffffff;
 
-  /* Typografi: ett typsnitt, två vikter. 11 · 12 · 16 · 40 px (S8, avsteg från DESIGNLAG §4, AI/layout.md §9). */
+  /* Typografi: ett typsnitt, två vikter. 11 (bara etiketter i kartan och tidslinjen) · 13 · 16 · 32 px (S10, AI/layout.md §9). */
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
   --vikt: 400;
   --vikt-fet: 600;
   --storlek-bas: 1rem;
   --storlek-rubrik: 2rem;      /* S8 riktning c: 32 px överallt, som rubriken i uppgiftskortet (var 40 px) */
-  --storlek-liten: 0.75rem;
+  --storlek-liten: 0.8125rem;   /* S10: var 12 px */
   --storlek-minst: 0.6875rem;
   --sparrning-rubrik: -0.025em;
   --radavstand: 1.5;
@@ -85,7 +85,7 @@
    Grund
    ========================================================================== */
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }   /* S10: rullisten har alltid sin plats, så naven står still mellan vyerna */
 body {
   margin: 0;
   background: var(--bg);
@@ -98,7 +98,7 @@ body {
 }
 a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 :focus-visible { outline: 2px solid var(--fokus); outline-offset: 3px; border-radius: 2px; }
-main:focus { outline: none; }
+main:focus, .kapitel-utfallt:focus { outline: none; }   /* ytor som koden flyttar fokus till; kontroller behåller ringen */
 /* "Hoppa till innehållet": syns bara när den har fokus (S7.1). */
 .hoppa { position: absolute; left: var(--kant); top: var(--steg-2); padding: var(--steg-2) var(--steg-3); background: var(--bg); color: var(--text); border: var(--hårstreck); border-radius: var(--rundning); transform: translateY(-200%); z-index: 10; }
 .hoppa:focus { transform: none; }
@@ -143,7 +143,7 @@ h1, h2 { text-wrap: balance; }
 /* S8: träffytan 0,5rem bredare åt båda håll (min-width gav "Hem" ett större mellanrum än de andra orden). */
 .huvudnav a::after { content: ""; position: absolute; inset: 0 -0.5rem; }
 .huvudnav a:hover { color: var(--text); }
-.huvudnav a[aria-current="page"] { color: var(--text); }
+.huvudnav a[aria-current="page"] { color: var(--text); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
 
 main {
   max-width: var(--bredd);
@@ -217,7 +217,8 @@ button { font: inherit; color: inherit; }
   border-radius: var(--rundning-kapsel);
   background: var(--text);
   color: var(--bg);
-  font-size: var(--storlek-bas);
+  font-size: 0.9375rem;
+  font-weight: var(--vikt-fet);
   text-decoration: none;
   cursor: pointer;
 }
@@ -227,7 +228,7 @@ button { font: inherit; color: inherit; }
   min-height: var(--klickyta);
   padding: 0 var(--steg-3);
   border: 0;
-  border-radius: var(--rundning);
+  border-radius: var(--rundning-kapsel);
   background: var(--fel);
   color: var(--bg);
   font-weight: var(--vikt-fet);
@@ -317,8 +318,6 @@ button.lank:hover { color: var(--text); }
 details.filter { margin: 0 0 var(--steg-2); }
 details.filter > summary { display: inline-flex; align-items: center; min-height: var(--klickyta); color: var(--tyst); font-size: var(--storlek-liten); cursor: pointer; list-style: none; }
 details.filter > summary::-webkit-details-marker { display: none; }
-details.filter > summary::before { content: "▸"; display: inline-block; width: 1.1em; }
-details.filter[open] > summary::before { content: "▾"; }
 .filter-sammanfattning { color: var(--text); }
 /* Jonatan 2026-12-20: filtret som en ruta ovanpå listan, i arkets material. */
 details.filter { position: relative; }
@@ -348,7 +347,7 @@ details.filter { position: relative; }
 /* Dubbel ring: den mörka eller den ljusa syns alltid mot rutans färg (S7.1, minst 3:1 mot alla steg). */
 .tm-ruta:focus-visible, .tm-ruta.vald:focus-visible { outline: 2px solid var(--fokus); outline-offset: -4px; box-shadow: inset 0 0 0 4px var(--bg); }
 .tm-ruta.vald { box-shadow: inset 0 0 0 2px currentColor; }
-.tm-nr { font-size: var(--storlek-liten); font-weight: var(--vikt-fet); font-variant-numeric: tabular-nums; }
+.tm-nr { font-size: 0.75rem; font-weight: var(--vikt-fet); font-variant-numeric: tabular-nums; }
 .hem-tm .tm-nr { font-size: var(--storlek-minst); }
 .tm-titel { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; font-size: var(--storlek-minst); line-height: 14px; opacity: 0.92; }
 .tm-andel { margin-top: auto; }
@@ -367,8 +366,8 @@ details.filter { position: relative; }
 .krad-nr { flex: none; min-width: 2.4rem; color: var(--tertiar); font-size: var(--storlek-liten); font-variant-numeric: tabular-nums; }
 .krad-titel { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .krad-vikt { color: var(--tyst); font-size: var(--storlek-liten); white-space: nowrap; }
-.krad-andel { flex: none; min-width: 3.2rem; padding: 0.1rem 0.4rem; border-radius: 5px; font-size: var(--storlek-minst); text-align: right; font-variant-numeric: tabular-nums; }
-@media (max-width: 40rem) { .krad-vikt { display: none; } }
+.krad-andel { flex: none; min-width: 3.2rem; padding: 0.1rem 0.4rem; border-radius: 5px; font-size: var(--storlek-liten); text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 40rem) { .krad-vikt { display: none; } .krad-titel { white-space: normal; } }
 
 /* Det utfällda kapitlet */
 .kapitel-utfallt { margin: var(--steg-5) 0 0; padding-top: var(--steg-4); border-top: var(--hårstreck); scroll-margin-top: var(--steg-3); }
@@ -440,8 +439,9 @@ details.filter { position: relative; }
 .text ul { margin: 0 0 1rem; padding-left: 1.3rem; }
 .text li { margin: 0 0 0.35rem; }
 .formel { margin: 0 0 1rem; padding: 0.1rem 0; }
-.formel .katex-display { margin: 0.2rem 0; }
-.katex-display { overflow-x: auto; overflow-y: hidden; }
+/* S10: luften inne i rutan gör att index under integraltecken inte skärs av (overflow-y: hidden); marginalen är lika mycket mindre. */
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.25rem 0 0.5rem; }
+.formel .katex-display { margin: -0.05rem 0 -0.3rem; }
 .text .katex { font-size: 1.08em; }
 .citat, .figur, .figur-inline { color: var(--tyst); font-size: var(--storlek-liten); }
 .citat { font-style: normal; padding-left: var(--steg-3); border-left: 2px solid var(--svag); }
@@ -486,8 +486,6 @@ details.hopfalld { border-top: var(--hårstreck); }
 details.hopfalld:last-child { border-bottom: var(--hårstreck); }
 details.hopfalld > summary { display: flex; align-items: center; min-height: var(--klickyta); color: var(--tyst); cursor: pointer; list-style: none; }
 details.hopfalld > summary::-webkit-details-marker { display: none; }
-details.hopfalld > summary::before { content: "▸"; display: inline-block; width: 1.1em; }
-details.hopfalld[open] > summary::before { content: "▾"; }
 details.hopfalld > summary:hover, details.hopfalld[open] > summary { color: var(--text); }
 details.hopfalld > .text { padding: 0 0 var(--steg-3) 1.1em; font-size: var(--storlek-liten); }
 details.hopfalld h3 { margin: var(--steg-3) 0 var(--steg-2); font-size: var(--storlek-liten); }
@@ -550,7 +548,6 @@ details.hopfalld h3:first-child { margin-top: 0; }
 .uv-huvud .spara { margin: -0.25rem -0.5rem 0 auto; }
 .uv-bak { margin: -0.6rem 0 0.1rem -0.1rem; }
 .uv-bak a { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2rem; color: var(--tyst); text-decoration: none; font-size: 0.875rem; }
-.uv-bak a span { font-size: 1.25rem; line-height: 1; }
 .uv-bak a:hover { color: var(--text); }
 .uv-titelrad { display: flex; align-items: baseline; gap: 0.6rem; }
 .uv-titelrad h1 { margin: 0; font-size: 2rem; letter-spacing: -0.02em; }
@@ -577,7 +574,7 @@ details.hopfalld h3:first-child { margin-top: 0; }
 .uv-visa[aria-expanded="true"] { border-radius: 0; }
 .uv-visa:hover { background: color-mix(in srgb, var(--text) 5%, transparent); }
 .uv-visa kbd { margin-left: auto; }
-.uv-visa-not { color: var(--tyst); font-size: 0.75rem; font-weight: var(--vikt); }
+.uv-visa-not { color: var(--tyst); font-size: var(--storlek-liten); font-weight: var(--vikt); }
 .uv-chev { flex: none; width: 0.5rem; height: 0.5rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
   transform: rotate(-45deg); transition: transform 160ms var(--rorelse); }
 [aria-expanded="true"] > .uv-chev { transform: rotate(45deg) translate(-0.1rem, -0.1rem); }
@@ -637,9 +634,9 @@ details.hopfalld h3:first-child { margin-top: 0; }
 /* Hjälpen: en knapp, sedan delarna; bara en del utfälld åt gången. */
 .uv-hjalp { padding: 0.25rem 1rem; }
 .uv-hjalp-knapp { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; width: 100%; min-height: var(--klickyta);
-  padding: 0; border: 0; background: none; color: var(--text); font: inherit; font-size: 0.8125rem; font-weight: var(--vikt-fet); text-align: left; cursor: pointer; }
+  padding: 0.5rem 0; border: 0; background: none; color: var(--text); font: inherit; font-size: 0.8125rem; font-weight: var(--vikt-fet); text-align: left; cursor: pointer; }
 .uv-hjalp-knapp .uv-chev { width: 0.4rem; height: 0.4rem; border-width: 0 1.5px 1.5px 0; }
-.uv-hjalp-vad { flex-basis: 100%; padding-left: 1.05rem; color: var(--tyst); font-size: 0.75rem; font-weight: var(--vikt); }
+.uv-hjalp-vad { flex-basis: 100%; padding-left: 1.05rem; color: var(--tyst); font-size: var(--storlek-liten); font-weight: var(--vikt); }
 .uv-hjalp-knapp[aria-expanded="true"] .uv-hjalp-vad { display: none; }
 .uv-hjalp-not { margin: 0 0 var(--steg-2); color: var(--tyst); font-size: 0.8125rem; }
 #uv-hjalp-innehall { padding-bottom: 0.5rem; }
@@ -665,7 +662,7 @@ details.uv-disc h3:first-child { margin-top: 0; }
 @media (max-width: 60rem) {
   .uv { grid-template-columns: minmax(0, 1fr); }
   .uv-panel { position: static; max-height: none; overflow: visible; }
-  .uv-smalrad { display: flex; align-items: center; gap: 0.5rem; margin: var(--uv-pad) 0 0; }   /* luft mot lösningens fot */
+  .uv-smalrad { display: flex; align-items: center; gap: 0.5rem; margin: calc(2 * var(--uv-pad)) 0 0; }   /* luft mot lösningens fot (som har -uv-pad i nederkanten) */
   .uv-gjort { display: none; }
 }
 @media (max-width: 40rem) {
@@ -776,17 +773,17 @@ body.tentalage .huvudnav, body.tentalage .sidfot { display: none; }
 .sidfot-lage .lank { font-size: inherit; padding: 0; min-height: 0; }
 
 /* En vanlig knapp med kant, för handlingar som inte är vyns huvudhandling (Ladda ner, Läs in). */
-.knapp { display: inline-flex; align-items: center; min-height: var(--klickyta); padding: 0 var(--steg-3);
-  border: 1px solid var(--kant-kontroll); border-radius: var(--rundning-kontroll); background: var(--bg); color: var(--text); cursor: pointer; }
+.knapp { display: inline-flex; align-items: center; min-height: var(--klickyta); padding: 0 1.2rem; font-size: 0.9375rem; text-decoration: none;
+  border: 1px solid var(--kant-kontroll); border-radius: var(--rundning-kapsel); background: var(--bg); color: var(--text); cursor: pointer; }
 .knapp:hover { border-color: var(--tyst); }
 
-.inst-grupp { margin-top: var(--steg-5); max-width: 44rem; }
+.inst-grupp { margin-top: var(--steg-5); }
 #installningar > .inst-grupp:first-child { margin-top: 0; }
 .inst-grupp > h2.etikett { display: block; margin: 0 0 var(--steg-2); }
 .inst-rad { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--steg-2) var(--steg-5); padding: var(--steg-3) 0; border-bottom: var(--hårstreck); }
 .inst-text { flex: 1 1 15rem; min-width: 0; }
 .inst-namn { margin: 0; }
-.inst-hjalp { margin: var(--steg-1) 0 0; color: var(--tyst); font-size: var(--storlek-liten); }
+.inst-hjalp { max-width: 44rem; margin: var(--steg-1) 0 0; color: var(--tyst); font-size: var(--storlek-liten); }
 .inst-kontroll { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: var(--steg-2); color: var(--tyst); }
 .inst-kontroll .lank { color: var(--text); }
 .inst-sammanfattning { margin: 0 0 var(--steg-2); }
@@ -804,7 +801,10 @@ details.strategi summary:hover, details.strategi[open] summary { color: var(--te
 .strategi-titel { font-weight: var(--vikt-fet); }
 details.strategi > .text { margin: var(--steg-2) 0 0; padding-left: var(--steg-3); border-left: 2px solid var(--svag); color: var(--text); }
 .strategi-intro { max-width: 34rem; }   /* S7.4: samma spalt som blocken */
-.strategiblock { margin-top: var(--steg-5); max-width: 44rem; scroll-margin-top: var(--steg-3); }
+/* S10: rubriken och sammanfattningen till vänster, texten till höger, så att hela bredden används med läsbar radlängd. */
+.strategiblock { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 36rem); gap: 0 var(--steg-5); margin-top: var(--steg-4); padding-top: var(--steg-4); border-top: 1px solid var(--uv-kant); scroll-margin-top: var(--steg-3); }
+.strategiblock .text > :last-child { margin-bottom: 0; }
+@media (max-width: 60rem) { .strategiblock { grid-template-columns: minmax(0, 1fr); } }
 .strategiblock h2 { font-size: 1.15rem; margin: 0 0 var(--steg-1); }
 .strategi-kort { font-weight: var(--vikt-fet); margin: 0 0 var(--steg-3); }
 
@@ -855,7 +855,7 @@ dialog.hjalp li { margin-bottom: var(--steg-2); }
 .hem-tm-plats { display: block; }
 .hem-tm { position: relative; display: block; }
 .hem-tm .tm-ruta:hover { filter: none; }
-.hem-not { color: var(--tertiar); font-size: var(--storlek-minst); }
+.hem-not { color: var(--tertiar); font-size: var(--storlek-liten); }
 
 /* S8: egna figurer (figurer/rita.py). Linjer i textfärg, fyllning i accentfärgen; följer temat. */
 .fig, .uppg .text > .fig:not(.formel):not(.tabell) { margin: var(--steg-3) 0; max-width: var(--fig-b, 22rem); overflow-x: auto; color: var(--text); }
@@ -865,7 +865,7 @@ dialog.hjalp li { margin-bottom: var(--steg-2); }
 /* ==========================================================================
    S8, riktning c (Jonatan 2026-12-20, AI/layout.md §0 och §9): samma skal och samma ark i alla vyer.
    Skalet är 72rem (--bredd). Allt innehåll utom uppgiften och tentaläget står på ett ark med B:s material,
-   lika brett som uppgiftskortet (skalet minus panelen). Inne i arket pekas --bg, --yta och --yta-bakom om,
+   S10 (Jonatan 2026-12-23): hela skalets bredd; Hem har i stället två spalter, arket och dagens schema. Inne i arket pekas --bg, --yta och --yta-bakom om,
    så att treemapen, tidslinjen, raderna och valen fungerar på arket utan att varje regel skrivs om.
    ========================================================================== */
 :root { --ark-yta: #f3f3f2; --panel: 18rem; }
@@ -875,10 +875,10 @@ dialog.hjalp li { margin-bottom: var(--steg-2); }
 body:not([data-vy="uppgift"]):not(.tentalage) main {
   position: relative; isolation: isolate;
   --bg: var(--uv-ark); --yta: var(--ark-yta); --yta-bakom: var(--uv-ark);
-  padding: calc(var(--steg-4) + var(--uv-pad)) calc(var(--kant) + var(--panel) + var(--steg-4) + var(--uv-pad)) calc(var(--steg-4) + var(--uv-pad)) calc(var(--kant) + var(--uv-pad));
+  padding: calc(var(--steg-4) + var(--uv-pad)) calc(var(--kant) + var(--uv-pad));
 }
 body:not([data-vy="uppgift"]):not(.tentalage) main::before {
-  content: ""; position: absolute; z-index: -1; top: var(--steg-4); bottom: var(--steg-4); left: var(--kant); right: calc(var(--kant) + var(--panel) + var(--steg-4));
+  content: ""; position: absolute; z-index: -1; top: var(--steg-4); bottom: var(--steg-4); left: var(--kant); right: var(--kant);
   background: var(--uv-ark); border: 1px solid var(--uv-kant); border-radius: var(--uv-rund); box-shadow: var(--uv-skugga);
 }
 /* Uppgiften och tentaläget: samma avstånd till naven som arket. */
@@ -887,7 +887,7 @@ body[data-vy="uppgift"] main, body.tentalage main { padding-top: var(--steg-4); 
 .uv-kort, .uv-ruta { --yta: var(--ark-yta); }
 
 /* Rubriken som i kortet: hårstreck under sidhuvudet. */
-main > h1, .uppgifter-topp, .tillfalle-huvud { padding-bottom: var(--steg-3); border-bottom: 1px solid var(--uv-kant); margin-bottom: var(--steg-4); }
+main > h1, .hem-ark > h1, .uppgifter-topp, .tillfalle-huvud { padding-bottom: var(--steg-3); border-bottom: 1px solid var(--uv-kant); margin-bottom: var(--steg-4); }
 .uppgifter-topp h1, .tillfalle-huvud h1 { margin-bottom: var(--steg-2); }
 h1 { letter-spacing: -0.02em; }
 /* Tillbaka som i kortet: tyst, utan understrykning. */
@@ -905,10 +905,6 @@ main .kontext a:hover { color: var(--text); }
 /* Hjälprutan i arkets material. */
 dialog.hjalp { background: var(--uv-ark); border: 1px solid var(--uv-kant); border-radius: var(--uv-rund); box-shadow: var(--uv-skugga); }
 
-@media (max-width: 60rem) {
-  body:not([data-vy="uppgift"]):not(.tentalage) main { padding-right: calc(var(--kant) + var(--uv-pad)); }
-  body:not([data-vy="uppgift"]):not(.tentalage) main::before { right: var(--kant); }
-}
 @media (max-width: 40rem) {
   :root { --storlek-rubrik: 1.6rem; }
   body:not([data-vy="uppgift"]):not(.tentalage) main { --uv-pad: 1.25rem; padding: calc(var(--steg-3) + var(--uv-pad)) var(--uv-pad) calc(var(--steg-4) + var(--uv-pad)); }
@@ -917,13 +913,45 @@ dialog.hjalp { background: var(--uv-ark); border: 1px solid var(--uv-kant); bord
 }
 
 /* ---------- S8, förslagen 1–11 (Jonatan 2026-12-20) ---------- */
-/* 1. Hem: Fortsätt där du slutade. En tyst rad, ingen huvudhandling (beslut 3). */
-.hem-fortsatt { display: flex; align-items: center; justify-content: space-between; gap: var(--steg-3); margin: 0 0 var(--steg-4);
-  padding: 0.85rem 1.1rem; border: 1px solid var(--uv-kant); border-radius: 12px; background: var(--uv-ark); color: var(--text); text-decoration: none; }
-.hem-fortsatt:hover { background: var(--yta); }
-.hem-fortsatt b { display: block; font-size: 1.0625rem; }
-.hem-fortsatt small { display: block; color: var(--tyst); font-size: 0.875rem; }
-.hem-fortsatt .pil { flex: none; font-size: 1.15rem; }
+/* 1. Hem i två spalter: arket och dagens schema (S10, Jonatan 2026-12-23; ersätter raden Fortsätt där du slutade).
+   Samma mått som uppgiftsvyn. Under 60rem en spalt med schemat sist. */
+body[data-vy="hem"]:not(.tentalage) main { padding: var(--steg-4) var(--kant); }
+body[data-vy="hem"]:not(.tentalage) main::before { display: none; }
+.hem-skal { display: grid; grid-template-columns: minmax(0, 1fr) var(--panel); gap: var(--steg-4); align-items: start; }
+.hem-ark { min-width: 0; padding: var(--uv-pad); background: var(--uv-ark); border: 1px solid var(--uv-kant); border-radius: var(--uv-rund); box-shadow: var(--uv-skugga); }
+.hem-schema { padding: 1.1rem 1.1rem 0.4rem; font-size: 0.875rem; }
+.hs-topp, .hs-pass-topp { display: flex; justify-content: space-between; align-items: baseline; gap: var(--steg-2); }
+.hs-topp h2 { font-size: 1.125rem; }
+.hs-topp .tyst, .hs-pass-topp .tyst { flex: none; font-size: var(--storlek-liten); }
+.hs-tema { margin: var(--steg-1) 0 0; }
+.hs-pass { margin-top: var(--steg-3); padding-top: 0.75rem; border-top: 1px solid var(--uv-kant); }
+.hs-pass h3 { margin: 0; font-size: 0.875rem; font-weight: var(--vikt-fet); }
+.hs-besk { margin: var(--steg-1) 0 0; }
+.hs-lista { list-style: none; margin: var(--steg-1) -0.5rem 0; padding: 0; }
+.hs-lista a { display: flex; align-items: baseline; gap: 0.6rem; padding: 0.45rem 0.5rem; border-radius: var(--rundning); line-height: 1.35; text-decoration: none; }
+.hs-lista a:hover { background: var(--yta); }
+.hs-text { margin: var(--steg-3) 0 0; }
+.hs-text .tyst, .hs-text a { display: block; }
+.hem-schema .huvudhandling { display: flex; justify-content: center; margin-top: var(--steg-3); }
+.hs-lank { margin: var(--steg-2) 0 0; font-size: var(--storlek-liten); }
+.hs-lank a { display: inline-flex; align-items: center; min-height: var(--klickyta); color: var(--tyst); }
+.hs-lank a:hover { color: var(--text); }
+@media (max-width: 60rem) { .hem-skal { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 40.01rem) and (max-width: 60rem) { .hem-schema { padding: 1.5rem var(--uv-pad) 0.75rem; } .hem-schema .huvudhandling { display: inline-flex; } }
+.hem-tm .tm-titel { hyphens: auto; overflow-wrap: break-word; }
+@media (max-width: 40rem) {
+  body[data-vy="hem"]:not(.tentalage) main { padding: var(--steg-3) 0 var(--steg-4); }
+  .hem-skal { gap: var(--steg-3); }
+  .hem-ark, .hem-schema { border-left: 0; border-right: 0; border-radius: 0; }
+  .hem-schema { padding: 1.25rem 1.25rem 0.5rem; }
+}
+@media (max-width: 60rem), (pointer: coarse) { .hs-lista a { align-items: center; min-height: var(--klickyta); } }
+/* S10: knappar och rader svarar när de trycks ner. */
+:is(.huvudhandling, .uv-nasta, .knapp-farlig):active { opacity: 0.7; }
+:is(.knapp, .statusval, .urad, .trad, .krad, .prad, .schemalista li a, .hs-lista a, .dagpil, .uv-pil, .uv-forra, .spara, .tl-nr a, .uv-kap, .uv-visa):active { background: color-mix(in srgb, var(--text) 14%, transparent); }
+.uv .uv-val:active { background: color-mix(in srgb, var(--text) 14%, transparent); }
+:is(.flik, button.lank, .huvudnav a, .uv-vrad, .uv-hjalp-knapp, summary):active { opacity: 0.6; }
+.tm-ruta:active { filter: brightness(0.92); }
 /* 2. PDF:erna sist i tillfället. 7. Allt gjort. */
 .tillfalle-pdf { margin-top: var(--steg-4); }
 .framsteg.klar { color: var(--text); font-weight: var(--vikt-fet); }
@@ -943,22 +971,25 @@ dialog.hjalp { background: var(--uv-ark); border: 1px solid var(--uv-kant); bord
   .tl .tl-nr { flex-basis: 100%; order: 2; margin: 0.3rem 0 0; }
   .tl-stega { background: none; border: 0; padding: 0; }
 }
-/* 10. Hopfällda delar med samma pil som Hjälp i uppgiftsvyn (genomgången, Kan också komma här). */
-details.hopfalld > summary::before { content: ""; flex: none; width: 0.4rem; height: 0.4rem; margin: 0 0.7rem 0 0.1rem;
+/* 10. En pil för allt som fälls ut, samma som Hjälp i uppgiftsvyn (S10: också filtret, passen, studietipsen och figurtexten). */
+details:is(.hopfalld, .filter, .hopfallt, .strategi, .figur-ruta) > summary::before { content: ""; flex: none; width: 0.4rem; height: 0.4rem; margin: 0 0.7rem 0 0.1rem;
   border-right: 1.5px solid var(--tyst); border-bottom: 1.5px solid var(--tyst); transform: rotate(-45deg); transition: transform 160ms var(--rorelse); }
-details.hopfalld[open] > summary::before { content: ""; transform: rotate(45deg); }
+details:is(.hopfalld, .filter, .hopfallt, .strategi, .figur-ruta)[open] > summary::before { transform: rotate(45deg); }
+details.figur-ruta > summary { list-style: none; }
+details.figur-ruta > summary::-webkit-details-marker { display: none; }
 
 /* ---------- Schema: som Idag i den gamla tentaappen (Documents/tentor/sida/style.css), Jonatan 2026-12-20 ---------- */
 .daghuvud { display: flex; align-items: baseline; gap: 0.8rem; margin-bottom: 0.4rem; }
 .daghuvud h1 { margin: 0; }
-.dagpil { color: var(--tyst); text-decoration: none; font-size: 1.2rem; padding: 0 0.3rem; }
-.dagpil:hover { color: var(--text); }
+.dagpil { display: inline-flex; align-items: center; justify-content: center; align-self: center; width: 2rem; height: 2rem; border-radius: 8px; color: var(--text); text-decoration: none; font-size: 1.35rem; line-height: 1; }
+.dagpil:hover { background: var(--yta); }
+.daghuvud > .dagpil:first-child { margin-left: -0.7rem; }   /* tecknet i linje med texten under */
 .dagpil.av { opacity: 0.3; }
 .kvar { margin-left: auto; color: var(--tyst); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .annan-dag { font-size: 0.9rem; margin: 0.2rem 0 0; }
 .notis { font-size: 1.1rem; margin-top: 2.4rem; }
 .pass { margin-top: 2.6rem; }
-h2.del { margin: 2.4rem 0 0.4rem; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tyst); }
+h2.del { margin: 2.4rem 0 0.4rem; font-size: var(--storlek-bas); }   /* S10: var små versaler */
 .pass h2.del { margin-top: 0; }
 .pass-huvud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .pass-huvud h2.del { margin: 0; }
@@ -968,21 +999,16 @@ h2.del { margin: 2.4rem 0 0.4rem; font-size: 0.78rem; letter-spacing: 0.08em; te
 .pass.pass-nu .ulista { margin-top: 0.6rem; }
 .text-pass { margin-top: 2rem; }
 .text-pass .pass-beskrivning { margin-top: 0.3rem; }
-.knapp-stor { display: inline-block; margin-top: 0.6rem; padding: 0.7rem 1.2rem; background: var(--yta); border-radius: 8px; text-decoration: none; color: var(--text); }
-.knapp-stor:hover { background: var(--svag); }
-.pass-starta { display: inline-block; margin-top: 0.4rem; }
 details.pass.hopfallt { margin-top: 0; }
-details.pass.hopfallt summary { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
-  padding: 0.8rem 0; cursor: pointer; list-style: none; color: var(--tyst); }
+details.pass.hopfallt summary { display: flex; align-items: center; min-height: var(--klickyta);
+  padding: 0.4rem 0; cursor: pointer; list-style: none; color: var(--tyst); }
 details.pass.hopfallt summary::-webkit-details-marker { display: none; }
 details.pass.hopfallt summary:hover, details.pass.hopfallt[open] summary { color: var(--text); }
-details.pass.hopfallt .pass-rubrik::after { content: "›"; display: inline-block; margin-left: 0.35rem; }
-details.pass.hopfallt[open] .pass-rubrik::after { transform: rotate(90deg); }
+details.pass.hopfallt .pass-rubrik { margin-right: auto; }
 .pass-nu + details.pass.hopfallt, details.pass.hopfallt:first-of-type { margin-top: 1.6rem; }
 .pass.klart .ulista { opacity: 0.6; }
-.rad-rep { color: var(--tyst); font-size: var(--storlek-minst); margin-left: 0.5rem; white-space: nowrap; }
-.repetera-rad { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-top: 2.4rem; color: var(--tyst); }
-.repetera-rad .pass-starta { margin-top: 0; }
+.rad-rep { color: var(--tyst); font-size: var(--storlek-liten); margin-left: 0.5rem; white-space: nowrap; }
+.repetera-rad { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 2.4rem; color: var(--tyst); }
 .hela-schemat { margin-top: 3rem; font-size: 0.92rem; color: var(--tyst); }
 .schemalista { list-style: none; margin: 2rem 0 0; padding: 0; }
 .schemalista a { display: flex; gap: 1.4rem; padding: 0.7rem 0.6rem; margin: 0 -0.6rem; text-decoration: none; border-radius: 6px; color: var(--text); }
@@ -990,13 +1016,13 @@ details.pass.hopfallt[open] .pass-rubrik::after { transform: rotate(90deg); }
 .schema-datum { flex: none; width: 9.5rem; }
 .schema-innehall { color: var(--tyst); }
 .schemalista .idag .schema-datum { font-weight: 600; }
-.schemalista .nu { font-size: var(--storlek-minst); color: var(--tyst); font-weight: 400; }
+.schemalista .nu { font-size: var(--storlek-liten); color: var(--tyst); font-weight: 400; }
 @media (max-width: 40rem) {
-  .daghuvud { flex-wrap: wrap; }
+  .daghuvud { flex-wrap: wrap; align-items: center; }
+  .daghuvud > .dagpil:first-child { margin-left: -1rem; }
   .daghuvud h1 { font-size: 1.35rem; }
   .kvar { width: 100%; margin-left: 0; }
   .schemalista a { flex-direction: column; gap: 0.1rem; }
-  .dagpil { display: inline-block; min-width: 2.75rem; padding: 0.55rem 0; text-align: center; }
+  .dagpil { width: var(--klickyta); height: var(--klickyta); }
   .hela-schemat a { display: inline-block; padding: 0.6rem 0; }
-  .pass-starta { display: inline-block; padding: 0.65rem 0; }
 }
