@@ -6,9 +6,8 @@
   const { esc } = Delar;
   let lage = null;   // null | { typ: "rensa" } | { typ: "import", granskning } | { typ: "meddelande", text, angra }
 
-  // Samma flikar som i Uppgifter och filtret: ord där det valda är fetat (S11, Jonatan: inga reglage).
-  const flikar = (etikett, val) => '<div class="flikar" role="group" aria-label="' + esc(etikett) + '">'
-    + val.map(([handling, namn, vald]) => '<button type="button" class="flik" data-inst="' + handling + '" aria-pressed="' + vald + '">' + esc(namn) + "</button>").join("") + "</div>";
+  const segment = (etikett, val) => '<div class="val" role="group" aria-label="' + esc(etikett) + '">'
+    + val.map(([handling, namn, vald]) => '<button type="button" data-inst="' + handling + '" aria-pressed="' + vald + '">' + esc(namn) + "</button>").join("") + "</div>";
   const rad = (namn, hjalp, kontroll) => '<div class="inst-rad"><div class="inst-text"><p class="inst-namn">' + namn + "</p>"
     + (hjalp ? '<p class="inst-hjalp">' + hjalp + "</p>" : "") + "</div>" + (kontroll ? '<div class="inst-kontroll">' + kontroll + "</div>" : "") + "</div>";
   const lank = (h, t) => '<button type="button" class="lank" data-inst="' + h + '">' + esc(t) + "</button>";
@@ -46,9 +45,9 @@
 
   function innehall() {
     const s = sammanfattning();
-    const allmant = rad("Tema", "", flikar("Tema", [["tema:auto", "Auto", tema() === "auto"], ["tema:light", "Ljust", tema() === "light"], ["tema:dark", "Mörkt", tema() === "dark"]]))
+    const allmant = rad("Tema", "", segment("Tema", [["tema:auto", "Auto", tema() === "auto"], ["tema:light", "Ljust", tema() === "light"], ["tema:dark", "Mörkt", tema() === "dark"]]))
       + rad("Studietips", 'Korta tips ur <em>A Mind for Numbers</em> där de passar: när du öppnat en lösning, innan en tenta och när du lämnar in. Alla finns under <a href="#/strategi">Strategi</a>.',
-        flikar("Studietips", [["studietips:pa", "På", studietips()], ["studietips:av", "Av", !studietips()]]));
+        segment("Studietips", [["studietips:pa", "På", studietips()], ["studietips:av", "Av", !studietips()]]));
     let data;
     if (lage && lage.typ === "import") {
       const g = lage.granskning;
