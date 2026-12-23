@@ -360,3 +360,11 @@ Jonatan: städa upp koden och förbered för GitHub Pages. Hans val: allt publik
 - Schema.hemRuta är ersatt av Schema.hemLage (rubrik, rad, knapp, ruta).
 - Test: Hem i 12 lägen i 1280 och 390 px, bredderna 320–1700, nio vyer ljust och mörkt. Alla steg-test och test_bank före och efter: bara avsedda skillnader. Obs: sparade i steg_kalla och fokus i steg_s77 kan variera när flera tester körs samtidigt.
 - ?v=20261223d. docs/ är inte byggd och inget är publicerat. **STOPP 1:** Jonatan tittar.
+
+## S11, ny riktning efter STOPP 1: inga call to action-knappar (2026-12-23)
+
+- [x] Alla genvägar av typen Starta, Fortsätt och Öva är borttagna. Tentaläget nås via länkar, Repetera är en lista i Schema, riktiga kontroller är neutrala knappar. Stilen .huvudhandling finns inte längre.
+- [x] Hem har S10:s uppställning igen, utan knapp. Schema.hemRuta är tillbaka (hemLage borttagen).
+- Testerna steg_kapitel, steg_tentan och steg_tentalage letade efter knapparna och är ändrade.
+- Test: Hem och Schema i 12 lägen, bredderna 320–1700, nio vyer ljust och mörkt, alla steg-test och test_bank. Kör högst cirka 6 webbläsare samtidigt; med 8 hann sidan inte ladda i steg_s77.
+- ?v=20261223e. Inte publicerat. Steg 3–5 väntar på Jonatan (AI/S11-plan.md, Ny riktning).

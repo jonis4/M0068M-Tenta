@@ -1,6 +1,6 @@
 [
  {"bredd":1100,"hojd":900,"hash":"#/uppgifter/kalla/M0068M_2026-08-27","js":"(() => { localStorage.clear(); location.reload(); return 1; })()","vanta":900},
- {"js":"(() => { const a=document.querySelector('a.huvudhandling[href^=\"#/tentalage/ny/\"]'); return ['aug: '+(a&&a.textContent+' '+a.getAttribute('href'))]; })()"},
+ {"js":"(() => { const a=document.querySelector('a[href^=\"#/tentalage/ny/\"]'); return ['aug: '+(a&&a.textContent+' '+a.getAttribute('href'))]; })()"},
  {"hash":"#/uppgifter/kalla/M0068M_seminarie_PS1","vanta":500},
  {"js":"(() => ['seminarium har Skriv som tenta: '+!!document.querySelector('a[href^=\"#/tentalage/ny/\"]')])()"},
  {"hash":"#/tentalage/ny/M0068M_2026-05-29","vanta":500,"bild":"1_start_maj"},

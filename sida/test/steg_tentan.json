@@ -16,7 +16,7 @@
 "vanta": 700
 },
 {
-"js": "(() => { const s=document.querySelector('.plats-utfallt'); const d4=Bank.platsDelar(4); const ids=d4.karna.concat(d4.ocksa); const visade=[...s.querySelectorAll('.urad')].map(a=>decodeURIComponent(a.getAttribute('href').split('/')[2].split('?')[0])); const rubriker=[...s.querySelectorAll('h3')].map(h=>h.textContent); const h=s.querySelector('.huvudhandling'); return [location.hash, s.querySelector('.plats-thomas').textContent, 'visade '+visade.length+' av '+ids.length+', samma ordning: '+(JSON.stringify(visade)===JSON.stringify(ids)), rubriker.join('|'), h.textContent+' '+h.getAttribute('href'), document.querySelector('.prad.vald').getAttribute('aria-expanded')]; })()",
+"js": "(() => { const s=document.querySelector('.plats-utfallt'); const d4=Bank.platsDelar(4); const ids=d4.karna.concat(d4.ocksa); const visade=[...s.querySelectorAll('.urad')].map(a=>decodeURIComponent(a.getAttribute('href').split('/')[2].split('?')[0])); const rubriker=[...s.querySelectorAll('h3')].map(h=>h.textContent); const h=s.querySelector('.urad'); return [location.hash, s.querySelector('.plats-thomas').textContent, 'visade '+visade.length+' av '+ids.length+', samma ordning: '+(JSON.stringify(visade)===JSON.stringify(ids)), rubriker.join('|'), 'första: '+h.getAttribute('href'), document.querySelector('.prad.vald').getAttribute('aria-expanded')]; })()",
 "bild": "2_plats4",
 "helsida": true
 },

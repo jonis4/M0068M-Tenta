@@ -1,19 +1,31 @@
 # S11: tydligare och mer levande sida (plan, 2026-12-23)
 
-Status: **steg 0–2 klara 2026-12-23, väntar på STOPP 1.** Branch: `s11-tydligare-hem`.
+Status: **ny riktning efter STOPP 1 (2026-12-23), se nedan. Steg 0–2 klara, resten väntar på Jonatan.** Branch: `s11-tydligare-hem`.
 
-**Mål:** varje vy har en sak som syns först, och framsteg ser likadant ut överallt. Uppgiftsvyns uppställning, uppgiftsbanken och originalmaterialet ändras inte.
+**Mål (ursprungligt):** varje vy har en sak som syns först, och framsteg ser likadant ut överallt. Uppgiftsvyns uppställning, uppgiftsbanken och originalmaterialet ändras inte.
 
 **Designreglerna:** Jonatan 2026-12-23: tidigare designregler får brytas i den här branchen. Avstegen står samlade längst ner och förs in i `layout.md` §9 om branchen slås ihop. Tre krav ligger kvar, eftersom de gäller funktion och inte stil:
 - Status syns på formen, inte bara färgen. Kontrasten är minst 4,5:1 för text och 3:1 för markörer.
 - Inget i en lista avslöjar en lösning.
 - `prefers-reduced-motion` stänger av all rörelse.
 
+## Ny riktning efter STOPP 1
+Jonatan: *"jag hatar alla call to action knappar … hellre en rå databas av uppgifter än en polerad duolingo-app … huvudsaken är att allt är logiskt"*. Det här gäller före resten av planen.
+
+- [x] **Borttaget:** Starta/Fortsätt på Hem och i Schema, "Öva det här kapitlet" och "Öva uppgift N". Uppgifterna står redan i listan bredvid.
+- [x] **Länkar i stället för knappar** där funktionen annars inte går att nå: "Skriv som tenta" och tentapassen i schemat.
+- [x] **Repetera** är en hopfälld lista med uppgifterna i Schema. Förut en Starta-knapp som inte visade vilka de var.
+- [x] **Neutrala knappar** för riktiga kontroller: Nästa uppgift, Starta tentan, Lämna in, Stäng i hjälpen. Den svarta knappen finns inte längre på sidan.
+- [x] **Hem** har samma uppställning som före S11, utan knapp. Den stora rubriken "21 dagar till tentan" är borttagen. Kvar från steg 1: grå jul och nyår, tydligare procent i kartan och rätt avstavning.
+- Kvar från steg 2: den blågröna framstegsfärgen.
+
+**Förslag för resten, inte beslutat:** stryk steg 4 (miniatyrer) och 5 (rörelse), eftersom de är putsning och belöning. Av steg 3 stryks ändringen i Tentan, eftersom den tar bort siffror. Kvar blir en markör per uppgift i Uppgifter, *bredvid* "3/7 gjorda", så att man ser vilka som är gjorda.
+
 ## Steg 0: Utgångsläge
 - [x] Kör `test_bank.js` och alla `steg_*.json` och spara utskrifterna. De flesta stegen skriver ut värden utan att döma dem, så resultatet jämförs före och efter.
 - [x] Skärmbilder av alla vyer med samma påhittade framsteg: 1280 och 390 px, ljust och mörkt.
 
-## Steg 1: Hem
+## Steg 1: Hem (till stor del ersatt, se Ny riktning)
 Filer: `js/vyer/hem.js`, `js/vyer/schema.js`, `style.css`.
 
 - [x] **Toppen:** direkt på bakgrunden, utan kort. Stor rubrik (cirka 44 px, 34 px på mobil), dagens ämne och sidans enda huvudknapp. Ersätter rubriken "Hem".
@@ -98,6 +110,7 @@ En commit per steg, så att varje del går att ångra för sig.
 | Dagens pass sist på mobil (S10) | Direkt under toppen | 1 |
 | Jul och nyår i dämpad röd (2026-12-20) | Grå | 1 |
 | Svartvita statusmarkörer | Blågröna | 2 |
+| Exakt en huvudhandling per vy, svart kapsel (DESIGNLAG L2, S10) | Inga call to action-knappar, en neutral knappstil | Ny riktning |
 | "x/y gjorda" i Uppgifter, antal och färgad procent i Tentan | Markörer; stapel och procent | 3 |
 | Ingen rörelse vid statusval (DESIGNLAG §4) | Markören fylls, kartan tonar | 5 |
 

@@ -76,7 +76,7 @@
       + (t.beskrivning_md && t.kategori !== "stromberg" ? '<div class="text tillfalle-beskrivning">' + md(t.beskrivning_md, t.id) + "</div>" : "")
       // S8 (förslag 7): är alla ordinarie uppgifter gjorda står det "Alla 6 gjorda", även om den alternativa inte är det.
       + '<p class="framsteg' + (klar ? " klar" : "") + '">' + esc(klar ? Delar.framsteg(rOrd, t.uppgifter.length) : Delar.framsteg(r, ids.length)) + "</p>"
-      + (Tentalage.kanSkrivas(t) ? '<p><a class="huvudhandling" href="#/tentalage/ny/' + esc(t.id) + '">Skriv som tenta</a></p>' : "")
+      + (Tentalage.kanSkrivas(t) ? '<p class="tentan-slump"><a href="#/tentalage/ny/' + esc(t.id) + '">Skriv som tenta →</a></p>' : "")
       + Filter.html(synliga.length, ids.length, ids)
       + (synliga.length ? Delar.uppgiftslista(synliga, "tillfalle:" + t.id) : '<p class="tyst">Inga uppgifter i det här tillfället passar filtret.</p>')
       // S8 (förslag 2): PDF:erna sist, så att listan börjar högre upp (mest på mobil).

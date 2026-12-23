@@ -205,25 +205,6 @@ button { font: inherit; color: inherit; }
 .val button:hover, .val a:hover { color: var(--text); }
 .val [aria-pressed="true"], .val [aria-current="page"] { background: var(--bg); border-color: var(--svag); color: var(--text); font-weight: var(--vikt-fet); }
 
-/* Huvudhandlingen: en mörk kapsel, en per vy (DESIGNLAG L2). */
-.huvudhandling {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--steg-3);
-  max-width: 100%;
-  min-height: var(--klickyta);
-  padding: 0.7rem 1.2rem;
-  border: 0;
-  border-radius: var(--rundning-kapsel);
-  background: var(--text);
-  color: var(--bg);
-  font-size: 0.9375rem;
-  font-weight: var(--vikt-fet);
-  text-decoration: none;
-  cursor: pointer;
-}
-.huvudhandling:hover { opacity: 0.85; }
-
 .knapp-farlig {
   min-height: var(--klickyta);
   padding: 0 var(--steg-3);
@@ -503,9 +484,6 @@ details.hopfalld h3:first-child { margin-top: 0; }
 .statusval[aria-pressed="true"] { border-color: var(--text); color: var(--text); font-weight: var(--vikt-fet); }
 .nasta { margin: var(--steg-4) 0 0; }
 
-@media (max-width: 40rem) {
-  .nasta .huvudhandling { display: flex; justify-content: center; width: 100%; }
-}
 /* ==========================================================================
    S8, B Arbetsyta (Jonatan 2026-12-20, prototyp-uppgiftsvy/): uppgiftsvyn och tentaläget i två spalter.
    Kort till vänster (uppgiften, lösningen i kortets fot), panel till höger. Under 60rem en spalt.
@@ -607,8 +585,8 @@ details.hopfalld h3:first-child { margin-top: 0; }
 .uv-lista .uv-val:hover { background: var(--yta); }
 .uv-lista .uv-val[aria-pressed="true"] { background: var(--uv-accent-svag); font-weight: var(--vikt-fet); }
 .uv-nasta { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-height: 2.5rem; padding: 0 1.1rem;
-  border-radius: 999px; background: var(--text); color: var(--bg); font-size: 0.9375rem; font-weight: var(--vikt-fet); text-decoration: none; white-space: nowrap; }
-.uv-nasta:hover { opacity: 0.85; }
+  border: 1px solid var(--kant-kontroll); border-radius: 999px; color: var(--text); font-size: 0.9375rem; text-decoration: none; white-space: nowrap; }   /* S11: neutral, var svart */
+.uv-nasta:hover { border-color: var(--tyst); }
 .uv-gjort .uv-nasta { display: flex; width: 100%; }
 
 /* Fakta om uppgiften. */
@@ -689,7 +667,7 @@ details.uv-disc h3:first-child { margin-top: 0; }
 .tl .tl-knappar { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0.5rem 0 0; padding-top: 0.6rem; border-top: 1px solid var(--uv-kant); font-size: 0.8125rem; }
 .tl .tl-fraga { max-width: none; margin: 0; border: 1px solid var(--uv-kant); }
 .tl .tl-nasta { display: flex; flex-direction: column-reverse; align-items: stretch; gap: 0.3rem; margin: 0; }
-.tl .tl-nasta .huvudhandling { width: 100%; justify-content: center; text-align: center; white-space: nowrap; }
+.tl .tl-nasta .knapp { width: 100%; justify-content: center; text-align: center; white-space: nowrap; }
 .tl .tl-nasta > a.lank { align-self: center; font-size: 0.8125rem; }
 .tl .tl-nasta > span:empty { display: none; }
 .tl-gor .tl-poang p { margin: 0 0 var(--steg-3); }
@@ -763,7 +741,7 @@ body.tentalage .huvudnav, body.tentalage .sidfot { display: none; }
 .tl-poang input[aria-invalid="true"] { border-color: var(--fel); }
 .tl-nasta { display: flex; justify-content: space-between; align-items: center; gap: var(--steg-3); }
 .tl-nasta > .lank { white-space: nowrap; }
-@media (max-width: 40rem) { .tl-nasta .huvudhandling { width: auto; flex: 1; } }
+@media (max-width: 40rem) { .tl-nasta .knapp { width: auto; flex: 1; } }
 
 /* ==========================================================================
    Sidfoten, Inställningar, Strategi och Hjälp (layout.md §7)
@@ -773,7 +751,8 @@ body.tentalage .huvudnav, body.tentalage .sidfot { display: none; }
 .sidfot-lage { margin: 0; }
 .sidfot-lage .lank { font-size: inherit; padding: 0; min-height: 0; }
 
-/* En vanlig knapp med kant, för handlingar som inte är vyns huvudhandling (Ladda ner, Läs in). */
+/* Den enda knappstilen (S11, Jonatan 2026-12-23: inga call to action-knappar). Bara för kontroller som gör något
+   (Ladda ner, Starta tentan, Nästa uppgift), aldrig som genväg till något som redan står i en lista. */
 .knapp { display: inline-flex; align-items: center; min-height: var(--klickyta); padding: 0 1.2rem; font-size: 0.9375rem; text-decoration: none;
   border: 1px solid var(--kant-kontroll); border-radius: var(--rundning-kapsel); background: var(--bg); color: var(--text); cursor: pointer; }
 .knapp:hover { border-color: var(--tyst); }
@@ -888,7 +867,7 @@ body[data-vy="uppgift"] main, body.tentalage main { padding-top: var(--steg-4); 
 .uv-kort, .uv-ruta { --yta: var(--ark-yta); }
 
 /* Rubriken som i kortet: hårstreck under sidhuvudet. */
-main > h1, .uppgifter-topp, .tillfalle-huvud { padding-bottom: var(--steg-3); border-bottom: 1px solid var(--uv-kant); margin-bottom: var(--steg-4); }
+main > h1, .hem-ark > h1, .uppgifter-topp, .tillfalle-huvud { padding-bottom: var(--steg-3); border-bottom: 1px solid var(--uv-kant); margin-bottom: var(--steg-4); }
 .uppgifter-topp h1, .tillfalle-huvud h1 { margin-bottom: var(--steg-2); }
 h1 { letter-spacing: -0.02em; }
 /* Tillbaka som i kortet: tyst, utan understrykning. */
@@ -914,25 +893,17 @@ dialog.hjalp { background: var(--uv-ark); border: 1px solid var(--uv-kant); bord
 }
 
 /* ---------- S8, förslagen 1–11 (Jonatan 2026-12-20) ---------- */
-/* 1. Hem (S11, Jonatan 2026-12-23): överst dagarna till tentan, dagens ämne och huvudknappen, direkt på bakgrunden.
-   Under den arket och dagens pass i två spalter med samma mått som uppgiftsvyn. Under 60rem en spalt: toppen, passen, arket. */
+/* 1. Hem i två spalter: arket och dagens schema (S10, Jonatan 2026-12-23; ersätter raden Fortsätt där du slutade).
+   Samma mått som uppgiftsvyn. Under 60rem en spalt med schemat sist. */
 body[data-vy="hem"]:not(.tentalage) main { padding: var(--steg-4) var(--kant); }
 body[data-vy="hem"]:not(.tentalage) main::before { display: none; }
 .hem-skal { display: grid; grid-template-columns: minmax(0, 1fr) var(--panel); gap: var(--steg-4); align-items: start; }
-.hem-start { grid-column: 1 / -1; padding: var(--steg-3) 0 var(--steg-2); }
-.hem-start h1 { margin: 0; font-size: 2.75rem; line-height: 1.1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
-.hem-rad { margin: var(--steg-2) 0 0; font-size: 1.125rem; }
-.hem-start .huvudhandling { margin-top: 1.25rem; padding-left: 1.6rem; padding-right: 1.6rem; }
-.hem-skal > .hem-schema { grid-column: 2; grid-row: 2; }
-.hem-skal > .hem-ark { grid-column: 1; grid-row: 2; }
-.hem-skal.utan-ruta > .hem-ark { grid-column: 1 / -1; }
-.hem-ark > .hem-tid { margin-top: 0; }
-.hem-tm .tm-andel { font-size: 1.375rem; line-height: 1.1; font-weight: var(--vikt-fet); letter-spacing: -0.02em; }
 .hem-ark { min-width: 0; padding: var(--uv-pad); background: var(--uv-ark); border: 1px solid var(--uv-kant); border-radius: var(--uv-rund); box-shadow: var(--uv-skugga); }
 .hem-schema { padding: 1.1rem 1.1rem 0.4rem; font-size: 0.875rem; }
 .hs-topp, .hs-pass-topp { display: flex; justify-content: space-between; align-items: baseline; gap: var(--steg-2); }
 .hs-topp h2 { font-size: 1.125rem; }
 .hs-topp .tyst, .hs-pass-topp .tyst { flex: none; font-size: var(--storlek-liten); }
+.hs-tema { margin: var(--steg-1) 0 0; }
 .hs-pass { margin-top: var(--steg-3); padding-top: 0.75rem; border-top: 1px solid var(--uv-kant); }
 .hs-pass h3 { margin: 0; font-size: 0.875rem; font-weight: var(--vikt-fet); }
 .hs-besk { margin: var(--steg-1) 0 0; }
@@ -941,28 +912,24 @@ body[data-vy="hem"]:not(.tentalage) main::before { display: none; }
 .hs-lista a:hover { background: var(--yta); }
 .hs-text { margin: var(--steg-3) 0 0; }
 .hs-text .tyst, .hs-text a { display: block; }
+.pass-tenta { margin: var(--steg-2) 0 0; }
 .hs-lank { margin: var(--steg-2) 0 0; font-size: var(--storlek-liten); }
 .hs-lank a { display: inline-flex; align-items: center; min-height: var(--klickyta); color: var(--tyst); }
 .hs-lank a:hover { color: var(--text); }
-@media (max-width: 60rem) {
-  .hem-skal { grid-template-columns: minmax(0, 1fr); }
-  .hem-skal > .hem-schema, .hem-skal > .hem-ark, .hem-skal.utan-ruta > .hem-ark { grid-column: 1; grid-row: auto; }
-}
+@media (max-width: 60rem) { .hem-skal { grid-template-columns: minmax(0, 1fr); } }
 @media (min-width: 40.01rem) and (max-width: 60rem) { .hem-schema { padding: 1.5rem var(--uv-pad) 0.75rem; } }
+.hem-tm .tm-andel { font-size: 1.125rem; line-height: 1.1; font-weight: var(--vikt-fet); }
 .hem-tm .tm-titel { hyphens: auto; overflow-wrap: break-word; }
 @media (max-width: 40rem) {
   body[data-vy="hem"]:not(.tentalage) main { padding: var(--steg-3) 0 var(--steg-4); }
   .hem-skal { gap: var(--steg-3); }
-  .hem-start { padding: var(--steg-2) 1.25rem var(--steg-2); }
-  .hem-start h1 { font-size: 2.125rem; }
-  .hem-rad { font-size: 1rem; }
   .hem-ark, .hem-schema { border-left: 0; border-right: 0; border-radius: 0; }
   .hem-schema { padding: 1.25rem 1.25rem 0.5rem; }
 }
 @media (max-width: 60rem), (pointer: coarse) { .hs-lista a { align-items: center; min-height: var(--klickyta); } }
 /* S10: knappar och rader svarar när de trycks ner. */
-:is(.huvudhandling, .uv-nasta, .knapp-farlig):active { opacity: 0.7; }
-:is(.knapp, .statusval, .urad, .trad, .krad, .prad, .schemalista li a, .hs-lista a, .dagpil, .uv-pil, .uv-forra, .spara, .tl-nr a, .uv-kap, .uv-visa):active { background: color-mix(in srgb, var(--text) 14%, transparent); }
+.knapp-farlig:active { opacity: 0.7; }
+:is(.knapp, .uv-nasta, .statusval, .urad, .trad, .krad, .prad, .schemalista li a, .hs-lista a, .dagpil, .uv-pil, .uv-forra, .spara, .tl-nr a, .uv-kap, .uv-visa):active { background: color-mix(in srgb, var(--text) 14%, transparent); }
 .uv .uv-val:active { background: color-mix(in srgb, var(--text) 14%, transparent); }
 :is(.flik, button.lank, .huvudnav a, .uv-vrad, .uv-hjalp-knapp, summary):active { opacity: 0.6; }
 .tm-ruta:active { filter: brightness(0.92); }
@@ -1022,7 +989,6 @@ details.pass.hopfallt .pass-rubrik { margin-right: auto; }
 .pass-nu + details.pass.hopfallt, details.pass.hopfallt:first-of-type { margin-top: 1.6rem; }
 .pass.klart .ulista { opacity: 0.6; }
 .rad-rep { color: var(--tyst); font-size: var(--storlek-liten); margin-left: 0.5rem; white-space: nowrap; }
-.repetera-rad { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 2.4rem; color: var(--tyst); }
 .hela-schemat { margin-top: 3rem; font-size: 0.92rem; color: var(--tyst); }
 .schemalista { list-style: none; margin: 2rem 0 0; padding: 0; }
 .schemalista a { display: flex; gap: 1.4rem; padding: 0.7rem 0.6rem; margin: 0 -0.6rem; text-decoration: none; border-radius: 6px; color: var(--text); }
