@@ -1,6 +1,6 @@
 # S11: tydligare och mer levande sida (plan, 2026-12-23)
 
-Status: **ny riktning efter STOPP 1 (2026-12-23), se nedan. Steg 0–2 klara, resten väntar på Jonatan.** Branch: `s11-tydligare-hem`.
+Status: **ny riktning efter STOPP 1 (2026-12-23), se nedan. Steg 0–2 och det visuella språket klara, resten väntar på Jonatan.** Branch: `s11-tydligare-hem`.
 
 **Mål (ursprungligt):** varje vy har en sak som syns först, och framsteg ser likadant ut överallt. Uppgiftsvyns uppställning, uppgiftsbanken och originalmaterialet ändras inte.
 
@@ -20,6 +20,26 @@ Jonatan: *"jag hatar alla call to action knappar … hellre en rå databas av up
 - Kvar från steg 2: den blågröna framstegsfärgen.
 
 **Förslag för resten, inte beslutat:** stryk steg 4 (miniatyrer) och 5 (rörelse), eftersom de är putsning och belöning. Av steg 3 stryks ändringen i Tentan, eftersom den tar bort siffror. Kvar blir en markör per uppgift i Uppgifter, *bredvid* "3/7 gjorda", så att man ser vilka som är gjorda.
+
+## Visuellt språk (Jonatan 2026-12-23)
+Förebild: Jonatans Pinterest-tavla "tenta app". Den gäller **bara det visuella språket**; menyn, vyerna och uppställningen är valda och ändras inte.
+
+- [x] **Bakgrund:** kall ljusgrå med vita ytor; i mörkt läge nästan svart.
+- [x] **Ytor:** tunna kanter och nästan ingen skugga. Tunna streck mellan raderna i listor.
+- [x] **Menyn:** den aktuella sidan har en platta i stället för understrykning.
+- [x] **Etiketter:** källa, extra kapitel och "bara svar" i listorna står i små rundade etiketter.
+- [x] **Text:** medelfet (500) i menyn och för namnen i listorna.
+- [x] **Färg bara för framsteg**, och dämpad. Figurerna är i gråskala: kurvan i textfärg, axlarna grå. Röda delar i figurerna är kvar, eftersom de betyder något.
+- Inte taget från tavlan: glas, suddiga bakgrundsbilder, skrivmaskinstypsnitt.
+
+Räknad kontrast (lägsta värdet på sidans ytor):
+
+| | Ljust | Mörkt |
+|---|---|---|
+| Tyst text och figurernas axlar | 5,14 | 5,93 |
+| Text på statusfärgerna | 5,39 | 4,99 |
+| Markör, gjord med hjälp | 4,48 | 7,23 |
+| Markör, gjord själv | 7,96 | 10,79 |
 
 ## Steg 0: Utgångsläge
 - [x] Kör `test_bank.js` och alla `steg_*.json` och spara utskrifterna. De flesta stegen skriver ut värden utan att döma dem, så resultatet jämförs före och efter.
@@ -110,6 +130,10 @@ En commit per steg, så att varje del går att ångra för sig.
 | Dagens pass sist på mobil (S10) | Direkt under toppen | 1 |
 | Jul och nyår i dämpad röd (2026-12-20) | Grå | 1 |
 | Svartvita statusmarkörer | Blågröna | 2 |
+| Varm, nästan vit bakgrund; mörkgrått mörkt läge | Kall ljusgrå; nästan svart | Visuellt språk |
+| Figurerna i framstegsfärgen (S8) | Gråskala | Visuellt språk |
+| Två vikter, 400 och 600 | Även 500 i menyn och listornas namn | Visuellt språk |
+| Understruken aktuell sida i menyn | Platta | Visuellt språk |
 | Exakt en huvudhandling per vy, svart kapsel (DESIGNLAG L2, S10) | Inga call to action-knappar, en neutral knappstil | Ny riktning |
 | "x/y gjorda" i Uppgifter, antal och färgad procent i Tentan | Markörer; stapel och procent | 3 |
 | Ingen rörelse vid statusval (DESIGNLAG §4) | Markören fylls, kartan tonar | 5 |

@@ -3,35 +3,44 @@
    har samma värden som kursverktygets style.css, så att sidorna ser likadana ut (AI/DESIGNLAG.md §4).
    Det som bara finns här står under "Tentasidan".
    ========================================================================== */
+/* S11: Windows ger bara 400 och 600 när typsnittet anropas med namn. Så här nås vikterna emellan; inget laddas ner. */
+@font-face { font-family: "Segoe Variabel"; src: local("Segoe UI Variable Text"), local("Segoe UI Variable"); font-weight: 300 700; }
+
 :root {
   /* Färgroller */
-  --bg: #fafaf9;        /* S7.5 (beslut 4): bruten vit; ytorna nedan flyttade lika mycket */
-  --text: #111111;     /* S8: svartare brödtext, 18,1:1 */
-  --tyst: #6b6b6b;     /* S8: en grå för all tyst och liten text, ljusare för tydligare skillnad mot brödtexten; minst 4,5:1 på alla ytor (räknat: 4,51–5,10) */
-  --tertiar: #6b6b6b;
-  --svag: #dededd;
-  --pil: #888888;
-  --yta: #eeeeed;
-  --kontroll: #ececeb;
-  --kant-kontroll: #d7d7d6;
-  --yta-grupp: #f1f1f0;
+  /* S11, visuellt språk efter Jonatans Pinterest-tavla (2026-12-23): kall grå bakgrund och vita ytor, i mörkt läge nästan
+     svart; tunna streck; färg bara för framsteg. Kontrasten är räknad i AI/S11-plan.md. */
+  --bg: #e9eaed;
+  --text: #111214;
+  --tyst: #5f6168;     /* en grå för all tyst och liten text; minst 4,5:1 på alla ytor */
+  --tertiar: #5f6168;
+  --svag: #dcdde1;
+  --pil: #85878e;
+  --yta: #f1f2f4;
+  --kontroll: #e9eaed;
+  --kant-kontroll: #d3d5da;
+  --yta-grupp: #f4f5f7;
   --fel: #b3261e;
   --fokus: var(--text);
-  --fig-fyll: var(--status-3);   /* S8: fyllning i de egna figurerna */
-  --fig-linje: var(--status-4);  /* S8: figurens huvudkurva */
+  /* S11: figurerna i gråskala (var blågröna, samma färg som framstegen): kurvan i textfärg, axlar och kanter grå. */
+  --fig-fyll: #b4b7be;
+  --fig-linje: var(--text);
+  --fig-axel: var(--tyst);
 
   /* Statusskalan (S7.5, beslut 2 = B): en blågrön färg (HSL 190°) från ljus och blek till mörk och mättad, så att
      "mer är mer" syns också utan färgseende (steg 1 → 5: 7,6:1 i ljushet, var 1,70 med röd → grön). Procent eller ord
      står alltid med. Varje steg har sin textfärg; alla klarar 4,5:1 (räknat: 5,18–14,85). Rött är nu bara fel. */
-  --status-1: #e4eff1; --status-text-1: #1a1a1a;
-  --status-2: #b4d8df; --status-text-2: #1a1a1a;
-  --status-3: #6bb8c7; --status-text-3: #1a1a1a;
-  --status-4: #207788; --status-text-4: #ffffff;
-  --status-5: #0c515f; --status-text-5: #ffffff;
+  /* S11: dämpad mättnad, samma ljushetssteg. */
+  --status-1: #e6ebed; --status-text-1: #1a1a1a;
+  --status-2: #c2d5d9; --status-text-2: #1a1a1a;
+  --status-3: #8ab3bc; --status-text-3: #1a1a1a;
+  --status-4: #3a7280; --status-text-4: #ffffff;
+  --status-5: #1d4b56; --status-text-5: #ffffff;
 
   /* Typografi: ett typsnitt, två vikter. 11 (bara etiketter i kartan och tidslinjen) · 13 · 16 · 32 px (S10, AI/layout.md §9). */
-  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe Variabel", "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
   --vikt: 400;
+  --vikt-mellan: 500;   /* S11: menyn och namnen i listorna */
   --vikt-fet: 600;
   --storlek-bas: 1rem;
   --storlek-rubrik: 2rem;      /* S8 riktning c: 32 px överallt, som rubriken i uppgiftskortet (var 40 px) */
@@ -66,16 +75,18 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #1c1c1e; --text: #f2f2f2; --tyst: #9c9c9c; --tertiar: #9c9c9c; --svag: #343436; --pil: #6e6e6e;
-    --yta: #28282a; --kontroll: #323234; --kant-kontroll: #404042; --yta-grupp: #242426; --fel: #ff8a80;
-    --status-1: #303e41; --status-2: #395e65; --status-3: #419daf; --status-4: #69c2d3; --status-5: #9adcea;
+    --bg: #08080a; --text: #f2f2f3; --tyst: #9a9ba1; --tertiar: #9a9ba1; --svag: #2b2b2f; --pil: #6d6e75;
+    --yta: #1c1c1f; --kontroll: #232327; --kant-kontroll: #37373c; --yta-grupp: #161618; --fel: #ff8a80;
+    --fig-fyll: #5d5f66; --fig-axel: var(--tyst);
+    --status-1: #23292b; --status-2: #334a50; --status-3: #5f939f; --status-4: #83b4bf; --status-5: #b2d8e0;
     --status-text-1: #e8e8e8; --status-text-2: #e8e8e8; --status-text-3: #1c1c1e; --status-text-4: #1c1c1e; --status-text-5: #1c1c1e;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #1c1c1e; --text: #f2f2f2; --tyst: #9c9c9c; --tertiar: #9c9c9c; --svag: #343436; --pil: #6e6e6e;
-  --yta: #28282a; --kontroll: #323234; --kant-kontroll: #404042; --yta-grupp: #242426; --fel: #ff8a80;
-  --status-1: #303e41; --status-2: #395e65; --status-3: #419daf; --status-4: #69c2d3; --status-5: #9adcea;
+  --bg: #08080a; --text: #f2f2f3; --tyst: #9a9ba1; --tertiar: #9a9ba1; --svag: #2b2b2f; --pil: #6d6e75;
+  --yta: #1c1c1f; --kontroll: #232327; --kant-kontroll: #37373c; --yta-grupp: #161618; --fel: #ff8a80;
+    --fig-fyll: #5d5f66; --fig-axel: var(--tyst);
+  --status-1: #23292b; --status-2: #334a50; --status-3: #5f939f; --status-4: #83b4bf; --status-5: #b2d8e0;
   --status-text-1: #e8e8e8; --status-text-2: #e8e8e8; --status-text-3: #1c1c1e; --status-text-4: #1c1c1e; --status-text-5: #1c1c1e;
   color-scheme: dark;
 }
@@ -142,8 +153,14 @@ h1, h2 { text-wrap: balance; }
 }
 /* S8: träffytan 0,5rem bredare åt båda håll (min-width gav "Hem" ett större mellanrum än de andra orden). */
 .huvudnav a::after { content: ""; position: absolute; inset: 0 -0.5rem; }
+/* S11: sidan man är på är en platta med tunn kant (var understruken). Orden står kvar på samma plats. */
+.huvudnav { isolation: isolate; }
+.huvudnav a { font-weight: var(--vikt-mellan); }
+.huvudnav a::before { content: ""; position: absolute; z-index: -1; inset: 0.3rem -0.75rem; border: 1px solid transparent; border-radius: 9px; }
 .huvudnav a:hover { color: var(--text); }
-.huvudnav a[aria-current="page"] { color: var(--text); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
+.huvudnav a[aria-current="page"] { color: var(--text); }
+.huvudnav a[aria-current="page"]::before { background: var(--platta); border-color: var(--platta-kant); }
+@media (max-width: 40rem) { .huvudnav a::before { inset: 0.4rem -0.45rem; } }
 
 main {
   max-width: var(--bredd);
@@ -268,6 +285,14 @@ button.lank:hover { color: var(--text); }
 .trad-namn { flex: 1; min-width: 0; }
 .trad-extra { display: block; color: var(--tyst); font-size: var(--storlek-liten); }
 .trad-meta, .urad-meta { color: var(--tyst); font-size: var(--storlek-liten); white-space: nowrap; }
+/* S11: tunna streck mellan raderna, namnen i mellanvikt och små fakta som etiketter. */
+:is(.ulista, .tlista, .klista, .plista, .schemalista) > li + li:not(.prad-utanfor)::before { content: ""; display: block; height: 1px; margin: 0 var(--steg-2); background: var(--uv-kant); }
+:is(.urad-titel, .trad-namn, .krad-titel, .prad-namn) { font-weight: var(--vikt-mellan); }
+.trad-extra { font-weight: var(--vikt); }
+.urad-meta, .trad-meta { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.4rem; }
+.urad-meta .chili-rating { margin-left: 0.35rem; }
+.tagg { display: inline-flex; align-items: center; min-height: 1.5rem; padding: 0 0.55rem; border: 1px solid var(--uv-kant); border-radius: 999px;
+  background: var(--ark-yta); color: var(--tyst); font-size: 0.75rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .pil { color: var(--pil); font-size: var(--storlek-liten); }
 .trad:hover .pil, .urad:hover .pil { color: var(--text); }
 .urad .markor { flex: none; }
@@ -491,10 +516,11 @@ details.hopfalld h3:first-child { margin-top: 0; }
    ========================================================================== */
 :root {
   --uv-ark: #ffffff;
-  --uv-kant: rgba(0, 0, 0, 0.08);
-  --uv-skugga: 0 1px 2px rgba(0, 0, 0, 0.05), 0 10px 30px -8px rgba(0, 0, 0, 0.10);
-  --uv-fot: #f6f6f5;
-  --uv-segment: #ebebea;
+  --uv-kant: rgba(10, 12, 20, 0.10);
+  --uv-skugga: 0 1px 2px rgba(10, 12, 20, 0.04);   /* S11: kanten bär ytan, inte skuggan */
+  --platta: #ffffff; --platta-kant: rgba(10, 12, 20, 0.12);
+  --uv-fot: #f7f8f9;
+  --uv-segment: #e9eaed;
   --uv-segment-val: #ffffff;
   --uv-accent: var(--status-4);
   --uv-accent-svag: var(--status-1);
@@ -503,15 +529,15 @@ details.hopfalld h3:first-child { margin-top: 0; }
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --uv-ark: #262628; --uv-kant: rgba(255, 255, 255, 0.08); --uv-fot: #2b2b2e;
-    --uv-skugga: 0 1px 2px rgba(0, 0, 0, 0.5), 0 12px 32px -10px rgba(0, 0, 0, 0.6);
-    --uv-segment: #2c2c2e; --uv-segment-val: #5a5a5f;
+    --uv-ark: #131315; --uv-kant: rgba(255, 255, 255, 0.10); --uv-fot: #18181b; --uv-skugga: none;
+    --platta: #1c1c1f; --platta-kant: rgba(255, 255, 255, 0.14);
+    --uv-segment: #1f1f23; --uv-segment-val: #3c3c42;
   }
 }
 :root[data-theme="dark"] {
-  --uv-ark: #262628; --uv-kant: rgba(255, 255, 255, 0.08); --uv-fot: #2b2b2e;
-  --uv-skugga: 0 1px 2px rgba(0, 0, 0, 0.5), 0 12px 32px -10px rgba(0, 0, 0, 0.6);
-  --uv-segment: #2c2c2e; --uv-segment-val: #5a5a5f;
+  --uv-ark: #131315; --uv-kant: rgba(255, 255, 255, 0.10); --uv-fot: #18181b; --uv-skugga: none;
+  --platta: #1c1c1f; --platta-kant: rgba(255, 255, 255, 0.14);
+  --uv-segment: #1f1f23; --uv-segment-val: #3c3c42;
 }
 
 
@@ -838,9 +864,9 @@ dialog.hjalp li { margin-bottom: var(--steg-2); }
 .hem-not { color: var(--tertiar); font-size: var(--storlek-liten); }
 
 /* S8: egna figurer (figurer/rita.py). Linjer i textfärg, fyllning i accentfärgen; följer temat. */
-.fig, .uppg .text > .fig:not(.formel):not(.tabell) { margin: var(--steg-3) 0; max-width: var(--fig-b, 22rem); overflow-x: auto; color: var(--text); }
+.fig, .uppg .text > .fig:not(.formel):not(.tabell) { margin: var(--steg-3) 0; max-width: var(--fig-b, 22rem); overflow-x: auto; color: var(--fig-axel); }
 .fig svg { display: block; width: 100%; min-width: var(--fig-min, 0); height: auto; max-height: 28rem; }
-.fig text { fill: currentColor; }
+.fig text[style*="currentColor"] { fill: var(--text) !important; }   /* figurfilerna sätter färgen direkt på texten; axelgrått är för strecken */
 
 /* ==========================================================================
    S8, riktning c (Jonatan 2026-12-20, AI/layout.md §0 och §9): samma skal och samma ark i alla vyer.
@@ -848,9 +874,9 @@ dialog.hjalp li { margin-bottom: var(--steg-2); }
    S10 (Jonatan 2026-12-23): hela skalets bredd; Hem har i stället två spalter, arket och dagens schema. Inne i arket pekas --bg, --yta och --yta-bakom om,
    så att treemapen, tidslinjen, raderna och valen fungerar på arket utan att varje regel skrivs om.
    ========================================================================== */
-:root { --ark-yta: #f3f3f2; --panel: 18rem; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ark-yta: #343437; } }
-:root[data-theme="dark"] { --ark-yta: #343437; }
+:root { --ark-yta: #f1f2f4; --panel: 18rem; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ark-yta: #1f1f23; } }
+:root[data-theme="dark"] { --ark-yta: #1f1f23; }
 
 body:not([data-vy="uppgift"]):not(.tentalage) main {
   position: relative; isolation: isolate;

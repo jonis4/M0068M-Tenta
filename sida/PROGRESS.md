@@ -368,3 +368,10 @@ Jonatan: städa upp koden och förbered för GitHub Pages. Hans val: allt publik
 - Testerna steg_kapitel, steg_tentan och steg_tentalage letade efter knapparna och är ändrade.
 - Test: Hem och Schema i 12 lägen, bredderna 320–1700, nio vyer ljust och mörkt, alla steg-test och test_bank. Kör högst cirka 6 webbläsare samtidigt; med 8 hann sidan inte ladda i steg_s77.
 - ?v=20261223e. Inte publicerat. Steg 3–5 väntar på Jonatan (AI/S11-plan.md, Ny riktning).
+
+## S11, visuellt språk (2026-12-23)
+
+- [x] Nya grundfärger ljust och mörkt, dämpad statusskala, streck mellan rader, platta i menyn, etiketter (`Delar.tagg`), vikt 500, figurer i gråskala. Beslut och räknad kontrast: AI/S11-plan.md, Visuellt språk.
+- Rättat på vägen: Windows ritar 500 som 600 när Segoe anropas med namn; `@font-face` med `local()` ger riktig 500. Figurernas text blev axelgrå, eftersom figurfilerna sätter currentColor direkt på texten.
+- Test: alla steg-test och test_bank mot förra versionen (bara avsedda skillnader), Hem och Schema i 12 lägen, bredderna 320–1700, nio vyer och alla 109 figurer ljust och mörkt. Bara Edge på Windows, inte Safari.
+- ?v=20261223h. docs/ är inte byggd och inget är publicerat.

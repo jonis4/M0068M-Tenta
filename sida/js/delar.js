@@ -188,6 +188,8 @@
   // S8 (Jonatan 2026-12-20): titel, tyst datum, svårighet och sekundära kapitel; inget nummer, inget ordet "svårighet".
   // visaKalla: tillfället (datumet) i metaraden när listan blandar tillfällen.
   // Sekundära kapitel = kapitel med rollen "också"; det kapitel man står i (fran "kapitel:15.5") visas inte.
+  // Små fakta i listorna (källa, kapitel) som etiketter (S11). html: redan escapad.
+  const tagg = (html) => '<span class="tagg">' + html + "</span>";
   const KALLA_KORT = { stromberg: "Thomas", m0055m: "M0055M" };
   function uppgiftsrad(id, fran, { visaKalla = false } = {}) {
     const u = Bank.uppgift(id);
@@ -196,11 +198,11 @@
     // S8 (förslag 11): vems tenta det är, "Thomas 29 maj 2026", "M0055M 9 jan 2024"; seminarier och AI-tentor med sitt namn.
     if (visaKalla) meta.push(esc((KALLA_KORT[u.kategori] ? KALLA_KORT[u.kategori] + " " : "") + tillfalleKort(u.tillfalle).replace(/^Tenta /, "")));
     const sek = u.klassificering.kapitel.filter((c) => c.roll !== "huvud" && c.id !== har).map((c) => c.id);
-    if (sek.length) meta.push(esc(sek.join(", ")));
-    if (u.svarighet && u.svarighet.niva) meta.push(chili(u.svarighet.niva, 12));
+    meta.push(...sek.map(esc));
+    const niva = u.svarighet && u.svarighet.niva ? chili(u.svarighet.niva, 12) : "";
     return '<li><a class="urad" href="' + esc(uppgiftHref(id, fran)) + '">' + statusMarkor(id)
       + '<span class="urad-titel">' + titelHtml(u) + "</span>"
-      + '<span class="urad-meta">' + meta.join(" · ") + "</span>"
+      + '<span class="urad-meta">' + meta.map(tagg).join("") + niva + "</span>"
       + '<span class="pil" aria-hidden="true">→</span></a></li>';
   }
   const uppgiftslista = (ids, fran, val) => '<ul class="ulista">' + ids.map((id) => uppgiftsrad(id, fran, val)).join("") + "</ul>";
@@ -302,7 +304,7 @@
   }
 
   window.Delar = {
-    esc, ochLista, installning, md, mdRad, mdFig, harFigur, figurHtml, pdfHref, pdfLank, tillfalleNamn, tillfalleKort, titelHtml, uppgiftNamn, kapitelText,
+    esc, ochLista, tagg, installning, md, mdRad, mdFig, harFigur, figurHtml, pdfHref, pdfLank, tillfalleNamn, tillfalleKort, titelHtml, uppgiftNamn, kapitelText,
     statusMarkor, statusKnappar, uppdateraKnappar, framsteg, inteKlarad, bokmarke, kontext, uppgiftHref, kontextrad, chili, kopieraText, sidfot, strategiRad, uppgiftsrad, uppgiftslista,
   };
 })();

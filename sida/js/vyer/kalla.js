@@ -38,12 +38,12 @@
           if (pass.length) inre += '<h3 class="undergrupp"><a href="#/uppgifter/kalla/' + esc(t.id) + '">' + esc(t.namn) + "</a></h3>" + Delar.uppgiftslista(pass, "tillfalle:" + t.id);
         } else {
           const meta = [];
-          if (LOSNING[t.losning_typ]) meta.push(LOSNING[t.losning_typ]);
+          if (LOSNING[t.losning_typ]) meta.push(Delar.tagg(esc(LOSNING[t.losning_typ])));
           const r = Bank.rakna(ids, Status.status);
           meta.push((r.sjalv + r.hjalp) + "/" + ids.length + " gjorda" + (r.inteklarad ? " · " + Delar.inteKlarad(r.inteklarad) : ""));
           const extra = t.typ === "seminarium" ? '<span class="trad-extra">' + esc(forstaMening(t.beskrivning_md)) + "</span>" : "";
           inre += '<li><a class="trad" href="#/uppgifter/kalla/' + esc(t.id) + '"><span class="trad-namn">' + esc(Delar.tillfalleKort(t.id)) + extra + "</span>"
-            + '<span class="trad-meta">' + meta.join(" · ") + '</span><span class="pil" aria-hidden="true">→</span></a></li>';
+            + '<span class="trad-meta">' + meta.join(" ") + '</span><span class="pil" aria-hidden="true">→</span></a></li>';
         }
       }
       if (!inre) continue;
