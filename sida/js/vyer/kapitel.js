@@ -27,7 +27,7 @@
     let h = '<div class="treemap" style="height:' + hojd + 'px" role="group" aria-label="Kapitlen, ytan efter vikt på tentan">';
     for (const g of Bank.treemap(grupper, { x: 0, y: 0, b: bredd, h: hojd })) {
       h += '<div class="tm-modul" role="presentation" style="left:' + g.x + "px;top:" + g.y + "px;width:" + g.b + "px;height:" + g.h + 'px">'
-        + (g.h > MODULRAD + 30 ? '<span class="tm-modulnamn" aria-hidden="true">' + esc(g.namn) + "</span>" : "") + "</div>";
+        + (g.h > MODULRAD + 30 && g.b >= 60 ? '<span class="tm-modulnamn" aria-hidden="true">' + esc(g.namn) + "</span>" : "") + "</div>";
       const inre = g.h > MODULRAD + 30 ? { x: g.x, y: g.y + MODULRAD, b: g.b, h: g.h - MODULRAD } : g;
       for (const k of Bank.treemap(g.kapitel, inre)) {
         const l = kapitelLage(k.id);
@@ -36,7 +36,8 @@
         const titelRader = k.b >= 80 ? Math.floor((k.h - 12 - 4 - 16 - 16) / 14) : 0;
         h += '<a class="tm-ruta s' + steg(l.andel) + (k.id === vald ? " vald" : "") + '" href="#/uppgifter/kapitel/' + esc(k.id) + '"'
           + ' style="left:' + k.x + "px;top:" + k.y + "px;width:" + k.b + "px;height:" + k.h + 'px"'
-          + ' aria-label="' + esc(tillganglig(k, l, total)) + '"' + (k.id === vald ? ' aria-current="true"' : "") + ">"
+          + ' aria-label="' + esc(tillganglig(k, l, total)) + '"' + (k.id === vald ? ' aria-current="true"' : "")
+          + (medAndel && titelRader > 0 ? "" : ' title="' + esc(k.id + " " + k.titel) + '"') + ">"
           + (medNr ? '<span class="tm-nr">' + esc(k.id) + "</span>" : "")
           + (medAndel && titelRader > 0 ? '<span class="tm-titel" style="-webkit-line-clamp:' + titelRader + '">' + esc(k.titel) + "</span>" : "")
           + (medAndel ? '<span class="tm-andel">' + pct(l.andel) + "</span>" : "")

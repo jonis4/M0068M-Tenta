@@ -183,7 +183,7 @@ main {
 .varning { color: var(--fel); font-weight: var(--vikt-fet); }
 
 /* ==========================================================================
-   Knappar, flikar och segmenterat val
+   Knappar och flikar
    ========================================================================== */
 button { font: inherit; color: inherit; }
 
@@ -201,26 +201,6 @@ button { font: inherit; color: inherit; }
 }
 .flik:hover { color: var(--text); }
 .flik[aria-pressed="true"] { color: var(--text); font-weight: var(--vikt-fet); }
-
-/* Segmenterat val: grått spår, valt alternativ som upphöjd platta. */
-.val { display: inline-flex; padding: 3px; gap: 2px; background: var(--kontroll); border-radius: calc(var(--rundning) + 3px); }
-.val button, .val a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: var(--klickyta);
-  min-width: 4.5rem;
-  padding: 0 var(--steg-3);
-  border: 1px solid transparent;
-  border-radius: var(--rundning);
-  background: none;
-  color: var(--tyst);
-  font-size: var(--storlek-liten);
-  text-decoration: none;
-  cursor: pointer;
-}
-.val button:hover, .val a:hover { color: var(--text); }
-.val [aria-pressed="true"], .val [aria-current="page"] { background: var(--bg); border-color: var(--svag); color: var(--text); font-weight: var(--vikt-fet); }
 
 .knapp-farlig {
   min-height: var(--klickyta);
@@ -286,7 +266,7 @@ button.lank:hover { color: var(--text); }
 .trad-extra { display: block; color: var(--tyst); font-size: var(--storlek-liten); }
 .trad-meta, .urad-meta { color: var(--tyst); font-size: var(--storlek-liten); white-space: nowrap; }
 /* S11: tunna streck mellan raderna, namnen i mellanvikt och små fakta som etiketter. */
-:is(.ulista, .tlista, .klista, .plista, .schemalista) > li + li:not(.prad-utanfor)::before { content: ""; display: block; height: 1px; margin: 0 var(--steg-2); background: var(--uv-kant); }
+:is(.ulista, .tlista, .klista, .plista, .schemalista) > li + li::before { content: ""; display: block; height: 1px; margin: 0 var(--steg-2); background: var(--uv-kant); }
 :is(.urad-titel, .trad-namn, .krad-titel, .prad-namn) { font-weight: var(--vikt-mellan); }
 .trad-extra { font-weight: var(--vikt); }
 .urad-meta, .trad-meta { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.4rem; }
@@ -389,7 +369,8 @@ details.filter { position: relative; }
    Uppgifter · Tentan (layout.md §4)
    ========================================================================== */
 .plista { list-style: none; margin: var(--steg-3) calc(-1 * var(--steg-2)) 0; padding: 0; }
-.prad-utanfor { margin-top: var(--steg-3); padding-top: var(--steg-2); border-top: var(--hårstreck); }
+.prad-utanfor { margin-top: var(--steg-3); }
+.plista > .prad-utanfor::before { margin-bottom: var(--steg-2); }
 .prad { display: flex; align-items: center; gap: var(--steg-3); min-height: var(--klickyta); padding: var(--steg-2); border-radius: var(--rundning); text-decoration: none; }
 .prad:hover, .prad.vald { background: var(--yta); }
 .prad-nr { flex: none; width: 1.6rem; font-size: 1.15rem; font-weight: var(--vikt); text-align: center; font-variant-numeric: tabular-nums; }
@@ -415,6 +396,7 @@ details.filter { position: relative; }
 @media (max-width: 40rem) {
   .prad { flex-wrap: wrap; row-gap: var(--steg-1); }
   .prad-namn { flex-basis: calc(100% - 1.6rem - var(--steg-3)); white-space: normal; }
+  .prad-nr, .prad-namn { align-self: baseline; }   /* siffran i höjd med namnets första rad */
   .stapel { flex: 1; margin-left: calc(1.6rem + var(--steg-3)); }
 }
 
@@ -691,7 +673,9 @@ details.uv-disc h3:first-child { margin-top: 0; }
 .tl .tl-nr { display: grid; grid-template-columns: repeat(auto-fit, minmax(2rem, 1fr)); gap: 0.35rem; margin: 0.6rem 0 0.4rem; }
 .tl .tl-nr a { min-width: 0; }
 .tl .tl-knappar { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0.5rem 0 0; padding-top: 0.6rem; border-top: 1px solid var(--uv-kant); font-size: 0.8125rem; }
-.tl .tl-fraga { max-width: none; margin: 0; border: 1px solid var(--uv-kant); }
+.tl .tl-fraga { max-width: none; margin: 0; padding: 0.9rem 1rem 0; border: 1px solid var(--uv-kant); border-radius: 12px; background: var(--uv-ark); font-size: 0.9375rem; }
+.tl .tl-fraga-knappar { gap: 0 var(--steg-3); }
+.uppg-poang.uv-poang { display: inline-block; vertical-align: middle; color: var(--text); font-size: 0.8125rem; font-weight: var(--vikt-fet); line-height: 1.5; transform: none; }
 .tl .tl-nasta { display: flex; flex-direction: column-reverse; align-items: stretch; gap: 0.3rem; margin: 0; }
 .tl .tl-nasta .knapp { width: 100%; justify-content: center; text-align: center; white-space: nowrap; }
 .tl .tl-nasta > a.lank { align-self: center; font-size: 0.8125rem; }
@@ -763,7 +747,7 @@ body.tentalage .huvudnav, body.tentalage .sidfot { display: none; }
 .tl-losning { margin-top: var(--steg-5); padding-top: var(--steg-4); border-top: var(--hårstreck); }
 .tl-poang p { margin: 0 0 var(--steg-4); color: var(--tyst); }
 .tl-poang input { width: 5rem; min-height: var(--klickyta); padding: 0 var(--steg-2); border: 1px solid var(--kant-kontroll); border-radius: var(--rundning-kontroll);
-  background: var(--bg); color: var(--text); font: inherit; font-variant-numeric: tabular-nums; }
+  background: transparent; color: var(--text); font: inherit; font-variant-numeric: tabular-nums; }
 .tl-poang input[aria-invalid="true"] { border-color: var(--fel); }
 .tl-nasta { display: flex; justify-content: space-between; align-items: center; gap: var(--steg-3); }
 .tl-nasta > .lank { white-space: nowrap; }
@@ -780,7 +764,7 @@ body.tentalage .huvudnav, body.tentalage .sidfot { display: none; }
 /* Den enda knappstilen (S11, Jonatan 2026-12-23: inga call to action-knappar). Bara för kontroller som gör något
    (Ladda ner, Starta tentan, Nästa uppgift), aldrig som genväg till något som redan står i en lista. */
 .knapp { display: inline-flex; align-items: center; min-height: var(--klickyta); padding: 0 1.2rem; font-size: 0.9375rem; text-decoration: none;
-  border: 1px solid var(--kant-kontroll); border-radius: var(--rundning-kapsel); background: var(--bg); color: var(--text); cursor: pointer; }
+  border: 1px solid var(--kant-kontroll); border-radius: var(--rundning-kapsel); background: transparent; color: var(--text); cursor: pointer; }
 .knapp:hover { border-color: var(--tyst); }
 
 .inst-grupp { margin-top: var(--steg-5); }
@@ -806,6 +790,7 @@ details.strategi summary::-webkit-details-marker { display: none; }
 details.strategi summary:hover, details.strategi[open] summary { color: var(--text); }
 .strategi-titel { font-weight: var(--vikt-fet); }
 details.strategi > .text { margin: var(--steg-2) 0 0; padding-left: var(--steg-3); border-left: 2px solid var(--svag); color: var(--text); }
+.strategi-intro .lank { min-height: 0; padding: 0; }   /* annars blir raden med länken högre än de andra */
 .strategi-intro { max-width: 34rem; }   /* S7.4: samma spalt som blocken */
 /* S10: rubriken och sammanfattningen till vänster, texten till höger, så att hela bredden används med läsbar radlängd. */
 .strategiblock { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 36rem); gap: 0 var(--steg-5); margin-top: var(--steg-4); padding-top: var(--steg-4); border-top: 1px solid var(--uv-kant); scroll-margin-top: var(--steg-3); }
@@ -901,9 +886,6 @@ main .kontext a { text-decoration: none; min-height: 2rem; font-size: 0.875rem; 
 main .kontext a:hover { color: var(--text); }
 /* Mindre luft: arket grupperar redan. */
 .kallgrupp, .hem-kort { margin-top: var(--steg-4); }
-/* Segmenterat val som B:s segment. */
-.val { background: var(--uv-segment); border-radius: 10px; padding: 2px; }
-.val [aria-pressed="true"], .val [aria-current="page"] { background: var(--uv-segment-val); border-color: transparent; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14); border-radius: 8px; }
 /* Flikarna i linje med rubriken (min-width 44 px och centrerad text drog in den första cirka 12 px);
    träffytan breddas i stället med ::after, som i naven. */
 .flik { min-width: 0; position: relative; text-align: left; }
@@ -1016,11 +998,12 @@ details.pass.hopfallt .pass-rubrik { margin-right: auto; }
 .pass.klart .ulista { opacity: 0.6; }
 .rad-rep { color: var(--tyst); font-size: var(--storlek-liten); margin-left: 0.5rem; white-space: nowrap; }
 .hela-schemat { margin-top: 3rem; font-size: 0.92rem; color: var(--tyst); }
-.schemalista { list-style: none; margin: 2rem 0 0; padding: 0; }
-.schemalista a { display: flex; gap: 1.4rem; padding: 0.7rem 0.6rem; margin: 0 -0.6rem; text-decoration: none; border-radius: 6px; color: var(--text); }
+.schemalista { list-style: none; margin: 2rem calc(-1 * var(--steg-2)) 0; padding: 0; }
+.schemalista a { display: flex; gap: 1.4rem; padding: 0.7rem var(--steg-2); text-decoration: none; border-radius: 6px; color: var(--text); }
 .schemalista a:hover { background: var(--yta); }
 .schema-datum { flex: none; width: 9.5rem; }
-.schema-innehall { color: var(--tyst); }
+.schema-innehall { flex: 1; min-width: 0; color: var(--tyst); }
+.schema-antal { flex: none; color: var(--tyst); font-size: var(--storlek-liten); line-height: 1.5rem; font-variant-numeric: tabular-nums; }
 .schemalista .idag .schema-datum { font-weight: 600; }
 .schemalista .nu { font-size: var(--storlek-liten); color: var(--tyst); font-weight: 400; }
 @media (max-width: 40rem) {

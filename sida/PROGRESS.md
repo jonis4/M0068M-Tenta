@@ -375,3 +375,14 @@ Jonatan: städa upp koden och förbered för GitHub Pages. Hans val: allt publik
 - Rättat på vägen: Windows ritar 500 som 600 när Segoe anropas med namn; `@font-face` med `local()` ger riktig 500. Figurernas text blev axelgrå, eftersom figurfilerna sätter currentColor direkt på texten.
 - Test: alla steg-test och test_bank mot förra versionen (bara avsedda skillnader), Hem och Schema i 12 lägen, bredderna 320–1700, nio vyer och alla 109 figurer ljust och mörkt. Bara Edge på Windows, inte Safari.
 - ?v=20261223h. docs/ är inte byggd och inget är publicerat.
+
+## S11, genomgång av alla vyer (2026-12-23)
+
+- [x] Inställningar: reglagen för Tema och Studietips är ord där det valda är fetat, som flikarna i Uppgifter (Jonatan). Stilen .val finns inte längre.
+- [x] Knapparna tog sidans nya grå bakgrund i tentaläget och hjälprutan. Nu är alla knappar ofyllda med kant.
+- [x] Hela schemat: "1/4 gjorda" i en egen kolumn till höger. Strecken går hela bredden, även i Tentan.
+- [x] Tentaläget: rutan Lämna in/Avbryt ser ut som de andra rutorna, poängen är en etikett som i uppgiftsvyn, datumet står en gång på startsidan.
+- [x] Strategi: jämnt radavstånd i ingressen. Tentan på mobil: siffran i höjd med namnets första rad.
+- [x] Kapitelkartan: den avkortade etiketten "Ut…" är borta. Rutor utan titel visar kapitlets namn när man håller muspekaren över dem.
+- Test: alla steg-test och test_bank (bara avsedda skillnader), Hem och Schema i 12 lägen, bredderna 320–1700, alla vyer och utfällda lägen ljust och mörkt samt 390 px ljust. Bara Edge på Windows, inte Safari.
+- ?v=20261223j. docs/ är inte byggd och inget är publicerat.

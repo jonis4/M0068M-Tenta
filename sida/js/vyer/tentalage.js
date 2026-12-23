@@ -87,9 +87,9 @@
       rader.push("Varje uppgift räknas som " + SLUMP_POANG + " p, 30 p totalt. Skrivtid " + tidText(u.tidMin) + ".");
       rader.push("Varifrån uppgifterna kommer syns först i genomgången. " + jamforGranser());
     }
-    el.innerHTML = Delar.kontextrad(u.tillbaka, t ? t.namn : "Tentan")
+    el.innerHTML = Delar.kontextrad(u.tillbaka, t ? "" : "Tentan")
       + '<h1>' + esc(u.namn) + '</h1><p class="meta tl-under">Tentaläge</p>'
-      + '<div class="tl-omfang">' + rader.map((r) => "<p>" + esc(r) + "</p>").join("") + "</div>"
+      + '<div class="tl-omfang">' + rader.map((r) => "<p>" + esc(r).replace(/(\d) (p|h)\b/g, "$1&nbsp;$2") + "</p>").join("") + "</div>"
       + '<p class="tyst tl-regler">Under tentan syns ingen navigering och inga lösningar. Timern går även om du byter flik eller laddar om sidan, och du kan dölja den. '
       + "När du lämnat in går du igenom uppgift för uppgift med lösningen, fyller i dina poäng och markerar hur det gick.</p>"
       + Delar.strategiRad(12)   // På tentan: hard start, jump to easy
@@ -171,7 +171,7 @@
     el.innerHTML = '<div class="uv tl' + (genomgang ? " tl-genomgang" : "") + '">'
       + '<article class="uppg uv-kort tl-kort">'
       + (meta.length ? '<p class="uppg-kalla meta">' + meta.join(" · ") + "</p>" : "")
-      + '<header class="uppg-huvud"><h1>Uppgift ' + (i + 1) + '<span class="uppg-poang">' + max + " p</span></h1>" + (genomgang ? Delar.bokmarke(id) : "") + "</header>"
+      + '<header class="uppg-huvud"><h1>Uppgift ' + (i + 1) + '<span class="uppg-poang uv-poang">' + max + " p</span></h1>" + (genomgang ? Delar.bokmarke(id) : "") + "</header>"
       + '<div class="text uppg-text">' + Delar.mdFig(Bank.uppgiftText(u), u, id + " uppgift") + D.extraFigurer(u) + "</div>"
       + genom
       + "</article>"

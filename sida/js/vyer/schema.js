@@ -237,15 +237,15 @@
   function vyHela() {
     const { esc } = Delar;
     const idag = idagIso();
-    const rad = (datum, innehall, ar) => "<li" + (ar ? ' class="idag"' : "") + '><a href="#/schema/' + datum + '">'
+    const rad = (datum, innehall, ar, antal = "") => "<li" + (ar ? ' class="idag"' : "") + '><a href="#/schema/' + datum + '">'
       + '<span class="schema-datum">' + datumText(datum) + (ar ? ' <span class="nu">idag</span>' : "") + "</span>"
-      + '<span class="schema-innehall">' + innehall + "</span></a></li>";
+      + '<span class="schema-innehall">' + innehall + "</span>" + (antal ? '<span class="schema-antal">' + antal + "</span>" : "") + "</a></li>";
     const rader = SCHEMA.dagar.map((d) => {
       if (d.notis) return rad(d.datum, esc(d.notis), d.datum === idag);
       const ids = [...new Set(d.pass.flatMap((ps) => ps.uppgifter))];
       const kort = (ps) => ps.tenta ? tentaNamn(ps) : /^Pass \d+$/.test(ps.rubrik) ? ps.beskrivning : ps.rubrik;
       const texter = [...new Set(d.pass.map(kort).map((t) => t.replace(/, (grunden|tentanivå)$/, "")))];
-      return rad(d.datum, texter.map(esc).join("<br>") + (ids.length ? ' <span class="tyst">· ' + ids.filter(klarad).length + "/" + ids.length + " gjorda</span>" : ""), d.datum === idag);
+      return rad(d.datum, texter.map(esc).join("<br>"), d.datum === idag, ids.length ? ids.filter(klarad).length + "/" + ids.length + " gjorda" : "");
     }).join("") + rad(SCHEMA.tentadatum, "Tentan", SCHEMA.tentadatum === idag);
     return Delar.kontextrad("#/schema", "") + "<h1>Hela schemat</h1>"
       + '<p class="tyst">' + datumText(forstaDag) + " – " + datumText(SCHEMA.tentadatum).toLowerCase() + "</p>"
