@@ -87,13 +87,13 @@
       rader.push("Varje uppgift räknas som " + SLUMP_POANG + " p, 30 p totalt. Skrivtid " + tidText(u.tidMin) + ".");
       rader.push("Varifrån uppgifterna kommer syns först i genomgången. " + jamforGranser());
     }
-    el.innerHTML = Delar.kontextrad(u.tillbaka, t ? t.namn : "Tentan")
+    el.innerHTML = Delar.kontextrad(u.tillbaka, t ? "" : "Tentan")
       + '<h1>' + esc(u.namn) + '</h1><p class="meta tl-under">Tentaläge</p>'
-      + '<div class="tl-omfang">' + rader.map((r) => "<p>" + esc(r) + "</p>").join("") + "</div>"
+      + '<div class="tl-omfang">' + rader.map((r) => "<p>" + esc(r).replace(/(\d) (p|h)\b/g, "$1&nbsp;$2") + "</p>").join("") + "</div>"
       + '<p class="tyst tl-regler">Under tentan syns ingen navigering och inga lösningar. Timern går även om du byter flik eller laddar om sidan, och du kan dölja den. '
       + "När du lämnat in går du igenom uppgift för uppgift med lösningen, fyller i dina poäng och markerar hur det gick.</p>"
       + Delar.strategiRad(12)   // På tentan: hard start, jump to easy
-      + '<p><button type="button" class="huvudhandling" data-tl="starta" data-kalla="' + esc(kalla) + '">Starta tentan</button></p>';
+      + '<p><button type="button" class="knapp" data-tl="starta" data-kalla="' + esc(kalla) + '">Starta tentan</button></p>';
   }
 
   // ---------- Under tentan och i genomgången ----------
@@ -121,7 +121,7 @@
     } else if (fraga === "lamna") {
       f = '<div class="tl-fraga" role="alert"><p>Lämna in? Sedan visas lösningarna och du går igenom tentan uppgift för uppgift.</p>'
         + Delar.strategiRad(14)   // På tentan: kontrollera svaren
-        + '<p class="tl-fraga-knappar"><button type="button" class="huvudhandling" data-tl="lamna-ok">Lämna in</button>'
+        + '<p class="tl-fraga-knappar"><button type="button" class="knapp" data-tl="lamna-ok">Lämna in</button>'
         + '<button type="button" class="lank" data-tl="fortsatt">Fortsätt skriva</button></p></div>';
     }
     const nrlista = tl.uppgifter.map((x, j) => {
@@ -146,8 +146,8 @@
       genom = '<section class="losning tl-losning">' + (saknas ? '<p class="tyst">Ingen officiell lösning finns.</p>' : "") + D.losningInnehall(u) + "</section>"
         + '<div class="hopfallda">' + D.hopfallt("Knep som behövs", D.knep(u)) + D.hopfallt("Så vill Thomas ha det", D.thomas(u)) + "</div>";
     }
-    const nasta = aktuell.nasta ? '<a class="huvudhandling" href="' + aktuell.nasta + '">Nästa uppgift →</a>'
-      : genomgang ? '<button type="button" class="huvudhandling" data-tl="avsluta">Avsluta genomgången</button>'
+    const nasta = aktuell.nasta ? '<a class="knapp" href="' + aktuell.nasta + '">Nästa uppgift →</a>'
+      : genomgang ? '<button type="button" class="knapp" data-tl="avsluta">Avsluta genomgången</button>'
       : '<button type="button" class="lank" data-tl="lamna">Lämna in →</button>';
     const nav = '<nav class="nasta tl-nasta" aria-label="Uppgifter">' + (aktuell.forra ? '<a class="lank" href="' + aktuell.forra + '">← Föregående</a>' : "<span></span>") + nasta + "</nav>";
 
@@ -171,7 +171,7 @@
     el.innerHTML = '<div class="uv tl' + (genomgang ? " tl-genomgang" : "") + '">'
       + '<article class="uppg uv-kort tl-kort">'
       + (meta.length ? '<p class="uppg-kalla meta">' + meta.join(" · ") + "</p>" : "")
-      + '<header class="uppg-huvud"><h1>Uppgift ' + (i + 1) + '<span class="uppg-poang">' + max + " p</span></h1>" + (genomgang ? Delar.bokmarke(id) : "") + "</header>"
+      + '<header class="uppg-huvud"><h1>Uppgift ' + (i + 1) + '<span class="uppg-poang uv-poang">' + max + " p</span></h1>" + (genomgang ? Delar.bokmarke(id) : "") + "</header>"
       + '<div class="text uppg-text">' + Delar.mdFig(Bank.uppgiftText(u), u, id + " uppgift") + D.extraFigurer(u) + "</div>"
       + genom
       + "</article>"

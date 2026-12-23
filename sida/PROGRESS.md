@@ -386,3 +386,7 @@ Jonatan: städa upp koden och förbered för GitHub Pages. Hans val: allt publik
 - [x] Kapitelkartan: den avkortade etiketten "Ut…" är borta. Rutor utan titel visar kapitlets namn när man håller muspekaren över dem.
 - Test: alla steg-test och test_bank (bara avsedda skillnader), Hem och Schema i 12 lägen, bredderna 320–1700, alla vyer och utfällda lägen ljust och mörkt samt 390 px ljust. Bara Edge på Windows, inte Safari.
 - ?v=20261223k. docs/ är inte byggd och inget är publicerat.
+
+## S11 publicerat (2026-12-23)
+
+- [x] Jonatan godkände. docs/ byggd och testad, branchen s11-tydligare-hem ihopslagen med main. ?v=20261223k.

@@ -17,7 +17,7 @@
       + "<li><strong>Tentaläge:</strong> <em>Skriv som tenta</em> på en tenta under Uppgifter, eller <em>Slumpa en tenta</em> under Tentan.</li>"
       + "<li><strong>Kopiera uppgiften</strong> för att fråga en AI.</li>"
       + "<li>Allt sparas automatiskt i webbläsaren. Kopia på disken och flytt till en annan dator finns under Inställningar.</li>"
-      + '</ul><p><button type="button" class="huvudhandling" data-hjalp-stang>Kom igång</button></p>';
+      + '</ul><p><button type="button" class="knapp" data-hjalp-stang>Stäng</button></p>';
   }
   const markeraSedd = () => Delar.installning.skriv("hjalpsedd", "1");
   function visa() {

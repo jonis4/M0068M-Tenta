@@ -120,7 +120,7 @@
     const k = e.target.closest("[data-inst]");
     if (!k) return;
     const h = k.dataset.inst;
-    if (k.closest(".val") && k.getAttribute("aria-pressed") === "true") return;
+    if (k.getAttribute("aria-pressed") === "true") return;
     if (h.startsWith("tema:")) {
       const t = h.slice(5);
       Delar.installning.skriv("tema", t);

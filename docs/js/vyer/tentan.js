@@ -43,7 +43,6 @@
     const fran = "plats:" + (p === null ? UTANFOR : p);
     const d = Bank.platsDelar(p);
     const ids = Filter.ordna(d.karna), ocksa = Filter.ordna(d.ocksa);
-    const nasta = Bank.forstAttOva(ids, Status.status) || ocksa[0];
     let h = '<section class="plats-utfallt" id="plats-utfallt" aria-label="' + (p === null ? "Utanför Thomas upplägg" : "Uppgift " + p + " på tentan") + '">';
     if (p === null) {
       h += '<p class="tyst">Uppgifter vars typer aldrig står på Thomas tentor eller AI-tentorna, så de har ingen plats.</p>';
@@ -51,7 +50,6 @@
       const thomas = Bank.platsThomas(p);
       h += '<p class="plats-thomas"><span class="etikett">Hos Thomas</span> '
         + thomas.map((id) => esc(Delar.tillfalleNamn(Bank.uppgift(id).tillfalle).replace(/^Tenta /, "")) + ": " + Delar.titelHtml(Bank.uppgift(id))).join(" · ") + "</p>";
-      if (nasta) h += '<p><a class="huvudhandling" href="' + esc(Delar.uppgiftHref(nasta, fran)) + '">Öva uppgift ' + p + " →</a></p>";
     }
     h += Filter.html(ids.length + ocksa.length, d.karna.length + d.ocksa.length, d.karna.concat(d.ocksa));
     const rad = { visaKalla: true };
