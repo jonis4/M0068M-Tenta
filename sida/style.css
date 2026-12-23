@@ -251,8 +251,9 @@ button { font: inherit; color: inherit; }
 
 /* Statusmarkör: ○ ej gjord, ◐ med hjälp, ● själv. Form, inte bara färg (DESIGNLAG §4). */
 .markor { display: inline-block; flex: none; width: 0.62rem; height: 0.62rem; border-radius: 50%; border: 1.5px solid var(--tyst); vertical-align: -0.02em; }
-.markor[data-status="hjalp"] { border-color: var(--text); background: linear-gradient(90deg, var(--text) 50%, transparent 50%); }
-.markor[data-status="sjalv"] { border-color: var(--text); background: var(--text); }
+/* S11: klarad i framstegsfärgen, som kartan och staplarna. Kontrast mot alla ytor minst 4,66:1 (status-3 ger bara 2,03:1). */
+.markor[data-status="hjalp"] { border-color: var(--status-4); background: linear-gradient(90deg, var(--status-4) 50%, transparent 50%); }
+.markor[data-status="sjalv"] { border-color: var(--status-5); background: var(--status-5); }
 /* Inte klarad: ett kryss i ringen (form, inte färg). */
 .markor[data-status="inteklarad"] { border-color: var(--text); background:
   linear-gradient(45deg, transparent 43%, var(--text) 43%, var(--text) 57%, transparent 57%),

@@ -352,3 +352,11 @@ Jonatan: städa upp koden och förbered för GitHub Pages. Hans val: allt publik
 - Utgick: Inställningar i menyn och stöd för ökad kontrast (Jonatan).
 - Test: 14 vyer i 1280 och 360 px, ljust och mörkt; bredderna 320–1700; Hem med 12 datum och med klara pass; alla steg-test och test_bank. Bara Edge på Windows, inte Safari.
 - ?v=20261223c. Committat och publicerat 2026-12-23.
+
+## S11, steg 0–2: Hem och en färg för framsteg (2026-12-23, branch s11-tydligare-hem, AI/S11-plan.md)
+
+- [x] Hem: "21 dagar till tentan", dagens ämne och sidans enda huvudknapp överst. Passrutan har bara passen. Mobil: toppen, passen, tidslinjen, kartan. Jul och nyår grå, procenten stor i kartan.
+- [x] Statusmarkörerna i framstegsfärgen (själv status-5, med hjälp status-4).
+- Schema.hemRuta är ersatt av Schema.hemLage (rubrik, rad, knapp, ruta).
+- Test: Hem i 12 lägen i 1280 och 390 px, bredderna 320–1700, nio vyer ljust och mörkt. Alla steg-test och test_bank före och efter: bara avsedda skillnader. Obs: sparade i steg_kalla och fokus i steg_s77 kan variera när flera tester körs samtidigt.
+- ?v=20261223d. docs/ är inte byggd och inget är publicerat. **STOPP 1:** Jonatan tittar.

@@ -1,6 +1,6 @@
 # S11: tydligare och mer levande sida (plan, 2026-12-23)
 
-Status: **plan, inget är byggt.** Branch: `s11-tydligare-hem`.
+Status: **steg 0–2 klara 2026-12-23, väntar på STOPP 1.** Branch: `s11-tydligare-hem`.
 
 **Mål:** varje vy har en sak som syns först, och framsteg ser likadant ut överallt. Uppgiftsvyns uppställning, uppgiftsbanken och originalmaterialet ändras inte.
 
@@ -10,37 +10,39 @@ Status: **plan, inget är byggt.** Branch: `s11-tydligare-hem`.
 - `prefers-reduced-motion` stänger av all rörelse.
 
 ## Steg 0: Utgångsläge
-- [ ] Kör `test_bank.js` och alla `steg_*.json` och spara utskrifterna. De flesta stegen skriver ut värden utan att döma dem, så resultatet jämförs före och efter.
-- [ ] Skärmbilder av alla vyer med samma påhittade framsteg: 1280 och 390 px, ljust och mörkt.
+- [x] Kör `test_bank.js` och alla `steg_*.json` och spara utskrifterna. De flesta stegen skriver ut värden utan att döma dem, så resultatet jämförs före och efter.
+- [x] Skärmbilder av alla vyer med samma påhittade framsteg: 1280 och 390 px, ljust och mörkt.
 
 ## Steg 1: Hem
 Filer: `js/vyer/hem.js`, `js/vyer/schema.js`, `style.css`.
 
-- [ ] **Toppen:** direkt på bakgrunden, utan kort. Stor rubrik (cirka 44 px, 34 px på mobil), dagens ämne och sidans enda huvudknapp. Ersätter rubriken "Hem".
-- [ ] **Under toppen:** tidslinjen och kartan till vänster, dagens pass till höger. Knappen flyttar från passrutan till toppen.
-- [ ] **Mobil:** toppen, dagens pass, tidslinjen, kartan. Knappen ska synas utan att man scrollar på 390 × 844.
-- [ ] **Tidslinjen:** jul och nyår blir grå med namnet kvar. "21 dagar kvar" tas bort här, datumet står kvar.
-- [ ] **Kartan:** procenten blir rutans största text (cirka 22 px). "Multipelintegraler" bryts mitt i ordet på mobil i dag; det rättas.
-- [ ] `Schema.hemRuta` delas i läget (ämne, knapp) och passlistan. Båda läser `dagLage`, så att Hem och Schema fortsätter säga samma sak.
-- [ ] `document.title` förblir "Hem", eftersom Tillbaka-länkarna hämtar sitt namn därifrån.
+- [x] **Toppen:** direkt på bakgrunden, utan kort. Stor rubrik (cirka 44 px, 34 px på mobil), dagens ämne och sidans enda huvudknapp. Ersätter rubriken "Hem".
+- [x] **Under toppen:** tidslinjen och kartan till vänster, dagens pass till höger. Knappen flyttar från passrutan till toppen.
+- [x] **Mobil:** toppen, dagens pass, tidslinjen, kartan. Knappen ska synas utan att man scrollar på 390 × 844.
+- [x] **Tidslinjen:** jul och nyår blir grå med namnet kvar. "21 dagar kvar" tas bort här, datumet står kvar.
+- [x] **Kartan:** procenten blir rutans största text (cirka 22 px). "Multipelintegraler" bryts mitt i ordet på mobil i dag; det rättas.
+- [x] `Schema.hemRuta` delas i läget (ämne, knapp) och passlistan. Båda läser `dagLage`, så att Hem och Schema fortsätter säga samma sak.
+- [x] `document.title` förblir "Hem", eftersom Tillbaka-länkarna hämtar sitt namn därifrån.
 
 | Läge | Rubrik | Rad under | Knapp |
 |---|---|---|---|
-| Vanlig dag | 21 dagar kvar | Dagens ämne | Starta / Fortsätt pass 1 |
-| Tentapass | 7 dagar kvar | Tenta 1: Thomas tenta 27 aug 2026 | Starta tentaläge |
-| Passen klara, något att repetera | N dagar kvar | Dagens pass är klara. N att repetera | Repetera |
-| Passen klara, inget att repetera | N dagar kvar | Dagens pass är klara. Nästa pass | ingen |
-| Ledig dag | N dagar kvar | Ledigt, jul. Nästa pass | ingen |
+| Vanlig dag | 21 dagar till tentan | Dagens ämne | Starta / Fortsätt pass 1 |
+| Tentapass | 7 dagar till tentan | Tenta 1: Thomas tenta 27 aug 2026 | Starta tentaläge |
+| Passen klara, något att repetera | N dagar till tentan | Dagens pass är klara. N att repetera | Repetera |
+| Passen klara, inget att repetera | N dagar till tentan | Dagens pass är klara. Nästa pass | ingen |
+| Ledig dag | N dagar till tentan | Ledigt, jul. Nästa pass | ingen |
 | Dagen före tentan | Tentan är i morgon | Lätt dag | ingen |
-| Tentadagen | Tentan är i dag | ingen | ingen |
+| Tentadagen | Tentan är idag | ingen | ingen |
 | Efter tentan | Tentan har varit | ingen | ingen |
-| Före schemats första dag | N dagar kvar | Schemat har inte börjat än. Nästa pass | ingen |
+| Före schemats första dag | N dagar till tentan | Schemat har inte börjat än. Nästa pass | ingen |
+
+Ändrat under bygget: rubriken säger "till tentan" i stället för "kvar", så att den går att förstå utan tidslinjen. Nästa pass står i rutan till höger, inte i toppen. På tentadagen och efter den finns ingen ruta.
 
 ## Steg 2: En färg för framsteg
 Filer: `style.css` (`.markor`, `.statusval`, `.uv-val`).
 
-- [ ] ● själv: `--status-5`. ◐ med hjälp: `--status-4`. ○ ej gjord och ⊗ inte klarad förblir grå och svart.
-- [ ] Gäller överallt där markören finns: listorna, Schema, Hem, "Hur gick det?" och tentalägets genomgång.
+- [x] ● själv: `--status-5`. ◐ med hjälp: `--status-4`. ○ ej gjord och ⊗ inte klarad förblir grå och svart.
+- [x] Gäller överallt där markören finns: listorna, Schema, Hem, "Hur gick det?" och tentalägets genomgång.
 - `--status-3`, som stapeln har för med hjälp, duger inte till markören: 2,26:1 mot vitt. De valda färgerna ger minst 4,66:1 i ljust och 6,06:1 i mörkt läge (räknat mot sidans tre ytor).
 
 **STOPP 1.** Jonatan tittar på Hem och färgen i webbläsaren. Resten bygger på den här riktningen.
