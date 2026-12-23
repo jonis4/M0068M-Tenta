@@ -1,6 +1,6 @@
 // Hem (S7.2–S7.3, AI/S7-plan.md): tidslinje fram till tentan och en förenklad treemap (moduler i stället för kapitel),
-// som är en länk till Kapitel. Till höger dagens pass ur Schema (S10, Jonatan 2026-12-23: ersätter raden Börja/Fortsätt;
-// på smal skärm sist på sidan). Inga föreläsningar (Jonatan 2026-12-19).
+// som är en länk till Kapitel. Överst dagarna till tentan, dagens ämne och sidans enda huvudknapp, till höger dagens pass
+// (Schema.hemLage; S11, Jonatan 2026-12-23). På smal skärm: toppen, passen, tidslinjen, kartan. Inga föreläsningar.
 (function () {
   "use strict";
   const { esc } = Delar;
@@ -18,12 +18,10 @@
     const n = Kurs.dagar(start, slut) + 1;            // dagarna från start till och med tentadagen
     const pos = (i) => (i / n) * 100;
     const kvar = Kurs.dagar(idag, slut);
-    const lage = kvar > 1 ? kvar + " dagar kvar till tentan, " + Kurs.medDag(slut)
-      : kvar === 1 ? "Tentan är i morgon, " + Kurs.medDag(slut)
-      : kvar === 0 ? "Tentan är i dag" : "Tentan var " + Kurs.medDag(slut);
+    const lage = (kvar >= 0 ? "Tenta " : "Tentan var ") + Kurs.medDag(slut);   // dagarna kvar står i toppen (S11)
 
     // Jonatan 2026-12-20, andra varvet ("alldeles för komplicerade"): bara ett hum om hur långt det är kvar.
-    // En linje; dagar som varit fylls i, helger diskret mörkare, jul och nyår (dagar man kanske inte pluggar) markerade och namngivna.
+    // En linje; dagar som varit fylls i, helger diskret mörkare, jul och nyår (dagar man kanske inte pluggar) mörkare grå och namngivna (S11: var röda).
     const LEDIG = { julafton: "Jul", juldagen: "Jul", "annandag jul": "Jul", "nyårsafton": "Nyår", "nyårsdagen": "Nyår" };
     let celler = "";
     const grupper = [];
@@ -58,6 +56,8 @@
   }
   // Bara kursens moduler: "Utanför kursens moduler" (kapitel 15.7) blev en namnlös remsa och finns kvar i Kapitel.
   const moduler = () => Bank.modulgrupper().filter((g) => g.id !== "utanfor");
+  // Mjukt bindestreck i de långa namnen, så att de bryts mellan orden i smala rutor (S11: "Multipelintegral-er").
+  const brytbart = (namn) => esc(namn).replace(/([a-zåäö]{4,})(integraler|problem)$/, "$1&shy;$2");
   function minikarta(bredd, hojd) {
     const grupper = moduler();
     const total = grupper.reduce((s, g) => s + g.vikt, 0);
@@ -68,7 +68,7 @@
       const nr = /^m(\d+)$/.test(g.id) ? "Modul " + g.id.slice(1) : "";   // Jonatan 2026-12-20: modulnummer på varje block
       h += '<span class="tm-ruta s' + steg(l.andel) + '" style="left:' + g.x + "px;top:" + g.y + "px;width:" + g.b + "px;height:" + g.h + 'px" title="'
         + esc((nr ? nr + ", " : "") + g.namn + ": " + pct(l.andel) + " gjort, " + pct(g.vikt / total) + " av tentan") + '">'
-        + (text && nr ? '<span class="tm-nr">' + nr + "</span>" : "") + (text ? '<span class="tm-titel" style="-webkit-line-clamp:2">' + esc(g.namn) + '</span><span class="tm-andel">' + pct(l.andel) + " gjort</span>" : "")
+        + (text && nr ? '<span class="tm-nr">' + nr + "</span>" : "") + (text ? '<span class="tm-titel" style="-webkit-line-clamp:2">' + brytbart(g.namn) + '</span><span class="tm-andel">' + pct(l.andel) + "</span>" : "")
         + "</span>";
     }
     return h + "</span>";
@@ -83,8 +83,12 @@
   }
 
   function rita(el) {
-    document.title = "Hem · M0068M";
-    el.innerHTML = '<div class="hem-skal"><div class="hem-ark"><h1>Hem</h1>' + tidslinje() + kapitelKort() + "</div>" + Schema.hemRuta() + "</div>";
+    document.title = "Hem · M0068M";   // Tillbaka-länkarna tar namnet härifrån, inte ur rubriken
+    const l = Schema.hemLage();
+    el.innerHTML = '<div class="hem-skal' + (l.ruta ? "" : " utan-ruta") + '"><header class="hem-start"><h1>' + esc(l.rubrik) + "</h1>"
+      + (l.rad ? '<p class="hem-rad">' + l.rad + "</p>" : "")
+      + (l.knapp ? '<a class="huvudhandling" href="' + esc(l.knapp.href) + '">' + esc(l.knapp.text) + "</a>" : "") + "</header>"
+      + l.ruta + '<div class="hem-ark">' + tidslinje() + kapitelKort() + "</div></div>";
     const plats = el.querySelector(".hem-tm-plats");
     const bredd = Math.max(200, Math.floor(plats.clientWidth));
     plats.innerHTML = minikarta(bredd, bredd < 400 ? 200 : 140);   // S8 (förslag 6): lägre, rutorna var nästan tomma

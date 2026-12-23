@@ -125,48 +125,54 @@
     return { lista, klart, nu, start };
   }
 
-  // ---------- Rutan på Hem: dagens pass (S10, Jonatan 2026-12-23) ----------
-  function hemRuta() {
+  // ---------- Hem: toppen och rutan med dagens pass (S10; delat i två i S11, Jonatan 2026-12-23) ----------
+  // Ger det Hem visar: rubrik (dagar till tentan), rad (HTML: dagens ämne eller läge), knapp ({ href, text } eller null,
+  // sidans enda huvudhandling) och ruta (HTML: dagens pass eller nästa pass; tom när det inte finns något att visa).
+  function hemLage() {
     const { esc } = Delar;
-    const idag = idagIso(), dag = dagMap[idag];
+    const idag = idagIso(), dag = dagMap[idag], kvar = dagarMellan(idag, SCHEMA.tentadatum);
+    const rubrik = kvar > 1 ? kvar + " dagar till tentan" : kvar === 1 ? "Tentan är i morgon" : kvar === 0 ? "Tentan är idag" : "Tentan har varit";
+    if (kvar <= 0) return { rubrik, rad: "", knapp: null, ruta: "" };
+
     const grund = (t) => (t || "").replace(/, (grunden|tentanivå)$/, "");
-    const nastaPass = () => {
-      const d = SCHEMA.dagar.find((x) => x.datum > idag && x.pass);
-      if (!d) return idag < SCHEMA.tentadatum ? '<p class="hs-text">Nästa: tentan, ' + datumText(SCHEMA.tentadatum).toLowerCase() + ".</p>" : "";
-      const ps = d.pass[0], vad = ps.tenta ? ps.rubrik + ": " + Bank.tillfalle(ps.tenta).namn : /^Pass \d+$/.test(ps.rubrik) ? grund(ps.beskrivning) : ps.rubrik;
-      return '<p class="hs-text"><span class="tyst">Nästa pass</span><a href="#/schema/' + d.datum + '">' + datumText(d.datum) + "</a>" + esc(vad) + "</p>";
-    };
-    let inne = "", knapp = "";
-    if (idag === SCHEMA.tentadatum) inne = '<p class="hs-text">Tentan är idag.</p>';
-    else if (idag > SCHEMA.tentadatum) inne = '<p class="hs-text">Tentan har varit.</p>';
-    else if (!dag || dag.notis) inne = '<p class="hs-text">' + esc(dag ? dag.notis : idag < forstaDag ? "Schemat har inte börjat än." : "Inget inlagt idag.") + "</p>" + nastaPass();
-    else {
-      const l = dagLage(dag, idag), harUppgifter = l.lista.some((ids) => ids.length);
-      const teman = [...new Set(dag.pass.map((ps) => grund(ps.beskrivning)))], ettTema = teman.length === 1;
-      if (ettTema && dag.pass.length > 1) inne += '<p class="hs-tema">' + esc(teman[0]) + "</p>";
-      dag.pass.forEach((ps, i) => {
-        const ids = l.lista[i], klart = l.klart(i), gjorda = ids.filter((id) => Status.status(id)).length;
-        const lage = klart ? "Klart" : !ids.length ? "" : gjorda ? gjorda + " av " + ids.length : ids.length + (ids.length === 1 ? " uppgift" : " uppgifter");
-        inne += '<div class="hs-pass"><div class="hs-pass-topp"><h3>' + esc(ps.rubrik) + '</h3><span class="tyst siffror">' + lage + "</span></div>"
-          + (klart || (ettTema && dag.pass.length > 1) ? "" : '<p class="hs-besk">' + esc(ps.beskrivning) + "</p>")
-          // Ett tentapass listar inte uppgifterna (samma regel som i Schema). Klara pass är bara en rad.
-          + (klart || ps.tenta || !ids.length ? "" : '<ul class="hs-lista">' + ids.map((id) => '<li><a href="' + esc(Delar.uppgiftHref(id, "schema:" + idag + "." + (i + 1))) + '">'
-            + Delar.statusMarkor(id) + "<span>" + Delar.titelHtml(Bank.uppgift(id)) + "</span></a></li>").join("") + "</ul>") + "</div>";
-      });
-      if (l.nu >= 0) {
-        const ps = dag.pass[l.nu], borjat = l.lista[l.nu].some((id) => Status.status(id));
-        knapp = '<a class="huvudhandling" href="' + esc(l.start(l.nu)) + '">' + (ps.tenta ? "Starta tentaläge" : (borjat ? "Fortsätt " : "Starta ") + esc(ps.rubrik.toLowerCase())) + "</a>";
-      } else if (harUppgifter) {
-        const rep = repeteraLista(dag).filter((id) => id !== dagensRepetition(dag, idag));
-        if (rep.length) {
-          repeteraFrys = rep;
-          inne += '<p class="hs-text">Dagens pass är klara. ' + rep.length + (rep.length === 1 ? " uppgift" : " uppgifter") + " att repetera.</p>";
-          knapp = '<a class="huvudhandling" href="' + esc(Delar.uppgiftHref(rep[0], "schema:repetera")) + '">Repetera</a>';
-        } else inne += nastaPass();
-      }
+    const passText = (ps) => ps.tenta ? ps.rubrik + ": " + Bank.tillfalle(ps.tenta).namn.replace(/^Tenta /, "Thomas tenta ") : /^Pass \d+$/.test(ps.rubrik) ? grund(ps.beskrivning) : ps.rubrik;
+    const somRuta = (titel, datum, inne) => '<section class="uv-ruta hem-schema" aria-labelledby="hs-rubrik"><div class="hs-topp"><h2 id="hs-rubrik">' + titel + "</h2>"
+      + (datum ? '<span class="tyst siffror">' + datum + "</span>" : "") + "</div>" + inne + '<p class="hs-lank"><a href="#/schema/hela">Hela schemat</a></p></section>';
+    const nasta = SCHEMA.dagar.find((x) => x.datum > idag && x.pass);
+    const nastaText = nasta ? '<a href="#/schema/' + nasta.datum + '">' + datumText(nasta.datum) + "</a>" + esc(passText(nasta.pass[0])) : "";
+
+    if (!dag || dag.notis) {
+      const rad = esc(dag ? dag.notis : idag < forstaDag ? "Schemat har inte börjat än." : "Inget inlagt idag.");
+      return { rubrik, rad, knapp: null, ruta: nasta ? somRuta("Nästa pass", "", '<p class="hs-text">' + nastaText + "</p>") : "" };
     }
-    return '<section class="uv-ruta hem-schema" aria-labelledby="hs-rubrik"><div class="hs-topp"><h2 id="hs-rubrik">Idag</h2><span class="tyst siffror">' + Kurs.medDag(datumAv(idag)) + "</span></div>"
-      + inne + knapp + '<p class="hs-lank"><a href="#/schema/hela">Hela schemat</a></p></section>';
+
+    const l = dagLage(dag, idag);
+    const teman = [...new Set(dag.pass.map((ps) => grund(ps.beskrivning)))], ettTema = teman.length === 1 && dag.pass.length > 1;
+    let rad = '<span class="tyst">Idag</span> ' + esc(passText(dag.pass[Math.max(l.nu, 0)])), knapp = null, inne = "";
+    dag.pass.forEach((ps, i) => {
+      const ids = l.lista[i], klart = l.klart(i), gjorda = ids.filter((id) => Status.status(id)).length;
+      const lage = klart ? "Klart" : !ids.length ? "" : gjorda ? gjorda + " av " + ids.length : ids.length + (ids.length === 1 ? " uppgift" : " uppgifter");
+      inne += '<div class="hs-pass"><div class="hs-pass-topp"><h3>' + esc(ps.rubrik) + '</h3><span class="tyst siffror">' + lage + "</span></div>"
+        // Har passen samma ämne står det i toppen och upprepas inte här.
+        + (klart || ettTema ? "" : '<p class="hs-besk">' + esc(ps.beskrivning) + "</p>")
+        // Ett tentapass listar inte uppgifterna (samma regel som i Schema). Klara pass är bara en rad.
+        + (klart || ps.tenta || !ids.length ? "" : '<ul class="hs-lista">' + ids.map((id) => '<li><a href="' + esc(Delar.uppgiftHref(id, "schema:" + idag + "." + (i + 1))) + '">'
+          + Delar.statusMarkor(id) + "<span>" + Delar.titelHtml(Bank.uppgift(id)) + "</span></a></li>").join("") + "</ul>") + "</div>";
+    });
+    if (l.nu >= 0) {
+      const ps = dag.pass[l.nu], borjat = l.lista[l.nu].some((id) => Status.status(id));
+      knapp = { href: l.start(l.nu), text: ps.tenta ? "Starta tentaläge" : (borjat ? "Fortsätt " : "Starta ") + ps.rubrik.toLowerCase() };
+    } else if (l.lista.some((ids) => ids.length)) {
+      const rep = repeteraLista(dag).filter((id) => id !== dagensRepetition(dag, idag));
+      rad = "Dagens pass är klara.";
+      if (rep.length) {
+        repeteraFrys = rep;
+        rad += " " + rep.length + (rep.length === 1 ? " uppgift" : " uppgifter") + " att repetera.";
+        knapp = { href: Delar.uppgiftHref(rep[0], "schema:repetera"), text: "Repetera" };
+      }
+      if (nasta) inne += '<p class="hs-text"><span class="tyst">Nästa pass</span>' + nastaText + "</p>";
+    }
+    return { rubrik, rad, knapp, ruta: somRuta("Idag", Kurs.medDag(datumAv(idag)), inne) };
   }
 
   // ---------- Idag / en dag ----------
@@ -272,7 +278,7 @@
     document.title = (dag === "hela" ? "Hela schemat" : dag ? datumText(dag) : "Schema") + " · M0068M";
     el.innerHTML = dag === "hela" ? vyHela() : vyDag(dag && /^\d{4}-\d\d-\d\d$/.test(dag) && dag >= forstaDag && dag <= SCHEMA.tentadatum ? dag : null);
   }
-  window.Schema = { SCHEMA, kontext, hemRuta };
+  window.Schema = { SCHEMA, kontext, hemLage };
   window.Vyer = window.Vyer || {};
   window.Vyer.schema = { rita };
 })();
